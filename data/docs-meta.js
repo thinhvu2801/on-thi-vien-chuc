@@ -1,33 +1,37 @@
 window.EXAM_MODULES = [
   {
     id: "HP1",
+    round: 1,
     shortName: "Học phần 1",
     name: "Hiểu biết chung & Công vụ",
-    description: "Pháp luật viên chức 2025-2026, chính quyền địa phương 2 cấp và công tác văn thư.",
+    description: "Pháp luật viên chức 2025-2026, chính quyền địa phương 2 cấp và công tác văn thư (Vòng 1).",
     color: "#1d4ed8",
     docCount: 7
   },
   {
     id: "HP2",
+    round: 2,
     shortName: "Học phần 2",
     name: "Chuyển đổi số & Đầu tư CĐS",
-    description: "Luật Chuyển đổi số 2025, yêu cầu nền tảng số, quản lý chi phí và thử nghiệm/chất lượng CĐS.",
+    description: "Luật Chuyển đổi số 2025, yêu cầu nền tảng số, quản lý chi phí và thử nghiệm/chất lượng CĐS (Vòng 2).",
     color: "#0f766e",
     docCount: 4
   },
   {
     id: "HP3",
+    round: 2,
     shortName: "Học phần 3",
     name: "Dữ liệu & Kết nối chia sẻ",
-    description: "Luật Dữ liệu 2024, CSDL quốc gia, chia sẻ bắt buộc, dữ liệu mở, Khung kiến trúc 2439 và xử phạt VPHC.",
+    description: "Luật Dữ liệu 2024, CSDL quốc gia, chia sẻ bắt buộc, dữ liệu mở, Khung kiến trúc 2439 và xử phạt VPHC (Vòng 2).",
     color: "#b45309",
     docCount: 6
   },
   {
     id: "HP4",
+    round: 2,
     shortName: "Học phần 4",
     name: "An ninh mạng & Bảo vệ HTTT",
-    description: "Luật An ninh mạng 2025, bảo vệ HTTT theo cấp độ, giám sát ANM và Chỉ số bảo đảm an ninh mạng.",
+    description: "Luật An ninh mạng 2025, bảo vệ HTTT theo cấp độ, giám sát ANM và Chỉ số bảo đảm an ninh mạng (Vòng 2).",
     color: "#be123c",
     docCount: 4
   }
@@ -36,212 +40,275 @@ window.EXAM_MODULES = [
 window.DOCS_META = [
   {
     id: "DOC01",
+    round: 1,
     code: "129/2025/QH15",
     shortTitle: "Luật Viên chức 2025",
     fullTitle: "Luật Viên chức số 129/2025/QH15",
     date: "10/12/2025 (HL 01/7/2026)",
     moduleId: "HP1",
     priority: "rat-cao",
-    keyFocus: "Khái niệm viên chức theo vị trí việc làm, quyền làm việc/góp vốn ngoài giờ, nghĩa vụ & hành vi nghiêm cấm mới, đánh giá gắn KPI, thời hiệu kỷ luật 5-10 năm."
+    pdfPath: "Hieu_biet_chung/luat_vien_chuc.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/",
+    keyFocus: "Khái niệm viên chức theo vị trí việc làm, bỏ chế độ tập sự, mở rộng quyền làm việc/góp vốn ngoài giờ, nghĩa vụ & hành vi nghiêm cấm mới, đánh giá gắn KPI, thời hiệu kỷ luật 5-10 năm."
   },
   {
     id: "DOC02",
+    round: 1,
     code: "72/2025/QH15",
     shortTitle: "Luật Tổ chức CQĐP 2025",
     fullTitle: "Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
     date: "HL 16/6/2025",
     moduleId: "HP1",
     priority: "rat-cao",
-    keyFocus: "Mô hình chính quyền địa phương 2 cấp (cấp tỉnh & cấp xã gồm xã, phường, đặc khu; bỏ cấp huyện), phân cấp phân quyền mạnh mẽ, vai trò cơ quan chuyên môn cấp tỉnh."
+    pdfPath: "Hieu_biet_chung/Luat_to_chuc_chinh_quyen_dia_phuong.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/",
+    keyFocus: "Mô hình chính quyền địa phương 2 cấp (cấp tỉnh & cấp xã gồm xã, phường, đặc khu; bỏ cấp huyện), phân quyền/phân cấp/ủy quyền (Điều 12-14), vai trò cơ quan chuyên môn cấp tỉnh."
   },
   {
     id: "DOC03",
+    round: 1,
     code: "27/2026/NĐ-CP",
     shortTitle: "NĐ 27/2026 (CSDLQG CBCCVC)",
     fullTitle: "Nghị định số 27/2026/NĐ-CP quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức",
     date: "19/01/2026",
     moduleId: "HP1",
     priority: "trung-binh",
-    keyFocus: "Hồ sơ điện tử gắn mã định danh duy nhất cho từng viên chức; cập nhật, kết nối, chia sẻ và bảo mật dữ liệu nhân sự công."
+    pdfPath: "Hieu_biet_chung/Quydinh_CSDLQG_ve_canbo.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/",
+    keyFocus: "Hồ sơ điện tử thay thế hồ sơ giấy gắn số định danh cá nhân; cập nhật, kết nối, chia sẻ và bảo mật dữ liệu nhân sự công."
   },
   {
     id: "DOC04",
+    round: 1,
     code: "232/2026/NĐ-CP",
     shortTitle: "NĐ 232/2026 (Vị trí việc làm)",
     fullTitle: "Nghị định số 232/2026/NĐ-CP quy định về vị trí việc làm viên chức",
     date: "26/6/2026",
     moduleId: "HP1",
     priority: "cao",
-    keyFocus: "Nguyên tắc xác định vị trí việc làm, bản mô tả công việc, khung năng lực, bậc nghề nghiệp và thẩm quyền phê duyệt vị trí việc làm trong ĐVSNCL."
+    pdfPath: "Hieu_biet_chung/VTVL_VienChuc.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/",
+    keyFocus: "3 nhóm vị trí việc làm, 5 bậc nghề nghiệp (CNTT hạng III = Bậc 3), bản mô tả công việc, khung năng lực và thẩm quyền phê duyệt vị trí việc làm trong ĐVSNCL."
   },
   {
     id: "DOC05",
+    round: 1,
     code: "233/2026/NĐ-CP",
     shortTitle: "NĐ 233/2026 (Đánh giá xếp loại)",
     fullTitle: "Nghị định số 233/2026/NĐ-CP quy định về đánh giá, xếp loại chất lượng đối với ĐVSNCL và viên chức",
     date: "26/6/2026",
     moduleId: "HP1",
     priority: "cao",
-    keyFocus: "Tiêu chí, quy trình, thẩm quyền đánh giá chất lượng ĐVSNCL và viên chức gắn sản phẩm đầu ra, chất lượng thực thi nhiệm vụ và đạo đức nghề nghiệp."
+    pdfPath: "Hieu_biet_chung/DanhGia_XepLoai_VC.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/",
+    keyFocus: "Thang 100 điểm (30 tiêu chí chung + 70 kết quả nhiệm vụ), 4 mức xếp loại, trần Xuất sắc 20%/25%, thời điểm trước 15/12 và quy trình 4 bước."
   },
   {
     id: "DOC06",
+    round: 1,
     code: "234/2026/NĐ-CP",
     shortTitle: "NĐ 234/2026 (Kỷ luật viên chức)",
     fullTitle: "Nghị định số 234/2026/NĐ-CP quy định về xử lý kỷ luật viên chức",
     date: "26/6/2026",
     moduleId: "HP1",
     priority: "cao",
-    keyFocus: "Nguyên tắc, hình thức kỷ luật (khiển trách, cảnh cáo, cách chức, buộc thôi việc), hành vi vi phạm mới, thời hiệu/thời hạn và trình tự xử lý kỷ luật."
+    pdfPath: "Hieu_biet_chung/XuLy_KyLuat_VC.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/",
+    keyFocus: "4 hình thức kỷ luật, thời hiệu 5/10 năm & thời hạn 90/150 ngày, HĐKL 3 người, phân biệt chưa xem xét/loại trừ/miễn kỷ luật (kể cả thử nghiệm ĐMST KH&CN)."
   },
   {
     id: "DOC07",
+    round: 1,
     code: "30/2020/NĐ-CP",
     shortTitle: "NĐ 30/2020 (Công tác văn thư)",
     fullTitle: "Nghị định số 30/2020/NĐ-CP về công tác văn thư",
     date: "05/3/2020",
     moduleId: "HP1",
     priority: "cao",
-    keyFocus: "Thể thức và kỹ thuật trình bày văn bản hành chính, giá trị pháp lý của văn bản điện tử và chữ ký số, quản lý văn bản đi/đến, lập hồ sơ và nộp lưu."
+    pdfPath: "Hieu_biet_chung/Cong_tac_van_thu.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/",
+    keyFocus: "29 loại văn bản hành chính, thể thức Phụ lục I, giá trị pháp lý văn bản điện tử & chữ ký số, dấu trùm 1/3 trái & giáp lai tối đa 5 tờ, lập hồ sơ và nộp lưu."
   },
   {
     id: "DOC08",
+    round: 2,
     code: "148/2025/QH15",
     shortTitle: "Luật Chuyển đổi số 2025",
     fullTitle: "Luật Chuyển đổi số số 148/2025/QH15",
     date: "11/12/2025 (HL 01/7/2026)",
     moduleId: "HP2",
     priority: "rat-cao",
-    keyFocus: "Thay thế Luật CNTT 2006; lấy người dân làm trung tâm, khai báo một lần mặc định, Chính phủ số - Kinh tế số - Xã hội số, tối thiểu 1% tổng chi NSNN cho CĐS."
+    pdfPath: "Chuyen_nganh_CNTT/DOC08_Luat_Chuyen_doi_so_148_2025.pdf",
+    officialUrl: "https://congbao.chinhphu.vn/van-ban/luat-so-148-2025-qh15-468708.htm",
+    keyFocus: "8 Chương 48 Điều thay thế Luật CNTT 2006; lấy người dân làm trung tâm, khai báo một lần mặc định, Chính phủ số - Kinh tế số - Xã hội số, tối thiểu 1% tổng chi NSNN cho CĐS."
   },
   {
     id: "DOC09",
+    round: 2,
     code: "224/2026/NĐ-CP",
     shortTitle: "NĐ 224/2026 (HD Luật CĐS)",
     fullTitle: "Nghị định số 224/2026/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Chuyển đổi số",
     date: "24/6/2026",
     moduleId: "HP2",
     priority: "rat-cao",
-    keyFocus: "Yêu cầu tối thiểu bắt buộc đối với nền tảng số dùng chung của CQNN, nền tảng phục vụ lợi ích công, dịch vụ số thiết yếu và trách nhiệm chủ quản nền tảng."
+    pdfPath: "Chuyen_nganh_CNTT/DOC09_ND_224_2026_HD_Luat_CDS.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=218633",
+    keyFocus: "92 Điều: yêu cầu tối thiểu bắt buộc đối với nền tảng số dùng chung của CQNN, 4 mức DVC trực tuyến chủ động, hỗ trợ phát triển thử nghiệm (sandbox ≤30%, ≤15 tỷ)."
   },
   {
     id: "DOC10",
+    round: 2,
     code: "39/2026/TT-BKHCN",
     shortTitle: "TT 39/2026 (Chi phí CĐS)",
     fullTitle: "Thông tư số 39/2026/TT-BKHCN quy định lập và quản lý chi phí đầu tư mua sắm, thuê dịch vụ cho chuyển đổi số sử dụng NSNN",
     date: "01/7/2026",
     moduleId: "HP2",
     priority: "cao",
-    keyFocus: "Phân biệt đầu tư, mua sắm, thuê dịch vụ CĐS dùng NSNN; phương pháp xác định và quản lý chi phí theo đặc thù công nghệ (định mức, suất chi phí, dữ liệu thị trường, báo giá)."
+    pdfPath: "Chuyen_nganh_CNTT/DOC10_TT_39_2026_Chi_phi_CDS.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=218792",
+    keyFocus: "5 nhóm chi phí TMĐT/dự toán, dự phòng tối đa 10%/7%, tối thiểu 01 báo giá, bóc tách nhân công phần mềm nội bộ và thuê dịch vụ sẵn có/không sẵn có."
   },
   {
     id: "DOC11",
+    round: 2,
     code: "41/2026/TT-BKHCN",
     shortTitle: "TT 41/2026 (Thử nghiệm & Chất lượng)",
     fullTitle: "Thông tư số 41/2026/TT-BKHCN quy định chi tiết về phát triển thử nghiệm trong CĐS và quản lý chất lượng các hoạt động đầu tư, mua sắm, thuê dịch vụ CĐS dùng NSNN",
     date: "01/7/2026",
     moduleId: "HP2",
     priority: "cao",
-    keyFocus: "Cơ chế phát triển thử nghiệm (sandbox) và quản lý chất lượng: kiểm thử, đánh giá an ninh mạng, vận hành thử nghiệm trước nghiệm thu."
+    pdfPath: "Chuyen_nganh_CNTT/DOC11_TT_41_2026_Thu_nghiem_Chat_luong_CDS.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=218794",
+    keyFocus: "7 Phụ lục: hồ sơ & công nhận kết quả thử nghiệm, kiểm thử phần mềm nội bộ (PL III), vận hành thử nghiệm tại ít nhất 01 đơn vị thụ hưởng trước nghiệm thu."
   },
   {
     id: "DOC12",
+    round: 2,
     code: "60/2024/QH15",
     shortTitle: "Luật Dữ liệu 2024",
     fullTitle: "Luật Dữ liệu số 60/2024/QH15",
     date: "30/11/2024 (HL 01/7/2025)",
     moduleId: "HP3",
     priority: "rat-cao",
-    keyFocus: "Phân loại dữ liệu cốt lõi/quan trọng/mở, quản trị & xử lý dữ liệu, Trung tâm Dữ liệu quốc gia, CSDL tổng hợp quốc gia, sản phẩm/dịch vụ liên quan đến dữ liệu."
+    pdfPath: "Chuyen_nganh_CNTT/DOC12_Luat_Du_lieu_60_2024.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=212488",
+    keyFocus: "5 Chương 46 Điều: phân loại dữ liệu cốt lõi/quan trọng/mở, 3 trường hợp bắt buộc cung cấp cho CQNN, Quỹ Phát triển dữ liệu QG, TTDLQG, trung gian & sàn dữ liệu."
   },
   {
     id: "DOC13",
+    round: 2,
     code: "165/2025/NĐ-CP",
     shortTitle: "NĐ 165/2025 (HD Luật Dữ liệu)",
     fullTitle: "Nghị định số 165/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Dữ liệu",
     date: "30/6/2025",
     moduleId: "HP3",
     priority: "cao",
-    keyFocus: "Tiêu chí xác định và bảo vệ dữ liệu cốt lõi/quan trọng, cơ chế thu thập đồng bộ về TTDLQG, quản lý và khai thác dữ liệu mở."
+    pdfPath: "Chuyen_nganh_CNTT/DOC13_ND_165_2025_HD_Luat_Du_lieu.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=214331",
+    keyFocus: "Tiêu chí xác định dữ liệu cốt lõi/quan trọng, 3 hình thức chuyển/xử lý dữ liệu xuyên biên giới, quản trị 4 nhóm rủi ro xử lý dữ liệu và công khai dữ liệu mở."
   },
   {
     id: "DOC14",
+    round: 2,
     code: "363/2026/NĐ-CP",
     shortTitle: "NĐ 363/2026 (Xử phạt dữ liệu)",
     fullTitle: "Nghị định số 363/2026/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực dữ liệu",
     date: "19/9/2026",
     moduleId: "HP3",
     priority: "trung-binh",
-    keyFocus: "Các nhóm hành vi vi phạm hành chính về phân loại, thu thập, kết nối chia sẻ, bảo vệ dữ liệu; hình thức xử phạt và biện pháp khắc phục hậu quả."
+    pdfPath: "Chuyen_nganh_CNTT/DOC14_ND_363_2026_Xu_phat_Du_lieu.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=219598",
+    keyFocus: "Thời hiệu 01 năm, phạt tối đa 100 triệu cá nhân / 200 triệu tổ chức, hình thức phạt bổ sung, 18 biện pháp khắc phục hậu quả và thẩm quyền xử phạt."
   },
   {
     id: "DOC15",
+    round: 2,
     code: "194/2025/NĐ-CP",
     shortTitle: "NĐ 194/2025 (CSDLQG & Chia sẻ)",
     fullTitle: "Nghị định số 194/2025/NĐ-CP hướng dẫn Luật Giao dịch điện tử về CSDL quốc gia, kết nối và chia sẻ dữ liệu, dữ liệu mở phục vụ GDĐT của CQNN",
     date: "03/7/2025",
     moduleId: "HP3",
     priority: "rat-cao",
-    keyFocus: "Nguyên tắc chia sẻ dữ liệu mặc định, từ chối phải nêu lý do bằng văn bản; quản lý CSDLQG; hệ thống trung gian kết nối và công bố dữ liệu mở."
+    pdfPath: "Chuyen_nganh_CNTT/DOC15_ND_194_2025_CSDLQG_Du_lieu_mo.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=214448",
+    keyFocus: "Danh mục CSDLQG (5 năm không làm bị loại), nguyên tắc chia sẻ dữ liệu mặc định, từ chối bằng văn bản nêu rõ căn cứ, ưu tiên hệ thống trung gian và dữ liệu mở."
   },
   {
     id: "DOC16",
+    round: 2,
     code: "278/2025/NĐ-CP",
     shortTitle: "NĐ 278/2025 (Kết nối bắt buộc)",
     fullTitle: "Nghị định số 278/2025/NĐ-CP quy định về kết nối, chia sẻ dữ liệu bắt buộc giữa các cơ quan thuộc hệ thống chính trị",
     date: "22/10/2025",
     moduleId: "HP3",
     priority: "cao",
-    keyFocus: "Kết nối, chia sẻ dữ liệu bắt buộc xuyên suốt các cơ quan thuộc hệ thống chính trị từ trung ương đến địa phương; đồng bộ dữ liệu chủ quốc gia."
+    pdfPath: "Chuyen_nganh_CNTT/DOC16_ND_278_2025_Ket_noi_bat_buoc.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=215682",
+    keyFocus: "Thay thế NĐ 47/2020; kết nối bắt buộc toàn hệ thống chính trị qua NDOP & Agent Node (TTDLQG cấu hình), mã khóa data key, Kiểm toán dữ liệu, mốc 31/12/2026."
   },
   {
     id: "DOC17",
+    round: 2,
     code: "2439/QĐ-TTg",
     shortTitle: "QĐ 2439/QĐ-TTg (Kiến trúc dữ liệu)",
     fullTitle: "Quyết định số 2439/QĐ-TTg về Khung kiến trúc dữ liệu quốc gia, Khung quản trị, quản lý dữ liệu quốc gia, Từ điển dữ liệu dùng chung (Phiên bản 1.0)",
     date: "04/11/2025",
     moduleId: "HP3",
     priority: "rat-cao",
-    keyFocus: "7 lớp cấu trúc dữ liệu (gốc, đặc tả, chủ, danh mục, giao dịch, tổng hợp/phân tích, mở), 5 khối nghiệp vụ dữ liệu, điều phối tập trung qua NDOP và Từ điển dữ liệu dùng chung."
+    pdfPath: "Chuyen_nganh_CNTT/DOC17_QD_2439_2025_Khung_kien_truc_du_lieu.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=215785",
+    keyFocus: "7 lớp cấu trúc dữ liệu, 5 khối nghiệp vụ, 6 miền dữ liệu lõi lấy Con người làm trung tâm, điều phối NDOP, Khung quản trị 5 nguyên tắc – 4 lớp chức năng & Từ điển dùng chung."
   },
   {
     id: "DOC18",
+    round: 2,
     code: "116/2025/QH15",
     shortTitle: "Luật An ninh mạng 2025",
     fullTitle: "Luật An ninh mạng số 116/2025/QH15",
     date: "10/12/2025 (HL 01/7/2026)",
     moduleId: "HP4",
     priority: "rat-cao",
-    keyFocus: "Hợp nhất và thay thế Luật ANM 2018 & Luật ATTTM 2015; bảo vệ HTTT quan trọng về ANQG, an ninh dữ liệu, hành vi bị nghiêm cấm và phòng ngừa tấn công mạng."
+    pdfPath: "Chuyen_nganh_CNTT/DOC18_Luat_An_ninh_mang_116_2025.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=216499",
+    keyFocus: "8 Chương 45 Điều hợp nhất Luật ANM 2018 & Luật ATTTM 2015; luật hóa An ninh dữ liệu, tối thiểu 15% kinh phí dự án CĐS/CNTT công cho ANM (Điều 38), cấm AI/deepfake giả mạo."
   },
   {
     id: "DOC19",
+    round: 2,
     code: "331/2026/NĐ-CP",
     shortTitle: "NĐ 331/2026 (Bảo vệ ANM HTTT)",
     fullTitle: "Nghị định số 331/2026/NĐ-CP về bảo vệ an ninh mạng đối với hệ thống thông tin",
     date: "19/8/2026",
     moduleId: "HP4",
     priority: "rat-cao",
-    keyFocus: "Phân loại cấp độ an ninh mạng HTTT, lập/thẩm định hồ sơ cấp độ, yêu cầu quản lý & kỹ thuật, chuyển dịch sang đánh giá và quản trị rủi ro liên tục."
+    pdfPath: "Chuyen_nganh_CNTT/DOC19_ND_331_2026_Bao_ve_ANM_HTTT.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=219243",
+    keyFocus: "Thay NĐ 85/2016; 5 cấp độ HTTT (100k DL cơ bản / 10k DL nhạy cảm → Cấp 3), 5 thành phần hồ sơ gắn TCVN 14423:2026, thẩm định 15/25 ngày LV, phê duyệt 7 ngày LV, quản trị rủi ro."
   },
   {
     id: "DOC20",
+    round: 2,
     code: "333/2026/NĐ-CP",
     shortTitle: "NĐ 333/2026 (HD Luật ANM)",
     fullTitle: "Nghị định số 333/2026/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật An ninh mạng",
     date: "19/8/2026",
     moduleId: "HP4",
     priority: "cao",
-    keyFocus: "Giám sát an ninh mạng, biện pháp xử lý thông tin trái pháp luật/sai sự thật trên không gian mạng, trách nhiệm của cơ quan nhà nước và doanh nghiệp."
+    pdfPath: "Chuyen_nganh_CNTT/DOC20_ND_333_2026_HD_Luat_ANM.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=219244",
+    keyFocus: "Xác thực tài khoản SĐT/định danh cá nhân, cung cấp TT 24h (khẩn 3h), gỡ bỏ vi phạm 24h (khẩn 6h), khóa 60–180 ngày, định danh IP & lưu log 12 tháng, lưu dữ liệu 24 tháng."
   },
   {
     id: "DOC21",
+    round: 2,
     code: "1964/QĐ-TTg",
     shortTitle: "QĐ 1964/QĐ-TTg (Chỉ số ANM)",
     fullTitle: "Quyết định số 1964/QĐ-TTg ban hành Chỉ số bảo đảm an ninh mạng",
     date: "12/10/2026",
     moduleId: "HP4",
     priority: "cao",
-    keyFocus: "Thước đo định lượng mức độ bảo đảm ANM của cơ quan/địa phương, tiêu chí chung & đặc thù, gắn trách nhiệm người đứng đầu, thử nghiệm 2027-2028 hướng tới 2030."
+    pdfPath: "Chuyen_nganh_CNTT/DOC21_QD_1964_2026_Chi_so_ANM.pdf",
+    officialUrl: "https://vanban.chinhphu.vn/?pageid=27160&docid=219945",
+    keyFocus: "3 nhóm – 29 tiêu chí (2 chung + 18 đặc thù Cấp 3+ + 9 chỉ đạo điều hành), 4 cơ sở chấm kiểm chứng, gắn trách nhiệm người đứng đầu, thử nghiệm 2027–2028, chính thức 2029–2030."
   }
 ];

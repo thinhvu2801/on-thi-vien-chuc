@@ -103,9 +103,9 @@ window.MEMORY_GUIDE = {
       },
       {
         letter: "L",
-        name: "Liên hệ vị trí CNTT hạng III tại Sở KH&CN Khánh Hòa (20 – 30 giây)",
+        name: "Liên hệ vị trí CNTT hạng III tại Sở KH&CN tỉnh X (20 – 30 giây)",
         guide: "Chốt bằng 1-2 câu thực tiễn gắn với mô hình chính quyền địa phương 2 cấp (Tỉnh – Xã/Phường/Đặc khu) và vai trò tham mưu kỹ thuật của Sở KH&CN.",
-        example: "\"Nếu trúng tuyển vị trí CNTT hạng III (Bậc 3), em sẽ tham mưu rà soát hồ sơ cấp độ theo mẫu mới NĐ 331/2026 cho các hệ thống liên thông tỉnh – xã của Khánh Hòa, đồng thời bảo đảm kiểm thử và vận hành thử nghiệm đúng TT 41/2026 trước khi nghiệm thu.\""
+        example: "\"Nếu trúng tuyển vị trí CNTT hạng III (Bậc 3), em sẽ tham mưu rà soát hồ sơ cấp độ theo mẫu mới NĐ 331/2026 cho các hệ thống liên thông tỉnh – xã của tỉnh X, đồng thời bảo đảm kiểm thử và vận hành thử nghiệm đúng TT 41/2026 trước khi nghiệm thu.\""
       }
     ],
     pitfalls: [

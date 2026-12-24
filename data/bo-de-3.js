@@ -164,7 +164,7 @@ window.EXAM_SETS.push({
       "docId": "DOC18",
       "moduleId": "HP4",
       "level": "van-dung",
-      "question": "Khi lập dự án xây dựng nền tảng quản lý nhiệm vụ KH&CN tại Sở KH&CN tỉnh Khánh Hòa, khoản kinh phí tối thiểu 15% bảo đảm an ninh mạng theo Luật 116/2025/QH15 phải được tính toán ở giai đoạn nào?",
+      "question": "Khi lập dự án xây dựng nền tảng quản lý nhiệm vụ KH&CN tại Sở KH&CN tỉnh X, khoản kinh phí tối thiểu 15% bảo đảm an ninh mạng theo Luật 116/2025/QH15 phải được tính toán ở giai đoạn nào?",
       "options": [
         "Chỉ bổ sung sau khi hệ thống vận hành chính thức và phát hiện sự cố tấn công mạng",
         "Tính toán ngay từ khâu lập dự toán, phê duyệt chủ trương, thiết kế kỹ thuật và đấu thầu dự án",
@@ -628,7 +628,7 @@ window.EXAM_SETS.push({
       "docId": "DOC18",
       "moduleId": "HP4",
       "level": "van-dung",
-      "question": "Phát hiện một trang mạng xã hội mạo danh tên và logo Sở KH&CN tỉnh Khánh Hòa đăng tải thông tin sai sự thật về việc thu phí hồ sơ trực tuyến trái quy định. Phương án xử lý đúng chuẩn theo Luật An ninh mạng 116/2025/QH15 là gì?",
+      "question": "Phát hiện một trang mạng xã hội mạo danh tên và logo Sở KH&CN tỉnh X đăng tải thông tin sai sự thật về việc thu phí hồ sơ trực tuyến trái quy định. Phương án xử lý đúng chuẩn theo Luật An ninh mạng 116/2025/QH15 là gì?",
       "options": [
         "Tổ chức tài khoản ảo vào bình luận tranh cãi để tự đính chính",
         "Chờ đến khi có người dân bị mất tiền và gửi đơn tố cáo mới báo cáo",
@@ -1908,7 +1908,7 @@ window.EXAM_SETS.push({
       "docId": "DOC21",
       "moduleId": "HP4",
       "level": "thong-hieu",
-      "question": "Tại cấp tỉnh (như tỉnh Khánh Hòa), sự phân công phối hợp triển khai Quyết định số 1964/QĐ-TTg giữa UBND tỉnh và Công an tỉnh được thực hiện như thế nào?",
+      "question": "Tại cấp tỉnh (như tỉnh X), sự phân công phối hợp triển khai Quyết định số 1964/QĐ-TTg giữa UBND tỉnh và Công an tỉnh được thực hiện như thế nào?",
       "options": [
         "UBND tỉnh tổ chức quán triệt, triển khai trên địa bàn và chỉ đạo các cơ quan trực thuộc rà soát, đánh giá, thống kê; Công an tỉnh đóng vai trò cơ quan đầu mối tham mưu UBND tỉnh tổ chức triển khai, theo dõi, tổng hợp và báo cáo kết quả",
         "Sở Tài chính làm cơ quan thường trực kỹ thuật thay thế hoàn toàn vai trò của Công an tỉnh",
@@ -1988,7 +1988,7 @@ window.EXAM_SETS.push({
       "docId": "DOC21",
       "moduleId": "HP4",
       "level": "van-dung",
-      "question": "Để chuẩn bị tốt nhất cho giai đoạn triển khai thử nghiệm Chỉ số bảo đảm an ninh mạng (2027–2028) tại Sở KH&CN tỉnh Khánh Hòa, nhiệm vụ nền tảng gắn trực tiếp với Nhóm I (02 tiêu chí đánh giá chung) cần ưu tiên rà soát, hoàn thiện ngay trong năm 2026 là gì?",
+      "question": "Để chuẩn bị tốt nhất cho giai đoạn triển khai thử nghiệm Chỉ số bảo đảm an ninh mạng (2027–2028) tại Sở KH&CN tỉnh X, nhiệm vụ nền tảng gắn trực tiếp với Nhóm I (02 tiêu chí đánh giá chung) cần ưu tiên rà soát, hoàn thiện ngay trong năm 2026 là gì?",
       "options": [
         "Đợi đến quý II/2028 sau khi Trung ương sơ kết mới bắt đầu lập hồ sơ cấp độ",
         "Rà soát toàn bộ hệ thống thông tin thuộc phạm vi quản lý để hoàn thành 100% Hồ sơ đề xuất cấp độ và triển khai đầy đủ Phương án bảo đảm an ninh mạng theo cấp độ đúng chuẩn NĐ 331/2026 và TCVN 14423:2026",
@@ -2020,7 +2020,7 @@ window.EXAM_SETS.push({
       "docId": "DOC01",
       "moduleId": "HP1",
       "level": "van-dung",
-      "question": "Một viên chức CNTT hạng III tại đơn vị sự nghiệp công lập trực thuộc Sở KH&CN tỉnh Khánh Hòa muốn ký hợp đồng dịch vụ tư vấn thiết kế kiến trúc phần mềm ngoài giờ hành chính với một doanh nghiệp tư nhân (nội dung này chưa được thỏa thuận trong hợp đồng làm việc). Theo Luật Viên chức số 129/2025/QH15 (có hiệu lực 01/07/2026), điều kiện bắt buộc nào phải đáp ứng?",
+      "question": "Một viên chức CNTT hạng III tại đơn vị sự nghiệp công lập trực thuộc Sở KH&CN tỉnh X muốn ký hợp đồng dịch vụ tư vấn thiết kế kiến trúc phần mềm ngoài giờ hành chính với một doanh nghiệp tư nhân (nội dung này chưa được thỏa thuận trong hợp đồng làm việc). Theo Luật Viên chức số 129/2025/QH15 (có hiệu lực 01/07/2026), điều kiện bắt buộc nào phải đáp ứng?",
       "options": [
         "Chỉ cần thông báo miệng cho trưởng phòng chuyên môn sau khi đã hoàn thành hợp đồng",
         "Pháp luật về ngành, lĩnh vực không cấm, không xung đột lợi ích theo pháp luật PCTN, không vi phạm đạo đức nghề nghiệp và phải có sự đồng ý bằng văn bản của người đứng đầu ĐVSNCL quản lý mình",
@@ -2084,7 +2084,7 @@ window.EXAM_SETS.push({
       "docId": "DOC02",
       "moduleId": "HP1",
       "level": "van-dung",
-      "question": "Từ ngày 16/06/2025, Luật Tổ chức chính quyền địa phương số 72/2025/QH15 có hiệu lực, tổ chức mô hình chính quyền địa phương 2 cấp (cấp tỉnh và cấp xã gồm xã, phường, đặc khu; không còn cấp huyện). Khi triển khai tập huấn chuyển đổi số và bảo đảm an ninh mạng cho cơ sở tại tỉnh Khánh Hòa, Sở KH&CN phải tổ chức kết nối công việc theo tuyến nào?",
+      "question": "Từ ngày 16/06/2025, Luật Tổ chức chính quyền địa phương số 72/2025/QH15 có hiệu lực, tổ chức mô hình chính quyền địa phương 2 cấp (cấp tỉnh và cấp xã gồm xã, phường, đặc khu; không còn cấp huyện). Khi triển khai tập huấn chuyển đổi số và bảo đảm an ninh mạng cho cơ sở tại tỉnh X, Sở KH&CN phải tổ chức kết nối công việc theo tuyến nào?",
       "options": [
         "Vẫn gửi văn bản và giao chỉ tiêu qua phòng chuyên môn cấp huyện như trước năm 2025",
         "Chuyển toàn bộ thẩm quyền chuyên môn cấp tỉnh về cho từng xã tự ban hành quy chuẩn riêng",
@@ -2132,7 +2132,7 @@ window.EXAM_SETS.push({
       "docId": "DOC03",
       "moduleId": "HP1",
       "level": "van-dung",
-      "question": "Khi tiếp nhận viên chức CNTT hạng III mới trúng tuyển về Sở KH&CN tỉnh Khánh Hòa và tạo lập hồ sơ điện tử trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức theo Nghị định số 27/2026/NĐ-CP (ngày 19/01/2026), thông tin nào được sử dụng thống nhất làm mã định danh duy nhất của hồ sơ điện tử?",
+      "question": "Khi tiếp nhận viên chức CNTT hạng III mới trúng tuyển về Sở KH&CN tỉnh X và tạo lập hồ sơ điện tử trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức theo Nghị định số 27/2026/NĐ-CP (ngày 19/01/2026), thông tin nào được sử dụng thống nhất làm mã định danh duy nhất của hồ sơ điện tử?",
       "options": [
         "Địa chỉ email công vụ nội bộ của cơ quan",
         "Số điện thoại di động cá nhân do viên chức đăng ký",
@@ -2308,7 +2308,7 @@ window.EXAM_SETS.push({
       "docId": "DOC07",
       "moduleId": "HP1",
       "level": "van-dung",
-      "question": "Sở KH&CN tỉnh Khánh Hòa phát hành Công văn hướng dẫn triển khai chuyển đổi số gửi các sở, ngành và UBND các xã, phường, đặc khu trên Hệ thống quản lý văn bản và điều hành. Theo Nghị định số 30/2020/NĐ-CP về công tác văn thư, điều kiện nào bảo đảm văn bản điện tử có giá trị pháp lý như bản gốc văn bản giấy?",
+      "question": "Sở KH&CN tỉnh X phát hành Công văn hướng dẫn triển khai chuyển đổi số gửi các sở, ngành và UBND các xã, phường, đặc khu trên Hệ thống quản lý văn bản và điều hành. Theo Nghị định số 30/2020/NĐ-CP về công tác văn thư, điều kiện nào bảo đảm văn bản điện tử có giá trị pháp lý như bản gốc văn bản giấy?",
       "options": [
         "Văn bản điện tử được ký số bởi người có thẩm quyền và ký số của cơ quan, tổ chức theo đúng quy định pháp luật về công tác văn thư và giao dịch điện tử",
         "Chỉ cần ghi dòng chữ 'Đã ký' ở phần nơi nhận của văn bản",
@@ -2356,7 +2356,7 @@ window.EXAM_SETS.push({
       "docId": "DOC08",
       "moduleId": "HP2",
       "level": "van-dung",
-      "question": "Khi một doanh nghiệp khoa học và công nghệ tại Nha Trang nộp hồ sơ trực tuyến trên Hệ thống giải quyết TTHC của tỉnh, cán bộ tiếp nhận vẫn yêu cầu doanh nghiệp nộp bản sao chứng thực Giấy chứng nhận đăng ký doanh nghiệp mặc dù dữ liệu này đã có sẵn và kết nối được từ Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp. Hành vi này đi ngược nguyên tắc đột phá nào của Luật Chuyển đổi số 148/2025/QH15?",
+      "question": "Khi một doanh nghiệp khoa học và công nghệ tại phường Y nộp hồ sơ trực tuyến trên Hệ thống giải quyết TTHC của tỉnh, cán bộ tiếp nhận vẫn yêu cầu doanh nghiệp nộp bản sao chứng thực Giấy chứng nhận đăng ký doanh nghiệp mặc dù dữ liệu này đã có sẵn và kết nối được từ Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp. Hành vi này đi ngược nguyên tắc đột phá nào của Luật Chuyển đổi số 148/2025/QH15?",
       "options": [
         "Nguyên tắc 'khai báo một lần là mặc định' (không yêu cầu người dân, doanh nghiệp cung cấp lại thông tin đã có trong CSDL quốc gia, chuyên ngành)",
         "Nguyên tắc tự chủ tài chính đơn vị sự nghiệp",
@@ -2372,7 +2372,7 @@ window.EXAM_SETS.push({
       "docId": "DOC08",
       "moduleId": "HP2",
       "level": "van-dung",
-      "question": "Khi Sở KH&CN phối hợp Sở Tài chính tham mưu UBND tỉnh Khánh Hòa lập kế hoạch tài chính hằng năm cho chuyển đổi số từ mốc 01/07/2026 trở đi, cặp định mức ngân sách bắt buộc nào được kết nối đồng thời giữa Luật Chuyển đổi số 148/2025/QH15 và Luật An ninh mạng 116/2025/QH15?",
+      "question": "Khi Sở KH&CN phối hợp Sở Tài chính tham mưu UBND tỉnh X lập kế hoạch tài chính hằng năm cho chuyển đổi số từ mốc 01/07/2026 trở đi, cặp định mức ngân sách bắt buộc nào được kết nối đồng thời giữa Luật Chuyển đổi số 148/2025/QH15 và Luật An ninh mạng 116/2025/QH15?",
       "options": [
         "Tối thiểu 15% tổng chi NSNN cho chuyển đổi số và tối thiểu 1% kinh phí dự án cho an ninh mạng",
         "Tối thiểu 5% tổng chi NSNN cho chuyển đổi số và tối thiểu 5% kinh phí dự án cho an ninh mạng",
@@ -2420,7 +2420,7 @@ window.EXAM_SETS.push({
       "docId": "DOC09",
       "moduleId": "HP2",
       "level": "van-dung",
-      "question": "UBND tỉnh Khánh Hòa giao Sở KH&CN làm chủ quản xây dựng Nền tảng số dùng chung phục vụ quản lý nhiệm vụ KH&CN và đổi mới sáng tạo toàn tỉnh. Theo Nghị định số 224/2026/NĐ-CP (hướng dẫn Luật Chuyển đổi số), chủ quản nền tảng phải bảo đảm các yêu cầu tối thiểu bắt buộc nào?",
+      "question": "UBND tỉnh X giao Sở KH&CN làm chủ quản xây dựng Nền tảng số dùng chung phục vụ quản lý nhiệm vụ KH&CN và đổi mới sáng tạo toàn tỉnh. Theo Nghị định số 224/2026/NĐ-CP (hướng dẫn Luật Chuyển đổi số), chủ quản nền tảng phải bảo đảm các yêu cầu tối thiểu bắt buộc nào?",
       "options": [
         "Chỉ cần hoạt động được trên máy tính để bàn tại trụ sở Sở, không cần chuẩn kết nối chia sẻ dữ liệu",
         "Chỉ cần đáp ứng yêu cầu tối thiểu trong 06 tháng đầu sau khi nghiệm thu",
@@ -2852,7 +2852,7 @@ window.EXAM_SETS.push({
       "docId": "DOC15",
       "moduleId": "HP3",
       "level": "van-dung",
-      "question": "Sở KH&CN tỉnh Khánh Hòa chuẩn bị công bố bộ dữ liệu mở về danh mục doanh nghiệp KH&CN, nhiệm vụ nghiên cứu khoa học công khai và tổ chức kiểm định tiêu chuẩn trên Cổng Dữ liệu mở theo Nghị định 194/2025/NĐ-CP. Phương án kỹ thuật công bố nào phát huy hiệu quả khai thác số tốt nhất?",
+      "question": "Sở KH&CN tỉnh X chuẩn bị công bố bộ dữ liệu mở về danh mục doanh nghiệp KH&CN, nhiệm vụ nghiên cứu khoa học công khai và tổ chức kiểm định tiêu chuẩn trên Cổng Dữ liệu mở theo Nghị định 194/2025/NĐ-CP. Phương án kỹ thuật công bố nào phát huy hiệu quả khai thác số tốt nhất?",
       "options": [
         "Nén thành tệp đặt mật khẩu phức tạp và yêu cầu người dân gửi đơn giấy xin mật khẩu",
         "Chỉ lưu trên máy tính cục bộ của phòng chuyên môn, ai cần thì mang USB đến chép",
@@ -2900,7 +2900,7 @@ window.EXAM_SETS.push({
       "docId": "DOC16",
       "moduleId": "HP3",
       "level": "van-dung",
-      "question": "Theo Nghị định số 278/2025/NĐ-CP, khi Sở KH&CN tỉnh Khánh Hòa thiết kế kết nối, chia sẻ dữ liệu bắt buộc giữa CSDL chuyên ngành của tỉnh với CSDL của các bộ, ngành, địa phương khác, luồng kết nối bắt buộc phải đi qua nền tảng trung gian điều phối nào?",
+      "question": "Theo Nghị định số 278/2025/NĐ-CP, khi Sở KH&CN tỉnh X thiết kế kết nối, chia sẻ dữ liệu bắt buộc giữa CSDL chuyên ngành của tỉnh với CSDL của các bộ, ngành, địa phương khác, luồng kết nối bắt buộc phải đi qua nền tảng trung gian điều phối nào?",
       "options": [
         "Sao chép thủ công vào ổ cứng di động gửi chuyển phát nhanh hằng quý",
         "Gửi tệp nén cơ sở dữ liệu qua email cá nhân giữa hai quản trị viên",
@@ -2964,7 +2964,7 @@ window.EXAM_SETS.push({
       "docId": "DOC17",
       "moduleId": "HP3",
       "level": "van-dung",
-      "question": "Khi CSDL chuyên ngành KH&CN của tỉnh Khánh Hòa gửi gói tin đồng bộ dữ liệu lên nền tảng điều phối chia sẻ dữ liệu quốc gia nhưng cổng tích hợp tự động từ chối tiếp nhận. Căn cứ Quyết định 2439/QĐ-TTg và cơ chế kết nối dữ liệu hiện hành, tổ kỹ thuật cần ưu tiên rà soát nhóm lỗi nào ngay lập tức?",
+      "question": "Khi CSDL chuyên ngành KH&CN của tỉnh X gửi gói tin đồng bộ dữ liệu lên nền tảng điều phối chia sẻ dữ liệu quốc gia nhưng cổng tích hợp tự động từ chối tiếp nhận. Căn cứ Quyết định 2439/QĐ-TTg và cơ chế kết nối dữ liệu hiện hành, tổ kỹ thuật cần ưu tiên rà soát nhóm lỗi nào ngay lập tức?",
       "options": [
         "Xóa bớt các trường dữ liệu chủ để giảm dung lượng gói tin xuống nhỏ hơn 1 KB",
         "Kiểm tra cấu trúc gói tin đối chiếu Từ điển dữ liệu dùng chung (QĐ 2439), kiểm tra thiếu trường thông tin bắt buộc, sai định dạng mã hóa và kiểm tra tính hợp lệ của thẩm quyền truy cập/chứng thư số",
@@ -2980,7 +2980,7 @@ window.EXAM_SETS.push({
       "docId": "DOC18",
       "moduleId": "HP4",
       "level": "van-dung",
-      "question": "Sở KH&CN tỉnh Khánh Hòa lập Dự án xây dựng Nền tảng quản trị dữ liệu KH&CN tỉnh tổng mức đầu tư 20 tỷ đồng (áp dụng chi phí theo TT 39/2026, kết nối NDOP theo NĐ 278/2025, kiểm soát chất lượng theo TT 41/2026). Để tuân thủ đồng bộ Điều 38 Luật An ninh mạng 116/2025/QH15, hạng mục bảo đảm an ninh mạng trong dự án này phải bố trí tối thiểu bao nhiêu và bao gồm nội dung trọng tâm nào?",
+      "question": "Sở KH&CN tỉnh X lập Dự án xây dựng Nền tảng quản trị dữ liệu KH&CN tỉnh tổng mức đầu tư 20 tỷ đồng (áp dụng chi phí theo TT 39/2026, kết nối NDOP theo NĐ 278/2025, kiểm soát chất lượng theo TT 41/2026). Để tuân thủ đồng bộ Điều 38 Luật An ninh mạng 116/2025/QH15, hạng mục bảo đảm an ninh mạng trong dự án này phải bố trí tối thiểu bao nhiêu và bao gồm nội dung trọng tâm nào?",
       "options": [
         "Tối thiểu 3 tỷ đồng (15% tổng kinh phí), bao gồm đánh giá rủi ro, lập/thẩm định hồ sơ cấp độ (NĐ 331 & TCVN 14423:2026), giải pháp kỹ thuật phòng thủ – giám sát và kiểm thử đánh giá ANM trước nghiệm thu (TT 41/2026)",
         "Tối thiểu 200 triệu đồng (1%), chỉ bố trí sau khi dự án đã nghiệm thu xong",
@@ -3036,7 +3036,7 @@ window.EXAM_SETS.push({
         "Chuẩn hóa vị trí việc làm và khung năng lực CNTT gắn kỹ năng ANM (NĐ 232), tổ chức bồi dưỡng thực chiến thường xuyên (Luật 116), tập trung hóa vận hành và giám sát ANM trên hạ tầng dùng chung cấp tỉnh (NĐ 331) để hỗ trợ trực tiếp cho cấp xã, phường, đặc khu"
       ],
       "answer": 3,
-      "explanation": "Kết hợp chính quyền 2 cấp (Luật 72) với đầu tư dùng chung tập trung (NĐ 331), chuẩn hóa nhân lực theo vị trí việc làm (NĐ 232) và đào tạo thực chiến thường xuyên (Luật 116) là mô hình hiệu quả, tiết kiệm và an toàn nhất cho tỉnh Khánh Hòa.",
+      "explanation": "Kết hợp chính quyền 2 cấp (Luật 72) với đầu tư dùng chung tập trung (NĐ 331), chuẩn hóa nhân lực theo vị trí việc làm (NĐ 232) và đào tạo thực chiến thường xuyên (Luật 116) là mô hình hiệu quả, tiết kiệm và an toàn nhất cho tỉnh X.",
       "memoryTip": "Giải bài toán nhân lực mỏng ở cấp xã: Tập trung hóa bảo mật & nền tảng ở Tỉnh + Bồi dưỡng chuẩn kỹ năng cho đầu mối cơ sở."
     },
     {
@@ -3172,7 +3172,7 @@ window.EXAM_SETS.push({
       "docId": "DOC21",
       "moduleId": "HP4",
       "level": "van-dung",
-      "question": "Để chuẩn bị thực chất cho đợt đánh giá thử nghiệm Chỉ số bảo đảm an ninh mạng (2027–2028) theo Quyết định 1964/QĐ-TTg tại Sở KH&CN tỉnh Khánh Hòa, phương án tham mưu tổng thể nào sau đây của viên chức CNTT hạng III thể hiện đúng tinh thần 'gắn trách nhiệm người đứng đầu' và liên thông cả 04 học phần?",
+      "question": "Để chuẩn bị thực chất cho đợt đánh giá thử nghiệm Chỉ số bảo đảm an ninh mạng (2027–2028) theo Quyết định 1964/QĐ-TTg tại Sở KH&CN tỉnh X, phương án tham mưu tổng thể nào sau đây của viên chức CNTT hạng III thể hiện đúng tinh thần 'gắn trách nhiệm người đứng đầu' và liên thông cả 04 học phần?",
       "options": [
         "Chỉ giao một chuyên viên kỹ thuật tự điền phiếu chấm điểm cao nhất rồi trình ký vào ngày cuối cùng",
         "Tham mưu Giám đốc Sở trực tiếp chủ trì kế hoạch: hoàn thành 100% Nhóm I (hồ sơ & phương án cấp độ chuẩn NĐ 331), xây dựng bằng chứng vận hành thật cho 18 tiêu chí Nhóm II ở hệ thống Cấp 3 trở lên, bảo đảm tối thiểu 15% kinh phí ANM trong dự án CĐS, gắn trách nhiệm vào vị trí việc làm/KPI và phối hợp chặt với Công an tỉnh",
@@ -3204,7 +3204,7 @@ window.EXAM_SETS.push({
       "docId": "DOC21",
       "moduleId": "HP4",
       "level": "thong-hieu",
-      "question": "Tổng kết toàn bộ hệ thống 21 văn bản thuộc 04 học phần (HP1–HP4) của kỳ thi tuyển viên chức CNTT hạng III tại Sở KH&CN tỉnh Khánh Hòa năm 2026, nhận định nào sau đây khái quát CHÍNH XÁC NHẤT yêu cầu năng lực toàn diện của người dự tuyển?",
+      "question": "Tổng kết toàn bộ hệ thống 21 văn bản thuộc 04 học phần (HP1–HP4) của kỳ thi tuyển viên chức CNTT hạng III tại Sở KH&CN tỉnh X năm 2026, nhận định nào sau đây khái quát CHÍNH XÁC NHẤT yêu cầu năng lực toàn diện của người dự tuyển?",
       "options": [
         "Chỉ cần tập trung xử lý sự cố mạng nội bộ mà không cần hiểu về quản lý chi phí, sandbox hay kết nối NDOP",
         "Phải nắm vững đồng bộ 04 trụ cột: Công vụ – vị trí việc làm – kỷ luật – văn thư số trong chính quyền 2 cấp (HP1); Nền tảng số – chi phí – sandbox & chất lượng CĐS (HP2); Quản trị, phân loại, kết nối dữ liệu NDOP & Khung 2439 (HP3); và Bảo vệ ANM 5 cấp độ, giám sát, ứng phó sự cố & Chỉ số ANM (HP4)",
@@ -3213,7 +3213,7 @@ window.EXAM_SETS.push({
       ],
       "answer": 1,
       "explanation": "Viên chức CNTT hạng III tại Sở KH&CN năm 2026 không chỉ là thợ kỹ thuật thuần túy mà là chuyên viên tham mưu – triển khai chuyển đổi số toàn diện, kết nối nhuần nhuyễn cả 4 trụ cột: Thể chế công vụ (HP1), Quản trị dự án & nền tảng CĐS (HP2), Dữ liệu & liên thông (HP3) và An ninh mạng (HP4).",
-      "memoryTip": "4 trụ cột viên chức CNTT hạng III Khánh Hòa 2026: Công vụ 2 cấp (HP1) – CĐS chuẩn/chi phí/chất lượng (HP2) – Dữ liệu sạch/liên thông (HP3) – An ninh mạng làm chủ (HP4)."
+      "memoryTip": "4 trụ cột viên chức CNTT hạng III tỉnh X 2026: Công vụ 2 cấp (HP1) – CĐS chuẩn/chi phí/chất lượng (HP2) – Dữ liệu sạch/liên thông (HP3) – An ninh mạng làm chủ (HP4)."
     }
   ]
 });
@@ -3231,7 +3231,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Luật An ninh mạng số 116/2025/QH15 gồm 8 chương, 45 điều, có hiệu lực từ 01/07/2026, hợp nhất và thay thế đồng thời Luật An ninh mạng năm 2018 (24/2018/QH14) và Luật An toàn thông tin mạng năm 2015 (86/2015/QH13).",
       "N (Nội dung): (1) Khắc phục sự chồng chéo, phân tán giữa 'an ninh mạng' và 'an toàn thông tin mạng', thống nhất đầu mối quản lý nhà nước do Bộ Công an chủ trì; (2) Lần đầu luật hóa khái niệm độc lập 'An ninh dữ liệu' (Khoản 3 Điều 2); (3) Ấn định định mức tối thiểu 15% tổng kinh phí dự án CĐS/CNTT khu vực công cho bảo đảm ANM (Điều 38); (4) Bổ sung cấm sử dụng AI/công nghệ mới giả mạo hình ảnh, video, giọng nói (deepfake) trái pháp luật (Điều 7) và tăng cường bảo vệ trẻ em, phát triển công nghiệp ANM nội địa.",
-      "L (Liên hệ): Tại Sở KH&CN tỉnh Khánh Hòa, kể từ 01/07/2026, mọi quy chế nội bộ, đề án chuyển đổi số và dự toán CNTT của Sở phải cập nhật viện dẫn Luật 116/2025/QH15, bố trí đủ tối thiểu 15% kinh phí bảo mật ngay từ đầu và siết chặt bảo vệ dữ liệu chuyên ngành."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, kể từ 01/07/2026, mọi quy chế nội bộ, đề án chuyển đổi số và dự toán CNTT của Sở phải cập nhật viện dẫn Luật 116/2025/QH15, bố trí đủ tối thiểu 15% kinh phí bảo mật ngay từ đầu và siết chặt bảo vệ dữ liệu chuyên ngành."
     ],
     "pitfall": "Tránh nhầm Luật 116/2025 thay thế Luật CNTT 2006 (Luật CNTT 2006 bị thay thế bởi Luật Chuyển đổi số 148/2025) và không được quên 3 điểm đột phá: An ninh dữ liệu – 15% kinh phí – Chống AI deepfake."
   },
@@ -3247,7 +3247,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Điều 38 Luật An ninh mạng 116/2025/QH15 quy định cơ quan nhà nước, tổ chức chính trị, tổ chức CT-XH, DNNN và ĐVSNCL do NSNN bảo đảm chi thường xuyên bắt buộc bố trí tối thiểu 15% tổng kinh phí chương trình, đề án, dự án CĐS/CNTT hằng năm cho bảo đảm an ninh mạng.",
       "N (Nội dung): Chấm dứt tư duy bị động 'làm xong phần mềm mới nghĩ đến bảo mật' hoặc cắt xén hạng mục bảo mật vào phút chót khi thiếu vốn; khoản 15% phải được tính ngay từ khâu chủ trương, lập dự toán, thiết kế kỹ thuật và đấu thầu để trang trải đánh giá rủi ro, lập hồ sơ cấp độ, giải pháp kỹ thuật phòng thủ – giám sát và kiểm thử ANM.",
-      "L (Liên hệ): Khi tham mưu hoặc thẩm định dự án CĐS tại Sở KH&CN Khánh Hòa, viên chức CNTT phải kiểm tra chặt tỷ lệ >=15% trong dự toán (theo TT 39/2026), gắn với yêu cầu kiểm thử ANM trước nghiệm thu (TT 41/2026), tránh tình trạng hệ thống đưa vào vận hành bị 'hổng bảo mật từ trứng nước'."
+      "L (Liên hệ): Khi tham mưu hoặc thẩm định dự án CĐS tại Sở KH&CN tỉnh X, viên chức CNTT phải kiểm tra chặt tỷ lệ >=15% trong dự toán (theo TT 39/2026), gắn với yêu cầu kiểm thử ANM trước nghiệm thu (TT 41/2026), tránh tình trạng hệ thống đưa vào vận hành bị 'hổng bảo mật từ trứng nước'."
     ],
     "pitfall": "Hay bị nhầm đảo ngược 15% (kinh phí ANM trong dự án CNTT/CĐS theo Luật 116) với 1% (tối thiểu tổng chi NSNN cho chuyển đổi số theo Luật 148/2025)."
   },
@@ -3263,7 +3263,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Khoản 3 Điều 2 Luật 116/2025/QH15 lần đầu luật hóa 'An ninh dữ liệu'; Điều 7 nghiêm cấm xâm phạm bí mật/dữ liệu cá nhân và nghiêm cấm dùng AI, công nghệ mới giả mạo hình ảnh, video, giọng nói (deepfake) trái pháp luật.",
       "N (Nội dung): An ninh dữ liệu không chỉ giữ kín dữ liệu mà bảo đảm chất lượng và an toàn toàn bộ quá trình xử lý, sử dụng dữ liệu trên không gian mạng, chống truy cập, tiết lộ, sửa đổi trái phép hay phá hoại; đồng thời các hệ thống ứng dụng AI cần bảo đảm định danh, xác thực và gắn nhãn minh bạch nội dung AI tạo ra.",
-      "L (Liên hệ): Tại Sở KH&CN Khánh Hòa, đề xuất 3 lớp biện pháp: (1) Kỹ thuật: mã hóa dữ liệu nhạy cảm, phân quyền tối thiểu, chặn tải xuất dữ liệu hàng loạt không kiểm soát; (2) Quy chế: tuyệt đối không gửi dữ liệu công dân qua nhóm chat/email cá nhân; (3) Truyền thông & phản ứng nhanh: công khai kênh chính thống, sẵn sàng lưu chứng cứ và phối hợp Công an tỉnh xử lý ngay nếu xuất hiện video/giọng nói AI giả mạo lãnh đạo Sở."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, đề xuất 3 lớp biện pháp: (1) Kỹ thuật: mã hóa dữ liệu nhạy cảm, phân quyền tối thiểu, chặn tải xuất dữ liệu hàng loạt không kiểm soát; (2) Quy chế: tuyệt đối không gửi dữ liệu công dân qua nhóm chat/email cá nhân; (3) Truyền thông & phản ứng nhanh: công khai kênh chính thống, sẵn sàng lưu chứng cứ và phối hợp Công an tỉnh xử lý ngay nếu xuất hiện video/giọng nói AI giả mạo lãnh đạo Sở."
     ],
     "pitfall": "Không nên hiểu hẹp An ninh dữ liệu chỉ là 'đặt mật khẩu file' hay 'sao lưu ổ cứng'; cần nhấn mạnh bảo vệ chất lượng và an toàn xuyên suốt quá trình xử lý, sử dụng dữ liệu."
   },
@@ -3279,7 +3279,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Chương IV (bảo vệ trật tự, an toàn xã hội và quyền con người) và các quy định về kinh doanh sản phẩm, dịch vụ ANM, phát triển công nghiệp ANM trong Luật 116/2025/QH15.",
       "N (Nội dung): (1) Về bảo vệ trẻ em: trẻ em có quyền được bảo vệ bí mật cá nhân, đời sống riêng tư, tiếp cận thông tin an toàn; tài khoản của trẻ em do cha mẹ/người giám hộ đăng ký bằng thông tin của mình và giám sát nội dung; doanh nghiệp cung cấp dịch vụ phải có cơ chế kỹ thuật chặn lọc nội dung độc hại, xâm hại trẻ em; (2) Về kinh doanh SP/DV ANM: là ngành nghề kinh doanh có điều kiện, bắt buộc có Giấy phép kinh doanh SP/DV ANM và khuyến khích phát triển sản phẩm bảo mật nội địa có ưu đãi đầu tư.",
-      "L (Liên hệ): Khi Sở KH&CN Khánh Hòa tổ chức đấu thầu thuê dịch vụ kiểm tra, đánh giá ANM hoặc mua giải pháp bảo mật, bắt buộc kiểm tra Giấy phép kinh doanh sản phẩm, dịch vụ ANM hợp lệ trong hồ sơ năng lực nhà thầu; đồng thời lồng ghép tuyên truyền kỹ năng số an toàn cho học sinh, gia đình trong các chương trình Xã hội số của tỉnh."
+      "L (Liên hệ): Khi Sở KH&CN tỉnh X tổ chức đấu thầu thuê dịch vụ kiểm tra, đánh giá ANM hoặc mua giải pháp bảo mật, bắt buộc kiểm tra Giấy phép kinh doanh sản phẩm, dịch vụ ANM hợp lệ trong hồ sơ năng lực nhà thầu; đồng thời lồng ghép tuyên truyền kỹ năng số an toàn cho học sinh, gia đình trong các chương trình Xã hội số của tỉnh."
     ],
     "pitfall": "Dễ bỏ sót quy định tài khoản mạng của trẻ em phải do cha, mẹ hoặc người giám hộ đăng ký bằng thông tin của mình, hoặc quên kiểm tra Giấy phép có điều kiện khi thuê dịch vụ kiểm thử ANM."
   },
@@ -3295,7 +3295,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Nghị định số 331/2026/NĐ-CP (hiệu lực 19/08/2026) phân loại HTTT thành 05 cấp độ (Cấp độ 1 đến Cấp độ 5) và xác lập 04 nguyên tắc tại Điều 6.",
       "N (Nội dung): (1) 5 cấp độ: Cấp 1 (nội bộ, chỉ thông tin công cộng); Cấp 2 (nội bộ có thông tin riêng/cá nhân hoặc dịch vụ công dân dưới 100.000 DL cá nhân cơ bản / dưới 10.000 DL nhạy cảm); Cấp 3 (giải quyết TTHC, hạ tầng quy mô bộ/ngành/tỉnh, từ 100.000 DL cơ bản hoặc 10.000 DL nhạy cảm trở lên...); Cấp 4 (tổn hại ĐBNT lợi ích công cộng/TTATXH/ANQG); Cấp 5 (BMNN/QP-AN tối quan trọng, tương đương HTTT quan trọng về ANQG); (2) 4 nguyên tắc Điều 6: Xuyên suốt vòng đời (thiết kế -> hủy bỏ); Tổng thể đồng bộ, khuyến khích dùng chung; Phân bổ nguồn lực ưu tiên từ cấp độ cao xuống thấp; Chuyển sang quản trị dựa trên rủi ro (rủi ro cao hơn thì bắt buộc đề xuất nâng cấp độ).",
-      "L (Liên hệ): Vận dụng tại Sở KH&CN Khánh Hòa: các hệ thống giải quyết TTHC và hạ tầng dùng chung cấp tỉnh phải xếp tối thiểu Cấp độ 3 và được ưu tiên phân bổ nguồn lực cao hơn hệ thống nội bộ Cấp độ 1–2."
+      "L (Liên hệ): Vận dụng tại Sở KH&CN tỉnh X: các hệ thống giải quyết TTHC và hạ tầng dùng chung cấp tỉnh phải xếp tối thiểu Cấp độ 3 và được ưu tiên phân bổ nguồn lực cao hơn hệ thống nội bộ Cấp độ 1–2."
     ],
     "pitfall": "Rất dễ nhầm ngưỡng dữ liệu nhạy cảm là 100.000 thay vì 10.000, hoặc trả lời ngược thứ tự phân bổ nguồn lực (đúng phải là từ CAO xuống THẤP)."
   },
@@ -3327,7 +3327,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Nghị định số 331/2026/NĐ-CP ngày 19/08/2026 (thay thế NĐ 85/2016/NĐ-CP).",
       "N (Nội dung): (1) 05 trường hợp bắt buộc đánh giá rủi ro: xác định cấp độ lần đầu; thay đổi lớn về kiến trúc/chức năng/quy mô/loại thông tin; kết nối cùng mạng hoặc chia sẻ dữ liệu với hệ thống khác; xảy ra sự cố ANM nghiêm trọng; theo yêu cầu CQNN có thẩm quyền; (2) Giá trị pháp lý: kết quả rủi ro cao hơn thì chủ quản bắt buộc đề xuất nâng cấp độ và bổ sung biện pháp phòng ngừa từ sớm; (3) Tính độc lập: bộ phận nội bộ đánh giá phải độc lập với đơn vị trực tiếp vận hành, riêng cấp cao (như Cấp 5) bắt buộc thuê tổ chức độc lập; (4) Chuyển tiếp (Điều 39): hệ thống trước 01/07/2026 phải rà soát, chuẩn hóa lại toàn bộ hồ sơ theo biểu mẫu mới NĐ 331/2026, không dùng mẫu cũ NĐ 85/2016.",
-      "L (Liên hệ): Tại Sở KH&CN Khánh Hòa, mỗi khi một CSDL chuyên ngành mở thêm API kết nối NDOP hoặc nâng cấp phiên bản lớn, tổ CNTT phải lập kế hoạch đánh giá rủi ro độc lập thay vì để hồ sơ cấp độ 'nằm yên trên giấy nhiều năm'."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, mỗi khi một CSDL chuyên ngành mở thêm API kết nối NDOP hoặc nâng cấp phiên bản lớn, tổ CNTT phải lập kế hoạch đánh giá rủi ro độc lập thay vì để hồ sơ cấp độ 'nằm yên trên giấy nhiều năm'."
     ],
     "pitfall": "Tránh hiểu sai rằng chỉ cần phê duyệt cấp độ một lần là dùng mãi mãi, hoặc để chính nhóm quản trị hệ thống tự đánh giá rủi ro cho mình."
   },
@@ -3343,7 +3343,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Nghị định số 333/2026/NĐ-CP ban hành và có hiệu lực từ ngày 19/08/2026.",
       "N (Nội dung): (1) Xác thực tài khoản: người dùng đăng ký tài khoản số phải xác thực bằng số điện thoại di động tại Việt Nam; nếu không có SĐT VN thì dùng số định danh cá nhân hoặc định danh điện tử hợp pháp khác; chỉ tài khoản đã hoàn tất xác thực mới được đăng tải, chia sẻ, tương tác; (2) Livestream thương mại: bắt buộc xác thực bằng số định danh cá nhân; (3) Xử lý tái phạm: tài khoản, trang (page), nhóm (group), kênh nội dung vi phạm từ 03 lần trong 30 ngày hoặc từ 10 lần trong 90 ngày có thể bị hạn chế tính năng hoặc khóa tạm thời từ tối đa 60 ngày đến 180 ngày.",
-      "L (Liên hệ): Khi Sở KH&CN tư vấn triển khai các nền tảng cộng đồng đổi mới sáng tạo, sàn giao dịch công nghệ hoặc cổng tương tác người dân của tỉnh Khánh Hòa, phải tích hợp xác thực tài khoản hợp lệ ngay từ khâu thiết kế để phòng ngừa tài khoản ảo, tin giả và lừa đảo."
+      "L (Liên hệ): Khi Sở KH&CN tư vấn triển khai các nền tảng cộng đồng đổi mới sáng tạo, sàn giao dịch công nghệ hoặc cổng tương tác người dân của tỉnh X, phải tích hợp xác thực tài khoản hợp lệ ngay từ khâu thiết kế để phòng ngừa tài khoản ảo, tin giả và lừa đảo."
     ],
     "pitfall": "Hay nhầm livestream thương mại chỉ cần xác thực bằng SĐT (đúng phải là SỐ ĐỊNH DANH CÁ NHÂN) và hay quên ngưỡng 3 lần/30 ngày hoặc 10 lần/90 ngày."
   },
@@ -3359,7 +3359,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Nghị định số 333/2026/NĐ-CP ngày 19/08/2026 (trong đó Chương IV dành riêng cho quản lý định danh địa chỉ IP).",
       "N (Nội dung): (1) Định danh IP: doanh nghiệp viễn thông, Internet phải gắn thông tin thuê bao với địa chỉ IP tại thời điểm cấp phát, bảo đảm chính xác, toàn vẹn, truy nguyên duy nhất, lưu log IP tối thiểu 12 tháng đồng bộ chuẩn thời gian quốc gia; (2) Lưu trữ dữ liệu tại VN: thông tin cá nhân người dùng và dữ liệu tạo ra (tên tài khoản, thời gian sử dụng, thẻ tín dụng, email, SĐT, IP login/logout gần nhất) lưu tối thiểu 24 tháng; log hệ thống truy nguyên tối thiểu 12 tháng; (3) Đặt chi nhánh/VPĐD đối với DN nước ngoài: phát sinh khi DN thuộc lĩnh vực trọng yếu không chấp hành hoặc chấp hành không đầy đủ yêu cầu pháp lý từ 03 lần trở lên trong 06 tháng; Bộ trưởng Bộ Công an quyết định và DN phải duy trì đến khi chấm dứt hoạt động tại VN.",
-      "L (Liên hệ): Đối với hệ thống CNTT của Sở KH&CN Khánh Hòa, bài học kỹ thuật trực tiếp là mọi máy chủ, thiết bị mạng, ứng dụng của Sở phải đồng bộ NTP theo chuẩn thời gian quốc gia và thiết lập chính sách lưu trữ log an toàn tối thiểu 12 tháng để phục vụ truy vết sự cố."
+      "L (Liên hệ): Đối với hệ thống CNTT của Sở KH&CN tỉnh X, bài học kỹ thuật trực tiếp là mọi máy chủ, thiết bị mạng, ứng dụng của Sở phải đồng bộ NTP theo chuẩn thời gian quốc gia và thiết lập chính sách lưu trữ log an toàn tối thiểu 12 tháng để phục vụ truy vết sự cố."
     ],
     "pitfall": "Thường nhầm lẫn thời hạn lưu trữ 24 tháng (dữ liệu người dùng) với 12 tháng (nhật ký hệ thống/log IP), hoặc nghĩ mọi DN nước ngoài mới vào VN đều phải đặt chi nhánh ngay lập tức."
   },
@@ -3375,7 +3375,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Nghị định số 333/2026/NĐ-CP quy định chi tiết trình tự, thủ tục và thẩm quyền áp dụng các biện pháp bảo vệ an ninh mạng.",
       "N (Nội dung): (1) Giám sát ANM là thu thập, phân tích thông tin để phát hiện, cảnh báo sớm nguy cơ, sự cố, lỗ hổng, mã độc, phần cứng độc hại; chủ quản tổ chức giám sát hệ thống của mình và phối hợp lực lượng chuyên trách; (2) Mốc thời gian phản hồi bắt buộc của DN dịch vụ: Cung cấp thông tin người dùng chậm nhất 24 giờ (khẩn cấp đe dọa ANQG/tính mạng tối đa 03 giờ); Ngăn chặn, xóa bỏ, gỡ bỏ thông tin/dịch vụ/ứng dụng vi phạm chậm nhất 24 giờ (khẩn cấp đe dọa ANQG tối đa 06 giờ); (3) Biện pháp mạnh khi vi phạm/rủi ro lớn: đình chỉ, tạm đình chỉ hoặc yêu cầu ngừng hoạt động HTTT, thu hồi tên miền; ngoài ra thẩm định ANM bắt buộc trước khi duyệt đề án/thiết kế HTTT quan trọng về ANQG.",
-      "L (Liên hệ): Viên chức CNTT tại Sở KH&CN cần thiết lập đầu mối trực ứng cứu và kênh liên lạc nóng với Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (PA05) – Công an tỉnh Khánh Hòa để khi có giả mạo/tấn công mạng kích hoạt ngay cơ chế xử lý khẩn cấp 3h/6h/24h."
+      "L (Liên hệ): Viên chức CNTT tại Sở KH&CN cần thiết lập đầu mối trực ứng cứu và kênh liên lạc nóng với Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (PA05) – Công an tỉnh X để khi có giả mạo/tấn công mạng kích hoạt ngay cơ chế xử lý khẩn cấp 3h/6h/24h."
     ],
     "pitfall": "Rất dễ đảo ngược cặp mốc khẩn cấp '3 giờ' (cung cấp thông tin) và '6 giờ' (ngăn chặn, gỡ bỏ nội dung vi phạm) — nhớ mẹo '3 hỏi – 6 xóa'."
   },
@@ -3407,7 +3407,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Quyết định 1964/QĐ-TTg ngày 12/10/2026 thiết lập thước đo định lượng thống nhất cho bộ, ngành và địa phương.",
       "N (Nội dung): (1) Lộ trình: triển khai thử nghiệm giai đoạn 2027–2028, sơ kết vào quý II/2028 để rà soát điều chỉnh, định hướng triển khai chính thức giai đoạn 2029–2030; (2) Lưu ý quan trọng: trong giai đoạn thử nghiệm 2027–2028, kết quả tính điểm KHÔNG dùng làm căn cứ xét thi đua, khen thưởng hoặc xếp loại mức độ hoàn thành nhiệm vụ nhằm khuyến khích đánh giá trung thực; (3) Cơ chế thực thi: Bộ Công an là cơ quan thường trực trung ương (phối hợp Bộ KH&CN, Bộ Quốc phòng); tại địa phương UBND tỉnh chỉ đạo triển khai, Công an tỉnh là đầu mối tham mưu tổng hợp, đề cao trách nhiệm trực tiếp của người đứng đầu.",
-      "L (Liên hệ): Tại Sở KH&CN tỉnh Khánh Hòa, viên chức CNTT cần tham mưu Giám đốc Sở trực tiếp chỉ đạo rà soát 100% Nhóm I ngay năm 2026, chuẩn hóa hồ sơ bằng chứng cho 18 tiêu chí Nhóm II ở các hệ thống Cấp độ 3, chủ động tự soi điểm yếu trong giai đoạn thử nghiệm 2027–2028 để sẵn sàng bứt phá khi áp dụng chính thức 2029–2030."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, viên chức CNTT cần tham mưu Giám đốc Sở trực tiếp chỉ đạo rà soát 100% Nhóm I ngay năm 2026, chuẩn hóa hồ sơ bằng chứng cho 18 tiêu chí Nhóm II ở các hệ thống Cấp độ 3, chủ động tự soi điểm yếu trong giai đoạn thử nghiệm 2027–2028 để sẵn sàng bứt phá khi áp dụng chính thức 2029–2030."
     ],
     "pitfall": "Khẳng định sai rằng năm 2027 đã dùng Chỉ số ANM để trừ điểm thi đua, hoặc cho rằng đây là việc riêng của Công an tỉnh không liên quan đến trách nhiệm người đứng đầu Sở KH&CN."
   },
@@ -3421,11 +3421,11 @@ window.INTERVIEW_CARDS.push(
     ],
     "moduleId": "HP4",
     "difficulty": "nang-cao",
-    "question": "[Tình huống thực chiến liên văn bản] Vào 21h00 tối thứ Bảy, Cổng dịch vụ/HTTT Cấp độ 3 của Sở KH&CN tỉnh Khánh Hòa có dấu hiệu bị tấn công deface và nghi mã độc tống tiền (ransomware) lây lan nội bộ. Với tư cách viên chức CNTT hạng III, anh/chị xử lý quy trình ứng cứu sự cố như thế nào cho đúng chuẩn pháp luật 2025–2026?",
+    "question": "[Tình huống thực chiến liên văn bản] Vào 21h00 tối thứ Bảy, Cổng dịch vụ/HTTT Cấp độ 3 của Sở KH&CN tỉnh X có dấu hiệu bị tấn công deface và nghi mã độc tống tiền (ransomware) lây lan nội bộ. Với tư cách viên chức CNTT hạng III, anh/chị xử lý quy trình ứng cứu sự cố như thế nào cho đúng chuẩn pháp luật 2025–2026?",
     "legalBasis": "Luật An ninh mạng 116/2025/QH15; NĐ 331/2026/NĐ-CP; NĐ 333/2026/NĐ-CP; NĐ 363/2026/NĐ-CP.",
     "keyPoints": [
       "C (Căn cứ): Trách nhiệm giám sát, ứng phó sự cố tại Luật 116/2025 và NĐ 333/2026; nghĩa vụ đánh giá lại rủi ro sau sự cố nghiêm trọng tại NĐ 331/2026; yêu cầu bảo toàn nhật ký (log) tránh hành vi xóa/sửa log bị xử phạt theo NĐ 363/2026.",
-      "N (Nội dung): Triển khai chuẩn 6 bước khẩn cấp không chờ giờ hành chính: (1) Khoanh vùng, cô lập ngay máy chủ/phân vùng nhiễm để cắt đứt lây lan; (2) Bảo toàn nguyên vẹn hiện trạng, log hệ thống (đồng bộ chuẩn giờ quốc gia) và ảnh bộ nhớ/ổ đĩa phục vụ điều tra — tuyệt đối không xóa log, không trả tiền chuộc; (3) Báo cáo ngay Giám đốc Sở và đầu mối lực lượng chuyên trách ANM (Công an tỉnh Khánh Hòa) phối hợp điều tra truy vết IP theo NĐ 333/2026; (4) Xác định và vá triệt để lỗ hổng gốc; (5) Khôi phục dịch vụ từ bản sao lưu sạch đã kiểm tra; (6) Tổ chức đánh giá lại rủi ro ANM và cập nhật phương án bảo vệ theo NĐ 331/2026.",
+      "N (Nội dung): Triển khai chuẩn 6 bước khẩn cấp không chờ giờ hành chính: (1) Khoanh vùng, cô lập ngay máy chủ/phân vùng nhiễm để cắt đứt lây lan; (2) Bảo toàn nguyên vẹn hiện trạng, log hệ thống (đồng bộ chuẩn giờ quốc gia) và ảnh bộ nhớ/ổ đĩa phục vụ điều tra — tuyệt đối không xóa log, không trả tiền chuộc; (3) Báo cáo ngay Giám đốc Sở và đầu mối lực lượng chuyên trách ANM (Công an tỉnh X) phối hợp điều tra truy vết IP theo NĐ 333/2026; (4) Xác định và vá triệt để lỗ hổng gốc; (5) Khôi phục dịch vụ từ bản sao lưu sạch đã kiểm tra; (6) Tổ chức đánh giá lại rủi ro ANM và cập nhật phương án bảo vệ theo NĐ 331/2026.",
       "L (Liên hệ): Sau sự cố, tham mưu đưa bài học vào diễn tập định kỳ của Sở và cập nhật đầy đủ hồ sơ bằng chứng ứng phó sự cố phục vụ chấm điểm Nhóm II & báo cáo Nhóm III của Chỉ số bảo đảm ANM (QĐ 1964/QĐ-TTg)."
     ],
     "pitfall": "Nhiều thí sinh trả lời 'cài lại máy chủ ngay cho nhanh chạy lại' -> làm mất sạch bằng chứng số điều tra, thậm chí dễ vi phạm quy định làm sai lệch/xóa log, hoặc quên bước đánh giá lại rủi ro sau sự cố."
@@ -3441,12 +3441,12 @@ window.INTERVIEW_CARDS.push(
     ],
     "moduleId": "HP2",
     "difficulty": "trong-tam",
-    "question": "[Tình huống thực chiến liên văn bản] Sở KH&CN tỉnh Khánh Hòa được giao làm chủ đầu tư Dự án xây dựng Nền tảng quản lý nhiệm vụ KH&CN dùng chung của tỉnh sử dụng NSNN. Anh/Chị hãy thiết kế lộ trình triển khai trọn vòng đời dự án bảo đảm tuân thủ đồng bộ các văn bản mới có hiệu lực từ 01/07/2026?",
+    "question": "[Tình huống thực chiến liên văn bản] Sở KH&CN tỉnh X được giao làm chủ đầu tư Dự án xây dựng Nền tảng quản lý nhiệm vụ KH&CN dùng chung của tỉnh sử dụng NSNN. Anh/Chị hãy thiết kế lộ trình triển khai trọn vòng đời dự án bảo đảm tuân thủ đồng bộ các văn bản mới có hiệu lực từ 01/07/2026?",
     "legalBasis": "Luật Chuyển đổi số 148/2025/QH15; NĐ 224/2026/NĐ-CP; TT 39/2026/TT-BKHCN; TT 41/2026/TT-BKHCN; Điều 38 Luật An ninh mạng 116/2025/QH15; NĐ 331/2026/NĐ-CP.",
     "keyPoints": [
       "C (Căn cứ): Chuỗi pháp lý đồng bộ ngày 01/07/2026 về CĐS (Luật 148, NĐ 224, TT 39, TT 41) liên thông với Luật ANM 116/2025 và NĐ 331/2026.",
       "N (Nội dung): (1) Khâu chủ trương & thiết kế: bảo đảm nguyên tắc 'khai báo một lần', dùng chung toàn tỉnh (Luật 148), đáp ứng yêu cầu kỹ thuật tối thiểu nền tảng số dùng chung CQNN (NĐ 224) và lập Hồ sơ đề xuất cấp độ từ thiết kế sơ bộ theo TCVN 14423:2026 (NĐ 331); (2) Khâu dự toán chi phí: lựa chọn tối ưu giữa đầu tư/mua sắm/thuê dịch vụ, tính giá minh bạch theo định mức/suất chi phí/dữ liệu thị trường/báo giá (TT 39/2026) và chốt cứng hạng mục bảo đảm ANM tối thiểu 15% tổng kinh phí (Điều 38 Luật 116); (3) Khâu triển khai & nghiệm thu: có thể áp dụng phát triển thử nghiệm (sandbox) cho tính năng công nghệ mới và bắt buộc hoàn tất kiểm thử, đánh giá ANM độc lập, vận hành thử nghiệm đạt chuẩn mới ký nghiệm thu thanh toán (TT 41/2026).",
-      "L (Liên hệ): Lộ trình khép kín này giúp Sở KH&CN Khánh Hòa vừa giải ngân đúng pháp luật, tránh đầu tư trùng lặp, vừa tạo ra nền tảng số thực chất, an toàn, không phải 'vá lỗi' sau nghiệm thu."
+      "L (Liên hệ): Lộ trình khép kín này giúp Sở KH&CN tỉnh X vừa giải ngân đúng pháp luật, tránh đầu tư trùng lặp, vừa tạo ra nền tảng số thực chất, an toàn, không phải 'vá lỗi' sau nghiệm thu."
     ],
     "pitfall": "Thiếu sót phổ biến nhất khi trả lời câu tổng hợp là chỉ nói về lập trình/đấu thầu mà quên chốt cứng >=15% kinh phí ANM (Luật 116), quên hồ sơ cấp độ từ thiết kế sơ bộ (NĐ 331) hoặc bỏ qua bước vận hành thử trước nghiệm thu (TT 41)."
   },
@@ -3461,12 +3461,12 @@ window.INTERVIEW_CARDS.push(
     ],
     "moduleId": "HP3",
     "difficulty": "trong-tam",
-    "question": "[Tình huống thực chiến liên văn bản] Khi Sở KH&CN tỉnh Khánh Hòa kết nối chia sẻ dữ liệu với một cơ quan khác thì bị từ chối miệng vì 'sợ lộ dữ liệu', đồng thời khi đồng bộ dữ liệu chuyên ngành lên Trung ương lại bị cổng tích hợp từ chối gói tin. Anh/Chị vận dụng hệ thống văn bản Học phần 3 để giải quyết triệt để hai vấn đề này như thế nào?",
+    "question": "[Tình huống thực chiến liên văn bản] Khi Sở KH&CN tỉnh X kết nối chia sẻ dữ liệu với một cơ quan khác thì bị từ chối miệng vì 'sợ lộ dữ liệu', đồng thời khi đồng bộ dữ liệu chuyên ngành lên Trung ương lại bị cổng tích hợp từ chối gói tin. Anh/Chị vận dụng hệ thống văn bản Học phần 3 để giải quyết triệt để hai vấn đề này như thế nào?",
     "legalBasis": "Luật Dữ liệu 60/2024/QH15; NĐ 165/2025/NĐ-CP; NĐ 194/2025/NĐ-CP; NĐ 278/2025/NĐ-CP; QĐ 2439/QĐ-TTg.",
     "keyPoints": [
       "C (Căn cứ): Luật Dữ liệu 60/2024 & NĐ 165/2025 (phân loại dữ liệu); NĐ 194/2025 (chia sẻ mặc định, từ chối bằng văn bản); NĐ 278/2025 (kết nối bắt buộc qua NDOP); QĐ 2439/QĐ-TTg (Khung kiến trúc dữ liệu 7 lớp, 5 khối & Từ điển dữ liệu dùng chung).",
       "N (Nội dung): (1) Giải quyết 'từ chối miệng': Viện dẫn NĐ 194/2025 (dữ liệu dùng chung, dữ liệu mở mặc định phải chia sẻ; từ chối bắt buộc trả lời bằng văn bản nêu rõ lý do và căn cứ pháp luật) và NĐ 278/2025 (kết nối, chia sẻ bắt buộc toàn hệ thống chính trị qua nền tảng NDOP); đồng thời phân loại rõ theo Luật 60/2024 & NĐ 165/2025 để vừa bảo vệ chặt dữ liệu cốt lõi/quan trọng, vừa chia sẻ an toàn dữ liệu dùng chung; (2) Giải quyết 'cổng tích hợp từ chối gói tin': Rà soát chuẩn hóa lại cấu trúc gói tin theo 7 lớp dữ liệu và Từ điển dữ liệu dùng chung (QĐ 2439/QĐ-TTg), kiểm tra trường bắt buộc, mã hóa và tính hợp lệ của chứng thư số kết nối qua NDOP.",
-      "L (Liên hệ): Tại Sở KH&CN Khánh Hòa, đề xuất xây dựng Quy chế quản trị dữ liệu chuyên ngành bám sát QĐ 2439/QĐ-TTg, thiết lập chuẩn hóa ngay từ khâu nhập liệu cấp xã/phường/đặc khu để dữ liệu 'đúng – đủ – sạch – sống' trước khi đồng bộ."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, đề xuất xây dựng Quy chế quản trị dữ liệu chuyên ngành bám sát QĐ 2439/QĐ-TTg, thiết lập chuẩn hóa ngay từ khâu nhập liệu cấp xã/phường/đặc khu để dữ liệu 'đúng – đủ – sạch – sống' trước khi đồng bộ."
     ],
     "pitfall": "Nhầm lẫn vai trò giữa NĐ 194/2025 (hướng dẫn Luật GDĐT, nguyên tắc từ chối phải bằng văn bản) với NĐ 278/2025 (thay NĐ 47/2020, chia sẻ bắt buộc hệ thống chính trị qua NDOP), hoặc quên nhắc Từ điển dữ liệu dùng chung QĐ 2439."
   },
@@ -3480,12 +3480,12 @@ window.INTERVIEW_CARDS.push(
     ],
     "moduleId": "HP1",
     "difficulty": "trong-tam",
-    "question": "[Tình huống thực chiến liên văn bản] Từ khi vận hành mô hình chính quyền địa phương 2 cấp (cấp tỉnh và cấp xã gồm xã, phường, đặc khu; bỏ cấp huyện) theo Luật 72/2025/QH15, Sở KH&CN tỉnh Khánh Hòa gặp thách thức gì về chuyển đổi số & an ninh mạng ở cơ sở và giải pháp trọng tâm là gì?",
+    "question": "[Tình huống thực chiến liên văn bản] Từ khi vận hành mô hình chính quyền địa phương 2 cấp (cấp tỉnh và cấp xã gồm xã, phường, đặc khu; bỏ cấp huyện) theo Luật 72/2025/QH15, Sở KH&CN tỉnh X gặp thách thức gì về chuyển đổi số & an ninh mạng ở cơ sở và giải pháp trọng tâm là gì?",
     "legalBasis": "Luật Tổ chức CQĐP 72/2025/QH15 (HL 16/06/2025); Luật Chuyển đổi số 148/2025/QH15; NĐ 224/2026/NĐ-CP; NĐ 331/2026/NĐ-CP.",
     "keyPoints": [
       "C (Căn cứ): Luật Tổ chức chính quyền địa phương 72/2025/QH15 tổ chức chính quyền 2 cấp (tỉnh – xã, phường, đặc khu), phân cấp phân quyền mạnh mẽ kết hợp cơ chế nền tảng dùng chung (NĐ 224/2026) và đầu tư bảo mật đồng bộ, dùng chung tài nguyên (Điều 6 NĐ 331/2026).",
-      "N (Nội dung): (1) Thách thức: bỏ cấp trung gian huyện khiến đầu mối quản lý trực tiếp từ Sở xuống nhiều xã, phường, đặc khu tăng mạnh; nhân lực CNTT/ANM tại cấp xã mỏng; luồng TTHC và danh mục đơn vị hành chính thay đổi; nguy cơ đầu tư phần mềm rời rạc cấp xã; (2) Giải pháp: Tuyệt đối không đầu tư phần mềm riêng lẻ từng xã; tái cấu trúc phân quyền và luồng quy trình 2 cấp trên Hệ thống giải quyết TTHC & Nền tảng dùng chung của tỉnh (NĐ 224/2026); tập trung hóa giám sát an ninh mạng, sao lưu dữ liệu trên hạ tầng cấp tỉnh (NĐ 331/2026); thiết lập kênh hỗ trợ kỹ thuật trực tuyến và tập huấn thực chiến trực tiếp cho cán bộ đầu mối xã, phường, đặc khu (như đặc khu Trường Sa).",
-      "L (Liên hệ): Thể hiện tư duy quản trị hiện đại của viên chức Sở KH&CN Khánh Hòa: lấy nền tảng số dùng chung và bảo mật tập trung làm 'đòn bẩy' để chính quyền 2 cấp vận hành tinh gọn, thông suốt đến tận người dân cơ sở."
+      "N (Nội dung): (1) Thách thức: bỏ cấp trung gian huyện khiến đầu mối quản lý trực tiếp từ Sở xuống nhiều xã, phường, đặc khu tăng mạnh; nhân lực CNTT/ANM tại cấp xã mỏng; luồng TTHC và danh mục đơn vị hành chính thay đổi; nguy cơ đầu tư phần mềm rời rạc cấp xã; (2) Giải pháp: Tuyệt đối không đầu tư phần mềm riêng lẻ từng xã; tái cấu trúc phân quyền và luồng quy trình 2 cấp trên Hệ thống giải quyết TTHC & Nền tảng dùng chung của tỉnh (NĐ 224/2026); tập trung hóa giám sát an ninh mạng, sao lưu dữ liệu trên hạ tầng cấp tỉnh (NĐ 331/2026); thiết lập kênh hỗ trợ kỹ thuật trực tuyến và tập huấn thực chiến trực tiếp cho cán bộ đầu mối xã, phường, đặc khu (như đặc khu Z).",
+      "L (Liên hệ): Thể hiện tư duy quản trị hiện đại của viên chức Sở KH&CN tỉnh X: lấy nền tảng số dùng chung và bảo mật tập trung làm 'đòn bẩy' để chính quyền 2 cấp vận hành tinh gọn, thông suốt đến tận người dân cơ sở."
     ],
     "pitfall": "Vẫn dùng tư duy hành chính cũ nhắc tới 'UBND cấp huyện / phòng Văn hóa - Thông tin cấp huyện' là lỗi nghiêm trọng sau khi Luật 72/2025/QH15 có hiệu lực từ 16/06/2025!"
   },
@@ -3505,7 +3505,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Luật Viên chức 129/2025/QH15 cùng bộ ba NĐ 232 (Vị trí việc làm), NĐ 233 (Đánh giá xếp loại), NĐ 234 (Kỷ luật viên chức) đồng loạt có hiệu lực 01/07/2026; kết hợp cơ chế thử nghiệm sandbox tại TT 41/2026/TT-BKHCN.",
       "N (Nội dung): (1) Năng lực & đánh giá: Bám sát bản mô tả công việc, khung năng lực vị trí việc làm (NĐ 232) để cam kết sản phẩm đầu ra cụ thể, định lượng (KPI) phục vụ đánh giá thực chất theo NĐ 233 (thang điểm 100 cho ĐVSNCL và kết quả nhiệm vụ cho viên chức); (2) Kỷ luật & liêm chính: Tuân thủ tuyệt đối đạo đức nghề nghiệp, bảo mật dữ liệu (nhận thức rõ thời hiệu kỷ luật 5–10 năm và 4 trường hợp không tính thời hiệu như bằng giả); nếu tham gia hợp đồng ngoài giờ hay góp vốn DN công nghệ theo quyền mở của Luật 129 thì luôn minh bạch, không xung đột lợi ích và xin đồng ý bằng văn bản của người đứng đầu khi luật yêu cầu; (3) Đổi mới sáng tạo có kiểm soát: Chủ động đề xuất sáng kiến CĐS, vận dụng cơ chế sandbox (TT 41) đúng quy trình, công khai, không vụ lợi trong hành lang bảo vệ người dám nghĩ, dám làm của NĐ 234.",
-      "L (Liên hệ): Khẳng định trước Hội đồng phỏng vấn hình ảnh một viên chức CNTT hạng III của Sở KH&CN Khánh Hòa: 'Vững pháp lý – Giỏi sản phẩm đầu ra – Kỷ luật liêm chính – Dám đổi mới sáng tạo đúng quy trình'."
+      "L (Liên hệ): Khẳng định trước Hội đồng phỏng vấn hình ảnh một viên chức CNTT hạng III của Sở KH&CN tỉnh X: 'Vững pháp lý – Giỏi sản phẩm đầu ra – Kỷ luật liêm chính – Dám đổi mới sáng tạo đúng quy trình'."
     ],
     "pitfall": "Chỉ trả lời chung chung cảm tính ('em sẽ cố gắng hết sức') mà không liên kết cụ thể với bộ tứ văn bản viên chức mới 2025–2026 (vị trí việc làm, KPI, quyền góp vốn/ngoài giờ có điều kiện, bảo vệ đổi mới sáng tạo)."
   },
@@ -3524,7 +3524,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): NĐ 30/2020/NĐ-CP (giá trị pháp lý văn bản điện tử ký số); Luật Chuyển đổi số 148/2025/QH15 (nguyên tắc 'khai báo một lần là mặc định'); NĐ 194/2025/NĐ-CP (chia sẻ dữ liệu mặc định); NĐ 27/2026/NĐ-CP (hồ sơ điện tử CBCCVC gắn mã định danh cá nhân duy nhất).",
       "N (Nội dung): (1) Về văn bản điện tử: Khẳng định rõ theo NĐ 30/2020/NĐ-CP, văn bản điện tử có chữ ký số của người có thẩm quyền và chữ ký số cơ quan, tổ chức có giá trị pháp lý như bản gốc văn bản giấy; yêu cầu in đóng dấu đỏ với văn bản thường là thừa thủ tục, gây lãng phí; (2) Về đòi nộp lại giấy tờ: Viện dẫn nguyên tắc 'khai báo một lần là mặc định' (Luật 148/2025) và cơ chế chia sẻ mặc định (NĐ 194/2025) để hướng dẫn cán bộ khai thác dữ liệu kết nối từ CSDL quốc gia/chuyên ngành (như CSDLQG dân cư, doanh nghiệp, CBCCVC theo NĐ 27/2026).",
-      "L (Liên hệ): Tại Sở KH&CN Khánh Hòa, viên chức CNTT vừa hỗ trợ kỹ thuật khắc phục lỗi ký số/tra cứu dữ liệu trên hệ thống (giải quyết nỗi lo kỹ thuật của cán bộ), vừa tham mưu đưa tỷ lệ xử lý hồ sơ điện tử toàn trình và tuân thủ 'khai báo một lần' vào chỉ tiêu đánh giá thi đua/KPI của các phòng, đơn vị."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, viên chức CNTT vừa hỗ trợ kỹ thuật khắc phục lỗi ký số/tra cứu dữ liệu trên hệ thống (giải quyết nỗi lo kỹ thuật của cán bộ), vừa tham mưu đưa tỷ lệ xử lý hồ sơ điện tử toàn trình và tuân thủ 'khai báo một lần' vào chỉ tiêu đánh giá thi đua/KPI của các phòng, đơn vị."
     ],
     "pitfall": "Tránh chỉ phê phán cán bộ mà thiếu giải pháp kỹ thuật hỗ trợ (như hướng dẫn ký số chuẩn, tối ưu tốc độ tra cứu CSDL liên thông) và nhớ ngoại lệ: văn bản chứa bí mật nhà nước không xử lý trên mạng thông thường."
   },
@@ -3538,11 +3538,11 @@ window.INTERVIEW_CARDS.push(
     ],
     "moduleId": "HP4",
     "difficulty": "trong-tam",
-    "question": "[Tình huống thực chiến liên văn bản] Nếu được Giám đốc Sở KH&CN tỉnh Khánh Hòa giao tham mưu Kế hoạch nâng cao thực chất Chỉ số bảo đảm an ninh mạng cho Sở giai đoạn chuẩn bị 2026 và thử nghiệm 2027–2028, anh/chị sẽ đề xuất những nhóm giải pháp đột phá nào?",
+    "question": "[Tình huống thực chiến liên văn bản] Nếu được Giám đốc Sở KH&CN tỉnh X giao tham mưu Kế hoạch nâng cao thực chất Chỉ số bảo đảm an ninh mạng cho Sở giai đoạn chuẩn bị 2026 và thử nghiệm 2027–2028, anh/chị sẽ đề xuất những nhóm giải pháp đột phá nào?",
     "legalBasis": "Quyết định 1964/QĐ-TTg; Nghị định 331/2026/NĐ-CP; Luật An ninh mạng 116/2025/QH15; Thông tư 41/2026/TT-BKHCN; TCVN 14423:2026.",
     "keyPoints": [
       "C (Căn cứ): QĐ 1964/QĐ-TTg (3 nhóm – 29 tiêu chí, thử nghiệm 2027–2028, sơ kết Q2/2028, hướng tới 2029–2030); NĐ 331/2026 (Điều 6, Điều 21, Điều 39 chuyển tiếp); TCVN 14423:2026; Điều 38 Luật 116/2025 (>=15% kinh phí ANM).",
-      "N (Nội dung): Đề xuất lộ trình 4 mũi nhọn: (1) Gắn trách nhiệm người đứng đầu: Tham mưu Giám đốc Sở trực tiếp chủ trì rà soát định kỳ, không khoán trắng cho bộ phận kỹ thuật; (2) Chốt sạch 100% Nhóm I (2 tiêu chí chung): Rà soát toàn bộ HTTT của Sở, chuyển đổi hết hồ sơ mẫu cũ NĐ 85/2016 sang NĐ 331/2026 & TCVN 14423:2026 (Điều 39); (3) Chuẩn hóa 18 tiêu chí Nhóm II kèm 4 lớp bằng chứng kiểm chứng cho hệ thống Cấp 3 trở lên: đánh giá rủi ro độc lập, quản lý tài sản/lỗ hổng/log 12 tháng, diễn tập sao lưu – khôi phục có biên bản thực tế, quản lý chặt nhà cung cấp và kiểm thử theo TT 41/2026; (4) Bảo đảm nguồn lực & phối hợp: Chốt tối thiểu 15% kinh phí ANM trong dự án mới, bồi dưỡng nhân lực và phối hợp chặt đầu mối Công an tỉnh Khánh Hòa trong giai đoạn thử nghiệm 2027–2028.",
+      "N (Nội dung): Đề xuất lộ trình 4 mũi nhọn: (1) Gắn trách nhiệm người đứng đầu: Tham mưu Giám đốc Sở trực tiếp chủ trì rà soát định kỳ, không khoán trắng cho bộ phận kỹ thuật; (2) Chốt sạch 100% Nhóm I (2 tiêu chí chung): Rà soát toàn bộ HTTT của Sở, chuyển đổi hết hồ sơ mẫu cũ NĐ 85/2016 sang NĐ 331/2026 & TCVN 14423:2026 (Điều 39); (3) Chuẩn hóa 18 tiêu chí Nhóm II kèm 4 lớp bằng chứng kiểm chứng cho hệ thống Cấp 3 trở lên: đánh giá rủi ro độc lập, quản lý tài sản/lỗ hổng/log 12 tháng, diễn tập sao lưu – khôi phục có biên bản thực tế, quản lý chặt nhà cung cấp và kiểm thử theo TT 41/2026; (4) Bảo đảm nguồn lực & phối hợp: Chốt tối thiểu 15% kinh phí ANM trong dự án mới, bồi dưỡng nhân lực và phối hợp chặt đầu mối Công an tỉnh X trong giai đoạn thử nghiệm 2027–2028.",
       "L (Liên hệ): Tận dụng giai đoạn thử nghiệm 2027–2028 (chưa dùng xét thi đua/xếp loại) để 'tự khám bệnh trung thực', bộc lộ và vá triệt để các điểm yếu kỹ thuật – hồ sơ trước khi bước vào giai đoạn đánh giá chính thức 2029–2030."
     ],
     "pitfall": "Đề xuất chung chung không bám sát đúng 3 nhóm tiêu chí (2 + 18 + 9) và 4 cơ sở kiểm chứng của QĐ 1964/QĐ-TTg, hoặc quên đề cập việc chuyển đổi từ mẫu cũ NĐ 85/2016 sang NĐ 331/2026."
@@ -3563,7 +3563,7 @@ window.INTERVIEW_CARDS.push(
     "keyPoints": [
       "C (Căn cứ): Điều 7 Luật ANM 116/2025 (cấm xâm phạm dữ liệu cá nhân/an ninh dữ liệu); NĐ 363/2026 (xử phạt VPHC lĩnh vực dữ liệu); NĐ 333/2026 (lưu trữ log truy nguyên tối thiểu 12 tháng); Luật Viên chức 129/2025 & NĐ 234/2026 (xử lý kỷ luật viên chức).",
       "N (Nội dung): (1) Phân tích đa tầng trách nhiệm: Về dữ liệu (NĐ 363/2026): vi phạm trực tiếp 3 hành vi bị xử phạt (cấp quyền sai phạm vi, cho mượn tài khoản/chứng thư số, xóa sửa log truy cập; phạt tiền cá nhân tới 100 triệu đồng, tổ chức gấp 2 lần kèm buộc khắc phục hậu quả); Về công vụ (NĐ 234/2026): bị xem xét kỷ luật viên chức nghiêm minh theo mức độ hậu quả (thời hiệu 5–10 năm); Về ANM/hình sự (Luật 116/2025 & Bộ luật Hình sự): nếu có yếu tố mua bán, làm lộ dữ liệu gây hậu quả nghiêm trọng còn có thể bị truy cứu trách nhiệm hình sự; (2) Xử lý tức thì: Thu hồi ngay tài khoản/chứng thư số bị lộ, phong tỏa truy cập, phục hồi log từ máy chủ log tập trung (nếu có) và phối hợp Công an xác minh phạm vi dữ liệu bị rò rỉ.",
-      "L (Liên hệ): Để phòng ngừa triệt để tại Sở KH&CN Khánh Hòa, đề xuất triển khai hàng rào kỹ thuật 'Zero Trust nội bộ': xác thực đa yếu tố (MFA) gắn định danh cá nhân không dùng chung tài khoản, phân tách đặc quyền (quản trị ứng dụng không có quyền xóa log), đẩy log thời gian thực về máy chủ tập trung chỉ-ghi (WORM/SIEM) lưu tối thiểu 12 tháng và kiểm toán quyền truy cập định kỳ hằng quý."
+      "L (Liên hệ): Để phòng ngừa triệt để tại Sở KH&CN tỉnh X, đề xuất triển khai hàng rào kỹ thuật 'Zero Trust nội bộ': xác thực đa yếu tố (MFA) gắn định danh cá nhân không dùng chung tài khoản, phân tách đặc quyền (quản trị ứng dụng không có quyền xóa log), đẩy log thời gian thực về máy chủ tập trung chỉ-ghi (WORM/SIEM) lưu tối thiểu 12 tháng và kiểm toán quyền truy cập định kỳ hằng quý."
     ],
     "pitfall": "Chỉ nhìn vụ việc như một lỗi kỷ luật nội bộ đơn giản mà quên chế tài hành chính mới rất nặng tại NĐ 363/2026/NĐ-CP (cấp quyền sai, cho mượn chứng thư số, xóa log) và thiếu giải pháp kỹ thuật chống người quản trị tự xóa log."
   }

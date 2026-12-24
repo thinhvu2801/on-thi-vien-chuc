@@ -400,7 +400,7 @@ window.EXAM_SETS.push({
       docId: "DOC08",
       moduleId: "HP2",
       level: "van-dung",
-      question: "Khi tham mưu dự toán ngân sách địa phương hằng năm cho chuyển đổi số tại tỉnh Khánh Hòa, chuyên viên CNTT cần căn cứ định mức tài chính tối thiểu nào của Luật Chuyển đổi số 148/2025/QH15 để đề xuất nguồn lực?",
+      question: "Khi tham mưu dự toán ngân sách địa phương hằng năm cho chuyển đổi số tại tỉnh X, chuyên viên CNTT cần căn cứ định mức tài chính tối thiểu nào của Luật Chuyển đổi số 148/2025/QH15 để đề xuất nguồn lực?",
       options: [
         "Chỉ bố trí kinh phí chuyển đổi số khi địa phương có nguồn thu vượt dự toán ngân sách cuối năm",
         "Bảo đảm tỷ lệ chi cho chuyển đổi số tối thiểu 1% tổng chi ngân sách nhà nước, gắn trong khung tối thiểu 3% dành cho KH&CN, đổi mới sáng tạo và chuyển đổi số",
@@ -770,7 +770,7 @@ window.EXAM_SETS.push({
       docId: "DOC09",
       moduleId: "HP2",
       level: "van-dung",
-      question: "Khi thiết kế dịch vụ công trực tuyến chủ động cho nhóm thủ tục gia hạn giấy phép khoa học công nghệ tại tỉnh Khánh Hòa theo Nghị định 224/2026/NĐ-CP, hệ thống tự động nhắn tin nhắc nhở trước ngày hết hạn trên VNeID, đồng thời điền sẵn thông tin doanh nghiệp và đề xuất hai phương án nộp hồ sơ tiết kiệm thời gian nhất để người dân chọn. Dịch vụ này đã đạt đến mức độ chủ động nào?",
+      question: "Khi thiết kế dịch vụ công trực tuyến chủ động cho nhóm thủ tục gia hạn giấy phép khoa học công nghệ tại tỉnh X theo Nghị định 224/2026/NĐ-CP, hệ thống tự động nhắn tin nhắc nhở trước ngày hết hạn trên VNeID, đồng thời điền sẵn thông tin doanh nghiệp và đề xuất hai phương án nộp hồ sơ tiết kiệm thời gian nhất để người dân chọn. Dịch vụ này đã đạt đến mức độ chủ động nào?",
       options: [
         "Mức độ 1 (Nhắc nhở)",
         "Mức độ 3 (Khuyến nghị)",
@@ -1446,7 +1446,7 @@ window.EXAM_SETS.push({
       docId: "DOC11",
       moduleId: "HP2",
       level: "van-dung",
-      question: "Khi chuẩn bị hồ sơ hoàn thành một dự án đầu tư hệ thống chuyển đổi số tại tỉnh Khánh Hòa để bàn giao và trình quyết toán theo Thông tư số 41/2026/TT-BKHCN, bộ hồ sơ hoàn thành dự án (Phụ lục V) cần bảo đảm tập hợp đầy đủ nhóm tài liệu cốt lõi nào?",
+      question: "Khi chuẩn bị hồ sơ hoàn thành một dự án đầu tư hệ thống chuyển đổi số tại tỉnh X để bàn giao và trình quyết toán theo Thông tư số 41/2026/TT-BKHCN, bộ hồ sơ hoàn thành dự án (Phụ lục V) cần bảo đảm tập hợp đầy đủ nhóm tài liệu cốt lõi nào?",
       options: [
         "Chỉ cần hợp đồng kinh tế và hóa đơn thanh toán cuối cùng của nhà thầu chính",
         "Hồ sơ pháp lý, thiết kế, nhật ký triển khai, tài liệu kiểm thử, vận hành thử, các biên bản nghiệm thu và tài liệu kỹ thuật",
@@ -1768,7 +1768,7 @@ window.EXAM_SETS.push({
       docId: "DOC12",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Trên địa bàn tỉnh Khánh Hòa xảy ra bão lớn đe dọa trực tiếp an toàn tính mạng người dân và hạ tầng thiết yếu trong tình trạng khẩn cấp. Cơ quan có thẩm quyền yêu cầu một doanh nghiệp cung cấp dữ liệu vị trí trạm phát sóng và dữ liệu điều phối giao thông để cứu hộ nhưng doanh nghiệp từ chối vì chưa có sự đồng ý của từng chủ thể dữ liệu. Vận dụng Luật Dữ liệu 60/2024/QH15, nhận định nào là đúng?",
+      question: "Trên địa bàn tỉnh X xảy ra bão lớn đe dọa trực tiếp an toàn tính mạng người dân và hạ tầng thiết yếu trong tình trạng khẩn cấp. Cơ quan có thẩm quyền yêu cầu một doanh nghiệp cung cấp dữ liệu vị trí trạm phát sóng và dữ liệu điều phối giao thông để cứu hộ nhưng doanh nghiệp từ chối vì chưa có sự đồng ý của từng chủ thể dữ liệu. Vận dụng Luật Dữ liệu 60/2024/QH15, nhận định nào là đúng?",
       options: [
         "Doanh nghiệp có quyền từ chối vì mọi trường hợp cung cấp dữ liệu đều bắt buộc có sự đồng ý trước của chủ thể dữ liệu",
         "Doanh nghiệp bắt buộc cung cấp dữ liệu không cần chủ thể đồng ý vì thuộc trường hợp ứng phó tình trạng khẩn cấp",
@@ -1848,7 +1848,7 @@ window.EXAM_SETS.push({
       docId: "DOC12",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Khi tham mưu xây dựng quy chế quản trị dữ liệu của Sở Khoa học và Công nghệ tỉnh Khánh Hòa theo Luật Dữ liệu 60/2024/QH15, bước đầu tiên có ý nghĩa quyết định để áp dụng đúng chế độ bảo vệ và chia sẻ dữ liệu là gì?",
+      question: "Khi tham mưu xây dựng quy chế quản trị dữ liệu của Sở Khoa học và Công nghệ tỉnh X theo Luật Dữ liệu 60/2024/QH15, bước đầu tiên có ý nghĩa quyết định để áp dụng đúng chế độ bảo vệ và chia sẻ dữ liệu là gì?",
       options: [
         "Rà soát, kiểm kê và phân loại dữ liệu (cốt lõi, quan trọng, dùng chung, dùng riêng, mở) để áp dụng chế độ bảo vệ phù hợp",
         "Mở công khai toàn bộ cơ sở dữ liệu hiện có lên Internet để người dân tự lọc dữ liệu nào là dữ liệu mở",
@@ -2074,7 +2074,7 @@ window.EXAM_SETS.push({
       docId: "DOC13",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Một doanh nghiệp cung cấp dịch vụ phân tích dữ liệu tại tỉnh Khánh Hòa dự định tải bộ dữ liệu thuộc Danh mục dữ liệu quan trọng lên một nền tảng điện toán đám mây có máy chủ đặt tại nước ngoài để chạy mô hình tính toán rồi tải kết quả về. Theo Nghị định số 165/2025/NĐ-CP, hành động này có phải thực hiện quy trình chuyển, xử lý dữ liệu xuyên biên giới không?",
+      question: "Một doanh nghiệp cung cấp dịch vụ phân tích dữ liệu tại tỉnh X dự định tải bộ dữ liệu thuộc Danh mục dữ liệu quan trọng lên một nền tảng điện toán đám mây có máy chủ đặt tại nước ngoài để chạy mô hình tính toán rồi tải kết quả về. Theo Nghị định số 165/2025/NĐ-CP, hành động này có phải thực hiện quy trình chuyển, xử lý dữ liệu xuyên biên giới không?",
       options: [
         "Không phải thực hiện vì doanh nghiệp chỉ xử lý tạm thời rồi xóa dữ liệu trên đám mây nước ngoài",
         "Có, vì xử lý dữ liệu Việt Nam trên đám mây đặt máy chủ ở nước ngoài thuộc diện xuyên biên giới và phải đánh giá tác động",
@@ -2090,7 +2090,7 @@ window.EXAM_SETS.push({
       docId: "DOC13",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Sở Khoa học và Công nghệ tỉnh Khánh Hòa hoàn thành phân loại bộ dữ liệu danh mục các nhiệm vụ nghiên cứu khoa học ứng dụng đã nghiệm thu không chứa bí mật nhà nước, không chứa bí mật thương mại hay dữ liệu cá nhân nhạy cảm thành 'dữ liệu mở'. Căn cứ Điều 10 Nghị định số 165/2025/NĐ-CP, bước triển khai tiếp theo đúng quy định là gì?",
+      question: "Sở Khoa học và Công nghệ tỉnh X hoàn thành phân loại bộ dữ liệu danh mục các nhiệm vụ nghiên cứu khoa học ứng dụng đã nghiệm thu không chứa bí mật nhà nước, không chứa bí mật thương mại hay dữ liệu cá nhân nhạy cảm thành 'dữ liệu mở'. Căn cứ Điều 10 Nghị định số 165/2025/NĐ-CP, bước triển khai tiếp theo đúng quy định là gì?",
       options: [
         "Công khai ngay trên cổng dữ liệu địa phương và Cổng dữ liệu quốc gia, gửi danh mục về Bộ Công an và mở kênh phản hồi",
         "Cất giữ bộ dữ liệu mở trong mạng nội bộ thêm 12 tháng rồi mới trình xin ý kiến công khai",
@@ -2590,7 +2590,7 @@ window.EXAM_SETS.push({
       docId: "DOC15",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Sở Khoa học và Công nghệ tỉnh Khánh Hòa gửi công văn đề nghị một cơ quan chuyên môn cùng cấp chia sẻ bộ dữ liệu dùng chung về đăng ký doanh nghiệp trên địa bàn để phục vụ thống kê doanh nghiệp khoa học và công nghệ, nhưng lãnh đạo bộ phận kỹ thuật bên kia gọi điện từ chối miệng với lý do 'sợ ảnh hưởng hiệu năng máy chủ'. Căn cứ Nghị định số 194/2025/NĐ-CP, nhận xét và hướng xử lý nào là đúng?",
+      question: "Sở Khoa học và Công nghệ tỉnh X gửi công văn đề nghị một cơ quan chuyên môn cùng cấp chia sẻ bộ dữ liệu dùng chung về đăng ký doanh nghiệp trên địa bàn để phục vụ thống kê doanh nghiệp khoa học và công nghệ, nhưng lãnh đạo bộ phận kỹ thuật bên kia gọi điện từ chối miệng với lý do 'sợ ảnh hưởng hiệu năng máy chủ'. Căn cứ Nghị định số 194/2025/NĐ-CP, nhận xét và hướng xử lý nào là đúng?",
       options: [
         "Chấp nhận lời từ chối miệng và tự tổ chức đoàn đi thu thập lại hồ sơ giấy của từng doanh nghiệp",
         "Từ chối miệng là sai nguyên tắc; dữ liệu dùng chung mặc định chia sẻ, nếu từ chối phải trả lời bằng văn bản nêu rõ căn cứ pháp luật",
@@ -2848,7 +2848,7 @@ window.EXAM_SETS.push({
       docId: "DOC16",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh Khánh Hòa đang triển khai hệ thống theo dõi công tác giám sát, phản biện xã hội và cần đồng bộ dữ liệu định danh cơ bản với hệ thống của UBND tỉnh. Một cán bộ cho rằng Nghị định số 278/2025/NĐ-CP chỉ áp dụng cho cơ quan hành chính nhà nước nên không ràng buộc Ủy ban MTTQ. Nhận định nào sau đây là chính xác?",
+      question: "Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh X đang triển khai hệ thống theo dõi công tác giám sát, phản biện xã hội và cần đồng bộ dữ liệu định danh cơ bản với hệ thống của UBND tỉnh. Một cán bộ cho rằng Nghị định số 278/2025/NĐ-CP chỉ áp dụng cho cơ quan hành chính nhà nước nên không ràng buộc Ủy ban MTTQ. Nhận định nào sau đây là chính xác?",
       options: [
         "Nhận định sai, vì NĐ 278/2025 áp dụng bắt buộc cho toàn bộ hệ thống chính trị, gồm cả Mặt trận Tổ quốc, cơ quan Đảng và UBND",
         "Cán bộ đó nhận định đúng, vì Mặt trận Tổ quốc không thuộc phạm vi sử dụng dữ liệu chủ quốc gia",
@@ -3154,7 +3154,7 @@ window.EXAM_SETS.push({
       docId: "DOC17",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Khi thiết kế mới Hệ thống cơ sở dữ liệu quản lý sáng kiến và nhiệm vụ khoa học công nghệ cấp tỉnh tại Khánh Hòa, nhóm phát triển đặt tên trường ngày tháng là 'Ngay_Cap' dạng văn bản tự do (text), trong khi Từ điển dữ liệu dùng chung theo Quyết định 2439/QĐ-TTg chuẩn hóa định dạng ngày chuẩn ISO và tên trường thống nhất. Là viên chức CNTT hạng III kiểm tra thiết kế, bạn xử lý như thế nào?",
+      question: "Khi thiết kế mới Hệ thống cơ sở dữ liệu quản lý sáng kiến và nhiệm vụ khoa học công nghệ cấp tỉnh tại tỉnh X, nhóm phát triển đặt tên trường ngày tháng là 'Ngay_Cap' dạng văn bản tự do (text), trong khi Từ điển dữ liệu dùng chung theo Quyết định 2439/QĐ-TTg chuẩn hóa định dạng ngày chuẩn ISO và tên trường thống nhất. Là viên chức CNTT hạng III kiểm tra thiết kế, bạn xử lý như thế nào?",
       options: [
         "Giữ nguyên kiểu văn bản tự do để cán bộ nhập liệu gõ tay linh hoạt hơn theo thói quen",
         "Chuẩn hóa ngay tên trường, kiểu dữ liệu, định dạng và ngữ nghĩa theo Từ điển dữ liệu dùng chung v1.0 để tích hợp qua NDOP",
@@ -3170,7 +3170,7 @@ window.EXAM_SETS.push({
       docId: "DOC17",
       moduleId: "HP3",
       level: "van-dung",
-      question: "UBND tỉnh Khánh Hòa yêu cầu xây dựng Bảng điều khiển (Dashboard) thông minh tích hợp mô hình dự báo nhu cầu chuyển đổi số và phân bổ ngân sách KH&CN cho 05 năm tới trên toàn tỉnh (từ cấp tỉnh đến cấp xã, phường, đặc khu). Trong Khung kiến trúc dữ liệu quốc gia theo Quyết định 2439/QĐ-TTg, đầu ra của hệ thống Dashboard dự báo này thuộc lớp dữ liệu và khối nghiệp vụ nào?",
+      question: "UBND tỉnh X yêu cầu xây dựng Bảng điều khiển (Dashboard) thông minh tích hợp mô hình dự báo nhu cầu chuyển đổi số và phân bổ ngân sách KH&CN cho 05 năm tới trên toàn tỉnh (từ cấp tỉnh đến cấp xã, phường, đặc khu). Trong Khung kiến trúc dữ liệu quốc gia theo Quyết định 2439/QĐ-TTg, đầu ra của hệ thống Dashboard dự báo này thuộc lớp dữ liệu và khối nghiệp vụ nào?",
       options: [
         "Lớp Dữ liệu tổng hợp / phân tích thuộc Khối dữ liệu phục vụ công tác chỉ đạo điều hành, xây dựng chính sách",
         "Lớp Dữ liệu gốc (Raw Data) thuộc Khối dữ liệu phục vụ an ninh, quốc phòng",
@@ -3202,7 +3202,7 @@ window.EXAM_SETS.push({
       docId: "DOC17",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Sở Khoa học và Công nghệ muốn xây dựng bản đồ số (GIS) hiển thị vị trí các trạm quan trắc bức xạ, trung tâm đổi mới sáng tạo và doanh nghiệp công nghệ trên địa bàn tỉnh Khánh Hòa chuẩn hóa theo Quyết định số 2439/QĐ-TTg. Hệ thống này cần ánh xạ trực tiếp với nhóm miền dữ liệu lõi nào?",
+      question: "Sở Khoa học và Công nghệ muốn xây dựng bản đồ số (GIS) hiển thị vị trí các trạm quan trắc bức xạ, trung tâm đổi mới sáng tạo và doanh nghiệp công nghệ trên địa bàn tỉnh X chuẩn hóa theo Quyết định số 2439/QĐ-TTg. Hệ thống này cần ánh xạ trực tiếp với nhóm miền dữ liệu lõi nào?",
       options: [
         "Chỉ cần Miền dữ liệu Con người mà không cần thông tin về tổ chức và không gian địa lý",
         "Chỉ cần tự vẽ bản đồ hình ảnh tĩnh không cần kết nối dữ liệu địa chỉ và nền địa lý quốc gia",
@@ -3218,7 +3218,7 @@ window.EXAM_SETS.push({
       docId: "DOC17",
       moduleId: "HP3",
       level: "van-dung",
-      question: "Khi rà soát kiến trúc tích hợp dữ liệu của tỉnh Khánh Hòa để kết nối đồng bộ với Trung tâm Dữ liệu quốc gia theo Quyết định số 2439/QĐ-TTg, vì sao hệ thống thông tin của tỉnh bắt buộc phải gắn kèm đầy đủ 'Dữ liệu đặc tả (Metadata)' và đi qua luồng điều phối NDOP thay vì chỉ đẩy các tệp bảng tính rời rạc?",
+      question: "Khi rà soát kiến trúc tích hợp dữ liệu của tỉnh X để kết nối đồng bộ với Trung tâm Dữ liệu quốc gia theo Quyết định số 2439/QĐ-TTg, vì sao hệ thống thông tin của tỉnh bắt buộc phải gắn kèm đầy đủ 'Dữ liệu đặc tả (Metadata)' và đi qua luồng điều phối NDOP thay vì chỉ đẩy các tệp bảng tính rời rạc?",
       options: [
         "Vì Dữ liệu đặc tả chỉ là thủ tục hình thức nhằm tăng dung lượng lưu trữ của hệ thống",
         "Dữ liệu đặc tả giúp hiểu đúng cấu trúc, nguồn gốc dữ liệu còn NDOP bảo đảm điều phối tập trung, giám sát và truy vết với TTDLQG",
@@ -3244,7 +3244,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, từ ngày 01/7/2026, Luật Chuyển đổi số số 148/2025/QH15 (gồm 8 Chương, 48 Điều) chính thức có hiệu lực và thay thế Luật Công nghệ thông tin năm 2006, tạo hành lang pháp lý toàn diện đầu tiên cho chuyển đổi số quốc gia.",
       "N (Nội dung): Có 3 bước ngoặt cốt lõi: Thứ nhất, chuyển tư duy từ tin học hóa quy trình cũ sang chuyển đổi phương thức hoạt động dựa trên dữ liệu và nền tảng số dùng chung trên 3 trụ cột Chính phủ số – Kinh tế số – Xã hội số và công dân số. Thứ hai, luật hóa nguyên tắc lấy người dân, doanh nghiệp làm trung tâm, khai báo một lần là mặc định và cung cấp mặc định dịch vụ công trực tuyến toàn trình. Thứ ba, bảo đảm nguồn lực tài chính tối thiểu 1% tổng chi NSNN hằng năm cho CĐS (nằm trong mức tối thiểu 3% cho KH&CN, ĐMST, CĐS) và cấm nghiêm ngặt hành vi cát cứ thông tin, tạo độc quyền (Điều 5).",
-      "L (Liên hệ): Nếu trúng tuyển viên chức CNTT hạng III tại Sở KH&CN tỉnh Khánh Hòa, em sẽ vận dụng Luật 148/2025 khi tham mưu rà soát kế hoạch CĐS của tỉnh, ưu tiên dùng chung nền tảng số từ cấp tỉnh liên thông trực tiếp xuống cấp xã (xã, phường, đặc khu), kiên quyết chống đầu tư manh mún, trùng lặp."
+      "L (Liên hệ): Nếu trúng tuyển viên chức CNTT hạng III tại Sở KH&CN tỉnh X, em sẽ vận dụng Luật 148/2025 khi tham mưu rà soát kế hoạch CĐS của tỉnh, ưu tiên dùng chung nền tảng số từ cấp tỉnh liên thông trực tiếp xuống cấp xã (xã, phường, đặc khu), kiên quyết chống đầu tư manh mún, trùng lặp."
     ],
     pitfall: "Tuyệt đối không viện dẫn Luật CNTT 2006 là luật hiện hành và không nhắc tới mô hình 'cấp huyện' vì địa phương đã vận hành mô hình chính quyền 2 cấp."
   },
@@ -3258,7 +3258,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, nguyên tắc khai báo một lần là mặc định và cung cấp mặc định dịch vụ công trực tuyến toàn trình là điểm nhấn đột phá trong Điều 6 và Chương Chính phủ số của Luật Chuyển đổi số 148/2025/QH15, được cụ thể hóa tại Nghị định 224/2026/NĐ-CP.",
       "N (Nội dung): Thứ nhất, khi thông tin của người dân, doanh nghiệp đã được cung cấp và cơ quan nhà nước quản lý hợp pháp trong CSDL quốc gia, chuyên ngành thì hệ thống phải tự động kết nối, chia sẻ, điền sẵn biểu mẫu và không được yêu cầu nộp lại giấy tờ trùng lặp. Thứ hai, thủ tục hành chính mặc định phải cung cấp trực tuyến toàn trình (trừ trường hợp pháp luật quy định khác hoặc sự cố kỹ thuật). Thứ ba, nếu chỉ cung cấp một phần do yêu cầu khách quan như thẩm tra hiện trường thì phải công khai rõ lý do trên Cổng Dịch vụ công quốc gia.",
-      "L (Liên hệ): Ở vị trí CNTT hạng III tại Sở KH&CN Khánh Hòa, em sẽ phối hợp rà soát toàn bộ biểu mẫu điện tử thủ tục ngành KH&CN (tiêu chuẩn đo lường, an toàn bức xạ, nhiệm vụ KH&CN...), tích hợp dữ liệu từ VNeID và CSDL quốc gia để tự động điền thông tin, cắt giảm tối đa giấy tờ cho doanh nghiệp và người dân."
+      "L (Liên hệ): Ở vị trí CNTT hạng III tại Sở KH&CN tỉnh X, em sẽ phối hợp rà soát toàn bộ biểu mẫu điện tử thủ tục ngành KH&CN (tiêu chuẩn đo lường, an toàn bức xạ, nhiệm vụ KH&CN...), tích hợp dữ liệu từ VNeID và CSDL quốc gia để tự động điền thông tin, cắt giảm tối đa giấy tờ cho doanh nghiệp và người dân."
     ],
     pitfall: "Tránh hiểu nhầm 'khai báo một lần' nghĩa là người dân không cần xác thực lại danh tính; thực chất hệ thống tái sử dụng dữ liệu hợp pháp đã có qua kết nối an toàn và người dân chỉ kiểm tra, xác nhận."
   },
@@ -3272,7 +3272,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, để chuyển đổi số đi vào thực chất, Luật Chuyển đổi số 148/2025/QH15 đã luật hóa đồng bộ 3 trụ đỡ bảo đảm gồm nguồn lực tài chính, hạ tầng số và chủ quyền số quốc gia.",
       "N (Nội dung): Thứ nhất về tài chính, Nhà nước cam kết bố trí tối thiểu 1% tổng chi NSNN hằng năm cho chuyển đổi số, trích từ nguồn tối thiểu 3% tổng chi NSNN dành cho KH&CN, ĐMST và CĐS, tăng dần theo yêu cầu phát triển. Thứ hai về hạ tầng số, luật hóa 5 cấu phần thiết yếu (viễn thông, trung tâm dữ liệu, điện toán đám mây, M2M và hạ tầng số công cộng do Nhà nước đầu tư hoặc bảo đảm vận hành dùng chung). Thứ ba về chủ quyền số, gắn chặt phát triển số với làm chủ công nghệ chiến lược (AI, Big Data, Cloud nội địa), bảo đảm an toàn, an ninh mạng và bảo vệ dữ liệu cá nhân.",
-      "L (Liên hệ): Tại Sở KH&CN tỉnh Khánh Hòa, em sẽ căn cứ mốc sàn 1% tổng chi NSNN để tham mưu lập kế hoạch vốn CĐS hằng năm và 5 năm, ưu tiên đầu tư hạ tầng số dùng chung của tỉnh và ứng dụng công nghệ nội địa bảo đảm an ninh mạng."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, em sẽ căn cứ mốc sàn 1% tổng chi NSNN để tham mưu lập kế hoạch vốn CĐS hằng năm và 5 năm, ưu tiên đầu tư hạ tầng số dùng chung của tỉnh và ứng dụng công nghệ nội địa bảo đảm an ninh mạng."
     ],
     pitfall: "Không nhầm lẫn 1% với 3% (1% riêng cho CĐS nằm trong gói 3% chung cho KH&CN, ĐMST và CĐS), và không đánh đồng 'chủ quyền số' với việc đóng cửa, cô lập khỏi chuẩn quốc tế."
   },
@@ -3286,7 +3286,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Nghị định số 224/2026/NĐ-CP ngày 24/6/2026 (có hiệu lực từ 01/7/2026) là văn bản hướng dẫn trực tiếp Luật Chuyển đổi số, quy định rõ tiêu chí nhận diện và yêu cầu tối thiểu đối với nền tảng số.",
       "N (Nội dung): Thứ nhất, tiêu chí xác định nền tảng số gồm xác định rõ đơn vị vận hành và có ít nhất 02 bên độc lập tham gia sử dụng, thực hiện vai trò trung gian giao dịch điện tử, kết nối cung - cầu hoặc cung cấp hạ tầng/sản phẩm dùng chung phát triển ứng dụng. Thứ hai, 04 nhóm nền tảng số bắt buộc tuân thủ yêu cầu tối thiểu là: nền tảng số dùng chung của CQNN, nền tảng phục vụ lợi ích công, nền tảng cung cấp dịch vụ số thiết yếu và nền tảng của tổ chức/DN được giao cung cấp dịch vụ công. Thứ ba, các yêu cầu tối thiểu phải cài sẵn ngay từ khâu phê duyệt chủ trương đầu tư gồm kiến trúc mở, dữ liệu mở, kết nối liên thông CSDLQG và bảo đảm an toàn thông tin.",
-      "L (Liên hệ): Khi tham gia thẩm định hồ sơ dự án/nhiệm vụ CĐS của các sở, ban, ngành và cấp xã tại Khánh Hòa, em sẽ dùng bộ tiêu chí tối thiểu của NĐ 224/2026 như một checklist bắt buộc ngay từ bước đề xuất chủ trương đầu tư để ngăn hệ thống đóng kín, thiếu liên thông."
+      "L (Liên hệ): Khi tham gia thẩm định hồ sơ dự án/nhiệm vụ CĐS của các sở, ban, ngành và cấp xã tại tỉnh X, em sẽ dùng bộ tiêu chí tối thiểu của NĐ 224/2026 như một checklist bắt buộc ngay từ bước đề xuất chủ trương đầu tư để ngăn hệ thống đóng kín, thiếu liên thông."
     ],
     pitfall: "Bỏ sót nhóm nền tảng của tổ chức, doanh nghiệp được giao cung cấp dịch vụ công hoặc quên chi tiết 'kiến trúc mở, dữ liệu mở, liên thông ngay từ chủ trương đầu tư'."
   },
@@ -3300,7 +3300,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, hai điểm cải cách rất hiện đại tại Nghị định 224/2026/NĐ-CP là mô hình dịch vụ công trực tuyến chủ động 4 mức độ và cơ chế tài chính đột phá cho phát triển thử nghiệm (sandbox) công nghệ số.",
       "N (Nội dung): Thứ nhất, dịch vụ công trực tuyến chủ động triển khai thống nhất trên Cổng DVCQG và VNeID chuyển từ 'chờ dân nộp' sang 'chủ động phục vụ' qua 4 mức: Mức 1 (Nhắc nhở sự kiện/nghĩa vụ), Mức 2 (Chuẩn bị sẵn hồ sơ từ dữ liệu để dân xác nhận), Mức 3 (Khuyến nghị phương án tối ưu), Mức 4 (Tự động giải quyết không cần nộp hồ sơ nhưng vẫn bảo đảm quyền từ chối hoặc điều chỉnh của người dân). Thứ hai, về sandbox, doanh nghiệp thử nghiệm giải pháp chưa sẵn có hoặc chưa có tiền lệ dùng NSNN tự chịu chi phí ban đầu; nếu kết quả đạt yêu cầu sẽ được xem xét hỗ trợ tối đa 30% chi phí/tổng mức đầu tư và không quá 15 tỷ đồng/nhiệm vụ, đồng thời mở ra cơ hội được cơ quan nhà nước đặt hàng sau thử nghiệm.",
-      "L (Liên hệ): Tại Sở KH&CN Khánh Hòa — cơ quan đầu mối đổi mới sáng tạo và chuyển đổi số của tỉnh, em sẽ tham mưu vừa nâng cấp thủ tục hành chính ngành KH&CN lên các mức chủ động trên VNeID, vừa phổ biến cơ chế sandbox 30% – 15 tỷ đồng để thu hút doanh nghiệp công nghệ thử nghiệm giải pháp đô thị thông minh, dữ liệu biển đảo cho tỉnh."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X — cơ quan đầu mối đổi mới sáng tạo và chuyển đổi số của tỉnh, em sẽ tham mưu vừa nâng cấp thủ tục hành chính ngành KH&CN lên các mức chủ động trên VNeID, vừa phổ biến cơ chế sandbox 30% – 15 tỷ đồng để thu hút doanh nghiệp công nghệ thử nghiệm giải pháp đô thị thông minh, dữ liệu biển đảo cho tỉnh."
     ],
     pitfall: "Quên điều kiện 'kết quả thử nghiệm đạt yêu cầu' mới được hỗ trợ NSNN (tối đa 30% và không quá 15 tỷ) hoặc quên quyền từ chối/điều chỉnh của công dân ở Mức độ 4."
   },
@@ -3328,7 +3328,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Thông tư số 39/2026/TT-BKHCN quy định đầy đủ cả 4 mảng chi phí: chi thường xuyên, dự án đầu tư công, thuê dịch vụ công nghệ số (sẵn có và không sẵn có) và dự toán chi phí quản trị, vận hành, bảo trì sản phẩm sau đầu tư.",
       "N (Nội dung): Thứ nhất, với nhu cầu tiêu chuẩn đã phổ biến trên thị trường (như hạ tầng điện toán đám mây, phần mềm SaaS, hội nghị truyền hình, xử lý dữ liệu...), cần ưu tiên thuê dịch vụ công nghệ số sẵn có để triển khai nhanh, tối ưu NSNN và không phải tự gánh khấu hao phần cứng; với yêu cầu đặc thù nhưng muốn chuyển giao trách nhiệm kỹ thuật có thể tính phương án thuê dịch vụ không sẵn có; chỉ đầu tư xây mới khi thật sự cần sở hữu hạ tầng cốt lõi hoặc nền tảng dùng chung lâu dài. Thứ hai, TT 39/2026 cập nhật rõ các nội dung chi mới như hệ thống AI, nền tảng số, thuê chuyên gia, đào tạo nhân lực. Thứ ba, để hệ thống không bị 'chết lâm sàng' sau bàn giao, ngay khi kết thúc đầu tư cần lập dự toán chi phí quản trị, vận hành, bảo trì đúng nội dung công việc quy định tại Thông tư 39.",
-      "L (Liên hệ): Khi tham mưu dự toán tại Sở KH&CN tỉnh Khánh Hòa, em sẽ đánh giá bài toán tổng chi phí vòng đời (TCO) giữa đầu tư và thuê dịch vụ, đồng thời chủ động hướng dẫn các cơ quan cấp tỉnh và cấp xã lập dự toán quản trị, vận hành, bảo trì hằng năm ngay từ khâu chuẩn bị bàn giao."
+      "L (Liên hệ): Khi tham mưu dự toán tại Sở KH&CN tỉnh X, em sẽ đánh giá bài toán tổng chi phí vòng đời (TCO) giữa đầu tư và thuê dịch vụ, đồng thời chủ động hướng dẫn các cơ quan cấp tỉnh và cấp xã lập dự toán quản trị, vận hành, bảo trì hằng năm ngay từ khâu chuẩn bị bàn giao."
     ],
     pitfall: "Chỉ nhìn chi phí mua ban đầu mà quên tổng chi phí vòng đời (quản trị, vận hành, bảo trì) hoặc không phân biệt được thuê dịch vụ sẵn có với thuê dịch vụ không sẵn có trên thị trường."
   },
@@ -3342,7 +3342,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, song hành với Thông tư 39 về chi phí là Thông tư số 41/2026/TT-BKHCN ngày 01/7/2026 của Bộ trưởng Bộ KH&CN quy định chi tiết về phát triển thử nghiệm và quản lý chất lượng các hoạt động đầu tư, mua sắm, thuê dịch vụ CĐS sử dụng NSNN.",
       "N (Nội dung): Quy trình kiểm soát chất lượng gồm 3 chốt chặn chặt chẽ: Thứ nhất, giám sát xuyên suốt bằng Nhật ký triển khai (Phụ lục II) và hoàn thành kiểm thử phần mềm nội bộ (Phụ lục III — có thể kiểm thử toàn bộ hoặc từng hạng mục theo thống nhất 3 bên, nhưng bắt buộc hoàn tất trước khi vận hành thử và nghiệm thu cuối). Thứ hai, bắt buộc vận hành thử (Phụ lục IV & VII) tại ít nhất 01 đơn vị thụ hưởng về 5 nhóm tiêu chí: chức năng nghiệp vụ, tính ổn định, tích hợp/liên thông, an ninh mạng và độ sẵn sàng; riêng dịch vụ công nghệ số phải đối chiếu tiêu chí chất lượng tại Phụ lục VI. Thứ ba, chỉ khi kết quả vận hành thử đạt yêu cầu mới lập Biên bản nghiệm thu kỹ thuật, Biên bản nghiệm thu bàn giao (Phụ lục II) và tập hợp đầy đủ Danh mục hồ sơ hoàn thành dự án (Phụ lục V).",
-      "L (Liên hệ): Với vai trò viên chức CNTT hạng III tại Sở KH&CN Khánh Hòa, em sẽ tuân thủ nghiêm quy trình 'Nhật ký – Kiểm thử – Vận hành thử ≥1 đơn vị – Nghiệm thu kỹ thuật – Bàn giao – Hồ sơ hoàn thành' cho mọi dự án và gói thuê dịch vụ số, bảo đảm mỗi đồng ngân sách tạo ra sản phẩm chạy thật, an toàn thật."
+      "L (Liên hệ): Với vai trò viên chức CNTT hạng III tại Sở KH&CN tỉnh X, em sẽ tuân thủ nghiêm quy trình 'Nhật ký – Kiểm thử – Vận hành thử ≥1 đơn vị – Nghiệm thu kỹ thuật – Bàn giao – Hồ sơ hoàn thành' cho mọi dự án và gói thuê dịch vụ số, bảo đảm mỗi đồng ngân sách tạo ra sản phẩm chạy thật, an toàn thật."
     ],
     pitfall: "Nhầm lẫn thứ tự (ký nghiệm thu bàn giao rồi mới vận hành thử) hoặc nghĩ rằng phần mềm thương mại/dịch vụ thuê sẵn có thì được miễn vận hành thử tại đơn vị thụ hưởng."
   },
@@ -3356,7 +3356,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, đây là tình huống thực tiễn rất nhạy cảm giữa áp lực tiến độ giải ngân và kỷ luật quản lý chất lượng theo Thông tư số 41/2026/TT-BKHCN ngày 01/7/2026.",
       "N (Nội dung): Em sẽ tham mưu xử lý kiên quyết theo 3 bước đúng quy định: Thứ nhất, tuyệt đối không ký biên bản nghiệm thu bàn giao lần cuối, vì Phụ lục III TT 41 bắt buộc phải hoàn thành đầy đủ kiểm thử phần mềm nội bộ trước khi vận hành thử và nghiệm thu bàn giao. Thứ hai, đối với lỗi hiệu năng và cảnh báo an ninh mạng phát sinh khi vận hành thử, áp dụng đúng quy định tổ chức họp ngay giữa các bên liên quan (chủ đầu tư, nhà thầu, tư vấn giám sát, đơn vị thụ hưởng) để lập biên bản ghi nhận và thống nhất ngừng vận hành thử hoặc điều chỉnh kế hoạch khắc phục triệt để. Thứ ba, chỉ sau khi nhà thầu khắc phục xong, kiểm thử lại đạt chuẩn an ninh mạng, ổn định và vận hành thử đạt yêu cầu mới tiến hành nghiệm thu kỹ thuật và nghiệm thu bàn giao.",
-      "L (Liên hệ): Là viên chức CNTT của Sở KH&CN Khánh Hòa, em xác định giữ vững nguyên tắc pháp lý và an toàn hệ thống là trên hết; đồng thời ngay từ đầu dự án cần lập kế hoạch tiến độ sát thực, theo dõi chặt Nhật ký triển khai để không bị dồn lỗi vào sát hạn giải ngân cuối năm."
+      "L (Liên hệ): Là viên chức CNTT của Sở KH&CN tỉnh X, em xác định giữ vững nguyên tắc pháp lý và an toàn hệ thống là trên hết; đồng thời ngay từ đầu dự án cần lập kế hoạch tiến độ sát thực, theo dõi chặt Nhật ký triển khai để không bị dồn lỗi vào sát hạn giải ngân cuối năm."
     ],
     pitfall: "Thỏa hiệp ký nghiệm thu khống kèm 'cam kết miệng' để kịp giải ngân cuối năm — đây là sai phạm nghiêm trọng về quản lý chất lượng và có thể dẫn đến rủi ro an ninh mạng, xử lý kỷ luật viên chức."
   },
@@ -3365,12 +3365,12 @@ window.INTERVIEW_CARDS.push(
     docIds: ["DOC08","DOC09","DOC10","DOC11"],
     moduleId: "HP2",
     difficulty: "tinh-huong",
-    question: "Anh/chị hãy xâu chuỗi 4 văn bản của Học phần 2 (Luật 148/2025, NĐ 224/2026, TT 39/2026 và TT 41/2026) để mô tả trọn vòng đời quản lý một nhiệm vụ/dự án nền tảng số dùng chung cấp tỉnh tại Sở KH&CN tỉnh Khánh Hòa.",
+    question: "Anh/chị hãy xâu chuỗi 4 văn bản của Học phần 2 (Luật 148/2025, NĐ 224/2026, TT 39/2026 và TT 41/2026) để mô tả trọn vòng đời quản lý một nhiệm vụ/dự án nền tảng số dùng chung cấp tỉnh tại Sở KH&CN tỉnh X.",
     legalBasis: "Luật Chuyển đổi số 148/2025/QH15; NĐ 224/2026/NĐ-CP; TT 39/2026/TT-BKHCN; TT 41/2026/TT-BKHCN.",
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, 4 văn bản Học phần 2 đều cùng có hiệu lực mốc 01/7/2026, tạo thành một vòng đời quản trị khép kín cho mọi dự án, nhiệm vụ chuyển đổi số sử dụng NSNN.",
       "N (Nội dung): Vòng đời gồm 4 chặng nối tiếp nhau: (1) Định hướng & Nguồn lực theo Luật 148/2025: xác định mục tiêu phục vụ người dân/doanh nghiệp, nguyên tắc khai báo một lần, ưu tiên nền tảng dùng chung trong khung tối thiểu 1% tổng chi NSNN; (2) Thiết kế yêu cầu & Kế hoạch theo NĐ 224/2026: đưa vào Kế hoạch 5 năm/hằng năm, cài sẵn yêu cầu tối thiểu (kiến trúc mở, dữ liệu mở, liên thông, DVC toàn trình/chủ động) hoặc áp dụng cơ chế sandbox nếu công nghệ chưa có tiền lệ; (3) Lập & Quản lý chi phí theo TT 39/2026 ('39 Tiền'): bóc tách dự toán theo định mức/báo giá/man-day, kiểm soát trần QLDA và dự phòng 10%/7%, lập dự toán vận hành bảo trì; (4) Kiểm soát chất lượng & Nghiệm thu theo TT 41/2026 ('41 Chất'): theo dõi Nhật ký triển khai, hoàn tất kiểm thử phần mềm nội bộ, vận hành thử tại ít nhất 1 đơn vị thụ hưởng đạt an ninh mạng/ổn định rồi mới nghiệm thu bàn giao và lập hồ sơ hoàn thành.",
-      "L (Liên hệ): Nắm vững chuỗi '148 Định hướng → 224 Yêu cầu nền tảng → 39 Tiền → 41 Chất' giúp em với tư cách viên chức CNTT hạng III tại Sở KH&CN Khánh Hòa có thể tham mưu trọn vẹn từ chủ trương đầu tư, thẩm định dự toán đến nghiệm thu, bàn giao liên thông từ tỉnh xuống xã, phường, đặc khu."
+      "L (Liên hệ): Nắm vững chuỗi '148 Định hướng → 224 Yêu cầu nền tảng → 39 Tiền → 41 Chất' giúp em với tư cách viên chức CNTT hạng III tại Sở KH&CN tỉnh X có thể tham mưu trọn vẹn từ chủ trương đầu tư, thẩm định dự toán đến nghiệm thu, bàn giao liên thông từ tỉnh xuống xã, phường, đặc khu."
     ],
     pitfall: "Trình bày rời rạc từng văn bản mà không chỉ ra tính liên kết theo chuỗi thời gian từ chủ trương → thiết kế → dự toán → kiểm thử/vận hành thử → bàn giao vận hành."
   },
@@ -3386,7 +3386,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Luật Dữ liệu số 60/2024/QH15 (gồm 5 Chương, 46 Điều, hiệu lực từ 01/7/2025) là đạo luật nền tảng đầu tiên điều chỉnh toàn diện vòng đời dữ liệu số, áp dụng cho cả tổ chức, cá nhân Việt Nam và nước ngoài liên quan đến dữ liệu số tại Việt Nam.",
       "N (Nội dung): Thứ nhất về phân loại dữ liệu, Luật phân loại theo mức độ quan trọng gồm dữ liệu cốt lõi, dữ liệu quan trọng (thuộc Danh mục do Thủ tướng Chính phủ ban hành) và dữ liệu khác; đồng thời phân loại dữ liệu dùng chung, dùng riêng, dữ liệu mở, dữ liệu gốc. Thứ hai, Chương III (Điều 30–37) thiết lập hạ tầng chiến lược gồm Trung tâm Dữ liệu quốc gia (hạ tầng kỹ thuật đặc biệt chống chịu cao, bảo mật nghiêm ngặt) và Cơ sở dữ liệu tổng hợp quốc gia (nơi tổng hợp, đồng bộ dữ liệu từ các CSDL quốc gia và chuyên ngành nhằm phục vụ quản lý nhà nước, hoạch định chính sách, cải cách TTHC và dịch vụ công). Thứ ba, Điều 10 nghiêm cấm hành vi giả mạo, làm sai lệch, làm mất dữ liệu công hoặc tấn công phá hoại hạ tầng dữ liệu.",
-      "L (Liên hệ): Khi công tác tại Sở KH&CN tỉnh Khánh Hòa, em sẽ tham mưu rà soát, phân loại chuẩn xác các cơ sở dữ liệu chuyên ngành KH&CN ngay từ đầu để thiết lập chế độ bảo vệ tương ứng và chuẩn hóa kết nối đồng bộ lên Cơ sở dữ liệu tổng hợp quốc gia."
+      "L (Liên hệ): Khi công tác tại Sở KH&CN tỉnh X, em sẽ tham mưu rà soát, phân loại chuẩn xác các cơ sở dữ liệu chuyên ngành KH&CN ngay từ đầu để thiết lập chế độ bảo vệ tương ứng và chuẩn hóa kết nối đồng bộ lên Cơ sở dữ liệu tổng hợp quốc gia."
     ],
     pitfall: "Hiểu nhầm Cơ sở dữ liệu tổng hợp quốc gia sẽ xóa bỏ hoàn toàn các cơ sở dữ liệu chuyên ngành của bộ, ngành, địa phương — thực tế nó tổng hợp và đồng bộ dữ liệu từ các CSDL đó."
   },
@@ -3400,7 +3400,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Luật Dữ liệu số 60/2024/QH15 vừa bảo đảm năng lực ứng phó của Nhà nước trong tình huống đặc biệt, vừa lần đầu tiên kiến tạo hành lang pháp lý cho thị trường và kinh tế dữ liệu.",
       "N (Nội dung): Thứ nhất, bên cạnh khuyến khích cung cấp tự nguyện, tổ chức và cá nhân bắt buộc phải cung cấp dữ liệu cho CQNN có thẩm quyền không cần sự đồng ý của chủ thể dữ liệu trong 03 trường hợp: (1) ứng phó tình trạng khẩn cấp (quốc phòng, an ninh, thảm họa lớn, dịch bệnh nguy hiểm); (2) có nguy cơ đe dọa trực tiếp ANQG, TTATXH, sức khỏe cộng đồng chưa đến mức ban bố tình trạng khẩn cấp; (3) phục vụ điều tra, xử lý tội phạm hoặc thanh tra, kiểm tra theo pháp luật chuyên ngành. Thứ hai, về phát triển kinh tế dữ liệu, Luật thành lập Quỹ Phát triển dữ liệu quốc gia (quỹ tài chính nhà nước ngoài ngân sách ở cấp trung ương, huy động NSNN và tài trợ tự nguyện) và tạo hành lang pháp lý tại Chương IV cho 03 dịch vụ mới: trung gian dữ liệu, phân tích/tổng hợp dữ liệu và sàn dữ liệu.",
-      "L (Liên hệ): Với đặc thù tỉnh Khánh Hòa là địa phương ven biển thường chịu ảnh hưởng bão lụt đồng thời giàu tiềm năng kinh tế biển và du lịch số, em có thể tham mưu vừa xây dựng quy trình huy động dữ liệu kịp thời khi ứng phó thiên tai khẩn cấp, vừa khuyến khích doanh nghiệp công nghệ địa phương khai thác dữ liệu mở và dịch vụ dữ liệu hợp pháp."
+      "L (Liên hệ): Với đặc thù tỉnh X là địa phương ven biển thường chịu ảnh hưởng bão lụt đồng thời giàu tiềm năng kinh tế biển và du lịch số, em có thể tham mưu vừa xây dựng quy trình huy động dữ liệu kịp thời khi ứng phó thiên tai khẩn cấp, vừa khuyến khích doanh nghiệp công nghệ địa phương khai thác dữ liệu mở và dịch vụ dữ liệu hợp pháp."
     ],
     pitfall: "Liệt kê thiếu 1 trong 3 trường hợp bắt buộc cung cấp dữ liệu cho CQNN hoặc nhầm Quỹ Phát triển dữ liệu quốc gia là quỹ thương mại/ngân sách cấp tỉnh."
   },
@@ -3414,7 +3414,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Nghị định số 165/2025/NĐ-CP (ban hành 30/6/2025, hiệu lực 01/7/2025) hướng dẫn chi tiết Luật Dữ liệu về phân loại bảo vệ dữ liệu, quản lý rủi ro, chuyển dữ liệu xuyên biên giới và công khai dữ liệu mở.",
       "N (Nội dung): Thứ nhất, dữ liệu cốt lõi tác động trực tiếp, nguy hiểm đến quốc phòng, an ninh, cơ yếu, đối ngoại, kinh tế vĩ mô, ổn định xã hội, sức khỏe/an toàn cộng đồng nhưng KHÔNG bao gồm bí mật nhà nước; dữ liệu quan trọng tác động nguy hiểm đến kinh tế vĩ mô, ngành trọng yếu, cung - cầu, tiền tệ, thương mại, XNK, hàng hóa/dịch vụ thiết yếu. Thứ hai, chuyển/xử lý dữ liệu xuyên biên giới gồm cả lưu trữ máy chủ ngoài lãnh thổ VN, chia sẻ cho chủ thể nước ngoài và xử lý trên đám mây có máy chủ đặt ở nước ngoài — với dữ liệu cốt lõi/quan trọng bắt buộc đánh giá tác động về tính hợp pháp, sự cần thiết và quản trị rủi ro ANQG, lợi ích công, quyền chủ thể dữ liệu. Thứ ba, theo Điều 10, dữ liệu mở phải công khai ngay sau khi phân loại trên Cổng dữ liệu quốc gia, cổng bộ/ngành/địa phương, gửi danh mục về Bộ Công an tổng hợp và mở cơ chế tiếp nhận phản hồi chất lượng từ người dân.",
-      "L (Liên hệ): Tại Sở KH&CN Khánh Hòa, em sẽ lưu ý không đẩy dữ liệu quan trọng lên các nền tảng đám mây nước ngoài khi chưa đánh giá tác động, tách bạch rạch ròi tài liệu bí mật nhà nước theo Luật Bảo vệ BMNN và duy trì cơ chế tiếp nhận phản hồi cho cổng dữ liệu mở của tỉnh."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, em sẽ lưu ý không đẩy dữ liệu quan trọng lên các nền tảng đám mây nước ngoài khi chưa đánh giá tác động, tách bạch rạch ròi tài liệu bí mật nhà nước theo Luật Bảo vệ BMNN và duy trì cơ chế tiếp nhận phản hồi cho cổng dữ liệu mở của tỉnh."
     ],
     pitfall: "Sai lầm cực phổ biến là gộp tài liệu bí mật nhà nước (Mật, Tối mật, Tuyệt mật) vào 'dữ liệu cốt lõi', hoặc tưởng rằng chỉ đẩy dữ liệu lên Cloud nước ngoài xử lý tạm thì không phải xuyên biên giới."
   },
@@ -3442,7 +3442,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Nghị định số 194/2025/NĐ-CP ngày 03/7/2025 (hiệu lực 19/8/2025) hướng dẫn Luật Giao dịch điện tử năm 2023 về CSDL quốc gia, kết nối chia sẻ dữ liệu và dữ liệu mở phục vụ giao dịch điện tử của cơ quan nhà nước.",
       "N (Nội dung): Thứ nhất về nguyên tắc chia sẻ: dữ liệu phát sinh từ CQNN nào cơ quan đó có trách nhiệm chia sẻ lại; cơ quan quản lý ngành tại địa phương được chia sẻ dữ liệu từ CSDLQG và CSDL bộ, ngành theo đúng phạm vi quản lý; dữ liệu dùng chung và dữ liệu mở mặc định phải được chia sẻ khi có đề nghị phục vụ quản lý nhà nước — nếu từ chối bắt buộc trả lời bằng văn bản, nêu rõ lý do và căn cứ pháp luật. Thứ hai về mô hình kết nối: ưu tiên kết nối qua các hệ thống trung gian (Nền tảng tích hợp, chia sẻ dữ liệu quốc gia và hạ tầng cấp bộ, cấp tỉnh theo Khung kiến trúc tổng thể quốc gia số); chỉ kết nối trực tiếp khi hệ thống trung gian chưa sẵn sàng hoặc không đáp ứng yêu cầu và phải có văn bản xác nhận của cơ quan quản lý hệ thống trung gian. Thứ ba, bảo đảm chất lượng dữ liệu (chính xác, đầy đủ, kịp thời, toàn vẹn) gắn chặt an ninh mạng và bảo vệ dữ liệu cá nhân.",
-      "L (Liên hệ): Tại Sở KH&CN tỉnh Khánh Hòa, em sẽ tham mưu tích hợp toàn bộ luồng trao đổi dữ liệu chuyên ngành qua hạ tầng kết nối trung gian của tỉnh theo đúng Khung kiến trúc, đồng thời chủ động đề nghị chia sẻ ngược dữ liệu từ CSDL bộ, ngành trung ương phục vụ quản lý địa phương."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, em sẽ tham mưu tích hợp toàn bộ luồng trao đổi dữ liệu chuyên ngành qua hạ tầng kết nối trung gian của tỉnh theo đúng Khung kiến trúc, đồng thời chủ động đề nghị chia sẻ ngược dữ liệu từ CSDL bộ, ngành trung ương phục vụ quản lý địa phương."
     ],
     pitfall: "Nhầm NĐ 194/2025 là văn bản hướng dẫn Luật Dữ liệu (thực chất là hướng dẫn Luật Giao dịch điện tử 2023) hoặc bỏ quên điều kiện 'phải có văn bản xác nhận của cơ quan quản lý hệ thống trung gian' khi kết nối trực tiếp."
   },
@@ -3456,7 +3456,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Nghị định số 194/2025/NĐ-CP thiết lập cơ chế pháp lý rất rõ ràng để xử lý tình trạng ngại chia sẻ dữ liệu và chuẩn hóa quản lý CSDL quốc gia, dữ liệu chủ.",
       "N (Nội dung): Thứ nhất, xử lý tình huống từ chối miệng: em sẽ tham mưu gửi văn bản đề nghị chính thức nêu rõ mục đích phục vụ quản lý nhà nước và căn cứ NĐ 194/2025 (dữ liệu dùng chung mặc định phải chia sẻ); nếu đơn vị kia vẫn cho rằng thuộc diện hạn chế thì yêu cầu trả lời bằng văn bản nêu rõ lý do và căn cứ pháp luật, còn nếu vướng kỹ thuật/hiệu năng thì phối hợp thiết lập chia sẻ qua hệ thống trung gian (cơ chế đồng bộ/giới hạn tải an toàn) chứ không dừng chia sẻ. Thứ hai, về Danh mục CSDLQG: một CSDL vào danh mục phải phục vụ quản trị/hoạch định chính sách quốc gia, chứa dữ liệu chủ, phạm vi toàn quốc, phục vụ CCHC/DVC; đặc biệt nếu không triển khai xây dựng trong thời hạn 05 năm kể từ khi phê duyệt sẽ mặc định bị loại khỏi Danh mục. Thứ ba, về dữ liệu chủ: khi dữ liệu chủ trong CSDLQG thay đổi, toàn bộ dữ liệu tham chiếu ở các CSDL khác tương ứng phải thay đổi, đồng bộ theo.",
-      "L (Liên hệ): Vận dụng vào Khánh Hòa trong giai đoạn vận hành mô hình chính quyền 2 cấp, khi mã đơn vị hành chính cấp xã (xã, phường, đặc khu) cập nhật trong dữ liệu chủ CSDLQG, em sẽ rà soát đồng bộ kịp thời trên toàn bộ CSDL chuyên ngành của Sở để không xảy ra lệch mã địa bàn."
+      "L (Liên hệ): Vận dụng vào tỉnh X trong giai đoạn vận hành mô hình chính quyền 2 cấp, khi mã đơn vị hành chính cấp xã (xã, phường, đặc khu) cập nhật trong dữ liệu chủ CSDLQG, em sẽ rà soát đồng bộ kịp thời trên toàn bộ CSDL chuyên ngành của Sở để không xảy ra lệch mã địa bàn."
     ],
     pitfall: "Xử lý tình huống từ chối chia sẻ theo kiểu đối đầu cảm tính hoặc chấp nhận từ chối miệng rồi đi thu thập lại dữ liệu trùng lặp — đều trái tinh thần chia sẻ mặc định của NĐ 194/2025."
   },
@@ -3470,7 +3470,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Nghị định số 278/2025/NĐ-CP có hiệu lực ngay từ ngày ký 22/10/2025 và chính thức thay thế Nghị định 47/2020/NĐ-CP, đánh dấu bước chuyển sang kết nối, chia sẻ dữ liệu BẮT BUỘC trong toàn bộ hệ thống chính trị.",
       "N (Nội dung): Thứ nhất, mở rộng phạm vi bắt buộc tới toàn hệ thống chính trị (Đảng, Nhà nước, Quốc hội, Chủ tịch nước, Chính phủ, bộ/ngành, TANDTC, VKSNDTC, Kiểm toán NN, MTTQ Việt Nam và UBND các cấp) cho các nhóm dữ liệu chủ, dùng chung, TTHC/DVC và chỉ đạo điều hành (riêng bí mật nhà nước theo luật BMNN và cơ yếu), với mốc hoàn thành kết nối chậm nhất hết ngày 31/12/2026. Thứ hai, xác lập nguyên tắc 'một nguồn dữ liệu tin cậy duy nhất' cho Dữ liệu chủ quốc gia gắn mã khóa định danh (data key) do Bộ Công an chủ trì; mọi luồng kết nối bắt buộc đi qua Nền tảng chia sẻ, điều phối dữ liệu thông qua cửa ngõ bảo mật Agent Node đặt tại bộ, ngành, địa phương do Trung tâm Dữ liệu quốc gia trực tiếp thiết lập, cấu hình, cài đặt. Thứ ba, bổ sung cơ chế Kiểm toán dữ liệu (Khoản 1 Điều 3 & Điều 14) đánh giá hệ thống, độc lập, khách quan toàn vòng đời dữ liệu để phát hiện sai lệch, trùng lặp, thiếu hụt và đánh giá hiệu quả quản trị dữ liệu.",
-      "L (Liên hệ): Tại Sở KH&CN tỉnh Khánh Hòa, em sẽ phối hợp chuẩn bị hạ tầng tích hợp Agent Node do TTDLQG cấu hình kịp tiến độ, đồng thời tham mưu xây dựng Khung quản trị dữ liệu chi tiết và áp dụng kiểm toán dữ liệu định kỳ cho các CSDL chuyên ngành của tỉnh."
+      "L (Liên hệ): Tại Sở KH&CN tỉnh X, em sẽ phối hợp chuẩn bị hạ tầng tích hợp Agent Node do TTDLQG cấu hình kịp tiến độ, đồng thời tham mưu xây dựng Khung quản trị dữ liệu chi tiết và áp dụng kiểm toán dữ liệu định kỳ cho các CSDL chuyên ngành của tỉnh."
     ],
     pitfall: "Còn trích dẫn Nghị định 47/2020/NĐ-CP là văn bản đang có hiệu lực hoặc hiểu nhầm Agent Node do địa phương tự lập trình độc lập thay vì do Trung tâm Dữ liệu quốc gia trực tiếp thiết lập, cấu hình."
   },
@@ -3484,7 +3484,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, Quyết định số 2439/QĐ-TTg ngày 04/11/2025 của Thủ tướng Chính phủ ban hành Phiên bản 1.0 gồm Khung kiến trúc dữ liệu quốc gia, Khung quản trị, quản lý dữ liệu quốc gia và Từ điển dữ liệu dùng chung nhằm phá vỡ triệt để tình trạng cô lập dữ liệu (data silos).",
       "N (Nội dung): Thứ nhất, kiến trúc phân tầng dữ liệu đi theo dòng chảy từ thô đến tinh: Dữ liệu gốc (Raw) → Dữ liệu đặc tả (Metadata) → Dữ liệu chủ (Master) → Dữ liệu danh mục (Reference) → Dữ liệu giao dịch (Transactional) → Dữ liệu tổng hợp & Dữ liệu phân tích (BI/AI phục vụ báo cáo, dự báo chính sách) → Dữ liệu mở (Open Data cho xã hội). Thứ hai, dữ liệu được mô hình hóa theo các khối nghiệp vụ (phục vụ người dân/DN; quản lý chuyên ngành; chỉ đạo điều hành; quản trị nguồn lực nội bộ; an ninh quốc phòng; thể chế chính sách) xoay quanh 06 miền dữ liệu lõi: Con người (trung tâm), Tổ chức, Tài sản, Địa chính, Địa chỉ và Nền địa lý. Thứ ba, Nền tảng chia sẻ, điều phối dữ liệu quốc gia (NDOP) giữ vai trò lõi điều phối, giám sát, truy vết luồng chia sẻ giữa bộ, ngành, địa phương với TTDLQG.",
-      "L (Liên hệ): Khi thiết kế hoặc thẩm định hệ thống kho dữ liệu dùng chung và Dashboard điều hành tỉnh Khánh Hòa, em sẽ kiểm tra đủ chuỗi lớp dữ liệu từ Gốc/Đặc tả/Chủ đến Tổng hợp/Phân tích và Mở, bảo đảm ánh xạ chuẩn 6 miền lõi và kết nối đúng luồng điều phối NDOP."
+      "L (Liên hệ): Khi thiết kế hoặc thẩm định hệ thống kho dữ liệu dùng chung và Dashboard điều hành tỉnh X, em sẽ kiểm tra đủ chuỗi lớp dữ liệu từ Gốc/Đặc tả/Chủ đến Tổng hợp/Phân tích và Mở, bảo đảm ánh xạ chuẩn 6 miền lõi và kết nối đúng luồng điều phối NDOP."
     ],
     pitfall: "Học thuộc lòng tên các lớp dữ liệu mà không giải thích được mối quan hệ phân tầng (lớp trong như Gốc/Chủ/Danh mục làm đầu vào cho lớp ngoài như Tổng hợp/Phân tích/Mở) hoặc quên Miền Con người là trung tâm của 6 miền lõi."
   },
@@ -3498,7 +3498,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, nếu Khung kiến trúc trả lời câu hỏi 'xây cái gì' thì Khung quản trị, quản lý dữ liệu quốc gia và Từ điển dữ liệu dùng chung (Phiên bản 1.0) tại Quyết định 2439/QĐ-TTg trả lời câu hỏi 'ai chịu trách nhiệm và nói chung một ngôn ngữ dữ liệu như thế nào'.",
       "N (Nội dung): Thứ nhất, Khung quản trị quán triệt 5 nguyên tắc (thu thập một lần; một nguồn gốc tin cậy duy nhất; cập nhật đồng bộ liên tục; quản lý trọn vòng đời; bảo đảm an toàn bảo mật) trên 4 lớp chức năng: Quản lý nhà nước, Tổ chức & trách nhiệm, Quy trình vòng đời, và Kỹ thuật công nghệ vận hành. Thứ hai, khắc phục tình trạng 'cha chung không ai khóc' bằng phân vai rạch ròi giữa Chủ sở hữu dữ liệu (Data Owner), Quản trị dữ liệu (Data Steward) cùng các bộ phận tuân thủ, kỹ thuật, tạo lập và đổi mới sáng tạo. Thứ ba, Từ điển dữ liệu dùng chung (v1.0) chuẩn hóa tên gọi, định nghĩa nghiệp vụ, định nghĩa kỹ thuật, mô hình ngữ nghĩa và quy tắc quản lý cho từng trường dữ liệu để mọi hệ thống dùng chung chuẩn định danh duy nhất và liên thông theo chuẩn quốc tế.",
-      "L (Liên hệ): Ở vị trí viên chức CNTT hạng III tại Sở KH&CN Khánh Hòa, em sẽ tham mưu phân công rõ Data Owner và Data Steward cho từng tập dữ liệu của Sở, đồng thời bắt buộc mọi nhà thầu xây dựng phần mềm mới phải đối chiếu chuẩn hóa trường dữ liệu ngay theo Từ điển dữ liệu dùng chung v1.0 trước khi lập trình."
+      "L (Liên hệ): Ở vị trí viên chức CNTT hạng III tại Sở KH&CN tỉnh X, em sẽ tham mưu phân công rõ Data Owner và Data Steward cho từng tập dữ liệu của Sở, đồng thời bắt buộc mọi nhà thầu xây dựng phần mềm mới phải đối chiếu chuẩn hóa trường dữ liệu ngay theo Từ điển dữ liệu dùng chung v1.0 trước khi lập trình."
     ],
     pitfall: "Nhầm lẫn Từ điển dữ liệu dùng chung chỉ là bảng chú giải thuật ngữ tiếng Việt — thực chất nó chuẩn hóa đồng bộ cả tên trường, kiểu/định dạng kỹ thuật, định nghĩa nghiệp vụ và mô hình ngữ nghĩa phục vụ tích hợp hệ thống."
   },
@@ -3507,12 +3507,12 @@ window.INTERVIEW_CARDS.push(
     docIds: ["DOC12","DOC13","DOC14","DOC15","DOC16","DOC17"],
     moduleId: "HP3",
     difficulty: "tinh-huong",
-    question: "Học phần 3 gồm tới 6 văn bản mới về dữ liệu (Luật 60/2024, NĐ 165, NĐ 194, NĐ 278, QĐ 2439 và NĐ 363). Anh/chị hãy phân biệt nhanh vai trò riêng của từng văn bản và đề xuất giải pháp tổng thể phá vỡ 'ốc đảo dữ liệu' tại tỉnh Khánh Hòa.",
+    question: "Học phần 3 gồm tới 6 văn bản mới về dữ liệu (Luật 60/2024, NĐ 165, NĐ 194, NĐ 278, QĐ 2439 và NĐ 363). Anh/chị hãy phân biệt nhanh vai trò riêng của từng văn bản và đề xuất giải pháp tổng thể phá vỡ 'ốc đảo dữ liệu' tại tỉnh X.",
     legalBasis: "Luật Dữ liệu 60/2024/QH15; NĐ 165/2025/NĐ-CP; NĐ 194/2025/NĐ-CP; NĐ 278/2025/NĐ-CP; QĐ 2439/QĐ-TTg; NĐ 363/2026/NĐ-CP.",
     keyPoints: [
       "C (Căn cứ): Thưa Hội đồng, 6 văn bản Học phần 3 tạo thành một hệ sinh thái pháp lý – kiến trúc hoàn chỉnh, mỗi văn bản giữ một mảnh ghép riêng không trùng lặp.",
       "N (Nội dung): Cụ thể: (1) Luật Dữ liệu 60/2024 là đạo luật gốc về vòng đời dữ liệu, TTDLQG, CSDL tổng hợp QG, Quỹ và thị trường dữ liệu; (2) NĐ 165/2025 hướng dẫn Luật Dữ liệu về dữ liệu cốt lõi/quan trọng, xuyên biên giới, quản lý rủi ro và công khai dữ liệu mở (Điều 10); (3) NĐ 194/2025 hướng dẫn Luật GDĐT 2023 về CSDLQG (mốc loại 5 năm), nguyên tắc chia sẻ mặc định & từ chối bằng văn bản, ưu tiên hệ thống trung gian; (4) NĐ 278/2025 (thay NĐ 47/2020) bắt buộc kết nối chia sẻ toàn hệ thống chính trị qua Agent Node trước 31/12/2026 và đặt ra Kiểm toán dữ liệu; (5) QĐ 2439/QĐ-TTg chuẩn hóa Khung kiến trúc (lớp dữ liệu, miền lõi, NDOP), Khung quản trị (Data Owner/Steward) và Từ điển dữ liệu dùng chung v1.0; (6) NĐ 363/2026 là công cụ răn đe xử phạt VPHC lĩnh vực dữ liệu (phạt tối đa 100 triệu cá nhân / 200 triệu tổ chức, hỗ trợ xử phạt điện tử).",
-      "L (Liên hệ): Để phá vỡ 'ốc đảo dữ liệu' tại Khánh Hòa (kết nối xuyên suốt cấp tỉnh và cấp xã/phường/đặc khu), em đề xuất 3 mũi đột phá: chuẩn hóa toàn bộ CSDL mới theo Từ điển v1.0 và data key quốc gia (QĐ 2439 & NĐ 278); thiết lập chia sẻ mặc định qua nền tảng trung gian/Agent Node nối NDOP (NĐ 194 & NĐ 278); và thực hiện phân loại dữ liệu, kiểm toán dữ liệu định kỳ gắn trách nhiệm Data Owner/Data Steward (NĐ 165 & NĐ 278)."
+      "L (Liên hệ): Để phá vỡ 'ốc đảo dữ liệu' tại tỉnh X (kết nối xuyên suốt cấp tỉnh và cấp xã/phường/đặc khu), em đề xuất 3 mũi đột phá: chuẩn hóa toàn bộ CSDL mới theo Từ điển v1.0 và data key quốc gia (QĐ 2439 & NĐ 278); thiết lập chia sẻ mặc định qua nền tảng trung gian/Agent Node nối NDOP (NĐ 194 & NĐ 278); và thực hiện phân loại dữ liệu, kiểm toán dữ liệu định kỳ gắn trách nhiệm Data Owner/Data Steward (NĐ 165 & NĐ 278)."
     ],
     pitfall: "Nhầm lẫn giữa 3 Nghị định 165 – 194 – 278 hoặc quên tách rạch ròi vai trò 'chế tài' của NĐ 363/2026 và vai trò 'chuẩn kiến trúc – từ điển' của QĐ 2439/QĐ-TTg."
   }

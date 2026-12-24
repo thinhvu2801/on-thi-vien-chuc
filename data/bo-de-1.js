@@ -160,11 +160,11 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Anh Minh là viên chức CNTT hạng III tại một Trung tâm thuộc Sở KH&CN. Sau giờ hành chính, anh bức xúc vì chậm được duyệt đề xuất mua thiết bị nên lên mạng xã hội đăng bài viết xuyên tạc, thông tin sai sự thật về lãnh đạo và uy tín cơ quan. Hành vi của anh Minh vi phạm trực tiếp nội dung nào của Luật Viên chức 129/2025/QH15?",
+      question: "Anh A là viên chức CNTT hạng III tại một Trung tâm thuộc Sở KH&CN. Sau giờ hành chính, anh bức xúc vì chậm được duyệt đề xuất mua thiết bị nên lên mạng xã hội đăng bài viết xuyên tạc, thông tin sai sự thật về lãnh đạo và uy tín cơ quan. Hành vi của anh A vi phạm trực tiếp nội dung nào của Luật Viên chức 129/2025/QH15?",
       options: [
         "Chỉ vi phạm nếu bài viết sử dụng mạng Wi-Fi nội bộ của cơ quan",
         "Vi phạm những việc viên chức không được làm về đăng tải, phát tán, phát ngôn thông tin sai lệch ảnh hưởng uy tín đơn vị công tác",
-        "Không vi phạm vì anh Minh đăng bài bằng tài khoản cá nhân ngoài giờ làm việc",
+        "Không vi phạm vì anh A đăng bài bằng tài khoản cá nhân ngoài giờ làm việc",
         "Chỉ bị coi là góp ý mang tính xây dựng nên chỉ cần nhắc nhở miệng"
       ],
       answer: 1,
@@ -192,10 +192,10 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Chị Lan là viên chức CNTT được giao tham gia tổ thẩm định kỹ thuật cho một gói thầu thuê dịch vụ phần mềm của Sở KH&CN. Đồng thời, chị dự định góp vốn và làm cố vấn kỹ thuật có thù lao cho một công ty phần mềm đang nộp hồ sơ dự thầu gói thầu này. Theo Luật Viên chức 129/2025/QH15, chị Lan có được thực hiện không?",
+      question: "Chị B là viên chức CNTT được giao tham gia tổ thẩm định kỹ thuật cho một gói thầu thuê dịch vụ phần mềm của Sở KH&CN. Đồng thời, chị dự định góp vốn và làm cố vấn kỹ thuật có thù lao cho một công ty phần mềm đang nộp hồ sơ dự thầu gói thầu này. Theo Luật Viên chức 129/2025/QH15, chị B có được thực hiện không?",
       options: [
-        "Được thực hiện nếu chị Lan không ký tên công khai trên hợp đồng dịch vụ",
-        "Được thực hiện miễn là chị Lan làm việc cho công ty phần mềm vào ngày thứ Bảy và Chủ nhật",
+        "Được thực hiện nếu chị B không ký tên công khai trên hợp đồng dịch vụ",
+        "Được thực hiện miễn là chị B làm việc cho công ty phần mềm vào ngày thứ Bảy và Chủ nhật",
         "Được thực hiện vì Luật Viên chức 2025 đã cho phép viên chức góp vốn và ký hợp đồng dịch vụ ngoài giờ",
         "Không được thực hiện vì phát sinh xung đột lợi ích trực tiếp với nhiệm vụ đang đảm nhận tại cơ quan công tác"
       ],
@@ -208,7 +208,7 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Anh Khánh là viên chức CNTT hạng III tại một Trung tâm thuộc Sở KH&CN. Cuối năm 2026, do phải trực kỹ thuật triển khai gấp hệ thống chuyển đổi số dùng chung theo yêu cầu công việc của đơn vị nên anh còn 05 ngày nghỉ phép hằng năm chưa sử dụng. Theo Điều 14 Luật Viên chức số 129/2025/QH15, quyền lợi của anh Khánh được giải quyết như thế nào?",
+      question: "Anh C là viên chức CNTT hạng III tại một Trung tâm thuộc Sở KH&CN. Cuối năm 2026, do phải trực kỹ thuật triển khai gấp hệ thống chuyển đổi số dùng chung theo yêu cầu công việc của đơn vị nên anh còn 05 ngày nghỉ phép hằng năm chưa sử dụng. Theo Điều 14 Luật Viên chức số 129/2025/QH15, quyền lợi của anh C được giải quyết như thế nào?",
       options: [
         "Bắt buộc phải chuyển toàn bộ sang quỹ phúc lợi chung của đơn vị",
         "Bị mất hoàn toàn số ngày nghỉ chưa sử dụng và không được bù đắp",
@@ -272,7 +272,7 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Anh Tuấn trúng tuyển viên chức CNTT và đang trong thời gian tập sự từ tháng 02/2026 (trước ngày Luật Viên chức 129/2025/QH15 có hiệu lực). Đến ngày 01/7/2026, chế độ đối với anh Tuấn được giải quyết thế nào theo quy định chuyển tiếp?",
+      question: "Anh D trúng tuyển viên chức CNTT và đang trong thời gian tập sự từ tháng 02/2026 (trước ngày Luật Viên chức 129/2025/QH15 có hiệu lực). Đến ngày 01/7/2026, chế độ đối với anh D được giải quyết thế nào theo quy định chuyển tiếp?",
       options: [
         "Phải hủy kết quả tuyển dụng và dự thi lại theo quy định của Luật 129/2025/QH15",
         "Được chuyển sang xếp lương tương ứng với vị trí việc làm tuyển dụng theo quy định chuyển tiếp của Luật mới",
@@ -576,7 +576,7 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Anh Hùng là viên chức CNTT đang công tác tại đơn vị sự nghiệp công lập. Trong năm, do khối lượng việc nhiều, anh thường xuyên đẩy các hồ sơ kỹ thuật khó sang cho đồng nghiệp khác xử lý dù đó là nhiệm vụ ghi rõ trong bản mô tả công việc của mình. Theo Luật Viên chức 129/2025/QH15, hành vi của anh Hùng thuộc nhóm vi phạm nào?",
+      question: "Anh E là viên chức CNTT đang công tác tại đơn vị sự nghiệp công lập. Trong năm, do khối lượng việc nhiều, anh thường xuyên đẩy các hồ sơ kỹ thuật khó sang cho đồng nghiệp khác xử lý dù đó là nhiệm vụ ghi rõ trong bản mô tả công việc của mình. Theo Luật Viên chức 129/2025/QH15, hành vi của anh E thuộc nhóm vi phạm nào?",
       options: [
         "Chỉ là vấn đề giao tiếp nội bộ, không thuộc phạm vi điều chỉnh của Luật Viên chức",
         "Vi phạm hành vi bị nghiêm cấm về đùn đẩy, né tránh, trốn tránh trách nhiệm trong thực thi nhiệm vụ",
@@ -592,12 +592,12 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Chị Mai là viên chức không giữ chức vụ quản lý, làm nhiệm vụ quản trị hệ thống mạng tại một Trung tâm CNTT công lập. Ngoài giờ hành chính, chị nhận giảng dạy lập trình tại một trung tâm tin học tư nhân không có quan hệ mua sắm, quản lý hay lợi ích liên quan với đơn vị mình. Căn cứ Điều 13 Luật Viên chức 129/2025/QH15, nhận định nào đúng?",
+      question: "Chị M là viên chức không giữ chức vụ quản lý, làm nhiệm vụ quản trị hệ thống mạng tại một Trung tâm CNTT công lập. Ngoài giờ hành chính, chị nhận giảng dạy lập trình tại một trung tâm tin học tư nhân không có quan hệ mua sắm, quản lý hay lợi ích liên quan với đơn vị mình. Căn cứ Điều 13 Luật Viên chức 129/2025/QH15, nhận định nào đúng?",
       options: [
-        "Chị Mai chỉ được giảng dạy miễn phí, tuyệt đối không được nhận thù lao",
-        "Chị Mai bị cấm hoàn toàn vì viên chức không được làm thêm bất kỳ công việc nào có thu nhập ngoài đơn vị",
-        "Chị Mai bắt buộc phải xin thôi việc viên chức trước khi ký hợp đồng giảng dạy ngoài giờ",
-        "Chị Mai được phép thực hiện vì thuộc quyền ký hợp đồng dịch vụ ngoài giờ, không vi phạm điều cấm và không phát sinh xung đột lợi ích"
+        "Chị M chỉ được giảng dạy miễn phí, tuyệt đối không được nhận thù lao",
+        "Chị M bị cấm hoàn toàn vì viên chức không được làm thêm bất kỳ công việc nào có thu nhập ngoài đơn vị",
+        "Chị M bắt buộc phải xin thôi việc viên chức trước khi ký hợp đồng giảng dạy ngoài giờ",
+        "Chị M được phép thực hiện vì thuộc quyền ký hợp đồng dịch vụ ngoài giờ, không vi phạm điều cấm và không phát sinh xung đột lợi ích"
       ],
       answer: 3,
       explanation: "Điều 13 Luật Viên chức 129/2025/QH15 cho phép viên chức ký hợp đồng lao động, hợp đồng dịch vụ ngoài giờ với tổ chức khác nếu không thuộc trường hợp pháp luật cấm và không phát sinh xung đột lợi ích với cơ quan, đơn vị công tác.",
@@ -656,7 +656,7 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Sở KH&CN tỉnh Khánh Hòa muốn thu hút một kiến trúc sư trưởng hệ thống dữ liệu đã có 12 năm kinh nghiệm thực tiễn xuất sắc tại doanh nghiệp công nghệ hàng đầu vào làm việc tại đơn vị sự nghiệp trực thuộc. Theo Luật Viên chức số 129/2025/QH15, phương thức nào phù hợp nhất để thực hiện nhanh chóng, đúng luật?",
+      question: "Sở KH&CN tỉnh X muốn thu hút một kiến trúc sư trưởng hệ thống dữ liệu đã có 12 năm kinh nghiệm thực tiễn xuất sắc tại doanh nghiệp công nghệ hàng đầu vào làm việc tại đơn vị sự nghiệp trực thuộc. Theo Luật Viên chức số 129/2025/QH15, phương thức nào phù hợp nhất để thực hiện nhanh chóng, đúng luật?",
       options: [
         "Không thể tiếp nhận vì người đó chưa từng làm việc trong cơ quan nhà nước",
         "Áp dụng phương thức tiếp nhận không qua thi tuyển đối với chuyên gia, nhân tài, người có bề dày kinh nghiệm thực tiễn phù hợp vị trí việc làm",
@@ -1057,7 +1057,7 @@ window.EXAM_SETS.push({
       docId: "DOC02",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Để đẩy mạnh tính chủ động cho địa phương trong mô hình chính quyền 02 cấp, Hội đồng nhân dân tỉnh Khánh Hòa dự kiến ban hành nghị quyết phân cấp thực hiện thường xuyên một số nhiệm vụ thuộc thẩm quyền của mình. Theo Điều 13 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, Hội đồng nhân dân cấp tỉnh có thẩm quyền phân cấp cho những chủ thể nào?",
+      question: "Để đẩy mạnh tính chủ động cho địa phương trong mô hình chính quyền 02 cấp, Hội đồng nhân dân tỉnh X dự kiến ban hành nghị quyết phân cấp thực hiện thường xuyên một số nhiệm vụ thuộc thẩm quyền của mình. Theo Điều 13 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, Hội đồng nhân dân cấp tỉnh có thẩm quyền phân cấp cho những chủ thể nào?",
       options: [
         "Các tổ chức xã hội - nghề nghiệp ngoài nhà nước",
         "Ủy ban nhân dân cấp xã trực thuộc các tỉnh khác",
@@ -1178,14 +1178,14 @@ window.EXAM_SETS.push({
       ],
       answer: 3,
       explanation: "Theo Điều 1 Luật 72/2025/QH15, đặc khu được thành lập tại một số hải đảo có vị trí quan trọng về quốc phòng, an ninh, kinh tế và là một loại đơn vị hành chính cấp xã trực thuộc cấp tỉnh.",
-      memoryTip: "Đặc khu = Hải đảo vị trí quan trọng -> thuộc CẤP XÃ trực thuộc cấp tỉnh (như Đặc khu Trường Sa của Khánh Hòa)."
+      memoryTip: "Đặc khu = Hải đảo vị trí quan trọng -> thuộc CẤP XÃ trực thuộc cấp tỉnh (như đặc khu Z của tỉnh X)."
     },
     {
       id: "B1-074",
       docId: "DOC02",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Trong mô hình chính quyền địa phương 02 cấp tại tỉnh Khánh Hòa theo Luật số 72/2025/QH15, Sở Khoa học và Công nghệ tỉnh Khánh Hòa khi triển khai hạ tầng số, nền tảng dùng chung và hướng dẫn nghiệp vụ xuống cơ sở sẽ kết nối, phối hợp hành chính trực tiếp tới cấp chính quyền nào?",
+      question: "Trong mô hình chính quyền địa phương 02 cấp tại tỉnh X theo Luật số 72/2025/QH15, Sở Khoa học và Công nghệ tỉnh X khi triển khai hạ tầng số, nền tảng dùng chung và hướng dẫn nghiệp vụ xuống cơ sở sẽ kết nối, phối hợp hành chính trực tiếp tới cấp chính quyền nào?",
       options: [
         "UBND cấp xã (bao gồm các xã, phường và đặc khu trực thuộc tỉnh) thông qua cơ quan chuyên môn thuộc UBND cấp xã",
         "UBND cấp quận và thị xã trực thuộc tỉnh",
@@ -1442,7 +1442,7 @@ window.EXAM_SETS.push({
       docId: "DOC03",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Ngày thứ Hai, Sở KH&CN ban hành quyết định tuyển dụng viên chức CNTT hạng III đối với anh Bình. Theo Điều 18 Nghị định số 27/2026/NĐ-CP, cơ quan có thẩm quyền phải hoàn thành việc tạo lập hồ sơ điện tử cho anh Bình trên hệ thống thông tin quản lý trong thời hạn bao lâu kể từ ngày ban hành quyết định?",
+      question: "Ngày thứ Hai, Sở KH&CN ban hành quyết định tuyển dụng viên chức CNTT hạng III đối với anh G. Theo Điều 18 Nghị định số 27/2026/NĐ-CP, cơ quan có thẩm quyền phải hoàn thành việc tạo lập hồ sơ điện tử cho anh G trên hệ thống thông tin quản lý trong thời hạn bao lâu kể từ ngày ban hành quyết định?",
       options: [
         "Trong thời hạn 01 ngày làm việc",
         "Trong thời hạn 30 ngày làm việc",
@@ -1474,7 +1474,7 @@ window.EXAM_SETS.push({
       docId: "DOC03",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Anh Huy (viên chức CNTT) vừa được Giám đốc đơn vị ban hành quyết định khen thưởng đột xuất và điều chỉnh tiền lương. Theo Điều 19 Nghị định số 27/2026/NĐ-CP, đơn vị sử dụng viên chức phải cập nhật các thông tin phát sinh này vào hồ sơ điện tử và đồng bộ vào CSDLQG trong thời hạn tối đa bao lâu?",
+      question: "Anh H (viên chức CNTT) vừa được Giám đốc đơn vị ban hành quyết định khen thưởng đột xuất và điều chỉnh tiền lương. Theo Điều 19 Nghị định số 27/2026/NĐ-CP, đơn vị sử dụng viên chức phải cập nhật các thông tin phát sinh này vào hồ sơ điện tử và đồng bộ vào CSDLQG trong thời hạn tối đa bao lâu?",
       options: [
         "Chỉ cập nhật một lần vào cuối năm công tác",
         "Định kỳ 06 tháng một lần vào tháng 6 và tháng 12",
@@ -1586,7 +1586,7 @@ window.EXAM_SETS.push({
       docId: "DOC03",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Anh Nam vừa nhận quyết định tuyển dụng viên chức CNTT hạng III tại một Trung tâm thuộc Sở KH&CN và đã được tạo lập hồ sơ điện tử trên hệ thống. Khi đến hạn làm thủ tục xét nâng bậc nghề nghiệp sau này, cán bộ tổ chức yêu cầu anh nộp lại bản sao giấy toàn bộ sơ yếu lý lịch và quyết định tuyển dụng dù các thành phần này đã được phê duyệt, đồng bộ đầy đủ trong CSDLQG về CBCCVC. Yêu cầu của cán bộ tổ chức có phù hợp với Nghị định 27/2026/NĐ-CP không?",
+      question: "Anh N vừa nhận quyết định tuyển dụng viên chức CNTT hạng III tại một Trung tâm thuộc Sở KH&CN và đã được tạo lập hồ sơ điện tử trên hệ thống. Khi đến hạn làm thủ tục xét nâng bậc nghề nghiệp sau này, cán bộ tổ chức yêu cầu anh nộp lại bản sao giấy toàn bộ sơ yếu lý lịch và quyết định tuyển dụng dù các thành phần này đã được phê duyệt, đồng bộ đầy đủ trong CSDLQG về CBCCVC. Yêu cầu của cán bộ tổ chức có phù hợp với Nghị định 27/2026/NĐ-CP không?",
       options: [
         "Không phù hợp, vì Điều 20 Nghị định 27/2026/NĐ-CP quy định hồ sơ điện tử có giá trị thay thế hồ sơ giấy và cơ quan không được yêu cầu cung cấp lại thông tin đã có trong CSDLQG",
         "Phù hợp nếu đơn vị chưa in sẵn bìa hồ sơ giấy lưu tủ",
@@ -2260,11 +2260,11 @@ window.EXAM_SETS.push({
       docId: "DOC05",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Tháng 8/2026, chị Hoa (viên chức CNTT) chuyển công tác từ đơn vị sự nghiệp A sang đơn vị sự nghiệp B. Đến kỳ xếp loại chất lượng cuối năm 2026, đơn vị A và đơn vị B phải phối hợp xử lý dữ liệu đánh giá của chị Hoa như thế nào theo tinh thần Nghị định 233/2026/NĐ-CP?",
+      question: "Tháng 8/2026, chị H (viên chức CNTT) chuyển công tác từ đơn vị sự nghiệp A sang đơn vị sự nghiệp B. Đến kỳ xếp loại chất lượng cuối năm 2026, đơn vị A và đơn vị B phải phối hợp xử lý dữ liệu đánh giá của chị H như thế nào theo tinh thần Nghị định 233/2026/NĐ-CP?",
       options: [
         "Đơn vị A có trách nhiệm chuyển giao kết quả theo dõi, đánh giá hằng tháng/quý để đơn vị B kế thừa, bảo lưu số liệu làm căn cứ tổng hợp tính điểm xếp loại cuối năm",
         "Đơn vị A tự xếp loại cả năm mà không cần trao đổi với đơn vị B",
-        "Chị Hoa không được xếp loại chất lượng trong năm 2026 do chuyển đơn vị giữa năm",
+        "Chị H không được xếp loại chất lượng trong năm 2026 do chuyển đơn vị giữa năm",
         "Đơn vị B chỉ đánh giá 4 tháng cuối năm và bỏ qua hoàn toàn quá trình công tác ở đơn vị A"
       ],
       answer: 0,
@@ -2292,12 +2292,12 @@ window.EXAM_SETS.push({
       docId: "DOC05",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Trong năm 2026, anh Đức là viên chức CNTT đạt trung bình 82 điểm theo bảng chấm điểm định kỳ, hoàn thành 100% nhiệm vụ nhưng lại bị xử lý kỷ luật trong năm do vi phạm quy định về bảo mật hệ thống (và có hành vi gây phiền hà cho đơn vị sử dụng dịch vụ). Theo Nghị định số 233/2026/NĐ-CP, anh Đức có được xếp loại 'Hoàn thành tốt nhiệm vụ' không?",
+      question: "Trong năm 2026, anh K là viên chức CNTT đạt trung bình 82 điểm theo bảng chấm điểm định kỳ, hoàn thành 100% nhiệm vụ nhưng lại bị xử lý kỷ luật trong năm do vi phạm quy định về bảo mật hệ thống (và có hành vi gây phiền hà cho đơn vị sử dụng dịch vụ). Theo Nghị định số 233/2026/NĐ-CP, anh K có được xếp loại 'Hoàn thành tốt nhiệm vụ' không?",
       options: [
         "Được xếp loại Hoàn thành tốt vì tổng điểm 82 nằm trong khung 70 đến dưới 90 điểm",
         "Được xếp loại Hoàn thành xuất sắc nếu nộp thêm sáng kiến kỹ thuật vào tháng 12",
         "Không được, vì các trường hợp bị xử lý kỷ luật trong năm hoặc có thái độ nhũng nhiễu, gây phiền hà thuộc căn cứ bị xem xét xếp loại ở mức Không hoàn thành nhiệm vụ",
-        "Được giữ nguyên mức Hoàn thành tốt nếu anh Đức tự viết đơn cam kết không tái phạm"
+        "Được giữ nguyên mức Hoàn thành tốt nếu anh K tự viết đơn cam kết không tái phạm"
       ],
       answer: 2,
       explanation: "Theo NĐ 233/2026/NĐ-CP, điểm số chỉ là một điều kiện; các trường hợp vi phạm như bị xử lý kỷ luật trong năm, có thái độ nhũng nhiễu, gây phiền hà hoặc để xảy ra hậu quả nghiêm trọng sẽ rơi vào diện xếp loại Không hoàn thành nhiệm vụ.",
@@ -2388,7 +2388,7 @@ window.EXAM_SETS.push({
       docId: "DOC05",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Trong năm công tác, anh Sơn là viên chức CNTT hoàn thành 100% nhiệm vụ đúng thời hạn nhưng chỉ có sản phẩm ở mức đáp ứng yêu cầu cơ bản, tổng điểm bình quân cả năm đạt 64 điểm (không bị kỷ luật). Theo Nghị định số 233/2026/NĐ-CP, anh Sơn thuộc khung điểm của mức xếp loại nào?",
+      question: "Trong năm công tác, anh L là viên chức CNTT hoàn thành 100% nhiệm vụ đúng thời hạn nhưng chỉ có sản phẩm ở mức đáp ứng yêu cầu cơ bản, tổng điểm bình quân cả năm đạt 64 điểm (không bị kỷ luật). Theo Nghị định số 233/2026/NĐ-CP, anh L thuộc khung điểm của mức xếp loại nào?",
       options: [
         "Hoàn thành xuất sắc nhiệm vụ",
         "Không hoàn thành nhiệm vụ",
@@ -3014,7 +3014,7 @@ window.EXAM_SETS.push({
       docId: "DOC07",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Giám đốc Sở KH&CN tỉnh Khánh Hòa ủy quyền bằng văn bản cho Chánh Văn phòng Sở ký thừa ủy quyền (TUQ.) một số giấy xác nhận trong thời hạn 01 tháng khi Giám đốc đi công tác dài ngày. Trong tuần thứ hai, Chánh Văn phòng bận họp nên giao bằng văn bản cho Phó Chánh Văn phòng ký thừa ủy quyền lại các giấy xác nhận đó. Việc làm của Chánh Văn phòng có đúng Điều 13 Nghị định số 30/2020/NĐ-CP không?",
+      question: "Giám đốc Sở KH&CN tỉnh X ủy quyền bằng văn bản cho Chánh Văn phòng Sở ký thừa ủy quyền (TUQ.) một số giấy xác nhận trong thời hạn 01 tháng khi Giám đốc đi công tác dài ngày. Trong tuần thứ hai, Chánh Văn phòng bận họp nên giao bằng văn bản cho Phó Chánh Văn phòng ký thừa ủy quyền lại các giấy xác nhận đó. Việc làm của Chánh Văn phòng có đúng Điều 13 Nghị định số 30/2020/NĐ-CP không?",
       options: [
         "Đúng quy định nếu Phó Chánh Văn phòng ghi cả hai ký hiệu 'TUQ.' và 'KT.'",
         "Đúng quy định vì Phó Chánh Văn phòng là cấp dưới trực tiếp của Chánh Văn phòng",
@@ -3174,7 +3174,7 @@ window.EXAM_SETS.push({
       docId: "DOC07",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Anh Long là viên chức CNTT soạn thảo một bản Kế hoạch triển khai nền tảng dữ liệu dài 08 tờ giấy A4 (in 02 mặt, tổng 16 trang) trình lãnh đạo ký phát hành bằng bản giấy và có yêu cầu đóng dấu giáp lai theo quy chế văn thư của đơn vị. Theo Điểm đ Khoản 1 Điều 33 Nghị định số 30/2020/NĐ-CP, Văn thư cơ quan phải đóng ít nhất mấy dấu giáp lai?",
+      question: "Anh L là viên chức CNTT soạn thảo một bản Kế hoạch triển khai nền tảng dữ liệu dài 08 tờ giấy A4 (in 02 mặt, tổng 16 trang) trình lãnh đạo ký phát hành bằng bản giấy và có yêu cầu đóng dấu giáp lai theo quy chế văn thư của đơn vị. Theo Điểm đ Khoản 1 Điều 33 Nghị định số 30/2020/NĐ-CP, Văn thư cơ quan phải đóng ít nhất mấy dấu giáp lai?",
       options: [
         "Không được đóng dấu giáp lai đối với văn bản dài quá 05 tờ",
         "Ít nhất 02 dấu giáp lai (vì mỗi dấu giáp lai đóng tối đa 05 tờ văn bản, nên 08 tờ phải chia ra đóng thành 02 dấu giáp lai kế tiếp nhau)",
@@ -3206,7 +3206,7 @@ window.EXAM_SETS.push({
       docId: "DOC07",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Chị Thảo là viên chức CNTT soạn thảo một Công văn trao đổi kỹ thuật giữa Sở KH&CN với UBND một phường trực thuộc tỉnh về kết nối trục liên thông dữ liệu. Khi kiểm tra thể thức trước khi trình ký theo Nghị định số 30/2020/NĐ-CP, chị Thảo thấy trong dự thảo có dòng chữ in hoa đậm 'CÔNG VĂN' ở giữa trang và số ký hiệu ghi là 'Số: 45/CV-SKHCN'. Chị Thảo cần chỉnh sửa lỗi thể thức nào cho đúng chuẩn?",
+      question: "Chị M là viên chức CNTT soạn thảo một Công văn trao đổi kỹ thuật giữa Sở KH&CN với UBND một phường trực thuộc tỉnh về kết nối trục liên thông dữ liệu. Khi kiểm tra thể thức trước khi trình ký theo Nghị định số 30/2020/NĐ-CP, chị M thấy trong dự thảo có dòng chữ in hoa đậm 'CÔNG VĂN' ở giữa trang và số ký hiệu ghi là 'Số: 45/CV-SKHCN'. Chị M cần chỉnh sửa lỗi thể thức nào cho đúng chuẩn?",
       options: [
         "Xóa bỏ dòng tên loại 'CÔNG VĂN' (vì Công văn không ghi tên loại) và bỏ chữ viết tắt 'CV' trong số ký hiệu (ghi dạng 'Số: 45/SKHCN-...' theo chữ viết tắt tên cơ quan và đơn vị soạn thảo)",
         "Giữ nguyên ký hiệu '/CV-' nhưng chuyển chữ 'CÔNG VĂN' sang in nghiêng",
@@ -3231,7 +3231,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Luật Viên chức 129/2025/QH15 gồm 6 Chương, 43 Điều, thay thế toàn bộ Luật Viên chức 2010 từ ngày 01/7/2026.",
       "N (Nội dung): Nêu 5 điểm mới cốt lõi: (1) Quản lý toàn diện lấy vị trí việc làm làm gốc; (2) Mở rộng nguồn thu nhập từ quỹ tiền lương ĐVSNCL và các nguồn thu hợp pháp khác (Điều 1); (3) Bãi bỏ chế độ tập sự, bỏ khung cứng 12-60 tháng của HĐLV xác định thời hạn, mở tiếp nhận chuyên gia/nhân tài; (4) Bổ sung nghĩa vụ ứng dụng KH&CN, chuyển đổi số (Điều 8), cấm đùn đẩy né tránh trách nhiệm & phát ngôn sai lệch (Điều 10), mở quyền làm việc/góp vốn ngoài giờ khi không xung đột lợi ích (Điều 13); (5) Đánh giá gắn sản phẩm số hóa & nâng thời hiệu kỷ luật lên 5 năm / 10 năm.",
-      "L (Liên hệ): Đối với viên chức CNTT hạng III tại Sở KH&CN tỉnh Khánh Hòa, Luật 129/2025 giúp trúng tuyển là được bố trí ngay vào vị trí việc làm và xếp lương tương ứng, khuyến khích sáng tạo chuyển đổi số, mở rộng thu nhập gắn hiệu quả nhưng đòi hỏi kỷ luật nghề nghiệp và sản phẩm đầu ra rất cao."
+      "L (Liên hệ): Đối với viên chức CNTT hạng III tại Sở KH&CN tỉnh X, Luật 129/2025 giúp trúng tuyển là được bố trí ngay vào vị trí việc làm và xếp lương tương ứng, khuyến khích sáng tạo chuyển đổi số, mở rộng thu nhập gắn hiệu quả nhưng đòi hỏi kỷ luật nghề nghiệp và sản phẩm đầu ra rất cao."
     ],
     pitfall: "Nhầm lẫn với Luật Viên chức 2010 cũ (vẫn trả lời là còn chế độ tập sự, HĐLV xác định thời hạn 12–60 tháng, thời hiệu kỷ luật 2–5 năm hoặc vẫn phải 2 năm liên tiếp không hoàn thành mới cho thôi việc)."
   },
@@ -3273,7 +3273,7 @@ window.INTERVIEW_CARDS.push(
     keyPoints: [
       "C (Căn cứ): Chương III và Điều 20 Luật Viên chức 129/2025/QH15 (có hiệu lực 01/7/2026).",
       "N (Nội dung): (1) Ba phương thức tuyển dụng: thi tuyển, xét tuyển và mở rộng cơ chế tiếp nhận không qua thi tuyển đối với chuyên gia đầu ngành, nhà khoa học, nhân tài, người có bề dày kinh nghiệm thực tiễn phù hợp vị trí việc làm; (2) Bãi bỏ hoàn toàn chế độ tập sự từ 01/7/2026 — trúng tuyển được bố trí ngay vào vị trí việc làm và xếp lương tương ứng; (3) Hợp đồng làm việc gồm 02 loại: xác định thời hạn (linh hoạt theo thỏa thuận hai bên, bỏ khung cứng 12–60 tháng) và không xác định thời hạn.",
-      "L (Liên hệ): Đây là lợi thế lớn giúp ngành KH&CN tỉnh Khánh Hòa thu hút kỹ sư CNTT, kiến trúc sư dữ liệu giỏi từ khu vực doanh nghiệp vào phục vụ chuyển đổi số mà không bị rào cản tập sự và khung lương cứng nhắc."
+      "L (Liên hệ): Đây là lợi thế lớn giúp ngành KH&CN tỉnh X thu hút kỹ sư CNTT, kiến trúc sư dữ liệu giỏi từ khu vực doanh nghiệp vào phục vụ chuyển đổi số mà không bị rào cản tập sự và khung lương cứng nhắc."
     ],
     pitfall: "Vẫn nêu hợp đồng xác định thời hạn phải từ đủ 12 tháng đến 60 tháng và người mới tuyển phải tập sự 12 tháng đối với trình độ đại học (đây là quy định cũ đã bị bãi bỏ từ 01/7/2026)."
   },
@@ -3296,12 +3296,12 @@ window.INTERVIEW_CARDS.push(
     docIds: ["DOC02"],
     moduleId: "HP1",
     difficulty: "trong-tam",
-    question: "Luật Tổ chức chính quyền địa phương số 72/2025/QH15 đã cải cách mô hình đơn vị hành chính Việt Nam như thế nào? Mô hình 02 cấp tác động trực tiếp ra sao đến hoạt động chuyển đổi số của Sở KH&CN tỉnh Khánh Hòa?",
+    question: "Luật Tổ chức chính quyền địa phương số 72/2025/QH15 đã cải cách mô hình đơn vị hành chính Việt Nam như thế nào? Mô hình 02 cấp tác động trực tiếp ra sao đến hoạt động chuyển đổi số của Sở KH&CN tỉnh X?",
     legalBasis: "Điều 1, Điều 2, Điều 3 Luật Tổ chức chính quyền địa phương số 72/2025/QH15 (7 Chương, 54 Điều, hiệu lực 16/6/2025).",
     keyPoints: [
       "C (Căn cứ): Điều 1 và Điều 2 Luật Tổ chức chính quyền địa phương 72/2025/QH15 có hiệu lực từ ngày 16/6/2025.",
       "N (Nội dung): Xác lập lịch sử mô hình đơn vị hành chính 02 cấp (bỏ cấp huyện): Cấp tỉnh (tỉnh, thành phố trực thuộc trung ương) và Cấp xã (xã ở nông thôn, phường ở đô thị và đặc khu tại hải đảo có vị trí quan trọng). Cả hai cấp đều tổ chức đầy đủ cấp chính quyền địa phương gồm HĐND và UBND, kèm cơ quan chuyên môn trực thuộc UBND cấp xã để tăng năng lực quản lý sát dân.",
-      "L (Liên hệ): Tại Khánh Hòa (tỉnh có địa bàn rộng và có đơn vị hành chính đặc thù hải đảo), việc bỏ cấp huyện đồng nghĩa Sở KH&CN kết nối trực tiếp, triển khai nền tảng số dùng chung, hạ tầng viễn thông, trục liên thông văn bản/dữ liệu thẳng từ cấp tỉnh xuống từng xã, phường và đặc khu — rút ngắn tầng trung gian nhưng đòi hỏi kiến trúc hệ thống thông tin và hỗ trợ kỹ thuật cấp xã phải đồng bộ, mạnh mẽ hơn rất nhiều."
+      "L (Liên hệ): Tại tỉnh X (tỉnh có địa bàn rộng và có đơn vị hành chính đặc thù hải đảo), việc bỏ cấp huyện đồng nghĩa Sở KH&CN kết nối trực tiếp, triển khai nền tảng số dùng chung, hạ tầng viễn thông, trục liên thông văn bản/dữ liệu thẳng từ cấp tỉnh xuống từng xã, phường và đặc khu — rút ngắn tầng trung gian nhưng đòi hỏi kiến trúc hệ thống thông tin và hỗ trợ kỹ thuật cấp xã phải đồng bộ, mạnh mẽ hơn rất nhiều."
     ],
     pitfall: "Quên kể tên loại hình đơn vị hành chính mới là 'Đặc khu' thuộc cấp xã, hoặc vẫn nhầm lẫn cấp xã gồm 'xã, phường, thị trấn' và còn UBND cấp huyện."
   },

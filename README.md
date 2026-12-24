@@ -1,4 +1,4 @@
-# Ôn Thi Viên Chức CNTT Hạng III – Sở KH&CN Tỉnh Khánh Hòa (2026)
+# Ôn Thi Viên Chức CNTT Hạng III – Sở KH&CN Tỉnh X (2026)
 
 Ứng dụng web tĩnh (HTML/CSS/JS thuần, không cần máy chủ) hỗ trợ ôn tập, tự kiểm tra và luyện phỏng vấn cho kỳ tuyển dụng viên chức sự nghiệp vị trí **Công nghệ thông tin hạng III** năm 2026 (21 văn bản theo Danh mục của Hội đồng tuyển dụng).
 
