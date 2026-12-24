@@ -50,7 +50,8 @@
       targetExamDate: "",
       completedTasks: {},
       history: [],
-      activeSession: null
+      activeSession: null,
+      fontSize: "normal"
     };
   }
 
@@ -78,10 +79,38 @@
 
   // Runtime UI state
   let currentView = "dashboard";
+  let docsMatrixModFilter = "ALL";
   let navFilter = "all";
   let reviewFilter = "wrong";
   let lastResultReport = null;
   let examTimerHandle = null;
+
+  function applyFontSize(size) {
+    const html = document.documentElement;
+    html.classList.remove("font-large", "font-xlarge");
+    if (size === "large") html.classList.add("font-large");
+    else if (size === "xlarge") html.classList.add("font-xlarge");
+    const btn = $("fontSizeBtn");
+    if (btn) {
+      btn.classList.toggle("active-size", size !== "normal");
+      btn.textContent = size === "normal" ? "Aa" : size === "large" ? "Aa+" : "Aa++";
+    }
+  }
+
+  function setExamDrawerOpen(open) {
+    const pane = $("navigatorPane");
+    const backdrop = $("navDrawerBackdrop");
+    if (!pane || !backdrop) return;
+    pane.classList.toggle("drawer-open", open);
+    backdrop.classList.toggle("hidden", !open);
+    document.body.style.overflow = open ? "hidden" : "";
+  }
+
+  function syncBodyExamClass() {
+    const inExam = currentView === "exam" && !!state.activeSession && !lastResultReport;
+    document.body.classList.toggle("in-active-exam", inExam);
+    if (!inExam) setExamDrawerOpen(false);
+  }
 
   // Interview runtime state
   let pvFiltered = INTERVIEW_CARDS.slice();
@@ -164,9 +193,10 @@
     document.querySelectorAll(".view").forEach((el) => {
       el.classList.toggle("active", el.id === `view-${viewName}`);
     });
-    document.querySelectorAll(".nav-btn").forEach((btn) => {
+    document.querySelectorAll(".nav-btn, .m-nav-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.nav === viewName);
     });
+    syncBodyExamClass();
     window.scrollTo({ top: 0, behavior: "instant" });
 
     if (viewName === "dashboard") renderDashboard();
@@ -319,8 +349,13 @@
       `;
     }).join("");
 
-    // 21 Docs Matrix
-    $("docsMatrix").innerHTML = DOCS.map((doc) => {
+    // 21 Docs Matrix (with module filter)
+    document.querySelectorAll("#docsMatrixFilter .pill").forEach((p) => {
+      p.classList.toggle("active", p.dataset.docMod === docsMatrixModFilter);
+    });
+
+    const filteredDocs = DOCS.filter((d) => docsMatrixModFilter === "ALL" || d.moduleId === docsMatrixModFilter);
+    $("docsMatrix").innerHTML = filteredDocs.map((doc) => {
       const qs = ALL_QUESTIONS.filter((q) => q.docId === doc.id);
       const done = qs.filter((q) => state.questionStats[q.id]?.attempts > 0);
       const right = done.filter((q) => state.questionStats[q.id]?.lastCorrect);
@@ -521,6 +556,7 @@
       empty.classList.add("hidden");
       workspace.classList.add("hidden");
       resultView.classList.remove("hidden");
+      syncBodyExamClass();
       renderResultReport(lastResultReport);
       return;
     }
@@ -530,12 +566,14 @@
       empty.classList.remove("hidden");
       workspace.classList.add("hidden");
       resultView.classList.add("hidden");
+      syncBodyExamClass();
       return;
     }
 
     empty.classList.add("hidden");
     resultView.classList.add("hidden");
     workspace.classList.remove("hidden");
+    syncBodyExamClass();
 
     $("examTitle").textContent = session.title;
     const modeBadge = $("examModeBadge");
@@ -631,6 +669,12 @@
 
     $("prevQuestionBtn").disabled = idx === 0;
     $("nextQuestionBtn").textContent = idx === total - 1 ? "Hoàn tất & Nộp bài" : "Câu tiếp →";
+
+    // Sync Mobile Sticky Exam Bar
+    if ($("mPrevBtn")) $("mPrevBtn").disabled = idx === 0;
+    if ($("mFlagBtn")) $("mFlagBtn").classList.toggle("flagged-active", isFlagged);
+    if ($("mDrawerCount")) $("mDrawerCount").textContent = `${idx + 1}/${total}`;
+    if ($("mNextLabel")) $("mNextLabel").textContent = idx === total - 1 ? "Nộp bài" : "Tiếp";
   }
 
   function recordQuestionStat(qId, isCorrect, origAnswerIdx) {
@@ -1293,7 +1337,7 @@
     }
 
     wrap.innerHTML = `
-      <div style="overflow-x:auto;">
+      <div class="history-table-desktop" style="overflow-x:auto;">
         <table class="data-table">
           <thead>
             <tr>
@@ -1324,6 +1368,26 @@
             `).join("")}
           </tbody>
         </table>
+      </div>
+      <div class="history-mobile-list">
+        ${state.history.map((h) => `
+          <article class="hist-card">
+            <div class="hist-card-top">
+              <span>${escapeHtml(formatDateTime(h.date))}</span>
+              <span class="badge ${h.mode === "exam" ? "badge-warn" : "badge-info"}">${h.mode === "exam" ? "Thi thử" : "Luyện tập"}</span>
+            </div>
+            <div class="hist-card-title">${escapeHtml(h.title)}</div>
+            <div class="hist-card-foot">
+              <div>
+                <strong>${Number(h.score10).toFixed(1)} điểm</strong>
+                <span class="muted"> · ${h.correct}/${h.total} (${h.percent}%) · ${formatTime(h.durationSec)}</span>
+              </div>
+              ${h.wrongQIds && h.wrongQIds.length > 0
+                ? `<button class="btn btn-secondary btn-xs" type="button" data-retry-history="${h.id}">Ôn ${h.wrongQIds.length} câu sai</button>`
+                : `<span class="badge badge-ok">100% đúng</span>`}
+            </div>
+          </article>
+        `).join("")}
       </div>
     `;
   }
@@ -1507,6 +1571,14 @@
         saveState();
         renderCurrentQuestion();
         renderQuestionNavigator();
+        setExamDrawerOpen(false);
+        return;
+      }
+
+      const docModBtn = e.target.closest("[data-doc-mod]");
+      if (docModBtn) {
+        docsMatrixModFilter = docModBtn.dataset.docMod;
+        renderDashboard();
         return;
       }
 
@@ -1616,6 +1688,69 @@
     });
 
     $("submitExamBtn").addEventListener("click", submitActiveSession);
+
+    // Font size toggle (Normal -> Large -> XLarge)
+    $("fontSizeBtn").addEventListener("click", () => {
+      const order = ["normal", "large", "xlarge"];
+      const labels = { normal: "Cỡ chữ: Vừa", large: "Cỡ chữ: Lớn (thoải mái)", xlarge: "Cỡ chữ: Rất lớn" };
+      const next = order[(order.indexOf(state.fontSize || "normal") + 1) % order.length];
+      state.fontSize = next;
+      applyFontSize(next);
+      saveState();
+      showToast(labels[next]);
+    });
+
+    // Mobile exam sticky bar & bottom-sheet drawer
+    $("mPrevBtn").addEventListener("click", () => $("prevQuestionBtn").click());
+    $("mNextBtn").addEventListener("click", () => $("nextQuestionBtn").click());
+    $("mFlagBtn").addEventListener("click", toggleCurrentFlag);
+    $("mDrawerBtn").addEventListener("click", () => setExamDrawerOpen(true));
+    $("closeNavDrawerBtn").addEventListener("click", () => setExamDrawerOpen(false));
+    $("navDrawerBackdrop").addEventListener("click", () => setExamDrawerOpen(false));
+
+    // Mobile interview filter toggle
+    $("pvToggleFiltersBtn").addEventListener("click", () => {
+      const box = $("pvToolbarFilters");
+      const open = box.classList.toggle("mobile-open");
+      $("pvToggleFiltersBtn").setAttribute("aria-expanded", String(open));
+      $("pvToggleFiltersBtn").textContent = open ? "Ẩn bộ lọc" : "Bộ lọc & Tìm kiếm";
+    });
+
+    // Touch swipe left/right on Question Card & Interview Card
+    function bindHorizontalSwipe(el, onLeft, onRight) {
+      if (!el) return;
+      let startX = 0;
+      let startY = 0;
+      let tracking = false;
+      el.addEventListener("touchstart", (ev) => {
+        if (ev.touches.length !== 1) return;
+        if (["INPUT", "TEXTAREA", "SELECT"].includes(ev.target.tagName)) return;
+        startX = ev.touches[0].clientX;
+        startY = ev.touches[0].clientY;
+        tracking = true;
+      }, { passive: true });
+      el.addEventListener("touchend", (ev) => {
+        if (!tracking) return;
+        tracking = false;
+        const dx = ev.changedTouches[0].clientX - startX;
+        const dy = ev.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+          if (dx < 0) onLeft();
+          else onRight();
+        }
+      }, { passive: true });
+    }
+
+    bindHorizontalSwipe(
+      $("questionCard"),
+      () => { if (state.activeSession && state.activeSession.currentIndex < state.activeSession.items.length - 1) $("nextQuestionBtn").click(); },
+      () => { if (state.activeSession && state.activeSession.currentIndex > 0) $("prevQuestionBtn").click(); }
+    );
+    bindHorizontalSwipe(
+      $("pvCard"),
+      () => { if (pvIndex < pvFiltered.length - 1) $("pvNextBtn").click(); },
+      () => { if (pvIndex > 0) $("pvPrevBtn").click(); }
+    );
 
     $("retryWrongBtn").addEventListener("click", () => {
       if (!lastResultReport || !lastResultReport.wrongQIds.length) return;
@@ -1734,6 +1869,7 @@
   }
 
   function init() {
+    applyFontSize(state.fontSize || "normal");
     populateCustomFilters();
     bindEvents();
     resetPvTimer();
