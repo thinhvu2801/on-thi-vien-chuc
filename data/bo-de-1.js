@@ -496,32 +496,32 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "thong-hieu",
-      question: "Theo Luật Viên chức số 129/2025/QH15, sự khác nhau cơ bản giữa trách nhiệm 'bồi thường' và trách nhiệm 'hoàn trả' của viên chức là gì?",
+      question: "So với Luật Viên chức năm 2010 (từng có Điều 55 về trách nhiệm bồi thường, hoàn trả), Luật Viên chức số 129/2025/QH15 có thay đổi cốt lõi nào về trách nhiệm khi viên chức gây thiệt hại?",
       options: [
-        "Bồi thường chỉ áp dụng cho viên chức quản lý, còn hoàn trả chỉ áp dụng cho viên chức không giữ chức vụ quản lý",
-        "Hai khái niệm hoàn toàn đồng nhất và chỉ dùng trong tranh chấp hợp đồng dân sự ngoài cơ quan",
-        "Bồi thường luôn tính bằng 100% thu nhập năm, còn hoàn trả luôn tính bằng 50% thu nhập năm",
-        "Bồi thường áp dụng khi viên chức làm mất mát, hư hỏng trang thiết bị, gây thiệt hại tài sản của đơn vị; còn hoàn trả áp dụng khi viên chức ra quyết định/hành vi trái pháp luật khiến cơ quan phải bồi thường cho tổ chức, cá nhân khác thì viên chức phải hoàn trả lại khoản tiền đó"
+        "Giữ nguyên Điều 55 buộc mọi viên chức phải bồi thường, hoàn trả 100% giá trị thiệt hại trong mọi tình huống",
+        "Mở rộng trách nhiệm bồi thường, hoàn trả sang cả người thân trong gia đình viên chức vi phạm",
+        "Chỉ áp dụng trách nhiệm hoàn trả đối với viên chức không giữ chức vụ quản lý",
+        "Bãi bỏ quy định riêng về trách nhiệm bồi thường, hoàn trả trong Luật (chỉ giữ đền bù chi phí đào tạo tại Khoản 3 Điều 29), đồng thời bổ sung Điều 34 về loại trừ, miễn, giảm trách nhiệm đối với viên chức"
       ],
       answer: 3,
-      explanation: "Viên chức làm mất mát, hư hỏng tài sản của đơn vị phải bồi thường thiệt hại căn cứ vào lỗi, tính chất và mức độ thiệt hại; còn nếu ra quyết định trái pháp luật gây thiệt hại cho tổ chức, cá nhân khiến Nhà nước/đơn vị phải bồi thường thì viên chức có nghĩa vụ hoàn trả lại theo quy định pháp luật.",
-      memoryTip: "Hỏng tài sản cơ quan -> Bồi thường; Cơ quan phải đền hộ cho dân vì lỗi mình -> Hoàn trả."
+      explanation: "Luật Viên chức số 129/2025/QH15 (6 Chương, 43 Điều) không còn quy định điều khoản riêng về trách nhiệm bồi thường, hoàn trả của viên chức như Điều 55 Luật Viên chức 2010; Luật chỉ quy định nghĩa vụ đền bù chi phí đào tạo tại Khoản 3 Điều 29 và bổ sung Điều 34 về loại trừ, miễn, giảm trách nhiệm (đúng quy định, không vụ lợi nhưng gây thiệt hại do khách quan; đổi mới sáng tạo được cho phép vì lợi ích chung; bất khả kháng).",
+      memoryTip: "Luật 129/2025: BỎ Điều 55 (bồi thường, hoàn trả) của Luật 2010 -> Bổ sung Điều 34 (Loại trừ, miễn, giảm trách nhiệm)."
     },
     {
       id: "B1-032",
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Một viên chức CNTT trong quá trình vận hành phòng máy chủ đã bất cẩn mang đồ uống vào khu vực cấm làm đổ nước gây cháy hỏng một thiết bị chuyển mạch mạng (switch) của đơn vị. Theo Luật Viên chức số 129/2025/QH15, trách nhiệm tài sản đặt ra đối với viên chức này là gì?",
+      question: "Một viên chức CNTT được đơn vị sự nghiệp công lập cử đi đào tạo chuyên sâu bằng nguồn kinh phí đào tạo; sau khi học xong đã tự ý bỏ việc, đơn phương chấm dứt hợp đồng làm việc. Theo Khoản 3 Điều 29 Luật Viên chức số 129/2025/QH15, viên chức này có nghĩa vụ nào?",
       options: [
-        "Được miễn mọi trách nhiệm tài sản vì đây là thiết bị thuộc ngân sách nhà nước cấp",
-        "Chỉ bị phê bình miệng trong cuộc họp phòng, không phải bồi thường",
-        "Phải chịu trách nhiệm bồi thường thiệt hại cho đơn vị dựa trên lỗi, tính chất sự việc và mức độ thiệt hại thực tế",
-        "Phải bồi thường toàn bộ giá trị mua mới của cả hệ thống phòng máy chủ không xét mức độ lỗi"
+        "Được miễn hoàn toàn chi phí đào tạo vì Luật Viên chức 129/2025/QH15 không quy định nghĩa vụ đền bù nào",
+        "Chỉ bị phê bình miệng trong cuộc họp phòng, không phải đền bù chi phí đào tạo",
+        "Phải đền bù chi phí đào tạo theo quy định của pháp luật",
+        "Phải bồi thường gấp 05 lần toàn bộ quỹ đào tạo hằng năm của đơn vị sự nghiệp công lập"
       ],
       answer: 2,
-      explanation: "Theo quy định về bồi thường của Luật Viên chức 129/2025/QH15, viên chức làm mất mát, hư hỏng trang thiết bị của đơn vị phải bồi thường thiệt hại dựa trên yếu tố lỗi, tính chất sự việc và mức độ thiệt hại thực tế.",
-      memoryTip: "Làm hỏng thiết bị cơ quan do lỗi bất cẩn -> Bồi thường theo lỗi, tính chất và mức độ thiệt hại."
+      explanation: "Khoản 3 Điều 29 Luật Viên chức số 129/2025/QH15 quy định rõ: Viên chức được đào tạo nếu tự ý bỏ việc, đơn phương chấm dứt hợp đồng thì phải đền bù chi phí đào tạo theo quy định của pháp luật. Đây là nghĩa vụ đền bù tài chính được quy định trực tiếp trong Luật 129/2025.",
+      memoryTip: "Khoản 3 Điều 29 Luật 129/2025: Được đào tạo mà tự ý bỏ việc/đơn phương chấm dứt HĐ -> Đền bù chi phí đào tạo."
     },
     {
       id: "B1-033",
@@ -627,13 +627,13 @@ window.EXAM_SETS.push({
       question: "Trong Luật Viên chức số 129/2025/QH15, Chương II (từ Điều 7 đến Điều 14) điều chỉnh nhóm nội dung lớn nào?",
       options: [
         "Nghĩa vụ và quyền của viên chức (bao gồm những việc viên chức không được làm)",
-        "Tuyển dụng, hợp đồng làm việc và bố trí sử dụng viên chức",
-        "Khen thưởng, kỷ luật và trách nhiệm bồi thường, hoàn trả",
-        "Đánh giá, thôi việc và nghỉ hưu đối với viên chức"
+        "Tuyển dụng, hợp đồng làm việc, vị trí việc làm và đánh giá viên chức",
+        "Khen thưởng, loại trừ/miễn/giảm trách nhiệm và xử lý kỷ luật viên chức",
+        "Quản lý nhà nước về viên chức và hồ sơ viên chức"
       ],
       answer: 0,
-      explanation: "Chương II của Luật Viên chức 129/2025/QH15 (từ Điều 7 đến Điều 14) quy định hệ thống nghĩa vụ của viên chức (Điều 7, Điều 8...), những việc viên chức không được làm (Điều 10) và quyền của viên chức (Điều 11–14).",
-      memoryTip: "Cấu trúc 6 Chương: I-Chung | II-Nghĩa vụ & Quyền (Đ7-14) | III-Tuyển dụng & Sử dụng | IV-Đánh giá, thôi việc, nghỉ hưu | V-Khen thưởng, kỷ luật, bồi thường | VI-Thi hành."
+      explanation: "Chương II của Luật Viên chức 129/2025/QH15 (từ Điều 7 đến Điều 14) quy định hệ thống nghĩa vụ của viên chức (Điều 7–9), những việc viên chức không được làm (Điều 10) và quyền của viên chức (Điều 11–14).",
+      memoryTip: "Cấu trúc 6 Chương (43 Điều): I-Quy định chung (Đ1-6) | II-Nghĩa vụ, quyền (Đ7-14) | III-Tuyển dụng, sử dụng (Đ15-32) | IV-Khen thưởng, xử lý kỷ luật (Đ33-38) | V-Quản lý viên chức (Đ39-41) | VI-Điều khoản thi hành (Đ42-43)."
     },
     {
       id: "B1-040",
@@ -752,16 +752,16 @@ window.EXAM_SETS.push({
       docId: "DOC01",
       moduleId: "HP1",
       level: "van-dung",
-      question: "Ông B là viên chức quản lý đã ban hành một quyết định hành chính trái pháp luật trong quản lý dịch vụ sự nghiệp công gây thiệt hại kinh tế cho một doanh nghiệp, buộc đơn vị sự nghiệp công lập phải đứng ra bồi thường 150 triệu đồng theo phán quyết có hiệu lực. Theo Luật Viên chức số 129/2025/QH15, ông B có nghĩa vụ gì?",
+      question: "Ông B là viên chức quản lý tại một đơn vị sự nghiệp công lập; trong quá trình thực hiện nhiệm vụ phát sinh thiệt hại kinh tế cho tổ chức khác. Theo Luật Viên chức số 129/2025/QH15 (có hiệu lực từ 01/7/2026), nhận định nào sau đây là ĐÚNG trong phạm vi điều chỉnh của Luật này?",
       options: [
-        "Có nghĩa vụ hoàn trả lại số tiền mà đơn vị/Nhà nước đã chi trả bồi thường theo quy định của pháp luật",
-        "Không có nghĩa vụ tài chính vì đơn vị đã dùng quỹ sự nghiệp để chi trả thay",
-        "Được chia đều khoản tiền 150 triệu đồng cho toàn thể viên chức trong đơn vị cùng đóng góp",
-        "Chỉ bị trừ điểm thi đua cuối năm, không phải nộp lại tiền"
+        "Luật Viên chức 129/2025/QH15 đã bãi bỏ quy định riêng về nghĩa vụ bồi thường, hoàn trả (từng có tại Luật 2010); ông B bị xem xét xử lý kỷ luật theo Điều 35 nếu có vi phạm, hoặc được xem xét loại trừ, miễn, giảm trách nhiệm theo Điều 34 nếu thuộc trường hợp luật định",
+        "Ông B bắt buộc phải thực hiện nghĩa vụ hoàn trả toàn bộ khoản tiền bồi thường cho đơn vị theo Điều 55 Luật Viên chức số 129/2025/QH15",
+        "Được chia đều khoản tiền thiệt hại cho toàn thể viên chức trong đơn vị sự nghiệp công lập cùng đóng góp chi trả",
+        "Mọi trường hợp phát sinh thiệt hại kinh tế đều đương nhiên bị buộc thôi việc mà không xem xét yếu tố lỗi hay hoàn cảnh khách quan"
       ],
       answer: 0,
-      explanation: "Theo quy định về trách nhiệm hoàn trả của Luật Viên chức 129/2025/QH15, viên chức quản lý ra quyết định trái pháp luật gây thiệt hại khiến Nhà nước/đơn vị phải bồi thường thì có nghĩa vụ hoàn trả lại khoản tiền đã chi trả theo quy định.",
-      memoryTip: "Ra quyết định trái luật -> Đơn vị đền cho dân -> Cá nhân phải HOÀN TRẢ."
+      explanation: "Khác với Luật Viên chức 2010 (từng quy định riêng trách nhiệm bồi thường, hoàn trả tại Điều 55), Luật Viên chức số 129/2025/QH15 (6 Chương, 43 Điều) không còn quy định nghĩa vụ bồi thường, hoàn trả của viên chức (chỉ quy định đền bù chi phí đào tạo tại Khoản 3 Điều 29 khi tự ý bỏ việc, đơn phương chấm dứt hợp đồng). Thay vào đó, Chương IV quy định xử lý kỷ luật nếu có vi phạm (Điều 35) và bổ sung Điều 34 về loại trừ, miễn, giảm trách nhiệm khi đã thực hiện đúng thẩm quyền, trình tự, thủ tục, không vụ lợi nhưng gây thiệt hại vì lý do khách quan, hoặc thực hiện đề xuất đổi mới sáng tạo được cho phép vì lợi ích chung, hoặc do bất khả kháng.",
+      memoryTip: "Luật Viên chức 129/2025 KHÔNG còn Điều khoản bắt VC bồi thường/hoàn trả; thay bằng Điều 34 (loại trừ, miễn, giảm trách nhiệm) & Điều 35 (xử lý kỷ luật)."
     },
     {
       id: "B1-048",
