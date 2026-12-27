@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "skhcn_kh_cntt3_v1";
+  const STORAGE_KEY = "skhcn_cntt3_decuong_v2";
   const LETTERS = ["A", "B", "C", "D"];
   const LEVEL_LABELS = {
     "nhan-biet": "Nhận biết",
@@ -26,23 +26,27 @@
     "nho-mang-mang": "Nhớ mang máng",
     "troi-chay": "Trả lời trôi chảy"
   };
+  const PREP_WINDOWS = [
+    { start: 0, end: 180, label: "0–3p", short: "Đọc kỹ đề" },
+    { start: 180, end: 360, label: "3–6p", short: "Xác định Điều/Khoản" },
+    { start: 360, end: 660, label: "6–11p", short: "Lập dàn ý" },
+    { start: 660, end: 780, label: "11–13p", short: "Phương án xử lý" },
+    { start: 780, end: 900, label: "13–15p", short: "Soát 4 bước" }
+  ];
 
   const MODULES = window.EXAM_MODULES || [];
   const DOCS = window.DOCS_META || [];
+  const ACTIVE_DOCS = DOCS.filter((d) => !d.excluded);
   const STUDY_PLANS = window.STUDY_PLANS || {};
   const MEMORY_GUIDE = window.MEMORY_GUIDE || {};
 
-  // Normalize all exam sets (legacy 600 -> "nen-tang", new 800 -> "danh-do")
+  // Normalize all 4 syllabus-locked Nâng cao sets (800 questions total)
   const EXAM_SETS = (window.EXAM_SETS || [])
     .map((set) => {
-      const tier = set.tier || "nen-tang";
       const round = set.round || (set.moduleIds && set.moduleIds.length === 1 && set.moduleIds[0] === "HP1" ? 1 : 2);
-      return Object.assign({}, set, { tier, round });
+      return Object.assign({}, set, { tier: "danh-do", round });
     })
-    .sort((a, b) => {
-      if (a.tier !== b.tier) return a.tier === "danh-do" ? -1 : 1;
-      return (a.number || 0) - (b.number || 0);
-    });
+    .sort((a, b) => (a.number || 0) - (b.number || 0));
 
   const INTERVIEW_CARDS = (window.INTERVIEW_CARDS || []).map((c) =>
     Object.assign({}, c, { round: c.round || (c.moduleId === "HP1" ? 1 : 2) })
@@ -55,10 +59,12 @@
 
   EXAM_SETS.forEach((set) => {
     (set.questions || []).forEach((q) => {
+      const doc = DOC_MAP[q.docId];
+      if (doc && doc.excluded) return;
       const enriched = Object.assign({}, q, {
         setId: set.id,
         setNumber: set.number,
-        tier: q.tier || set.tier || "nen-tang",
+        tier: "danh-do",
         round: q.round || (q.moduleId === "HP1" ? 1 : 2),
         relatedDocIds: Array.isArray(q.relatedDocIds) ? q.relatedDocIds : []
       });
@@ -106,7 +112,6 @@
 
   // Runtime UI state
   let currentView = "dashboard";
-  let dashTier = "danh-do";
   let dashRound = "ALL";
   let docsMatrixModFilter = "ALL";
   let navFilter = "all";
@@ -118,12 +123,13 @@
   let pvFiltered = INTERVIEW_CARDS.slice();
   let pvIndex = 0;
   let pvRevealed = false;
-  let pvTimerSeconds = 90;
+  let pvTimerTotal = 900;
+  let pvTimerSeconds = 900;
   let pvTimerRunning = false;
   let pvTimerHandle = null;
 
   // Memory runtime state
-  let memoryTab = "compare";
+  let memoryTab = "scope";
   let memoryQuery = "";
 
   const $ = (id) => document.getElementById(id);
@@ -215,14 +221,15 @@
     if (!inExam) setExamDrawerOpen(false);
   }
 
-  function renderPdfLinksHtml(docIds) {
+  function renderPdfLinksHtml(docIds, labelPrefix) {
     const unique = [...new Set((docIds || []).filter(Boolean))];
     return unique
       .map((id) => {
         const doc = DOC_MAP[id];
         if (!doc) return "";
+        const prefix = labelPrefix || "Mở PDF gốc";
         if (doc.pdfPath) {
-          return `<a class="pdf-link-btn" href="${escapeHtml(doc.pdfPath)}" target="_blank" rel="noopener">Mở PDF gốc: ${escapeHtml(doc.code)}</a>`;
+          return `<a class="pdf-link-btn" href="${escapeHtml(doc.pdfPath)}" target="_blank" rel="noopener">${escapeHtml(prefix)}: ${escapeHtml(doc.code)}</a>`;
         }
         if (doc.officialUrl) {
           return `<a class="pdf-link-btn pdf-link-ext" href="${escapeHtml(doc.officialUrl)}" target="_blank" rel="noopener">Xem bản gốc online: ${escapeHtml(doc.code)}</a>`;
@@ -270,38 +277,26 @@
   // =========================================================
   // 1. DASHBOARD
   // =========================================================
-  function getQuestionsByTier(tier) {
-    if (tier === "ALL") return ALL_QUESTIONS;
-    return ALL_QUESTIONS.filter((q) => q.tier === tier);
-  }
-
   function computeOverallStats() {
-    const hardQs = getQuestionsByTier("danh-do");
     const allQs = ALL_QUESTIONS;
-
-    let hardDone = 0;
-    let hardRight = 0;
-    hardQs.forEach((q) => {
-      const st = state.questionStats[q.id];
-      if (st && st.attempts > 0) {
-        hardDone++;
-        if (st.lastCorrect) hardRight++;
-      }
-    });
+    const v1Qs = allQs.filter((q) => q.round === 1);
+    const v2Qs = allQs.filter((q) => q.round === 2);
 
     let allDone = 0;
     let allRight = 0;
+    let v1Done = 0;
+    let v2Done = 0;
     allQs.forEach((q) => {
       const st = state.questionStats[q.id];
       if (st && st.attempts > 0) {
         allDone++;
         if (st.lastCorrect) allRight++;
+        if (q.round === 1) v1Done++;
+        else v2Done++;
       }
     });
 
     const accuracy = allDone > 0 ? Math.round((allRight / allDone) * 100) : 0;
-    const hardAcc = hardDone > 0 ? Math.round((hardRight / hardDone) * 100) : 0;
-
     const pvMastered = INTERVIEW_CARDS.filter((c) => state.interviewRatings[c.id] === "troi-chay").length;
     const plan = STUDY_PLANS[state.planSelection] || STUDY_PLANS["14-ngay"];
     let totalTasks = 0;
@@ -320,9 +315,10 @@
       totalQ: allQs.length,
       allDone,
       accuracy,
-      hardTotal: hardQs.length,
-      hardDone,
-      hardAcc,
+      v1Total: v1Qs.length,
+      v1Done,
+      v2Total: v2Qs.length,
+      v2Done,
       pvTotal: INTERVIEW_CARDS.length,
       pvMastered,
       totalTasks,
@@ -340,7 +336,7 @@
     if (state.activeSession && !state.activeSession.submitted) {
       const s = state.activeSession;
       const answered = Object.keys(s.answers || {}).length;
-      $("resumeText").textContent = `${s.title} (${s.mode === "exam" ? "Thi thử" : "Luyện tập"}) — đã trả lời ${answered}/${s.items.length} câu.`;
+      $("resumeText").textContent = `${s.title} (${s.mode === "exam" ? "Thi thử" : "Tự kiểm tra"}) — đã trả lời ${answered}/${s.items.length} câu.`;
       banner.classList.remove("hidden");
     } else {
       banner.classList.add("hidden");
@@ -349,9 +345,9 @@
     // KPI Cards
     $("dashboardKpis").innerHTML = `
       <div class="kpi-card">
-        <div class="kpi-label">Tầng Nâng cao (Vòng 1 & 2)</div>
-        <div class="kpi-value">${stats.hardDone} / ${stats.hardTotal}</div>
-        <div class="kpi-sub">Đúng: <strong>${stats.hardDone ? stats.hardAcc + "%" : "—"}</strong> · Tổng hệ thống: ${stats.allDone}/${stats.totalQ}</div>
+        <div class="kpi-label">Ngân hàng chuẩn Đề cương</div>
+        <div class="kpi-value">${stats.allDone} / ${stats.totalQ}</div>
+        <div class="kpi-sub">Đúng: <strong>${stats.allDone ? stats.accuracy + "%" : "—"}</strong> · V1: ${stats.v1Done}/${stats.v1Total} · V2: ${stats.v2Done}/${stats.v2Total}</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Ngân hàng câu hay sai</div>
@@ -359,27 +355,23 @@
         <div class="kpi-sub">${state.wrongIds.length > 0 ? "Tự động xóa khi bạn làm đúng lại" : "Chưa có câu sai tồn đọng"}</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Thẻ phỏng vấn C-N-L</div>
+        <div class="kpi-label">Thẻ phỏng vấn 4 bước</div>
         <div class="kpi-value">${stats.pvMastered} / ${stats.pvTotal}</div>
-        <div class="kpi-sub">Vòng 1 (20) · Vòng 2 (40) · Đạt trôi chảy</div>
+        <div class="kpi-sub">Vòng 1 (20) · Vòng 2 (40) · Chuẩn 15p/30p</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Tiến độ Kế hoạch ôn</div>
         <div class="kpi-value">${stats.planPct}%</div>
-        <div class="kpi-sub">Hoàn thành ${stats.doneTasks}/${stats.totalTasks} đầu việc</div>
+        <div class="kpi-sub">Hoàn thành ${stats.doneTasks}/${stats.totalTasks} đầu việc (${ACTIVE_DOCS.length} VB)</div>
       </div>
     `;
 
-    // Sync Tier & Round switches
-    document.querySelectorAll("#dashTierSwitch .pill").forEach((p) => {
-      p.classList.toggle("active", p.dataset.dashTier === dashTier);
-    });
+    // Sync Round switch
     document.querySelectorAll("#dashRoundSwitch .pill").forEach((p) => {
       p.classList.toggle("active", p.dataset.dashRound === dashRound);
     });
 
     const filteredSets = EXAM_SETS.filter((set) => {
-      if (dashTier !== "ALL" && set.tier !== dashTier) return false;
       if (dashRound !== "ALL" && String(set.round) !== String(dashRound)) return false;
       return true;
     });
@@ -399,10 +391,7 @@
             });
             const pct = done > 0 ? Math.round((right / done) * 100) : 0;
             const roundLabel = set.round === 1 ? "VÒNG 1" : "VÒNG 2";
-            const tierBadge =
-              set.tier === "danh-do"
-                ? `<span class="badge badge-err">Nâng cao · Ẩn gợi ý</span>`
-                : `<span class="badge badge-neutral">Nền tảng</span>`;
+            const recMin = set.recommendedMinutes || Math.round(total * 1.5);
 
             return `
               <article class="set-card">
@@ -410,9 +399,9 @@
                   <div class="set-card-top">
                     <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
                       <span class="set-num">${roundLabel}</span>
-                      ${tierBadge}
+                      <span class="badge badge-err">Nâng cao · Chuẩn Đề cương</span>
                     </div>
-                    <span class="badge badge-neutral">${total} câu · ${set.recommendedMinutes}p</span>
+                    <span class="badge badge-neutral">${total} câu · ${recMin}p</span>
                   </div>
                   <h3>${escapeHtml(set.title)}</h3>
                   <p class="set-desc">${escapeHtml(set.description)}</p>
@@ -434,12 +423,11 @@
             `;
           })
           .join("")
-      : `<div class="panel muted" style="grid-column:1/-1;">Không có bộ đề nào thuộc bộ lọc Tầng/Vòng này.</div>`;
+      : `<div class="panel muted" style="grid-column:1/-1;">Không có bộ đề nào thuộc vòng thi này.</div>`;
 
-    // Module Progress (respecting selected tier)
-    const activeTierQs = getQuestionsByTier(dashTier);
+    // Module Progress (20 active docs)
     $("moduleProgressList").innerHTML = MODULES.map((m) => {
-      const qs = activeTierQs.filter((q) => q.moduleId === m.id);
+      const qs = ALL_QUESTIONS.filter((q) => q.moduleId === m.id);
       const done = qs.filter((q) => state.questionStats[q.id]?.attempts > 0);
       const right = done.filter((q) => state.questionStats[q.id]?.lastCorrect);
       const acc = done.length > 0 ? Math.round((right.length / done.length) * 100) : 0;
@@ -458,7 +446,7 @@
       `;
     }).join("");
 
-    // 21 Docs Matrix (with module filter & tier stats)
+    // Docs Matrix (20 active + 1 excluded DOC14 clearly marked)
     document.querySelectorAll("#docsMatrixFilter .pill").forEach((p) => {
       p.classList.toggle("active", p.dataset.docMod === docsMatrixModFilter);
     });
@@ -466,7 +454,23 @@
     const filteredDocs = DOCS.filter((d) => docsMatrixModFilter === "ALL" || d.moduleId === docsMatrixModFilter);
     $("docsMatrix").innerHTML = filteredDocs
       .map((doc) => {
-        const qs = activeTierQs.filter((q) => q.docId === doc.id);
+        if (doc.excluded) {
+          return `
+            <div class="doc-tile doc-excluded" aria-disabled="true">
+              <div class="doc-tile-top">
+                <span class="doc-code">${escapeHtml(doc.code)}</span>
+                <span class="badge badge-neutral">Ngoài phạm vi ôn tập</span>
+              </div>
+              <div class="doc-tile-title">${escapeHtml(doc.shortTitle)}</div>
+              <div class="doc-tile-meta">
+                <span>Vòng 2 · Không có trong đề thi</span>
+                ${doc.pdfPath ? `<a class="pdf-inline-link" href="${escapeHtml(doc.pdfPath)}" target="_blank" rel="noopener">Mở PDF tham khảo</a>` : `<span>0 câu</span>`}
+              </div>
+            </div>
+          `;
+        }
+
+        const qs = ALL_QUESTIONS.filter((q) => q.docId === doc.id);
         const done = qs.filter((q) => state.questionStats[q.id]?.attempts > 0);
         const right = done.filter((q) => state.questionStats[q.id]?.lastCorrect);
         const acc = done.length > 0 ? Math.round((right.length / done.length) * 100) : null;
@@ -539,7 +543,7 @@
     const docSelect = $("cfgDoc");
     const prevDoc = docSelect.value;
     docSelect.innerHTML = `<option value="ALL">Tất cả văn bản phù hợp</option>`;
-    DOCS.filter((d) => {
+    ACTIVE_DOCS.filter((d) => {
       const dRound = d.round || (d.moduleId === "HP1" ? 1 : 2);
       if (roundVal !== "ALL" && String(dRound) !== roundVal) return false;
       if (modId !== "ALL" && d.moduleId !== modId) return false;
@@ -557,14 +561,12 @@
   }
 
   function getFilteredCustomQuestions() {
-    const tier = $("cfgTier").value;
     const round = $("cfgRound").value;
     const modId = $("cfgModule").value;
     const docId = $("cfgDoc").value;
     const trapType = $("cfgTrapType").value;
     const level = $("cfgLevel").value;
     return ALL_QUESTIONS.filter((q) => {
-      if (tier !== "ALL" && q.tier !== tier) return false;
       if (round !== "ALL" && String(q.round) !== round) return false;
       if (modId !== "ALL" && q.moduleId !== modId) return false;
       if (docId !== "ALL" && q.docId !== docId) return false;
@@ -580,7 +582,7 @@
   }
 
   // =========================================================
-  // 2. EXAM ENGINE
+  // 2. EXAM ENGINE (60 CÂU / 90 PHÚT — 1P30S/CÂU)
   // =========================================================
   function sampleProportional(pool, quotas, targetCount) {
     const picked = [];
@@ -600,8 +602,7 @@
   }
 
   function startMockRoundExam(roundNum) {
-    const hardPool = ALL_QUESTIONS.filter((q) => q.tier === "danh-do" && q.round === roundNum);
-    const pool = hardPool.length >= 60 ? hardPool : ALL_QUESTIONS.filter((q) => q.round === roundNum);
+    const pool = ALL_QUESTIONS.filter((q) => q.round === roundNum);
     if (pool.length === 0) {
       showToast("Chưa có câu hỏi cho vòng thi này.");
       return;
@@ -609,21 +610,21 @@
 
     const quotas =
       roundNum === 1
-        ? { DOC01: 15, DOC02: 10, DOC03: 5, DOC04: 8, DOC05: 8, DOC06: 7, DOC07: 7 }
-        : { HP2: 17, HP3: 23, HP4: 20 };
+        ? { DOC01: 16, DOC02: 7, DOC03: 5, DOC04: 7, DOC05: 6, DOC06: 9, DOC07: 10 }
+        : { HP2: 14, HP3: 25, HP4: 21 };
 
     const questions = sampleProportional(pool, quotas, Math.min(60, pool.length));
     startExamSession({
       title:
         roundNum === 1
-          ? "Thi thử chuẩn Vòng 1 – NĐ 259/2026 (60 câu · 60 phút)"
-          : "Thi thử chuẩn Vòng 2 – CNTT Hạng III (60 câu · 60 phút)",
+          ? "Thi thử chuẩn Vòng 1 – Đề cương CNTT III (60 câu · 90 phút)"
+          : "Thi thử chuẩn Vòng 2 – Chuyên ngành CNTT III (60 câu · 90 phút)",
       mode: "exam",
       examTag: roundNum === 1 ? "mock-v1" : "mock-v2",
       questions,
       shuffleQuestions: true,
       shuffleOptions: true,
-      timeLimitMinutes: 60
+      timeLimitMinutes: 90
     });
   }
 
@@ -635,7 +636,7 @@
 
     const list = shuffleQuestions ? shuffleArray(questions) : questions.slice();
     const items = list.map((q) => {
-      const shouldShuffleOpts = shuffleOptions || q.tier === "danh-do";
+      const shouldShuffleOpts = shuffleOptions !== false;
       const indices = shouldShuffleOpts ? shuffleArray([0, 1, 2, 3]) : [0, 1, 2, 3];
       const newAnswer = indices.indexOf(q.answer);
       return {
@@ -645,7 +646,7 @@
       };
     });
 
-    const computedMinutes = timeLimitMinutes || Math.max(10, Math.round(items.length * 0.6));
+    const computedMinutes = timeLimitMinutes || Math.max(15, Math.round(items.length * 1.5));
     state.activeSession = {
       id: "S-" + Date.now(),
       title,
@@ -673,23 +674,24 @@
       mode,
       questions: set.questions,
       shuffleQuestions: mode === "exam",
-      shuffleOptions: mode === "exam" || set.tier === "danh-do",
-      timeLimitMinutes: set.recommendedMinutes
+      shuffleOptions: true,
+      timeLimitMinutes: set.recommendedMinutes || Math.round(set.questions.length * 1.5)
     });
   }
 
-  function startPracticeByDocIds(docIds, title, preferredTier) {
-    const tierToUse = preferredTier || dashTier || "danh-do";
-    let pool = ALL_QUESTIONS.filter((q) => docIds.includes(q.docId) && (tierToUse === "ALL" || q.tier === tierToUse));
+  function startPracticeByDocIds(docIds, title) {
+    const activeIds = (docIds || []).filter((id) => DOC_MAP[id] && !DOC_MAP[id].excluded);
+    const pool = ALL_QUESTIONS.filter((q) => activeIds.includes(q.docId));
     if (pool.length === 0) {
-      pool = ALL_QUESTIONS.filter((q) => docIds.includes(q.docId));
+      showToast("Văn bản này không thuộc phạm vi ôn tập hoặc chưa có câu hỏi.");
+      return;
     }
     startExamSession({
-      title: title || `Luyện tập (${docIds.length} văn bản)`,
+      title: title || `Luyện tập (${activeIds.length} văn bản)`,
       mode: "practice",
       questions: pool,
-      shuffleQuestions: tierToUse === "danh-do",
-      shuffleOptions: tierToUse === "danh-do"
+      shuffleQuestions: true,
+      shuffleOptions: true
     });
   }
 
@@ -813,10 +815,10 @@
     const hasAnswered = selectedIdx !== undefined;
     const showImmediateFeedback = session.mode === "practice" && hasAnswered;
 
-    // Anti-Hint Shield: hide specific document name on Nâng cao questions UNTIL answered
+    // Anti-Hint Shield: hide specific document name UNTIL answered
     const doc = DOC_MAP[q.docId];
     $("qNumberLabel").textContent = `Câu ${idx + 1} / ${total}`;
-    if (q.tier === "danh-do" && !showImmediateFeedback) {
+    if (!showImmediateFeedback) {
       $("qDocTag").textContent = `Vòng ${q.round} · Nâng cao (Ẩn văn bản)`;
       $("qDocTag").className = "badge badge-err";
     } else {
@@ -824,9 +826,10 @@
         .filter((v, i, a) => a.indexOf(v) === i)
         .map((id) => DOC_MAP[id]?.code || id)
         .join(" + ");
-      $("qDocTag").textContent = doc && !(q.relatedDocIds && q.relatedDocIds.length)
-        ? `${doc.code} · ${doc.shortTitle}`
-        : `Liên VB: ${allDocCodes}`;
+      $("qDocTag").textContent =
+        doc && !(q.relatedDocIds && q.relatedDocIds.length)
+          ? `${doc.code} · ${doc.shortTitle}`
+          : `Liên VB: ${allDocCodes}`;
       $("qDocTag").className = "badge badge-neutral";
     }
     $("qLevelTag").textContent = LEVEL_LABELS[q.level] || q.level;
@@ -866,7 +869,6 @@
         ? `Chính xác! Đáp án đúng là ${LETTERS[item.correctIndex]}.`
         : `Chưa chính xác. Đáp án đúng là ${LETTERS[item.correctIndex]}.`;
 
-      // Trap badge (revealed ONLY after answering)
       const trapBadge = $("expTrapBadge");
       if (q.trapType && TRAP_LABELS[q.trapType]) {
         trapBadge.textContent = TRAP_LABELS[q.trapType];
@@ -875,7 +877,6 @@
         trapBadge.classList.add("hidden");
       }
 
-      // Citation + PDF links
       const citationBox = $("expCitationBox");
       const citText = q.citation || (doc ? doc.fullTitle : "");
       const pdfHtml = renderPdfLinksHtml([q.docId, ...(q.relatedDocIds || [])]);
@@ -889,7 +890,6 @@
 
       $("expBody").textContent = q.explanation || "";
 
-      // Dynamic distractor breakdown matching shuffled A/B/C/D
       const distHtml = renderDistractorNotesHtml(q, item.optionOrder, item.correctIndex);
       if (distHtml) {
         $("expDistractorsWrap").classList.remove("hidden");
@@ -1031,6 +1031,7 @@
 
     session.items.forEach((item, idx) => {
       const q = QUESTION_MAP[item.qId];
+      if (!q) return;
       const sel = session.answers[idx];
       const isSkipped = sel === undefined;
       const isRight = !isSkipped && sel === item.correctIndex;
@@ -1102,23 +1103,23 @@
     const rankBadge = $("resRankBadge");
     if (report.examTag === "mock-v1") {
       if (report.percent >= 80) {
-        rankBadge.textContent = "ĐẠT VÒNG 1 XUẤT SẮC (≥50% NĐ 259/2026)";
+        rankBadge.textContent = "ĐẠT VÒNG 1 XUẤT SẮC (≥50% · chuẩn 60 câu/90p)";
         rankBadge.className = "badge badge-ok";
       } else if (report.percent >= 50) {
-        rankBadge.textContent = "ĐẠT ĐIỀU KIỆN QUA VÒNG 1 (≥50% NĐ 259/2026)";
+        rankBadge.textContent = "ĐẠT ĐIỀU KIỆN QUA VÒNG 1 (≥50%)";
         rankBadge.className = "badge badge-info";
       } else {
-        rankBadge.textContent = "CHƯA ĐẠT VÒNG 1 (<50% theo NĐ 259/2026)";
+        rankBadge.textContent = "CHƯA ĐẠT VÒNG 1 (<50%)";
         rankBadge.className = "badge badge-err";
       }
     } else if (report.percent >= 85) {
-      rankBadge.textContent = "Xuất sắc · Sẵn sàng vượt bẫy";
+      rankBadge.textContent = "Xuất sắc · Sẵn sàng vượt đề Nâng cao";
       rankBadge.className = "badge badge-ok";
     } else if (report.percent >= 70) {
       rankBadge.textContent = "Khá · Đạt ngưỡng an toàn";
       rankBadge.className = "badge badge-info";
     } else if (report.percent >= 50) {
-      rankBadge.textContent = "Đạt cơ bản · Cần rèn kỹ bẫy";
+      rankBadge.textContent = "Đạt cơ bản · Cần rèn kỹ tiểu tiết";
       rankBadge.className = "badge badge-warn";
     } else {
       rankBadge.textContent = "Chưa đạt · Cần ôn tập lại ngay";
@@ -1236,7 +1237,7 @@
   }
 
   // =========================================================
-  // 3. INTERVIEW FLASHCARDS (60 C-N-L)
+  // 3. INTERVIEW FLASHCARDS (60 THẺ 4 BƯỚC · 15P / 30P)
   // =========================================================
   function stopPvTimer() {
     if (pvTimerHandle) {
@@ -1249,14 +1250,35 @@
 
   function resetPvTimer() {
     stopPvTimer();
-    pvTimerSeconds = Number($("pvTimerDuration").value) || 90;
+    pvTimerTotal = Number($("pvTimerDuration").value) || 900;
+    pvTimerSeconds = pvTimerTotal;
     updatePvClockUI();
   }
 
   function updatePvClockUI() {
     const el = $("pvClock");
-    el.textContent = formatTime(pvTimerSeconds);
-    el.classList.toggle("urgent", pvTimerSeconds <= 15);
+    if (el) {
+      el.textContent = formatTime(pvTimerSeconds);
+      el.classList.toggle("urgent", pvTimerSeconds <= Math.min(60, Math.floor(pvTimerTotal * 0.15)));
+    }
+    renderPvPrepStrip();
+  }
+
+  function renderPvPrepStrip() {
+    const strip = $("pvPrepStrip");
+    if (!strip) return;
+    if (pvTimerTotal !== 900) {
+      strip.classList.add("hidden");
+      return;
+    }
+    strip.classList.remove("hidden");
+    const elapsed = 900 - pvTimerSeconds;
+    strip.innerHTML = PREP_WINDOWS.map((w, idx) => {
+      const isDone = pvTimerRunning && elapsed >= w.end;
+      const isActive = pvTimerRunning && elapsed >= w.start && elapsed < w.end;
+      const cls = isActive ? "prep-step active-window" : isDone ? "prep-step done-window" : "prep-step";
+      return `<div class="${cls}"><strong>${w.label}</strong><span>${idx + 1}. ${w.short}</span></div>`;
+    }).join("");
   }
 
   function togglePvTimer() {
@@ -1265,16 +1287,22 @@
       return;
     }
     if (pvTimerSeconds <= 0) {
-      pvTimerSeconds = Number($("pvTimerDuration").value) || 90;
+      pvTimerTotal = Number($("pvTimerDuration").value) || 900;
+      pvTimerSeconds = pvTimerTotal;
     }
     pvTimerRunning = true;
     $("pvTimerToggleBtn").textContent = "Tạm dừng";
+    updatePvClockUI();
     pvTimerHandle = setInterval(() => {
       pvTimerSeconds--;
       updatePvClockUI();
       if (pvTimerSeconds <= 0) {
         stopPvTimer();
-        showToast("Hết thời gian trả lời! Hãy mở dàn ý chuẩn C-N-L để tự đối chiếu.");
+        showToast(
+          pvTimerTotal === 900
+            ? "Hết 15 phút chuẩn bị dàn ý! Chuyển sang trình bày 4 bước hoặc mở dàn ý đối chiếu."
+            : "Hết thời gian! Hãy mở dàn ý chuẩn 4 bước để tự đối chiếu."
+        );
       }
     }, 1000);
   }
@@ -1318,6 +1346,7 @@
     `;
 
     $("pvListCount").textContent = `${pvFiltered.length} thẻ`;
+    renderPvPrepStrip();
 
     if (pvFiltered.length === 0) {
       $("pvQuestionText").textContent = "Không có thẻ phỏng vấn nào khớp bộ lọc hiện tại.";
@@ -1355,7 +1384,7 @@
     $("pvPitfall").textContent = card.pitfall || "";
 
     $("pvAnswerPanel").classList.toggle("hidden", !pvRevealed);
-    $("pvRevealBtn").textContent = pvRevealed ? "Ẩn dàn ý chuẩn" : "Xem dàn ý chuẩn C-N-L";
+    $("pvRevealBtn").textContent = pvRevealed ? "Ẩn dàn ý chuẩn 4 bước" : "Xem dàn ý chuẩn 4 bước";
 
     document.querySelectorAll("[data-pv-rate]").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.pvRate === rating);
@@ -1462,6 +1491,7 @@
           .join("");
 
         const docButtons = (d.docIds || [])
+          .filter((docId) => DOC_MAP[docId] && !DOC_MAP[docId].excluded)
           .map((docId) => {
             const doc = DOC_MAP[docId];
             return `<button class="doc-chip-btn" type="button" data-practice-doc="${docId}">${escapeHtml(doc ? doc.code : docId)}</button>`;
@@ -1503,7 +1533,7 @@
   }
 
   // =========================================================
-  // 5. MEMORY & CHEAT SHEET HUB
+  // 5. MEMORY & SYLLABUS CHEAT SHEET HUB (5 TABS)
   // =========================================================
   function renderMemoryView() {
     document.querySelectorAll("#memorySubtabs .subtab").forEach((btn) => {
@@ -1513,7 +1543,149 @@
     const q = memoryQuery.trim().toLowerCase();
     const container = $("memoryContent");
 
-    if (memoryTab === "compare") {
+    if (memoryTab === "scope") {
+      const html = MODULES.map((m) => {
+        const docs = DOCS.filter((d) => d.moduleId === m.id).filter(
+          (d) => !q || `${d.code} ${d.fullTitle} ${d.syllabusScope || ""} ${d.keyFocus}`.toLowerCase().includes(q)
+        );
+        if (docs.length === 0) return "";
+        const roundBadge = m.id === "HP1" ? "Vòng 1" : "Vòng 2";
+        const activeCount = docs.filter((d) => !d.excluded).length;
+        return `
+          <div class="panel" style="margin-bottom:16px;">
+            <div class="panel-head">
+              <h3>[${roundBadge}] ${escapeHtml(m.shortName)}: ${escapeHtml(m.name)}</h3>
+              <span class="badge badge-info">${activeCount} VB ôn tập${docs.length > activeCount ? ` · ${docs.length - activeCount} bỏ ngoài phạm vi` : ""}</span>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              ${docs
+                .map((d) => {
+                  const docQs = ALL_QUESTIONS.filter((item) => item.docId === d.id);
+                  const pdfHtml = renderPdfLinksHtml([d.id], d.excluded ? "Mở PDF tham khảo" : "Mở PDF gốc");
+                  return `
+                    <div class="scope-doc-row ${d.excluded ? "scope-doc-excluded" : ""}">
+                      <div style="flex:1; min-width:260px;">
+                        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                          <span class="doc-code">${escapeHtml(d.code)}</span>
+                          <span class="badge ${d.excluded ? "badge-err" : "badge-neutral"}">${escapeHtml(d.date)}</span>
+                          ${d.excluded ? `<span class="badge badge-neutral">Ngoài phạm vi ôn tập</span>` : ""}
+                        </div>
+                        <div style="font-weight:700; margin-top:4px;">${escapeHtml(d.fullTitle)}</div>
+                        ${d.syllabusScope ? `<div class="scope-pill"><strong>Phạm vi Đề cương:</strong> ${escapeHtml(d.syllabusScope)}</div>` : ""}
+                        <p class="muted" style="margin-top:6px; font-size:0.86rem;">${escapeHtml(d.keyFocus)}</p>
+                        ${pdfHtml ? `<div class="pdf-links-row">${pdfHtml}</div>` : ""}
+                      </div>
+                      <div style="display:flex; flex-direction:column; gap:6px;">
+                        ${
+                          d.excluded
+                            ? `<span class="badge badge-neutral" style="text-align:center;">0 câu trong đề</span>`
+                            : `<button class="btn btn-primary btn-xs" type="button" data-practice-doc="${d.id}">Luyện ngay (${docQs.length} câu)</button>`
+                        }
+                      </div>
+                    </div>
+                  `;
+                })
+                .join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+      container.innerHTML = html || `<div class="panel muted">Không tìm thấy văn bản nào khớp từ khóa.</div>`;
+    } else if (memoryTab === "concepts") {
+      const concepts = (MEMORY_GUIDE.conceptDiffs || []).filter(
+        (c) => !q || `${c.term} ${c.definition} ${c.contrast}`.toLowerCase().includes(q)
+      );
+      const rk = MEMORY_GUIDE.readingKeywords || {};
+      const pillars = (rk.studyFivePillars || []).filter(
+        (p) => !q || `${p.title} ${p.detail}`.toLowerCase().includes(q)
+      );
+      const kwGroups = (rk.keywordGroups || []).filter(
+        (g) => !q || `${g.group} ${(g.tokens || []).join(" ")} ${g.tip}`.toLowerCase().includes(q)
+      );
+      const mcqTypes = (rk.mcqTypes || []).filter((t) => !q || t.toLowerCase().includes(q));
+
+      const sections = [];
+      if (concepts.length) {
+        sections.push(`
+          <div class="panel" style="margin-bottom:16px;">
+            <div class="panel-head">
+              <h3>Phân biệt Khái niệm dễ nhầm trong Đề cương</h3>
+              <span class="badge badge-info">${concepts.length} cặp/nhóm</span>
+            </div>
+            <div class="concept-grid">
+              ${concepts
+                .map(
+                  (c) => `
+                    <article class="concept-card">
+                      <h4>${escapeHtml(c.term)}</h4>
+                      <p class="concept-def">${escapeHtml(c.definition)}</p>
+                      <div class="concept-contrast"><strong>Điểm phân biệt:</strong> ${escapeHtml(c.contrast)}</div>
+                    </article>
+                  `
+                )
+                .join("")}
+            </div>
+          </div>
+        `);
+      }
+      if (pillars.length) {
+        sections.push(`
+          <div class="panel" style="margin-bottom:16px;">
+            <div class="panel-head">
+              <h3>5 nội dung cốt lõi khi đọc &amp; học văn bản pháp luật</h3>
+              <span class="badge badge-neutral">Mục 4 Đề cương</span>
+            </div>
+            <div class="pillars-grid">
+              ${pillars
+                .map(
+                  (p) => `
+                    <div class="pillar-card">
+                      <strong>${escapeHtml(p.title)}</strong>
+                      <p>${escapeHtml(p.detail)}</p>
+                    </div>
+                  `
+                )
+                .join("")}
+            </div>
+          </div>
+        `);
+      }
+      if (kwGroups.length) {
+        sections.push(`
+          <div class="panel" style="margin-bottom:16px;">
+            <div class="panel-head">
+              <h3>Từ khóa cần đặc biệt chú ý khi đọc luật &amp; làm trắc nghiệm</h3>
+              <span class="badge badge-warn">Chống sập bẫy</span>
+            </div>
+            <div class="compare-grid">
+              ${kwGroups
+                .map(
+                  (g) => `
+                    <article class="compare-card">
+                      <h3>${escapeHtml(g.group)}</h3>
+                      <div class="keyword-chips">${(g.tokens || []).map((tk) => `<span class="kw-chip">${escapeHtml(tk)}</span>`).join("")}</div>
+                      <p style="font-size:0.88rem; color:var(--text-secondary);">${escapeHtml(g.tip)}</p>
+                    </article>
+                  `
+                )
+                .join("")}
+            </div>
+          </div>
+        `);
+      }
+      if (mcqTypes.length) {
+        sections.push(`
+          <div class="panel">
+            <div class="panel-head">
+              <h3>5 Dạng câu hỏi trắc nghiệm thường gặp (60 câu / 90 phút)</h3>
+              <span class="badge badge-info">1 phút 30 giây / câu</span>
+            </div>
+            <ul class="pv-points-list">${mcqTypes.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul>
+          </div>
+        `);
+      }
+      container.innerHTML = sections.join("") || `<div class="panel muted">Không tìm thấy khái niệm hoặc từ khóa nào khớp.</div>`;
+    } else if (memoryTab === "compare") {
       const items = (MEMORY_GUIDE.oldVsNew || []).filter(
         (item) => !q || `${item.topic} ${item.oldRule} ${item.newRule} ${item.trapNote}`.toLowerCase().includes(q)
       );
@@ -1532,15 +1704,21 @@
             .join("")}</div>`
         : `<div class="panel muted">Không tìm thấy mục nào khớp từ khóa.</div>`;
     } else if (memoryTab === "numbers") {
-      const items = (MEMORY_GUIDE.goldenNumbers || []).filter(
+      const nums = (MEMORY_GUIDE.goldenNumbers || []).filter(
         (item) => !q || `${item.value} ${item.label} ${item.detail}`.toLowerCase().includes(q)
       );
-      container.innerHTML = items.length
-        ? `<div class="numbers-grid">${items
+      const mns = (MEMORY_GUIDE.mnemonics || []).filter(
+        (item) => !q || `${item.title} ${item.code} ${item.explanation}`.toLowerCase().includes(q)
+      );
+      const blocks = [];
+      if (nums.length) {
+        blocks.push(`
+          <h3 style="margin-bottom:12px;">Con số &amp; Mốc vàng cần nhớ chính xác</h3>
+          <div class="numbers-grid" style="margin-bottom:22px;">${nums
             .map(
               (item) => `
                 <article class="number-card">
-                  <div style="display:flex; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:8px;">
+                  <div style="display:flex; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:8px; flex-wrap:wrap;">
                     <span class="number-val">${escapeHtml(item.value)}</span>
                     <span class="badge badge-info">${escapeHtml(item.label)}</span>
                   </div>
@@ -1548,14 +1726,13 @@
                 </article>
               `
             )
-            .join("")}</div>`
-        : `<div class="panel muted">Không tìm thấy con số nào khớp từ khóa.</div>`;
-    } else if (memoryTab === "mnemonics") {
-      const items = (MEMORY_GUIDE.mnemonics || []).filter(
-        (item) => !q || `${item.title} ${item.code} ${item.explanation}`.toLowerCase().includes(q)
-      );
-      container.innerHTML = items.length
-        ? `<div class="compare-grid">${items
+            .join("")}</div>
+        `);
+      }
+      if (mns.length) {
+        blocks.push(`
+          <h3 style="margin-bottom:12px;">6 Mẹo ghi nhớ nhanh 20 văn bản Đề cương</h3>
+          <div class="compare-grid">${mns
             .map(
               (item) => `
                 <article class="compare-card">
@@ -1565,9 +1742,11 @@
                 </article>
               `
             )
-            .join("")}</div>`
-        : `<div class="panel muted">Không tìm thấy mẹo nào khớp từ khóa.</div>`;
-    } else if (memoryTab === "cnl") {
+            .join("")}</div>
+        `);
+      }
+      container.innerHTML = blocks.join("") || `<div class="panel muted">Không tìm thấy con số hoặc mẹo nhớ nào khớp từ khóa.</div>`;
+    } else if (memoryTab === "interview4") {
       const fw = MEMORY_GUIDE.interviewFramework || {};
       const stepsHtml = (fw.steps || [])
         .map(
@@ -1581,58 +1760,32 @@
           `
         )
         .join("");
+      const timelineHtml = (fw.prepTimeline || [])
+        .map(
+          (slot) => `
+            <div class="prep-slot">
+              <span class="badge badge-info">${escapeHtml(slot.window)}</span>
+              <p>${escapeHtml(slot.task)}</p>
+            </div>
+          `
+        )
+        .join("");
       const pitfallsHtml = (fw.pitfalls || []).map((p) => `<li>${escapeHtml(p)}</li>`).join("");
       container.innerHTML = `
         <h2 style="margin-bottom:14px;">${escapeHtml(fw.formulaName || "")}</h2>
-        <div class="cnl-grid">${stepsHtml}</div>
+        <div class="steps4-grid">${stepsHtml}</div>
+        <div class="panel" style="margin-bottom:18px;">
+          <div class="panel-head">
+            <h3>Sử dụng hiệu quả 15 phút chuẩn bị dàn ý (5 chặng thời gian)</h3>
+            <span class="badge badge-warn">Lập dàn ý gạch đầu dòng · Không viết bài văn</span>
+          </div>
+          <div class="prep-timeline-grid">${timelineHtml}</div>
+        </div>
         <div class="panel" style="border-color:var(--err-border); background:var(--err-bg);">
           <h3 style="color:var(--err); margin-bottom:8px;">4 lỗi cần tránh tuyệt đối trong phòng phỏng vấn</h3>
           <ul style="margin:0; padding-left:20px; display:flex; flex-direction:column; gap:6px; color:var(--text);">${pitfallsHtml}</ul>
         </div>
       `;
-    } else if (memoryTab === "tree") {
-      const html = MODULES.map((m) => {
-        const docs = DOCS.filter((d) => d.moduleId === m.id).filter(
-          (d) => !q || `${d.code} ${d.fullTitle} ${d.keyFocus}`.toLowerCase().includes(q)
-        );
-        if (docs.length === 0) return "";
-        const roundBadge = m.id === "HP1" ? "Vòng 1" : "Vòng 2";
-        return `
-          <div class="panel" style="margin-bottom:16px;">
-            <div class="panel-head">
-              <h3>[${roundBadge}] ${escapeHtml(m.shortName)}: ${escapeHtml(m.name)}</h3>
-              <span class="badge badge-info">${docs.length} văn bản</span>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:10px;">
-              ${docs
-                .map((d) => {
-                  const hardQs = ALL_QUESTIONS.filter((item) => item.docId === d.id && item.tier === "danh-do");
-                  const allDocQs = ALL_QUESTIONS.filter((item) => item.docId === d.id);
-                  const pdfHtml = renderPdfLinksHtml([d.id]);
-                  return `
-                    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:14px; padding:12px; border:1px solid var(--border); border-radius:var(--radius-ctrl); background:var(--surface-subtle); flex-wrap:wrap;">
-                      <div style="flex:1; min-width:260px;">
-                        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-                          <span class="doc-code">${escapeHtml(d.code)}</span>
-                          <span class="badge badge-neutral">${escapeHtml(d.date)}</span>
-                        </div>
-                        <div style="font-weight:700; margin-top:4px;">${escapeHtml(d.fullTitle)}</div>
-                        <p class="muted" style="margin-top:4px; font-size:0.86rem;">${escapeHtml(d.keyFocus)}</p>
-                        ${pdfHtml ? `<div class="pdf-links-row">${pdfHtml}</div>` : ""}
-                      </div>
-                      <div style="display:flex; flex-direction:column; gap:6px;">
-                        <button class="btn btn-primary btn-xs" type="button" data-practice-doc="${d.id}" data-practice-tier="danh-do">Nâng cao (${hardQs.length} câu)</button>
-                        <button class="btn btn-secondary btn-xs" type="button" data-practice-doc="${d.id}" data-practice-tier="ALL">Tất cả (${allDocQs.length} câu)</button>
-                      </div>
-                    </div>
-                  `;
-                })
-                .join("")}
-            </div>
-          </div>
-        `;
-      }).join("");
-      container.innerHTML = html || `<div class="panel muted">Không tìm thấy văn bản nào khớp từ khóa.</div>`;
     }
   }
 
@@ -1642,7 +1795,7 @@
   function renderHistoryView() {
     const wrap = $("historyTableWrap");
     if (!state.history || state.history.length === 0) {
-      wrap.innerHTML = `<p class="muted" style="margin-top:12px;">Chưa có bài làm nào được nộp. Hãy làm thử một bộ đề hoặc đề thi thử Vòng 1 / Vòng 2 để xem thống kê tại đây.</p>`;
+      wrap.innerHTML = `<p class="muted" style="margin-top:12px;">Chưa có bài làm nào được nộp. Hãy làm thử một bộ đề hoặc đề thi thử Vòng 1 / Vòng 2 (60 câu · 90 phút) để xem thống kê tại đây.</p>`;
       return;
     }
 
@@ -1667,7 +1820,7 @@
                   <tr>
                     <td>${escapeHtml(formatDateTime(h.date))}</td>
                     <td><strong>${escapeHtml(h.title)}</strong></td>
-                    <td><span class="badge ${h.mode === "exam" ? "badge-warn" : "badge-info"}">${h.mode === "exam" ? "Thi thử" : "Luyện tập"}</span></td>
+                    <td><span class="badge ${h.mode === "exam" ? "badge-warn" : "badge-info"}">${h.mode === "exam" ? "Thi thử" : "Tự kiểm tra"}</span></td>
                     <td>${h.correct}/${h.total} (${h.percent}%)</td>
                     <td><strong>${Number(h.score10).toFixed(1)}</strong></td>
                     <td>${formatTime(h.durationSec)}</td>
@@ -1692,7 +1845,7 @@
               <article class="hist-card">
                 <div class="hist-card-top">
                   <span>${escapeHtml(formatDateTime(h.date))}</span>
-                  <span class="badge ${h.mode === "exam" ? "badge-warn" : "badge-info"}">${h.mode === "exam" ? "Thi thử" : "Luyện tập"}</span>
+                  <span class="badge ${h.mode === "exam" ? "badge-warn" : "badge-info"}">${h.mode === "exam" ? "Thi thử" : "Tự kiểm tra"}</span>
                 </div>
                 <div class="hist-card-title">${escapeHtml(h.title)}</div>
                 <div class="hist-card-foot">
@@ -1720,7 +1873,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `on-thi-cntt-hang3-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `on-thi-cntt-hang3-decuong-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
     showToast("Đã xuất file sao lưu tiến độ ôn tập.");
@@ -1778,14 +1931,13 @@
     });
 
     $("discardSessionBtn").addEventListener("click", () => {
-      if (window.confirm("Hủy phiên làm bài đang dở? (Các câu đã chấm trong chế độ luyện tập vẫn giữ nguyên trong thống kê.)")) {
+      if (window.confirm("Hủy phiên làm bài đang dở? (Các câu đã chấm trong chế độ tự kiểm tra vẫn giữ nguyên trong thống kê.)")) {
         state.activeSession = null;
         saveState();
         renderDashboard();
       }
     });
 
-    $("cfgTier").addEventListener("change", updateCustomFormAvailable);
     $("cfgRound").addEventListener("change", syncCfgDocOptions);
     $("cfgModule").addEventListener("change", syncCfgDocOptions);
     $("cfgDoc").addEventListener("change", updateCustomFormAvailable);
@@ -1803,7 +1955,6 @@
       const shuffleOpt = $("cfgShuffleOpt").checked;
       const countVal = $("cfgCount").value;
       const mode = $("cfgMode").value;
-      const tier = $("cfgTier").value;
       const round = $("cfgRound").value;
 
       if (shuffleQ) pool = shuffleArray(pool);
@@ -1813,7 +1964,6 @@
 
       const modId = $("cfgModule").value;
       const docId = $("cfgDoc").value;
-      const tierLabel = tier === "danh-do" ? "Nâng cao" : tier === "nen-tang" ? "Nền tảng" : "Tổng hợp";
       const scopeName =
         docId !== "ALL"
           ? DOC_MAP[docId]?.shortTitle
@@ -1822,16 +1972,17 @@
             : round === "1"
               ? "Vòng 1 (7 VB)"
               : round === "2"
-                ? "Vòng 2 (14 VB)"
-                : "Cả 2 Vòng";
+                ? "Vòng 2 (13 VB)"
+                : "Cả 2 Vòng (20 VB)";
 
       startExamSession({
-        title: `Đề ${tierLabel}: ${scopeName} (${pool.length} câu)`,
+        title: `Đề Nâng cao: ${scopeName} (${pool.length} câu)`,
         mode,
         examTag: round === "1" && pool.length === 60 && mode === "exam" ? "mock-v1" : "",
         questions: pool,
         shuffleQuestions: false,
-        shuffleOptions: shuffleOpt
+        shuffleOptions: shuffleOpt,
+        timeLimitMinutes: Math.max(15, Math.round(pool.length * 1.5))
       });
     });
 
@@ -1852,13 +2003,6 @@
     });
 
     document.body.addEventListener("click", (e) => {
-      const tierBtn = e.target.closest("[data-dash-tier]");
-      if (tierBtn) {
-        dashTier = tierBtn.dataset.dashTier;
-        renderDashboard();
-        return;
-      }
-
       const roundBtn = e.target.closest("[data-dash-round]");
       if (roundBtn) {
         dashRound = roundBtn.dataset.dashRound;
@@ -1882,15 +2026,14 @@
       if (docBtn) {
         const docId = docBtn.dataset.practiceDoc;
         const doc = DOC_MAP[docId];
-        const tierPref = docBtn.dataset.practiceTier || dashTier;
-        startPracticeByDocIds([docId], doc ? `Luyện tập: ${doc.code} – ${doc.shortTitle}` : docId, tierPref);
+        startPracticeByDocIds([docId], doc ? `Luyện tập: ${doc.code} – ${doc.shortTitle}` : docId);
         return;
       }
 
       const dayDocsBtn = e.target.closest("[data-practice-day-docs]");
       if (dayDocsBtn) {
         const ids = dayDocsBtn.dataset.practiceDayDocs.split(",").filter(Boolean);
-        startPracticeByDocIds(ids, dayDocsBtn.dataset.dayTitle, "ALL");
+        startPracticeByDocIds(ids, dayDocsBtn.dataset.dayTitle);
         return;
       }
 

@@ -1,5215 +1,5232 @@
 window.EXAM_SETS = window.EXAM_SETS || [];
 
 window.EXAM_SETS.push({
-  id: "v1-de-1",
-  number: 4,
-  round: 1,
-  tier: "danh-do",
-  title: "Vòng 1 – Đề Nâng cao 1 (V1-A)",
-  subtitle: "200 câu nâng cao chuyên sâu 7 văn bản Hiểu biết chung",
-  description: "Đối chiếu nguyên văn 7 PDF gốc Vòng 1 (Luật Viên chức 129/2025, Luật CQĐP 72/2025, NĐ 27/232/233/234 năm 2026, NĐ 30/2020) với 5 dạng bẫy chống đoán mò và trích dẫn Điều/Khoản chi tiết.",
-  moduleIds: ["HP1"],
-  recommendedMinutes: 120,
-  questions: [
+  "id": "v1-de-1",
+  "number": 1,
+  "round": 1,
+  "tier": "danh-do",
+  "title": "Vòng 1 – Đề Nâng cao 1 (V1-A)",
+  "subtitle": "200 câu bám sát 100% phạm vi giới hạn Đề cương ôn tập Vòng 1 (7 văn bản Hiểu biết chung)",
+  "description": "Đối chiếu nguyên văn 7 PDF gốc Vòng 1 theo đúng phạm vi giới hạn Điều, Khoản, Phụ lục của Đề cương ôn tập CNTT III (Luật Viên chức 129/2025, Luật TCCQĐP 72/2025, NĐ 27/232/233/234 năm 2026, NĐ 30/2020) với 5 dạng bẫy chống đoán mò và trích dẫn chi tiết.",
+  "moduleIds": [
+    "HP1"
+  ],
+  "recommendedMinutes": 120,
+  "questions": [
     {
-      id: "V1A-001",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "to-hop",
-      question: "Theo Điều 1 Luật Viên chức số 129/2025/QH15, tổ hợp đặc điểm nào sau đây phản ánh ĐÚNG VÀ ĐỦ định nghĩa pháp lý về viên chức?",
-      options: [
+      "id": "V1A-001",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "to-hop",
+      "question": "Theo Điều 1 Luật Viên chức số 129/2025/QH15, tổ hợp đặc điểm nào sau đây phản ánh ĐÚNG VÀ ĐỦ định nghĩa pháp lý về viên chức?",
+      "options": [
+        "Công dân Việt Nam, được tuyển dụng theo chỉ tiêu biên chế hành chính giao hằng năm, làm việc tại đơn vị sự nghiệp công lập theo chế độ hợp đồng làm việc, chỉ được hưởng lương từ quỹ tiền lương của đơn vị sự nghiệp công lập.",
         "Công dân Việt Nam, được tuyển dụng theo ngạch chức danh nghề nghiệp, làm việc tại đơn vị sự nghiệp công lập theo quyết định bổ nhiệm, hưởng lương ngân sách nhà nước.",
-        "Công dân Việt Nam và người gốc Việt Nam định cư ở nước ngoài, được tuyển dụng theo vị trí việc làm tại đơn vị sự nghiệp công lập theo chế độ hợp đồng lao động, hưởng lương từ quỹ tiền lương của đơn vị sự nghiệp công lập.",
         "Công dân Việt Nam, được tuyển dụng theo vị trí việc làm, làm việc tại đơn vị sự nghiệp công lập theo chế độ hợp đồng làm việc, hưởng lương từ quỹ tiền lương của đơn vị và từ các nguồn thu hợp pháp khác theo quy định của pháp luật.",
-        "Công dân Việt Nam, được tuyển dụng theo chỉ tiêu biên chế hành chính giao hằng năm, làm việc tại đơn vị sự nghiệp công lập theo chế độ hợp đồng làm việc, chỉ được hưởng lương từ quỹ tiền lương của đơn vị sự nghiệp công lập."
+        "Công dân Việt Nam và người gốc Việt Nam định cư ở nước ngoài, được tuyển dụng theo vị trí việc làm tại đơn vị sự nghiệp công lập theo chế độ hợp đồng lao động, hưởng lương từ quỹ tiền lương của đơn vị sự nghiệp công lập."
       ],
-      answer: 2,
-      citation: "Điều 1 Luật Viên chức số 129/2025/QH15",
-      explanation: "Điều 1 Luật Viên chức 129/2025/QH15 xác định viên chức là công dân Việt Nam, được tuyển dụng theo vị trí việc làm, làm việc tại đơn vị sự nghiệp công lập theo chế độ hợp đồng làm việc, hưởng lương từ quỹ tiền lương của đơn vị sự nghiệp công lập và từ các nguồn thu hợp pháp khác theo quy định của pháp luật.",
-      distractorMap: {
-        0: "Sai vì Luật 129/2025 tuyển dụng theo vị trí việc làm và chế độ hợp đồng làm việc, không phải ngạch và quyết định bổ nhiệm.",
-        1: "Sai vì viên chức phải là công dân Việt Nam theo hợp đồng làm việc, không mở rộng sang người gốc Việt định cư ở nước ngoài.",
-        3: "Sai vì bẫy chữ 'chỉ được hưởng lương từ quỹ tiền lương'; Luật 129/2025 mở rộng thêm 'từ các nguồn thu hợp pháp khác'."
+      "answer": 2,
+      "citation": "Điều 1 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Điều 1 Luật Viên chức 129/2025/QH15 xác định viên chức là công dân Việt Nam, được tuyển dụng theo vị trí việc làm, làm việc tại đơn vị sự nghiệp công lập theo chế độ hợp đồng làm việc, hưởng lương từ quỹ tiền lương của đơn vị sự nghiệp công lập và từ các nguồn thu hợp pháp khác theo quy định của pháp luật.",
+      "distractorMap": {
+        "0": "Sai vì bẫy chữ 'chỉ được hưởng lương từ quỹ tiền lương'; Luật 129/2025 mở rộng thêm 'từ các nguồn thu hợp pháp khác'.",
+        "1": "Sai vì Luật 129/2025 tuyển dụng theo vị trí việc làm và chế độ hợp đồng làm việc, không phải ngạch và quyết định bổ nhiệm.",
+        "3": "Sai vì viên chức phải là công dân Việt Nam theo hợp đồng làm việc, không mở rộng sang người gốc Việt định cư ở nước ngoài."
       },
-      memoryTip: "4 trụ cột Điều 1 Luật 129/2025: Công dân VN + Vị trí việc làm + Hợp đồng làm việc + Quỹ lương ĐVSNCL & nguồn thu hợp pháp khác."
+      "memoryTip": "4 trụ cột Điều 1 Luật 129/2025: Công dân VN + Vị trí việc làm + Hợp đồng làm việc + Quỹ lương ĐVSNCL & nguồn thu hợp pháp khác."
     },
     {
-      id: "V1A-002",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Điều 3 Luật Viên chức số 129/2025/QH15 về nguyên tắc quản lý viên chức, nội dung nào sau đây KHÔNG được quy định trong Điều này?",
-      options: [
-        "Đẩy mạnh ứng dụng khoa học, công nghệ, chuyển đổi số; khuyến khích, bảo vệ viên chức đổi mới sáng tạo, dám đột phá vì lợi ích chung.",
-        "Thực hiện phân cấp, phân quyền, bảo đảm quyền tự chủ toàn diện của đơn vị sự nghiệp công lập gắn với trách nhiệm của người đứng đầu.",
-        "Thực hiện bình đẳng giới trong tuyển dụng, sử dụng, quản lý và phát triển đội ngũ viên chức tại đơn vị sự nghiệp công lập.",
-        "Bảo đảm cơ chế tập trung thống nhất về chỉ tiêu biên chế, phân bổ cứng tỷ lệ chức danh nghề nghiệp từ trung ương xuống mọi đơn vị."
-      ],
-      answer: 3,
-      citation: "Điều 3 Luật Viên chức số 129/2025/QH15",
-      explanation: "Điều 3 gồm 5 nguyên tắc quản lý viên chức: bảo đảm sự lãnh đạo của Đảng và quản lý của Nhà nước; tuyển dụng, sử dụng, quản lý theo VTVL và HĐLV; phân cấp, phân quyền và quyền tự chủ toàn diện gắn trách nhiệm người đứng đầu; bình đẳng giới; ứng dụng KH, CN, CĐS và bảo vệ người dám nghĩ, dám làm, dám đột phá. Không có nguyên tắc phân bổ cứng tỷ lệ chức danh nghề nghiệp từ trung ương.",
-      distractorMap: {
-        0: "Là quy định đúng tại Khoản 5 Điều 3 về ứng dụng khoa học, công nghệ, chuyển đổi số và bảo vệ viên chức đổi mới sáng tạo.",
-        1: "Là quy định đúng tại Khoản 3 Điều 3 về phân cấp, phân quyền và quyền tự chủ toàn diện gắn trách nhiệm người đứng đầu.",
-        2: "Là quy định đúng tại Khoản 4 Điều 3 về bảo đảm bình đẳng giới trong toàn bộ chu trình quản lý viên chức."
-      },
-      memoryTip: "5 nguyên tắc Điều 3: (1) Đảng–NN; (2) VTVL–HĐLV; (3) Tự chủ toàn diện–giải trình; (4) Bình đẳng giới; (5) KHCN–CĐS–dám đột phá."
-    },
-    {
-      id: "V1A-003",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 6 Điều 4 và Điều 31 Luật Viên chức số 129/2025/QH15, phạm vi và điều kiện thực hiện 'Điều động viên chức' được quy định chính xác như thế nào?",
-      options: [
-        "Chuyển viên chức từ đơn vị sự nghiệp công lập này sang đơn vị sự nghiệp công lập khác trong phạm vi quản lý, chỉ thực hiện theo quy định của Đảng hoặc pháp luật về hoạt động nghề nghiệp.",
-        "Chuyển viên chức giữa các phòng, ban, bộ phận chuyên môn trong cùng một đơn vị sự nghiệp công lập theo quyết định luân chuyển định kỳ hằng năm của người đứng đầu đơn vị trực tiếp sử dụng.",
-        "Chuyển viên chức từ đơn vị sự nghiệp công lập sang cơ quan hành chính nhà nước khác cấp, áp dụng khi có yêu cầu nhiệm vụ đột xuất do người đứng đầu đề xuất.",
-        "Cử viên chức thuộc quyền quản lý đến làm việc có thời hạn tại cơ quan, tổ chức, đơn vị sự nghiệp công lập khác ngoài phạm vi quản lý trên cơ sở thỏa thuận bằng văn bản giữa hai bên đơn vị."
-      ],
-      answer: 0,
-      citation: "Khoản 6 Điều 4 và Điều 31 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 6 Điều 4 và Điều 31 quy định chặt chẽ: Điều động là chuyển viên chức từ ĐVSNCL này sang ĐVSNCL khác trong phạm vi quản lý và CHỈ thực hiện trong các trường hợp theo quy định của Đảng hoặc theo quy định của pháp luật về hoạt động nghề nghiệp.",
-      distractorMap: {
-        1: "Sai vì việc chuyển giữa các bộ phận trong cùng một đơn vị là bố trí, phân công lại công việc nội bộ, không phải điều động.",
-        2: "Sai vì điều động viên chức chỉ diễn ra giữa các đơn vị sự nghiệp công lập trong phạm vi quản lý, không phải sang cơ quan hành chính.",
-        3: "Sai vì đây là khái niệm 'Biệt phái' tại Khoản 8 Điều 4 (cử đi làm việc tại cơ quan, tổ chức, ĐVSN khác theo yêu cầu nhiệm vụ)."
-      },
-      memoryTip: "Điều động = giữa 2 ĐVSNCL trong phạm vi quản lý + CHỈ theo quy định của Đảng hoặc pháp luật hoạt động nghề nghiệp."
-    },
-    {
-      id: "V1A-004",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 9 và Khoản 10 Điều 4 Luật Viên chức số 129/2025/QH15, điểm phân biệt cốt lõi giữa 'Từ chức' và 'Miễn nhiệm' đối với viên chức quản lý là gì?",
-      options: [
-        "Từ chức là việc cấp có thẩm quyền cho thôi giữ chức vụ quản lý đồng thời chấm dứt hợp đồng làm việc; miễn nhiệm là việc viên chức tự nguyện xin chuyển về vị trí chuyên môn nghiệp vụ.",
-        "Từ chức chỉ áp dụng đối với cấp phó người đứng đầu đơn vị sự nghiệp công lập khi có nguyện vọng cá nhân; miễn nhiệm chỉ áp dụng đối với người đứng đầu khi không hoàn thành nhiệm vụ.",
-        "Từ chức áp dụng khi viên chức quản lý đã hết thời hạn bổ nhiệm nhưng chủ động đề nghị không tái bổ nhiệm; miễn nhiệm áp dụng khi viên chức quản lý bị kỷ luật từ cảnh cáo trở lên.",
-        "Từ chức là việc viên chức quản lý tự nguyện xin thôi giữ chức vụ trước khi hết thời hạn bổ nhiệm; miễn nhiệm là cấp có thẩm quyền quyết định cho thôi giữ chức vụ khi chưa hết nhiệm kỳ."
-      ],
-      answer: 3,
-      citation: "Khoản 9 và Khoản 10 Điều 4 Luật Viên chức số 129/2025/QH15",
-      explanation: "Cả hai đều diễn ra 'khi chưa hết thời hạn bổ nhiệm' và áp dụng cho viên chức quản lý, nhưng 'Từ chức' xuất phát từ ý chí tự nguyện xin thôi của cá nhân viên chức quản lý (K9), còn 'Miễn nhiệm' là quyết định của cấp có thẩm quyền cho thôi giữ chức vụ quản lý (K10).",
-      distractorMap: {
-        0: "Sai vì đã đảo ngược chủ thể chủ động và gắn sai hệ quả đương nhiên chấm dứt hợp đồng làm việc vào khái niệm từ chức.",
-        1: "Sai vì Luật không phân chia đối tượng từ chức là cấp phó còn miễn nhiệm là người đứng đầu; cả hai đều áp dụng cho viên chức quản lý.",
-        2: "Sai vì cả từ chức và miễn nhiệm đều xảy ra khi CHƯA hết thời hạn bổ nhiệm, không phải đã hết thời hạn bổ nhiệm."
-      },
-      memoryTip: "Đều là 'chưa hết nhiệm kỳ': Từ chức = tự nguyện xin thôi; Miễn nhiệm = cấp có thẩm quyền quyết định cho thôi."
-    },
-    {
-      id: "V1A-005",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau theo Điều 5 và Điều 6 Luật Viên chức số 129/2025/QH15:\n(I) Đơn vị sự nghiệp công lập hoạt động không vì mục tiêu lợi nhuận, cung cấp dịch vụ công phục vụ xã hội và hỗ trợ thực hiện nhiệm vụ quản lý nhà nước.\n(II) Chính phủ quy định tiêu chí phân loại đơn vị sự nghiệp công lập đối với từng lĩnh vực sự nghiệp và chế độ quản lý bảo đảm tinh gọn, hiệu lực, hiệu quả.\n(III) Nhà nước có chính sách liên thông nguồn nhân lực giữa khu vực công và khu vực tư.\n(IV) Viên chức chỉ được bồi dưỡng khi chuẩn bị bổ nhiệm chức vụ quản lý hoặc nâng bậc nghề nghiệp.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Cả 04 nhận định đều đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng."
-      ],
-      answer: 1,
-      citation: "Khoản 1, Khoản 4 Điều 5 và Khoản 2, Khoản 3 Điều 6 Luật Viên chức số 129/2025/QH15",
-      explanation: "(I) Đúng theo K1 Điều 5; (II) Đúng theo K4 Điều 5; (III) Đúng theo K3 Điều 6; (IV) Sai vì K2 Điều 6 quy định viên chức phải được bồi dưỡng thường xuyên, định kỳ để nâng cao trình độ chuyên môn, nghiệp vụ đáp ứng yêu cầu thực hiện nhiệm vụ, không chỉ khi bổ nhiệm hay nâng bậc.",
-      distractorMap: {
-        0: "Sai vì nhận định (IV) thu hẹp sai đối tượng bồi dưỡng; K2 Điều 6 quy định bồi dưỡng thường xuyên, định kỳ.",
-        2: "Sai vì có tới 03 nhận định đúng là (I), (II) và (III), không chỉ có 01 nhận định.",
-        3: "Sai vì bỏ sót một trong ba nhận định đúng hoàn toàn nguyên văn tại Điều 5 và Điều 6."
-      },
-      memoryTip: "Điều 5–6 nhớ 2 điểm mới sáng giá: Hỗ trợ QLNN + Liên thông nhân lực công–tư + Bồi dưỡng thường xuyên, định kỳ."
-    },
-    {
-      id: "V1A-006",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Điều 7 Luật Viên chức số 129/2025/QH15, nội dung nào sau đây KHÔNG thuộc nhóm 'Nghĩa vụ chung của viên chức' mà thuộc điều luật khác?",
-      options: [
+      "id": "V1A-002",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 7 Luật Viên chức số 129/2025/QH15, nội dung nào sau đây KHÔNG thuộc nhóm 'Nghĩa vụ chung của viên chức' mà thuộc điều luật khác?",
+      "options": [
         "Báo cáo người có thẩm quyền khi phát hiện hành vi vi phạm pháp luật xảy ra trong đơn vị sự nghiệp công lập nơi mình công tác.",
         "Trung thành với Đảng Cộng sản Việt Nam, Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam; bảo vệ danh dự Tổ quốc và lợi ích quốc gia, dân tộc.",
-        "Bảo vệ bí mật nhà nước; giữ gìn và bảo vệ tài sản công, sử dụng hiệu quả, tiết kiệm tài sản được giao trong quá trình công tác.",
-        "Tu dưỡng, rèn luyện đạo đức nghề nghiệp, thực hiện đầy đủ quy tắc ứng xử của viên chức theo quy định của cơ quan có thẩm quyền."
+        "Tu dưỡng, rèn luyện đạo đức nghề nghiệp, thực hiện đầy đủ quy tắc ứng xử của viên chức theo quy định của cơ quan có thẩm quyền.",
+        "Bảo vệ bí mật nhà nước; giữ gìn và bảo vệ tài sản công, sử dụng hiệu quả, tiết kiệm tài sản được giao trong quá trình công tác."
       ],
-      answer: 0,
-      citation: "Điều 7 và Khoản 2 Điều 8 Luật Viên chức số 129/2025/QH15",
-      explanation: "Điều 7 gồm 5 nghĩa vụ chung (trung thành; đạo đức trong sáng mẫu mực; chấp hành đường lối Đảng và pháp luật; bảo vệ BMNN và tài sản công; tu dưỡng đạo đức nghề nghiệp và QTXU). Riêng nghĩa vụ 'báo cáo người có thẩm quyền khi phát hiện hành vi vi phạm pháp luật trong đơn vị' nằm ở Khoản 2 Điều 8 (Nghĩa vụ trong hoạt động nghề nghiệp).",
-      distractorMap: {
-        1: "Thuộc Khoản 1 Điều 7 về nghĩa vụ chung trung thành với Đảng, Nhà nước và bảo vệ lợi ích quốc gia, dân tộc.",
-        2: "Thuộc Khoản 4 Điều 7 về nghĩa vụ chung bảo vệ bí mật nhà nước và sử dụng tiết kiệm, hiệu quả tài sản công.",
-        3: "Thuộc Khoản 5 Điều 7 về nghĩa vụ chung tu dưỡng đạo đức nghề nghiệp và chấp hành quy tắc ứng xử."
+      "answer": 0,
+      "citation": "Điều 7 và Khoản 2 Điều 8 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Điều 7 gồm 5 nghĩa vụ chung (trung thành; đạo đức trong sáng mẫu mực; chấp hành đường lối Đảng và pháp luật; bảo vệ BMNN và tài sản công; tu dưỡng đạo đức nghề nghiệp và QTXU). Riêng nghĩa vụ 'báo cáo người có thẩm quyền khi phát hiện hành vi vi phạm pháp luật trong đơn vị' nằm ở Khoản 2 Điều 8 (Nghĩa vụ trong hoạt động nghề nghiệp).",
+      "distractorMap": {
+        "1": "Thuộc Khoản 1 Điều 7 về nghĩa vụ chung trung thành với Đảng, Nhà nước và bảo vệ lợi ích quốc gia, dân tộc.",
+        "2": "Thuộc Khoản 5 Điều 7 về nghĩa vụ chung tu dưỡng đạo đức nghề nghiệp và chấp hành quy tắc ứng xử.",
+        "3": "Thuộc Khoản 4 Điều 7 về nghĩa vụ chung bảo vệ bí mật nhà nước và sử dụng tiết kiệm, hiệu quả tài sản công."
       },
-      memoryTip: "Điều 7 (chung) = Trung thành, Đạo đức, Chấp hành, BMNN–Tài sản công, QTXU. Báo cáo vi phạm trong đơn vị nằm ở Điều 8!"
+      "memoryTip": "Điều 7 (chung) = Trung thành, Đạo đức, Chấp hành, BMNN–Tài sản công, QTXU. Báo cáo vi phạm trong đơn vị nằm ở Điều 8!"
     },
     {
-      id: "V1A-007",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Điểm mới mang tính kiểm soát quản lý chặt chẽ tại Khoản 5 Điều 8 Luật Viên chức số 129/2025/QH15 khi đặt cạnh quyền ký hợp đồng ngoài đơn vị tại Điều 13 là gì?",
-      options: [
-        "Viên chức được ký kết đồng thời tối đa 02 hợp đồng làm việc với 02 đơn vị sự nghiệp công lập cùng ngành nếu được cả hai người đứng đầu đồng ý bằng văn bản.",
-        "Viên chức giữ chức vụ quản lý mới bị giới hạn ký 01 hợp đồng làm việc, còn viên chức chuyên môn được ký nhiều hợp đồng làm việc theo giờ.",
+      "id": "V1A-003",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Điểm mới mang tính kiểm soát quản lý chặt chẽ tại Khoản 5 Điều 8 Luật Viên chức số 129/2025/QH15 khi đặt cạnh quyền ký hợp đồng ngoài đơn vị tại Điều 13 là gì?",
+      "options": [
         "Viên chức chỉ được ký kết hợp đồng làm việc và hợp đồng lao động với duy nhất 01 đơn vị sự nghiệp công lập, cấm mọi hợp đồng dịch vụ bên ngoài.",
-        "Viên chức chỉ được ký kết hợp đồng làm việc với 01 đơn vị sự nghiệp công lập và chịu sự quản lý của đơn vị sự nghiệp công lập đó."
+        "Viên chức được ký kết đồng thời tối đa 02 hợp đồng làm việc với 02 đơn vị sự nghiệp công lập cùng ngành nếu được cả hai người đứng đầu đồng ý bằng văn bản.",
+        "Viên chức chỉ được ký kết hợp đồng làm việc với 01 đơn vị sự nghiệp công lập và chịu sự quản lý của đơn vị sự nghiệp công lập đó.",
+        "Viên chức giữ chức vụ quản lý mới bị giới hạn ký 01 hợp đồng làm việc, còn viên chức chuyên môn được ký nhiều hợp đồng làm việc theo giờ."
       ],
-      answer: 3,
-      citation: "Khoản 5 Điều 8 và Khoản 1 Điều 13 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 5 Điều 8 khẳng định ranh giới rõ ràng: Viên chức CHỈ được ký kết HỢP ĐỒNG LÀM VIỆC với 01 đơn vị sự nghiệp công lập và chịu sự quản lý của đơn vị đó; còn các hợp đồng làm thêm bên ngoài theo Khoản 1 Điều 13 là HỢP ĐỒNG LAO ĐỘNG hoặc HỢP ĐỒNG DỊCH VỤ.",
-      distractorMap: {
-        0: "Sai vì Luật tuyệt đối không cho phép ký đồng thời 02 hợp đồng làm việc tại 02 đơn vị sự nghiệp công lập khác nhau.",
-        1: "Sai vì giới hạn chỉ ký 01 hợp đồng làm việc tại Khoản 5 Điều 8 áp dụng thống nhất cho mọi viên chức, không phân biệt quản lý hay chuyên môn.",
-        2: "Sai vì Khoản 1 Điều 13 cho phép ký hợp đồng lao động hoặc hợp đồng dịch vụ với tổ chức khác nếu đủ điều kiện luật định."
+      "answer": 2,
+      "citation": "Khoản 5 Điều 8 và Khoản 1 Điều 13 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 5 Điều 8 khẳng định ranh giới rõ ràng: Viên chức CHỈ được ký kết HỢP ĐỒNG LÀM VIỆC với 01 đơn vị sự nghiệp công lập và chịu sự quản lý của đơn vị đó; còn các hợp đồng làm thêm bên ngoài theo Khoản 1 Điều 13 là HỢP ĐỒNG LAO ĐỘNG hoặc HỢP ĐỒNG DỊCH VỤ.",
+      "distractorMap": {
+        "0": "Sai vì Khoản 1 Điều 13 cho phép ký hợp đồng lao động hoặc hợp đồng dịch vụ với tổ chức khác nếu đủ điều kiện luật định.",
+        "1": "Sai vì Luật tuyệt đối không cho phép ký đồng thời 02 hợp đồng làm việc tại 02 đơn vị sự nghiệp công lập khác nhau.",
+        "3": "Sai vì giới hạn chỉ ký 01 hợp đồng làm việc tại Khoản 5 Điều 8 áp dụng thống nhất cho mọi viên chức, không phân biệt quản lý hay chuyên môn."
       },
-      memoryTip: "Tách bạch 2 loại hợp đồng: Hợp đồng LÀM VIỆC = chỉ 01 ĐVSNCL (K5 Điều 8); Hợp đồng LAO ĐỘNG/DỊCH VỤ = được ký thêm bên ngoài (K1 Điều 13)."
+      "memoryTip": "Tách bạch 2 loại hợp đồng: Hợp đồng LÀM VIỆC = chỉ 01 ĐVSNCL (K5 Điều 8); Hợp đồng LAO ĐỘNG/DỊCH VỤ = được ký thêm bên ngoài (K1 Điều 13)."
     },
     {
-      id: "V1A-008",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "So với Luật Viên chức năm 2010, nghĩa vụ đặc thù mới nào sau đây được bổ sung trực tiếp vào Điều 9 Luật Viên chức số 129/2025/QH15 dành riêng cho viên chức quản lý?",
-      options: [
-        "Trực tiếp thực hiện toàn bộ quy trình thẩm định hồ sơ chuyên môn và ký thay người đứng đầu mọi văn bản hành chính của đơn vị sự nghiệp công lập thuộc lĩnh vực phân công.",
-        "Thường xuyên rà soát, chuẩn hóa quy trình nội bộ để cắt giảm tối đa thủ tục hành chính (nếu có); lãnh đạo, chỉ đạo, chịu trách nhiệm giải quyết thủ tục hành chính của đơn vị.",
+      "id": "V1A-004",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với Luật Viên chức năm 2010, nghĩa vụ đặc thù mới nào sau đây được bổ sung trực tiếp vào Điều 9 Luật Viên chức số 129/2025/QH15 dành riêng cho viên chức quản lý?",
+      "options": [
+        "Bắt buộc công khai toàn bộ thu nhập tăng thêm, hợp đồng lao động và hợp đồng dịch vụ ngoài giờ của tất cả viên chức thuộc phạm vi quản lý trên Cổng thông tin điện tử cấp tỉnh.",
         "Tổ chức đánh giá, xếp loại chất lượng hằng tuần đối với từng bộ phận trực thuộc và lập danh sách cắt giảm tối thiểu 10% nhân sự không đạt tiến độ công việc vào cuối mỗi năm.",
-        "Bắt buộc công khai toàn bộ thu nhập tăng thêm, hợp đồng lao động và hợp đồng dịch vụ ngoài giờ của tất cả viên chức thuộc phạm vi quản lý trên Cổng thông tin điện tử cấp tỉnh."
+        "Thường xuyên rà soát, chuẩn hóa quy trình nội bộ để cắt giảm tối đa thủ tục hành chính (nếu có); lãnh đạo, chỉ đạo, chịu trách nhiệm giải quyết thủ tục hành chính của đơn vị.",
+        "Trực tiếp thực hiện toàn bộ quy trình thẩm định hồ sơ chuyên môn và ký thay người đứng đầu mọi văn bản hành chính của đơn vị sự nghiệp công lập thuộc lĩnh vực phân công."
       ],
-      answer: 1,
-      citation: "Khoản 5 Điều 9 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 5 Điều 9 Luật Viên chức 129/2025/QH15 bổ sung nghĩa vụ mới rất thực tiễn cho viên chức quản lý: 'Thường xuyên rà soát, chuẩn hóa quy trình nội bộ để cắt giảm tối đa thủ tục hành chính (nếu có); lãnh đạo, chỉ đạo, chịu trách nhiệm về việc giải quyết thủ tục hành chính của đơn vị thuộc phạm vi quản lý'.",
-      distractorMap: {
-        0: "Sai vì viên chức quản lý lãnh đạo, chỉ đạo, kiểm tra đôn đốc, không có nghĩa vụ trực tiếp thẩm định và ký thay toàn bộ văn bản.",
-        2: "Sai vì không có quy định đánh giá hằng tuần hay chỉ tiêu cắt giảm cứng 10% nhân sự trong Luật Viên chức 129/2025.",
-        3: "Sai vì Luật không quy định nghĩa vụ công khai hợp đồng dịch vụ ngoài giờ của tất cả viên chức lên Cổng thông tin cấp tỉnh."
+      "answer": 2,
+      "citation": "Khoản 5 Điều 9 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 5 Điều 9 Luật Viên chức 129/2025/QH15 bổ sung nghĩa vụ mới rất thực tiễn cho viên chức quản lý: 'Thường xuyên rà soát, chuẩn hóa quy trình nội bộ để cắt giảm tối đa thủ tục hành chính (nếu có); lãnh đạo, chỉ đạo, chịu trách nhiệm về việc giải quyết thủ tục hành chính của đơn vị thuộc phạm vi quản lý'.",
+      "distractorMap": {
+        "0": "Sai vì Luật không quy định nghĩa vụ công khai hợp đồng dịch vụ ngoài giờ của tất cả viên chức lên Cổng thông tin cấp tỉnh.",
+        "1": "Sai vì không có quy định đánh giá hằng tuần hay chỉ tiêu cắt giảm cứng 10% nhân sự trong Luật Viên chức 129/2025.",
+        "3": "Sai vì viên chức quản lý lãnh đạo, chỉ đạo, kiểm tra đôn đốc, không có nghĩa vụ trực tiếp thẩm định và ký thay toàn bộ văn bản."
       },
-      memoryTip: "Khoản 5 Điều 9 (mới): Viên chức quản lý phải rà soát, chuẩn hóa quy trình nội bộ để cắt giảm tối đa thủ tục hành chính."
+      "memoryTip": "Khoản 5 Điều 9 (mới): Viên chức quản lý phải rà soát, chuẩn hóa quy trình nội bộ để cắt giảm tối đa thủ tục hành chính."
     },
     {
-      id: "V1A-009",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về 'Quyền của viên chức về hoạt động nghề nghiệp' và 'Những việc viên chức không được làm' theo Điều 10 và Điều 11 Luật Viên chức số 129/2025/QH15:\n(I) Viên chức được từ chối thực hiện công việc hoặc nhiệm vụ nếu cho rằng công việc hoặc nhiệm vụ đó trái với quy định của pháp luật.\n(II) Viên chức không được có hành vi phân biệt đối xử dân tộc, giới tính, độ tuổi, khuyết tật, tôn giáo, tín ngưỡng, thành phần xã hội dưới mọi hình thức trong thực hiện nhiệm vụ.\n(III) Viên chức không được tham gia đình công, gây bè phái, mất đoàn kết hoặc đăng tải thông tin sai lệch làm ảnh hưởng hình ảnh, uy tín của đơn vị.\n(IV) Viên chức không có quyền xem xét loại trừ, miễn, giảm trách nhiệm khi thực hiện nhiệm vụ vì mọi sai sót nghề nghiệp đều phải chịu kỷ luật hành chính.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
+      "id": "V1A-005",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về 'Quyền của viên chức về hoạt động nghề nghiệp' và 'Những việc viên chức không được làm' theo Điều 10 và Điều 11 Luật Viên chức số 129/2025/QH15:\n(I) Viên chức được từ chối thực hiện công việc hoặc nhiệm vụ nếu cho rằng công việc hoặc nhiệm vụ đó trái với quy định của pháp luật.\n(II) Viên chức không được có hành vi phân biệt đối xử dân tộc, giới tính, độ tuổi, khuyết tật, tôn giáo, tín ngưỡng, thành phần xã hội dưới mọi hình thức trong thực hiện nhiệm vụ.\n(III) Viên chức không được tham gia đình công, gây bè phái, mất đoàn kết hoặc đăng tải thông tin sai lệch làm ảnh hưởng hình ảnh, uy tín của đơn vị.\n(IV) Viên chức không có quyền xem xét loại trừ, miễn, giảm trách nhiệm khi thực hiện nhiệm vụ vì mọi sai sót nghề nghiệp đều phải chịu kỷ luật hành chính.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(II) và (IV).",
         "(I), (II) và (III).",
-        "(I) và (III).",
         "(I), (II), (III) và (IV).",
-        "(II) và (IV)."
+        "(I) và (III)."
       ],
-      answer: 0,
-      citation: "Khoản 1, Khoản 5 Điều 10 và Khoản 6, Khoản 8 Điều 11 Luật Viên chức số 129/2025/QH15",
-      explanation: "(I) Đúng theo K6 Điều 11; (II) Đúng theo K5 Điều 10; (III) Đúng theo K1 Điều 10; (IV) Sai hoàn toàn vì K8 Điều 11 và Điều 34 ghi nhận quyền được xem xét loại trừ, miễn, giảm trách nhiệm của viên chức.",
-      distractorMap: {
-        1: "Sai vì bỏ sót nhận định (II) là quy định chống phân biệt đối xử mới tại Khoản 5 Điều 10.",
-        2: "Sai vì bao gồm cả nhận định (IV) không đúng với cơ chế loại trừ, miễn, giảm trách nhiệm.",
-        3: "Sai vì nhận định (IV) trái trực tiếp với Khoản 8 Điều 11 và Điều 34 Luật Viên chức 129/2025."
+      "answer": 1,
+      "citation": "Khoản 1, Khoản 5 Điều 10 và Khoản 6, Khoản 8 Điều 11 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) Đúng theo K6 Điều 11; (II) Đúng theo K5 Điều 10; (III) Đúng theo K1 Điều 10; (IV) Sai hoàn toàn vì K8 Điều 11 và Điều 34 ghi nhận quyền được xem xét loại trừ, miễn, giảm trách nhiệm của viên chức.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) trái trực tiếp với Khoản 8 Điều 11 và Điều 34 Luật Viên chức 129/2025.",
+        "2": "Sai vì bao gồm cả nhận định (IV) không đúng với cơ chế loại trừ, miễn, giảm trách nhiệm.",
+        "3": "Sai vì bỏ sót nhận định (II) là quy định chống phân biệt đối xử mới tại Khoản 5 Điều 10."
       },
-      memoryTip: "Điều 10 K5: Cấm phân biệt 7 yếu tố (dân tộc, giới tính, độ tuổi, khuyết tật, tôn giáo, tín ngưỡng, thành phần xã hội); Điều 11 K6–8: từ chối việc trái PL + được loại trừ/miễn/giảm trách nhiệm."
+      "memoryTip": "Điều 10 K5: Cấm phân biệt 7 yếu tố (dân tộc, giới tính, độ tuổi, khuyết tật, tôn giáo, tín ngưỡng, thành phần xã hội); Điều 11 K6–8: từ chối việc trái PL + được loại trừ/miễn/giảm trách nhiệm."
     },
     {
-      id: "V1A-010",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Ông A là Giám đốc một Trung tâm sự nghiệp công lập thuộc Sở KH&CN tỉnh X. Ngoài giờ làm việc, một doanh nghiệp công nghệ (không thuộc phạm vi quản lý hay đấu thầu của Trung tâm) mời ông A ký hợp đồng dịch vụ tư vấn kiến trúc phần mềm. Hợp đồng làm việc của ông A chưa có thỏa thuận về nội dung này. Theo Khoản 1 Điều 13 Luật Viên chức số 129/2025/QH15, ông A phải thực hiện thủ tục nào?",
-      options: [
-        "Không được phép ký hợp đồng dịch vụ dưới bất kỳ hình thức nào vì Luật Viên chức 129/2025 chỉ mở rộng quyền này cho viên chức không giữ chức vụ quản lý.",
-        "Phải được sự đồng ý bằng văn bản của cấp trên quản lý trực tiếp trước khi ký hợp đồng dịch vụ với doanh nghiệp công nghệ đó.",
+      "id": "V1A-006",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Ông A là Giám đốc một Trung tâm sự nghiệp công lập thuộc Sở KH&CN tỉnh X. Ngoài giờ làm việc, một doanh nghiệp công nghệ (không thuộc phạm vi quản lý hay đấu thầu của Trung tâm) mời ông A ký hợp đồng dịch vụ tư vấn kiến trúc phần mềm. Hợp đồng làm việc của ông A chưa có thỏa thuận về nội dung này. Theo Khoản 1 Điều 13 Luật Viên chức số 129/2025/QH15, ông A phải thực hiện thủ tục nào?",
+      "options": [
         "Chỉ cần thông báo miệng trong cuộc họp giao ban tập thể lãnh đạo Trung tâm vì pháp luật về ngành, lĩnh vực không cấm và không có xung đột lợi ích.",
+        "Phải được sự đồng ý bằng văn bản của cấp trên quản lý trực tiếp trước khi ký hợp đồng dịch vụ với doanh nghiệp công nghệ đó.",
+        "Không được phép ký hợp đồng dịch vụ dưới bất kỳ hình thức nào vì Luật Viên chức 129/2025 chỉ mở rộng quyền này cho viên chức không giữ chức vụ quản lý.",
         "Tự mình ký văn bản chấp thuận với tư cách người đứng đầu đơn vị sự nghiệp công lập rồi báo cáo sau cho Sở KH&CN vào kỳ đánh giá cuối năm."
       ],
-      answer: 1,
-      citation: "Khoản 1 Điều 13 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 1 Điều 13 quy định: trường hợp chưa có thỏa thuận trong hợp đồng làm việc thì viên chức phải được sự đồng ý bằng văn bản của người đứng đầu ĐVSNCL; RIÊNG đối với người đứng đầu ĐVSNCL thì phải được sự đồng ý bằng văn bản của cấp trên quản lý trực tiếp.",
-      distractorMap: {
-        0: "Sai vì Khoản 1 Điều 13 không cấm người đứng đầu ĐVSNCL ký hợp đồng dịch vụ mà quy định rõ thẩm quyền chấp thuận là cấp trên trực tiếp.",
-        2: "Sai vì Luật yêu cầu bắt buộc 'sự đồng ý bằng văn bản' khi trong hợp đồng làm việc chưa có thỏa thuận.",
-        3: "Sai vì người đứng đầu ĐVSNCL không thể tự ký văn bản chấp thuận cho chính mình mà phải xin ý kiến cấp trên quản lý trực tiếp."
+      "answer": 1,
+      "citation": "Khoản 1 Điều 13 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1 Điều 13 quy định: trường hợp chưa có thỏa thuận trong hợp đồng làm việc thì viên chức phải được sự đồng ý bằng văn bản của người đứng đầu ĐVSNCL; RIÊNG đối với người đứng đầu ĐVSNCL thì phải được sự đồng ý bằng văn bản của cấp trên quản lý trực tiếp.",
+      "distractorMap": {
+        "0": "Sai vì Luật yêu cầu bắt buộc 'sự đồng ý bằng văn bản' khi trong hợp đồng làm việc chưa có thỏa thuận.",
+        "2": "Sai vì Khoản 1 Điều 13 không cấm người đứng đầu ĐVSNCL ký hợp đồng dịch vụ mà quy định rõ thẩm quyền chấp thuận là cấp trên trực tiếp.",
+        "3": "Sai vì người đứng đầu ĐVSNCL không thể tự ký văn bản chấp thuận cho chính mình mà phải xin ý kiến cấp trên quản lý trực tiếp."
       },
-      memoryTip: "Chưa thỏa thuận trong HĐLV: Viên chức thường -> xin văn bản Người đứng đầu ĐVSNCL; Người đứng đầu ĐVSNCL -> xin văn bản Cấp trên quản lý trực tiếp."
+      "memoryTip": "Chưa thỏa thuận trong HĐLV: Viên chức thường -> xin văn bản Người đứng đầu ĐVSNCL; Người đứng đầu ĐVSNCL -> xin văn bản Cấp trên quản lý trực tiếp."
     },
     {
-      id: "V1A-011",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Điểm thay đổi mang tính đột phá tại Khoản 3 Điều 13 Luật Viên chức số 129/2025/QH15 so với Điều 14 Luật Viên chức năm 2010 về quyền tham gia hoạt động kinh doanh của viên chức là gì?",
-      options: [
+      "id": "V1A-007",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Điểm thay đổi mang tính đột phá tại Khoản 3 Điều 13 Luật Viên chức số 129/2025/QH15 so với Điều 14 Luật Viên chức năm 2010 về quyền tham gia hoạt động kinh doanh của viên chức là gì?",
+      "options": [
         "Mở rộng quyền: viên chức được góp vốn, tham gia quản lý, điều hành doanh nghiệp, HTX, bệnh viện, cơ sở giáo dục, tổ chức NCKH ngoài công lập, trừ trường hợp pháp luật liên quan quy định khác.",
-        "Chỉ cho phép viên chức tại các tổ chức khoa học và công nghệ công lập được góp vốn không tham gia quản lý điều hành, còn viên chức thuộc các lĩnh vực sự nghiệp khác bị cấm hoàn toàn.",
         "Thu hẹp phạm vi hoạt động ngoài công lập: viên chức không còn được góp vốn vào doanh nghiệp tư nhân mà chỉ được gửi tiết kiệm, mua trái phiếu và đầu tư chứng khoán niêm yết trên sàn.",
-        "Cho phép mọi viên chức toàn quyền thành lập và làm người đại diện theo pháp luật cho doanh nghiệp tư nhân trong lĩnh vực đang phụ trách mà không chịu ràng buộc của Luật Phòng, chống tham nhũng."
+        "Cho phép mọi viên chức toàn quyền thành lập và làm người đại diện theo pháp luật cho doanh nghiệp tư nhân trong lĩnh vực đang phụ trách mà không chịu ràng buộc của Luật Phòng, chống tham nhũng.",
+        "Chỉ cho phép viên chức tại các tổ chức khoa học và công nghệ công lập được góp vốn không tham gia quản lý điều hành, còn viên chức thuộc các lĩnh vực sự nghiệp khác bị cấm hoàn toàn."
       ],
-      answer: 0,
-      citation: "Khoản 3 và Khoản 5 Điều 13 Luật Viên chức số 129/2025/QH15",
-      explanation: "Luật Viên chức năm 2010 chỉ cho phép viên chức 'góp vốn nhưng không tham gia quản lý, điều hành'. Khoản 3 Điều 13 Luật 129/2025 mở rộng cho phép viên chức được góp vốn, tham gia quản lý, điều hành doanh nghiệp, HTX, bệnh viện, cơ sở giáo dục, tổ chức NCKH ngoài công lập, trừ trường hợp pháp luật về PCTN, doanh nghiệp hoặc ngành, lĩnh vực có quy định khác.",
-      distractorMap: {
-        1: "Sai vì Khoản 3 áp dụng chung cho viên chức, còn Khoản 5 bổ sung thêm quyền đặc thù cho lĩnh vực KH&CN và giáo dục đại học công lập.",
-        2: "Sai vì Luật 129/2025 mở rộng chứ không thu hẹp quyền góp vốn và hoạt động kinh doanh của viên chức.",
-        3: "Sai vì Khoản 3 Điều 13 đặt rõ điều kiện loại trừ 'trừ trường hợp pháp luật về phòng, chống tham nhũng, pháp luật về doanh nghiệp hoặc pháp luật về ngành, lĩnh vực có quy định khác'."
+      "answer": 0,
+      "citation": "Khoản 3 và Khoản 5 Điều 13 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Luật Viên chức năm 2010 chỉ cho phép viên chức 'góp vốn nhưng không tham gia quản lý, điều hành'. Khoản 3 Điều 13 Luật 129/2025 mở rộng cho phép viên chức được góp vốn, tham gia quản lý, điều hành doanh nghiệp, HTX, bệnh viện, cơ sở giáo dục, tổ chức NCKH ngoài công lập, trừ trường hợp pháp luật về PCTN, doanh nghiệp hoặc ngành, lĩnh vực có quy định khác.",
+      "distractorMap": {
+        "1": "Sai vì Luật 129/2025 mở rộng chứ không thu hẹp quyền góp vốn và hoạt động kinh doanh của viên chức.",
+        "2": "Sai vì Khoản 3 Điều 13 đặt rõ điều kiện loại trừ 'trừ trường hợp pháp luật về phòng, chống tham nhũng, pháp luật về doanh nghiệp hoặc pháp luật về ngành, lĩnh vực có quy định khác'.",
+        "3": "Sai vì Khoản 3 áp dụng chung cho viên chức, còn Khoản 5 bổ sung thêm quyền đặc thù cho lĩnh vực KH&CN và giáo dục đại học công lập."
       },
-      memoryTip: "Luật cũ 2010: góp vốn, KHÔNG quản lý điều hành -> Luật mới 129/2025: góp vốn + ĐƯỢC tham gia quản lý, điều hành (nếu PL PCTN/DN/ngành không cấm)."
+      "memoryTip": "Luật cũ 2010: góp vốn, KHÔNG quản lý điều hành -> Luật mới 129/2025: góp vốn + ĐƯỢC tham gia quản lý, điều hành (nếu PL PCTN/DN/ngành không cấm)."
     },
     {
-      id: "V1A-012",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 Điều 14 Luật Viên chức số 129/2025/QH15, trường hợp do yêu cầu công việc mà viên chức không sử dụng hoặc sử dụng không hết số ngày nghỉ hằng năm thì việc thanh toán tiền cho những ngày không nghỉ phải tuân thủ căn cứ nào?",
-      options: [
+      "id": "V1A-008",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 Điều 14 Luật Viên chức số 129/2025/QH15, trường hợp do yêu cầu công việc mà viên chức không sử dụng hoặc sử dụng không hết số ngày nghỉ hằng năm thì việc thanh toán tiền cho những ngày không nghỉ phải tuân thủ căn cứ nào?",
+      "options": [
         "Bắt buộc bảo lưu toàn bộ số ngày nghỉ phép chưa sử dụng cộng dồn sang tối đa 03 năm công tác liên tiếp và tuyệt đối không được quy đổi thanh toán bằng tiền.",
         "Được thanh toán một khoản tiền cho những ngày không nghỉ theo quy chế chi tiêu nội bộ của đơn vị và phù hợp với khả năng tài chính của đơn vị.",
         "Được ngân sách nhà nước cấp bổ sung thanh toán bắt buộc ở mức 300% tiền lương cơ bản cho từng ngày phép chưa sử dụng.",
         "Chỉ được xem xét thanh toán bằng tiền cho những ngày chưa nghỉ đối với viên chức làm việc tại vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn hoặc ngành độc hại."
       ],
-      answer: 1,
-      citation: "Khoản 1 Điều 14 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 1 Điều 14 quy định rõ: trường hợp do yêu cầu công việc, viên chức không sử dụng hoặc sử dụng không hết số ngày nghỉ hằng năm thì được thanh toán một khoản tiền cho những ngày không nghỉ 'theo quy chế chi tiêu nội bộ của đơn vị và phù hợp với khả năng tài chính của đơn vị'.",
-      distractorMap: {
-        0: "Sai vì Luật cho phép thanh toán bằng tiền cho những ngày không nghỉ do yêu cầu công việc chứ không cấm quy đổi.",
-        2: "Sai vì Luật không ấn định mức 300% hay bắt buộc ngân sách nhà nước cấp bổ sung khoản thanh toán này.",
-        3: "Sai vì đây là nhầm lẫn với chính sách ưu đãi vùng khó khăn tại Khoản 3 Điều 12; Khoản 1 Điều 14 áp dụng chung cho viên chức."
+      "answer": 1,
+      "citation": "Khoản 1 Điều 14 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1 Điều 14 quy định rõ: trường hợp do yêu cầu công việc, viên chức không sử dụng hoặc sử dụng không hết số ngày nghỉ hằng năm thì được thanh toán một khoản tiền cho những ngày không nghỉ 'theo quy chế chi tiêu nội bộ của đơn vị và phù hợp với khả năng tài chính của đơn vị'.",
+      "distractorMap": {
+        "0": "Sai vì Luật cho phép thanh toán bằng tiền cho những ngày không nghỉ do yêu cầu công việc chứ không cấm quy đổi.",
+        "2": "Sai vì Luật không ấn định mức 300% hay bắt buộc ngân sách nhà nước cấp bổ sung khoản thanh toán này.",
+        "3": "Sai vì đây là nhầm lẫn với chính sách ưu đãi vùng khó khăn tại Khoản 3 Điều 12; Khoản 1 Điều 14 áp dụng chung cho viên chức."
       },
-      memoryTip: "Thanh toán ngày phép chưa nghỉ (K1 Điều 14): 2 điều kiện đi liền = Quy chế chi tiêu nội bộ + Phù hợp khả năng tài chính của đơn vị."
+      "memoryTip": "Thanh toán ngày phép chưa nghỉ (K1 Điều 14): 2 điều kiện đi liền = Quy chế chi tiêu nội bộ + Phù hợp khả năng tài chính của đơn vị."
     },
     {
-      id: "V1A-013",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Điều 15 Luật Viên chức số 129/2025/QH15, việc tuyển dụng viên chức phải căn cứ vào ĐẦY ĐỦ các yếu tố nào sau đây?",
-      options: [
-        "Nhu cầu thực tế của đơn vị sự nghiệp công lập, vị trí việc làm, quỹ tiền lương và nguồn thu hợp pháp khác của đơn vị sự nghiệp công lập.",
-        "Nhu cầu công việc, vị trí việc làm, tiêu chuẩn chức danh nghề nghiệp và quỹ tiền lương của đơn vị sự nghiệp công lập.",
-        "Chỉ tiêu biên chế sự nghiệp do Hội đồng nhân dân cấp tỉnh giao hằng năm, đề án cơ cấu hạng chức danh nghề nghiệp và kế hoạch ngân sách trung hạn.",
-        "Nhu cầu thực tế của cơ quan quản lý cấp trên trực tiếp, danh mục vị trí việc làm khung của Chính phủ và mức độ tự chủ chi đầu tư của đơn vị sự nghiệp."
-      ],
-      answer: 0,
-      citation: "Điều 15 Luật Viên chức số 129/2025/QH15",
-      explanation: "Điều 15 Luật 129/2025 quy định 4 căn cứ tuyển dụng: (1) nhu cầu thực tế của ĐVSNCL; (2) vị trí việc làm; (3) quỹ tiền lương; (4) nguồn thu hợp pháp khác của ĐVSNCL. Bỏ yếu tố 'tiêu chuẩn chức danh nghề nghiệp' của Luật cũ 2010 và bổ sung 'nguồn thu hợp pháp khác'.",
-      distractorMap: {
-        1: "Sai vì đây là nguyên văn cũ của Luật Viên chức 2010 (có 'tiêu chuẩn chức danh nghề nghiệp', thiếu 'nguồn thu hợp pháp khác').",
-        2: "Sai vì Luật 129/2025 không dùng khái niệm 'cơ cấu hạng chức danh nghề nghiệp' làm căn cứ tuyển dụng tại Điều 15.",
-        3: "Sai vì căn cứ phải là nhu cầu thực tế của chính ĐVSNCL và quỹ tiền lương + nguồn thu hợp pháp khác, không phải mức tự chủ chi đầu tư."
-      },
-      memoryTip: "Điều 15 Luật 129/2025: Nhu cầu thực tế ĐVSNCL + VTVL + Quỹ tiền lương + Nguồn thu hợp pháp khác (bỏ chữ 'tiêu chuẩn chức danh nghề nghiệp')."
-    },
-    {
-      id: "V1A-014",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Ông B hiện đang là công chức chuyên ngành CNTT thuộc Văn phòng UBND tỉnh X. Trung tâm Chuyển đổi số thuộc Sở KH&CN có nhu cầu bố trí ông B sang làm viên chức tại vị trí việc làm phù hợp và ông B đáp ứng đầy đủ tiêu chuẩn, điều kiện của vị trí việc làm đó. Theo Khoản 3 Điều 17 Luật Viên chức số 129/2025/QH15, quy trình chuyển ông B sang làm viên chức được thực hiện như thế nào?",
-      options: [
-        "Bắt buộc phải thực hiện đầy đủ thủ tục tiếp nhận vào làm viên chức thuộc nhóm chuyên gia, nhà khoa học, người có kinh nghiệm công tác phù hợp theo quy định tại Khoản 2 Điều 17.",
-        "Phải làm đơn xin thôi việc công chức, sau đó chờ tối thiểu 06 tháng mới được đăng ký dự thi tuyển viên chức theo quy định chung.",
-        "Bắt buộc phải thực hiện quy trình xét tuyển viên chức theo quy định của Chính phủ tại Khoản 1 Điều 17 của Luật nhằm bảo đảm tuyệt đối nguyên tắc cạnh tranh công bằng trong tuyển dụng.",
-        "Nếu được cơ quan, đơn vị có thẩm quyền đồng ý bằng văn bản chuyển sang làm viên chức thì không phải thực hiện quy định tuyển dụng tại Khoản 1 và Khoản 2 Điều 17."
-      ],
-      answer: 3,
-      citation: "Khoản 3 Điều 17 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 3 Điều 17 tách riêng cơ chế chuyển ngang cực kỳ thông thoáng: Người đang là cán bộ, công chức, viên chức, người hưởng lương trong QĐND, CAND, tổ chức cơ yếu nếu đáp ứng đủ tiêu chuẩn, điều kiện của VTVL và được cơ quan, đơn vị có thẩm quyền đồng ý bằng văn bản chuyển sang làm viên chức thì KHÔNG phải thực hiện quy định tuyển dụng tại Khoản 1 (thi/xét tuyển) và Khoản 2 (tiếp nhận).",
-      distractorMap: {
-        0: "Sai vì tiếp nhận tại Khoản 2 áp dụng cho chuyên gia, nhà khoa học, người đang ký HĐLĐ tại ĐVSNCL... chứ không áp dụng cho công chức chuyển sang theo Khoản 3.",
-        1: "Sai vì pháp luật không buộc công chức thôi việc hay chờ 06 tháng khi chuyển sang làm viên chức.",
-        2: "Sai vì Khoản 3 Điều 17 miễn thực hiện quy định tuyển dụng tại cả Khoản 1 và Khoản 2 đối với cán bộ, công chức chuyển sang."
-      },
-      memoryTip: "Điều 17 có 3 làn: K1 (Thi/Xét tuyển) — K2 (Tiếp nhận chuyên gia, người đang ký HĐ tại ĐVSNCL) — K3 (CBCCVC, LLVT, Cơ yếu -> văn bản đồng ý, KHÔNG phải qua K1 & K2!)."
-    },
-    {
-      id: "V1A-015",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về thẩm quyền và phương thức tuyển dụng viên chức theo Điều 17 và Điều 18 Luật Viên chức số 129/2025/QH15:\n(I) Người đang ký hợp đồng làm công việc tại đơn vị sự nghiệp công lập nếu đáp ứng ngay yêu cầu của vị trí việc làm thì thực hiện tiếp nhận vào làm viên chức.\n(II) Đơn vị sự nghiệp công lập được Chính phủ giao thẩm quyền tuyển dụng nhưng không tự mình thực hiện thì được đề xuất cơ quan quản lý đơn vị sự nghiệp công lập thực hiện.\n(III) Việc xét tuyển viên chức được áp dụng rộng rãi cho mọi đối tượng theo quyết định độc lập của người đứng đầu đơn vị sự nghiệp công lập.\n(IV) Người hưởng lương trong tổ chức cơ yếu đáp ứng đủ tiêu chuẩn VTVL và có văn bản đồng ý chuyển sang làm viên chức không phải qua thi tuyển, xét tuyển hay tiếp nhận.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Cả 04 nhận định đều đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Có 03 nhận định đúng."
-      ],
-      answer: 3,
-      citation: "Điểm b Khoản 2, Khoản 3 Điều 17 và Khoản 2, Khoản 3 Điều 18 Luật Viên chức số 129/2025/QH15",
-      explanation: "(I) Đúng theo Điểm b K2 Điều 17; (II) Đúng theo K3 Điều 18; (III) Sai vì Điểm b K1 Điều 17 quy định 'Xét tuyển đối với từng nhóm đối tượng theo quy định của Chính phủ', không phải tùy ý áp dụng cho mọi đối tượng theo quyết định độc lập của người đứng đầu ĐVSNCL; (IV) Đúng theo K3 Điều 17.",
-      distractorMap: {
-        0: "Sai vì nhận định (III) sai về phạm vi và thẩm quyền quy định nhóm đối tượng xét tuyển (thuộc thẩm quyền Chính phủ).",
-        1: "Sai vì có tới 03 nhận định đúng là (I), (II) và (IV).",
-        2: "Sai vì bỏ sót một trong ba nhận định đúng quy định rõ tại Điều 17 và Điều 18."
-      },
-      memoryTip: "Xét tuyển = 'từng nhóm đối tượng theo quy định của Chính phủ'; ĐVSNCL được giao quyền tuyển nhưng không tự làm được -> đề xuất cơ quan quản lý làm (K3 Điều 18)."
-    },
-    {
-      id: "V1A-016",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "So với Điều 22 Luật Viên chức năm 2010, điểm siết chặt mới cực kỳ quan trọng về điều kiện đăng ký dự tuyển viên chức tại Khoản 1 và Khoản 3 Điều 19 Luật Viên chức số 129/2025/QH15 là gì?",
-      options: [
-        "Nâng độ tuổi đăng ký dự tuyển chung lên đủ 20 tuổi trở lên đối với mọi ngành, lĩnh vực sự nghiệp công lập và bãi bỏ toàn bộ trường hợp ngoại lệ về độ tuổi nghề đặc thù.",
+      "id": "V1A-009",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với Điều 22 Luật Viên chức năm 2010, điểm siết chặt mới cực kỳ quan trọng về điều kiện đăng ký dự tuyển viên chức tại Khoản 1 và Khoản 3 Điều 19 Luật Viên chức số 129/2025/QH15 là gì?",
+      "options": [
         "Bãi bỏ hoàn toàn điều kiện 'đang cư trú tại Việt Nam' nhằm cho phép công dân mang hai quốc tịch đang sinh sống, làm việc ở nước ngoài đăng ký dự tuyển mọi vị trí việc làm.",
-        "Quy định phải 'Có 01 quốc tịch Việt Nam theo quy định của Luật Quốc tịch' và bổ sung 'người có khó khăn trong nhận thức, làm chủ hành vi' vào diện không được đăng ký dự tuyển.",
-        "Siết chặt bằng quy định người đã chấp hành xong bản án, quyết định hình sự của Tòa án dù đã được xóa án tích theo luật định vẫn bị cấm vĩnh viễn không được đăng ký dự tuyển."
+        "Nâng độ tuổi đăng ký dự tuyển chung lên đủ 20 tuổi trở lên đối với mọi ngành, lĩnh vực sự nghiệp công lập và bãi bỏ toàn bộ trường hợp ngoại lệ về độ tuổi nghề đặc thù.",
+        "Siết chặt bằng quy định người đã chấp hành xong bản án, quyết định hình sự của Tòa án dù đã được xóa án tích theo luật định vẫn bị cấm vĩnh viễn không được đăng ký dự tuyển.",
+        "Quy định phải 'Có 01 quốc tịch Việt Nam theo quy định của Luật Quốc tịch' và bổ sung 'người có khó khăn trong nhận thức, làm chủ hành vi' vào diện không được đăng ký dự tuyển."
       ],
-      answer: 2,
-      citation: "Điểm a Khoản 1 và Điểm a Khoản 3 Điều 19 Luật Viên chức số 129/2025/QH15",
-      explanation: "Luật 2010 chỉ ghi 'Có quốc tịch Việt Nam' và chưa có cụm 'người có khó khăn trong nhận thức, làm chủ hành vi'. Điều 19 Luật 129/2025 quy định chính xác: Điểm a K1 'Có 01 quốc tịch Việt Nam theo quy định của Luật Quốc tịch' và Điểm a K3 cấm cả 'người có khó khăn trong nhận thức, làm chủ hành vi'.",
-      distractorMap: {
-        0: "Sai vì Điểm c Khoản 1 Điều 19 vẫn giữ mốc đủ 18 tuổi trở lên và giữ ngoại lệ cho các ngành, nghề đặc thù.",
-        1: "Sai vì Điểm b Khoản 1 Điều 19 vẫn yêu cầu bắt buộc 'Đang cư trú tại Việt Nam' và Điểm a yêu cầu chỉ có 01 quốc tịch Việt Nam.",
-        3: "Sai vì Điểm b Khoản 3 Điều 19 chỉ cấm người đã chấp hành xong bản án, quyết định hình sự 'mà chưa được xóa án tích'."
+      "answer": 3,
+      "citation": "Điểm a Khoản 1 và Điểm a Khoản 3 Điều 19 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Luật 2010 chỉ ghi 'Có quốc tịch Việt Nam' và chưa có cụm 'người có khó khăn trong nhận thức, làm chủ hành vi'. Điều 19 Luật 129/2025 quy định chính xác: Điểm a K1 'Có 01 quốc tịch Việt Nam theo quy định của Luật Quốc tịch' và Điểm a K3 cấm cả 'người có khó khăn trong nhận thức, làm chủ hành vi'.",
+      "distractorMap": {
+        "0": "Sai vì Điểm b Khoản 1 Điều 19 vẫn yêu cầu bắt buộc 'Đang cư trú tại Việt Nam' và Điểm a yêu cầu chỉ có 01 quốc tịch Việt Nam.",
+        "1": "Sai vì Điểm c Khoản 1 Điều 19 vẫn giữ mốc đủ 18 tuổi trở lên và giữ ngoại lệ cho các ngành, nghề đặc thù.",
+        "2": "Sai vì Điểm b Khoản 3 Điều 19 chỉ cấm người đã chấp hành xong bản án, quyết định hình sự 'mà chưa được xóa án tích'."
       },
-      memoryTip: "Điều 19 mới: '01 quốc tịch VN' + 'khó khăn trong nhận thức, làm chủ hành vi' + chưa xóa án tích."
+      "memoryTip": "Điều 19 mới: '01 quốc tịch VN' + 'khó khăn trong nhận thức, làm chủ hành vi' + chưa xóa án tích."
     },
     {
-      id: "V1A-017",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Anh C (32 tuổi, chỉ có 01 quốc tịch Việt Nam, đang cư trú tại phường Y) nộp hồ sơ đăng ký dự tuyển trực tiếp vào vị trí việc làm viên chức quản lý (Phó Giám đốc một Trung tâm sự nghiệp công lập thuộc Sở KH&CN). Ngoài các điều kiện chung tại Khoản 1 Điều 19, theo Khoản 2 Điều 19 Luật Viên chức số 129/2025/QH15, anh C còn phải đáp ứng yêu cầu nào và có ngoại lệ không?",
-      options: [
+      "id": "V1A-010",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Anh C (32 tuổi, chỉ có 01 quốc tịch Việt Nam, đang cư trú tại phường Y) nộp hồ sơ đăng ký dự tuyển trực tiếp vào vị trí việc làm viên chức quản lý (Phó Giám đốc một Trung tâm sự nghiệp công lập thuộc Sở KH&CN). Ngoài các điều kiện chung tại Khoản 1 Điều 19, theo Khoản 2 Điều 19 Luật Viên chức số 129/2025/QH15, anh C còn phải đáp ứng yêu cầu nào và có ngoại lệ không?",
+      "options": [
         "Phải có ít nhất 05 năm giữ chức danh nghề nghiệp hạng II và không có bất kỳ trường hợp ngoại lệ nào được miễn trừ.",
+        "Phải đáp ứng tiêu chuẩn, điều kiện bổ nhiệm theo quy định, trừ trường hợp thực hiện theo quyết định của cấp có thẩm quyền.",
         "Chỉ cần đáp ứng các điều kiện chung tại Khoản 1 Điều 19, sau khi trúng tuyển và làm việc 12 tháng mới xét tiêu chuẩn bổ nhiệm.",
-        "Phải đang là công chức hoặc viên chức tại đơn vị sự nghiệp công lập khác tối thiểu 03 năm liên tục trước ngày nộp hồ sơ dự tuyển.",
-        "Phải đáp ứng tiêu chuẩn, điều kiện bổ nhiệm theo quy định, trừ trường hợp thực hiện theo quyết định của cấp có thẩm quyền."
+        "Phải đang là công chức hoặc viên chức tại đơn vị sự nghiệp công lập khác tối thiểu 03 năm liên tục trước ngày nộp hồ sơ dự tuyển."
       ],
-      answer: 3,
-      citation: "Khoản 2 Điều 19 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 2 Điều 19 quy định rõ: Người đăng ký dự tuyển vào vị trí việc làm viên chức quản lý, ngoài đáp ứng điều kiện theo quy định tại Khoản 1 Điều này, còn phải đáp ứng tiêu chuẩn, điều kiện bổ nhiệm theo quy định, TRỪ TRƯỜNG HỢP thực hiện theo quyết định của cấp có thẩm quyền.",
-      distractorMap: {
-        0: "Sai vì Luật không ấn định cứng '05 năm hạng II' tại Điều 19 và có quy định ngoại lệ theo quyết định của cấp có thẩm quyền.",
-        1: "Sai vì phải đáp ứng tiêu chuẩn, điều kiện bổ nhiệm ngay khi đăng ký dự tuyển chứ không chờ làm việc 12 tháng.",
-        2: "Sai vì Luật không đặt điều kiện bắt buộc phải đang là công chức/viên chức 03 năm liên tục."
+      "answer": 1,
+      "citation": "Khoản 2 Điều 19 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 2 Điều 19 quy định rõ: Người đăng ký dự tuyển vào vị trí việc làm viên chức quản lý, ngoài đáp ứng điều kiện theo quy định tại Khoản 1 Điều này, còn phải đáp ứng tiêu chuẩn, điều kiện bổ nhiệm theo quy định, TRỪ TRƯỜNG HỢP thực hiện theo quyết định của cấp có thẩm quyền.",
+      "distractorMap": {
+        "0": "Sai vì Luật không ấn định cứng '05 năm hạng II' tại Điều 19 và có quy định ngoại lệ theo quyết định của cấp có thẩm quyền.",
+        "2": "Sai vì phải đáp ứng tiêu chuẩn, điều kiện bổ nhiệm ngay khi đăng ký dự tuyển chứ không chờ làm việc 12 tháng.",
+        "3": "Sai vì Luật không đặt điều kiện bắt buộc phải đang là công chức/viên chức 03 năm liên tục."
       },
-      memoryTip: "Dự tuyển VTVL viên chức quản lý (K2 Điều 19) = Điều kiện K1 + Tiêu chuẩn, điều kiện bổ nhiệm (trừ QĐ của cấp có thẩm quyền)."
+      "memoryTip": "Dự tuyển VTVL viên chức quản lý (K2 Điều 19) = Điều kiện K1 + Tiêu chuẩn, điều kiện bổ nhiệm (trừ QĐ của cấp có thẩm quyền)."
     },
     {
-      id: "V1A-018",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Điều 21 Luật Viên chức số 129/2025/QH15 về việc đơn vị sự nghiệp công lập ký kết hợp đồng lao động và hợp đồng dịch vụ, nhận định nào sau đây KHÔNG ĐÚNG?",
-      options: [
-        "Được phép ký hợp đồng dịch vụ với chuyên gia bên ngoài để thực hiện các công việc liên quan đến bí mật nhà nước nếu có cam kết bảo mật bằng văn bản.",
-        "Đối với lĩnh vực văn hóa, nghệ thuật, thể dục, thể thao và lĩnh vực đặc thù yêu cầu tuổi nghề dưới 18 tuổi, việc ký hợp đồng thực hiện theo Bộ luật Lao động.",
-        "Được ký hợp đồng với chuyên gia, nhà khoa học, doanh nhân tiêu biểu xuất sắc để thực hiện công việc của vị trí việc làm quản lý, điều hành, phát triển đơn vị sự nghiệp công lập.",
-        "Đối với đơn vị sự nghiệp công lập cung cấp dịch vụ công cơ bản, thiết yếu chưa tự chủ về tài chính thì nguồn tài chính ký hợp đồng tại Điều 21 do ngân sách nhà nước chi trả."
+      "id": "V1A-011",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [
+        "DOC05"
       ],
-      answer: 0,
-      citation: "Khoản 1, Khoản 2, Khoản 3 và Khoản 4 Điều 21 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 3 Điều 21 quy định cấm dứt khoát: 'Không ký kết hợp đồng thực hiện các công việc liên quan đến an ninh quốc gia, bí mật nhà nước và các nội dung khác theo quy định của pháp luật' (không có ngoại lệ 'nếu có cam kết bảo mật'). Ba phương án còn lại hoàn toàn đúng nguyên văn các Khoản 1, 2, 4 Điều 21.",
-      distractorMap: {
-        1: "Là quy định đúng tại Khoản 2 Điều 21 về ký hợp đồng đối với ngành nghề đặc thù yêu cầu tuổi nghề dưới 18 tuổi.",
-        2: "Là quy định đúng tại Điểm a Khoản 1 Điều 21 cho phép ký hợp đồng thực hiện cả VTVL quản lý, điều hành và chuyên môn, nghiệp vụ.",
-        3: "Là quy định đúng tại Khoản 4 Điều 21 về nguồn ngân sách nhà nước chi trả cho ĐVSNCL dịch vụ công cơ bản, thiết yếu chưa tự chủ."
-      },
-      memoryTip: "Điều 21: Được thuê chuyên gia làm cả quản lý/chuyên môn; cấm TUYỆT ĐỐI thuê làm việc liên quan ANQG & bí mật nhà nước!"
-    },
-    {
-      id: "V1A-019",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC05"],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 4 Điều 22 và Khoản 2 Điều 26 Luật Viên chức số 129/2025/QH15, quy định mới về chấm dứt hợp đồng làm việc khi viên chức bị xếp loại 'Không hoàn thành nhiệm vụ' có điểm khác biệt căn bản nào so với Luật Viên chức năm 2010?",
-      options: [
-        "Vẫn giữ nguyên điều kiện phải đủ 02 năm liên tiếp bị xếp loại chất lượng ở mức không hoàn thành nhiệm vụ thì đơn vị sự nghiệp công lập mới được quyền chấm dứt hợp đồng làm việc.",
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Khoản 4 Điều 22 và Khoản 2 Điều 26 Luật Viên chức số 129/2025/QH15, quy định mới về chấm dứt hợp đồng làm việc khi viên chức bị xếp loại 'Không hoàn thành nhiệm vụ' có điểm khác biệt căn bản nào so với Luật Viên chức năm 2010?",
+      "options": [
         "Chỉ được quyền đơn phương chấm dứt hợp đồng đối với viên chức ký hợp đồng xác định thời hạn, còn viên chức hợp đồng không xác định thời hạn chỉ được chuyển sang vị trí thấp hơn.",
         "Chấm dứt hợp đồng làm việc ngay khi viên chức bị xếp loại không hoàn thành nhiệm vụ vì lý do chuyên môn, nghiệp vụ hoặc không đáp ứng yêu cầu vị trí việc làm (không chờ 02 năm liên tiếp).",
+        "Vẫn giữ nguyên điều kiện phải đủ 02 năm liên tiếp bị xếp loại chất lượng ở mức không hoàn thành nhiệm vụ thì đơn vị sự nghiệp công lập mới được quyền chấm dứt hợp đồng làm việc.",
         "Hợp đồng làm việc chỉ bị chấm dứt nếu viên chức trong cùng năm đánh giá vừa bị xếp loại không hoàn thành nhiệm vụ, vừa đồng thời bị xử lý kỷ luật từ hình thức cảnh cáo trở lên."
       ],
-      answer: 2,
-      citation: "Điểm b Khoản 4 Điều 22 và Điểm c Khoản 2 Điều 26 Luật Viên chức số 129/2025/QH15",
-      explanation: "Luật 2010 yêu cầu '02 năm liên tiếp bị phân loại đánh giá ở mức độ không hoàn thành nhiệm vụ'. Điểm b Khoản 4 Điều 22 Luật 129/2025 xóa bỏ mốc '02 năm liên tiếp', quy định chấm dứt hợp đồng làm việc khi viên chức bị xếp loại không hoàn thành nhiệm vụ vì lý do chuyên môn, nghiệp vụ hoặc không đáp ứng yêu cầu VTVL; Điểm c Khoản 2 Điều 26 cũng cho phép bố trí VTVL trình độ thấp hơn hoặc cho thôi việc.",
-      distractorMap: {
-        0: "Sai vì đây là quy định cũ của Điểm a Khoản 1 Điều 29 Luật Viên chức 2010 đã bị thay thế.",
-        1: "Sai vì Điểm b Khoản 4 Điều 22 áp dụng chung cho hợp đồng làm việc, không loại trừ hợp đồng không xác định thời hạn.",
-        3: "Sai vì không yêu cầu điều kiện kép phải kèm theo kỷ luật từ cảnh cáo trở lên."
+      "answer": 1,
+      "citation": "Điểm b Khoản 4 Điều 22 và Điểm c Khoản 2 Điều 26 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Luật 2010 yêu cầu '02 năm liên tiếp bị phân loại đánh giá ở mức độ không hoàn thành nhiệm vụ'. Điểm b Khoản 4 Điều 22 Luật 129/2025 xóa bỏ mốc '02 năm liên tiếp', quy định chấm dứt hợp đồng làm việc khi viên chức bị xếp loại không hoàn thành nhiệm vụ vì lý do chuyên môn, nghiệp vụ hoặc không đáp ứng yêu cầu VTVL; Điểm c Khoản 2 Điều 26 cũng cho phép bố trí VTVL trình độ thấp hơn hoặc cho thôi việc.",
+      "distractorMap": {
+        "0": "Sai vì Điểm b Khoản 4 Điều 22 áp dụng chung cho hợp đồng làm việc, không loại trừ hợp đồng không xác định thời hạn.",
+        "2": "Sai vì đây là quy định cũ của Điểm a Khoản 1 Điều 29 Luật Viên chức 2010 đã bị thay thế.",
+        "3": "Sai vì không yêu cầu điều kiện kép phải kèm theo kỷ luật từ cảnh cáo trở lên."
       },
-      memoryTip: "Xóa 'biên chế suốt đời': Luật 129/2025 bỏ mốc '02 năm liên tiếp' -> KHTNV vì lý do CMNV / không đáp ứng VTVL là chấm dứt HĐLV hoặc bố trí trình độ thấp hơn."
+      "memoryTip": "Xóa 'biên chế suốt đời': Luật 129/2025 bỏ mốc '02 năm liên tiếp' -> KHTNV vì lý do CMNV / không đáp ứng VTVL là chấm dứt HĐLV hoặc bố trí trình độ thấp hơn."
     },
     {
-      id: "V1A-020",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC04"],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về vị trí việc làm viên chức theo Điều 23 và Điều 24 Luật Viên chức số 129/2025/QH15 (kết hợp Nghị định số 232/2026/NĐ-CP):\n(I) Một trong các căn cứ xác định vị trí việc làm là mức độ hiện đại hóa phương tiện, trang bị, thiết bị, điều kiện làm việc và ứng dụng khoa học, công nghệ, chuyển đổi số.\n(II) Vị trí việc làm viên chức gồm 02 nội dung chính: Tên gọi vị trí việc làm; Bản mô tả công việc và khung năng lực của vị trí việc làm.\n(III) Phân loại vị trí việc làm viên chức gồm 03 nhóm: vị trí việc làm quản lý; vị trí việc làm chuyên môn, nghiệp vụ; vị trí việc làm hỗ trợ.\n(IV) Viên chức được chuyển sang vị trí việc làm mới ngay khi đáp ứng đủ tiêu chuẩn, điều kiện của vị trí đó kể cả khi đơn vị không còn nhu cầu về vị trí việc làm.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I) và (II).",
-        "(I), (III) và (IV).",
-        "(I), (II) và (III).",
-        "(II) và (IV)."
+      "id": "V1A-012",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [
+        "DOC04"
       ],
-      answer: 2,
-      citation: "Điều 23 và Khoản 1 Điều 24 Luật Viên chức số 129/2025/QH15",
-      explanation: "(I) Đúng theo Điểm d K1 Điều 23; (II) Đúng theo K2 Điều 23; (III) Đúng theo K3 Điều 23; (IV) Sai vì K1 Điều 24 yêu cầu đồng thời hai điều kiện: đáp ứng đủ tiêu chuẩn, điều kiện của VTVL mới VÀ 'đơn vị còn nhu cầu về vị trí việc làm'.",
-      distractorMap: {
-        0: "Sai vì bỏ sót nhận định (III) phản ánh đúng 03 nhóm phân loại VTVL tại Khoản 3 Điều 23.",
-        1: "Sai vì nhận định (IV) không đúng với Khoản 1 Điều 24.",
-        3: "Sai vì nhận định (IV) bỏ qua điều kiện bắt buộc 'và đơn vị còn nhu cầu về vị trí việc làm' tại Khoản 1 Điều 24."
-      },
-      memoryTip: "Điều 23: 4 căn cứ — 2 nội dung chính — 3 nhóm phân loại (Quản lý / CMNV / Hỗ trợ); Điều 24: Đổi VTVL cần đủ chuẩn + đơn vị còn nhu cầu."
-    },
-    {
-      id: "V1A-021",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC05"],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Điều 27 Luật Viên chức số 129/2025/QH15 về quyền kiến nghị kết quả xếp loại chất lượng của viên chức, cặp thời hạn 'nộp kiến nghị' và 'giải quyết kiến nghị' nào sau đây là CHÍNH XÁC tuyệt đối?",
-      options: [
-        "Thời hạn kiến nghị là 05 ngày kể từ ngày công khai kết quả; thời hạn giải quyết là 10 ngày làm việc kể từ ngày nhận được kiến nghị.",
-        "Thời hạn kiến nghị là 05 ngày làm việc kể từ ngày công khai kết quả; thời hạn giải quyết là 10 ngày kể từ ngày nhận được kiến nghị.",
-        "Thời hạn kiến nghị là 10 ngày kể từ ngày nhận thông báo cá nhân; thời hạn giải quyết là 15 ngày làm việc kể từ ngày nhận được kiến nghị.",
-        "Thời hạn kiến nghị là 05 ngày làm việc kể từ ngày ký quyết định xếp loại; thời hạn giải quyết là 10 ngày làm việc kể từ ngày lập biên bản."
-      ],
-      answer: 0,
-      citation: "Khoản 2 và Khoản 3 Điều 27 Luật Viên chức số 129/2025/QH15",
-      explanation: "Đây là bẫy tiểu tiết kinh điển giữa 'ngày' và 'ngày làm việc': Khoản 2 Điều 27 quy định thời hạn kiến nghị là '05 ngày kể từ ngày công khai kết quả xếp loại chất lượng' (ngày thường), còn Khoản 3 Điều 27 quy định cấp có thẩm quyền giải quyết trong '10 ngày làm việc kể từ ngày nhận được kiến nghị'.",
-      distractorMap: {
-        1: "Sai vì đảo ngược cặp đơn vị thời gian: kiến nghị là '05 ngày' (không có chữ làm việc), còn giải quyết mới là '10 ngày làm việc'.",
-        2: "Sai cả hai mốc số ngày (10 ngày / 15 ngày làm việc) lẫn mốc bắt đầu tính (phải từ ngày công khai kết quả).",
-        3: "Sai vì thêm chữ 'làm việc' vào thời hạn kiến nghị 05 ngày và tính sai mốc bắt đầu từ ngày ký quyết định."
-      },
-      memoryTip: "Bẫy vàng Điều 27: Kiến nghị = 05 NGÀY (từ ngày công khai); Giải quyết = 10 NGÀY LÀM VIỆC (đối thoại hoặc văn bản); KHÔNG xem xét lại!"
-    },
-    {
-      id: "V1A-022",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC05"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Ngày 10/12/2026 (thứ Năm), Trung tâm CNTT thuộc Sở KH&CN công khai kết quả xếp loại chất lượng năm 2026. Anh D không đồng ý với mức xếp loại của mình nên ngày 14/12/2026 gửi văn bản kiến nghị nêu rõ căn cứ, nội dung và đề xuất đến Giám đốc Trung tâm. Giám đốc Trung tâm tổ chức đối thoại và ban hành kết quả giải quyết vào ngày 23/12/2026 nhưng anh D vẫn không hài lòng và tiếp tục nộp đơn đề nghị xem xét lại kết quả giải quyết kiến nghị. Chiếu theo Điều 27 Luật Viên chức số 129/2025/QH15, đánh giá nào ĐÚNG?",
-      options: [
-        "Anh D có đầy đủ quyền tiếp tục gửi đơn kiến nghị lần hai lên Giám đốc Sở KH&CN trong vòng 05 ngày tiếp theo vì Khoản 1 Điều 27 cho phép khiếu nại lên cấp trên trực tiếp sau khi đơn vị đã giải quyết.",
-        "Kết quả giải quyết kiến nghị của Giám đốc Trung tâm bị vô hiệu do vượt quá thời hạn luật định 07 ngày làm việc nên anh D đương nhiên được cấp trên trực tiếp xem xét lại toàn bộ hồ sơ xếp loại.",
-        "Kiến nghị lần đầu của anh D đúng hạn 05 ngày và Giám đốc đối thoại trong 10 ngày làm việc là hợp pháp; tuy nhiên đề nghị xem xét lại không được giải quyết vì Luật cấm xem xét lại kết quả giải quyết kiến nghị.",
-        "Anh D nộp kiến nghị quá thời hạn vì ngày 14/12 là ngày thứ 05 tính từ ngày công khai kết quả xếp loại, đồng thời Giám đốc không được giải quyết bằng đối thoại mà bắt buộc phải bằng văn bản."
-      ],
-      answer: 2,
-      citation: "Khoản 1, Khoản 2, Khoản 3 và Khoản 4 Điều 27 Luật Viên chức số 129/2025/QH15",
-      explanation: "Từ 10/12 đến 14/12 còn trong thời hạn 05 ngày (K2); từ 14/12 đến 23/12 là 07 ngày làm việc (trong hạn 10 ngày làm việc) và hình thức đối thoại được K3 cho phép ('đối thoại hoặc bằng văn bản'). Tuy nhiên K4 khẳng định: 'Không xem xét lại kết quả giải quyết kiến nghị'.",
-      distractorMap: {
-        0: "Sai vì Khoản 1 cho chọn gửi đến cấp xếp loại HOẶC cấp trên trực tiếp ngay từ đầu, còn khi đã có kết quả giải quyết thì Khoản 4 cấm xem xét lại.",
-        1: "Sai vì thời hạn giải quyết kiến nghị là 10 ngày làm việc, không phải 07 ngày làm việc.",
-        3: "Sai vì từ 10/12 đến 14/12 hoàn toàn trong hạn 05 ngày và Khoản 3 Điều 27 cho phép giải quyết bằng đối thoại hoặc bằng văn bản."
-      },
-      memoryTip: "Điều 27 K4: Giải quyết kiến nghị xếp loại là quyết định cuối cùng ('Không xem xét lại kết quả giải quyết kiến nghị')."
-    },
-    {
-      id: "V1A-023",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC05"],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 Điều 25 Luật Viên chức số 129/2025/QH15, thẩm quyền đánh giá viên chức và người đứng đầu đơn vị sự nghiệp công lập được phân định chính xác như thế nào?",
-      options: [
-        "Người đứng đầu cơ quan quản lý cấp trên trực tiếp đánh giá toàn bộ viên chức và viên chức quản lý của đơn vị sự nghiệp công lập nhằm bảo đảm tính khách quan, độc lập và thống nhất toàn ngành.",
-        "Người đứng đầu đơn vị sự nghiệp công lập đánh giá toàn bộ viên chức chuyên môn; riêng việc đánh giá người đứng đầu ĐVSNCL do Chủ tịch UBND cấp tỉnh trực tiếp thực hiện đối với mọi đơn vị trên địa bàn.",
-        "Tập thể Hội đồng đánh giá chất lượng của đơn vị sự nghiệp công lập trực tiếp chấm điểm, đánh giá cả viên chức chuyên môn lẫn người đứng đầu đơn vị rồi trình Sở Nội vụ thẩm định, công nhận kết quả.",
-        "Người đứng đầu ĐVSNCL hoặc người đứng đầu đơn vị trực thuộc đánh giá viên chức thuộc phạm vi quản lý theo quy chế đánh giá; người đứng đầu cơ quan cấp trên quản lý trực tiếp đánh giá người đứng đầu ĐVSNCL."
-      ],
-      answer: 3,
-      citation: "Khoản 2 Điều 25 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 2 Điều 25 phân định rõ hai tuyến: (a) Người đứng đầu ĐVSNCL hoặc người đứng đầu đơn vị trực thuộc thực hiện đánh giá viên chức thuộc phạm vi quản lý theo quy chế đánh giá của ĐVSNCL; (b) Đánh giá người đứng đầu ĐVSNCL do người đứng đầu cơ quan, tổ chức cấp trên quản lý trực tiếp thực hiện.",
-      distractorMap: {
-        0: "Sai vì cơ quan quản lý cấp trên chỉ đánh giá người đứng đầu ĐVSNCL, không đánh giá toàn bộ viên chức của đơn vị.",
-        1: "Sai vì nếu ĐVSNCL trực thuộc Sở chuyên môn (như Sở KH&CN) thì người đứng đầu cấp trên quản lý trực tiếp là Giám đốc Sở, không phải Chủ tịch UBND tỉnh.",
-        2: "Sai vì Luật giao thẩm quyền cho cá nhân người đứng đầu theo quy chế đánh giá, không qua Hội đồng trình Sở Nội vụ công nhận."
-      },
-      memoryTip: "Điều 25 K2: Người đứng đầu ĐVSNCL/đơn vị trực thuộc -> đánh giá VC; Người đứng đầu cấp trên quản lý trực tiếp -> đánh giá Người đứng đầu ĐVSNCL."
-    },
-    {
-      id: "V1A-024",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 3 Điều 25 Luật Viên chức số 129/2025/QH15, nội dung nào sau đây KHÔNG thuộc nhóm tiêu chí đánh giá bổ sung áp dụng RIÊNG cho viên chức quản lý?",
-      options: [
-        "Năng lực đổi mới, sáng tạo, dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung trong thực hiện nhiệm vụ.",
-        "Năng lực tập hợp, đoàn kết viên chức, người lao động thuộc thẩm quyền quản lý trong đơn vị.",
-        "Kết quả hoạt động chung của cơ quan, đơn vị hoặc lĩnh vực được giao lãnh đạo, quản lý, phụ trách theo chức trách, nhiệm vụ được phân công.",
-        "Khả năng tổ chức triển khai thực hiện nhiệm vụ được giao trong phạm vi đơn vị hoặc lĩnh vực phụ trách."
-      ],
-      answer: 0,
-      citation: "Khoản 3 Điều 25 Luật Viên chức số 129/2025/QH15",
-      explanation: "'Năng lực đổi mới, sáng tạo, dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung' nằm ở Điểm c Khoản 3 Điều 25 — là nội dung đánh giá CHUNG áp dụng cho TẤT CẢ viên chức (không chỉ riêng viên chức quản lý). Đoạn cuối Khoản 3 chỉ bổ sung 03 nội dung riêng cho viên chức quản lý là kết quả hoạt động đơn vị/lĩnh vực, khả năng tổ chức triển khai và năng lực tập hợp, đoàn kết.",
-      distractorMap: {
-        1: "Là tiêu chí đánh giá bổ sung riêng cho viên chức quản lý tại đoạn cuối Khoản 3 Điều 25.",
-        2: "Là tiêu chí đánh giá bổ sung riêng cho viên chức quản lý tại đoạn cuối Khoản 3 Điều 25.",
-        3: "Là tiêu chí đánh giá bổ sung riêng cho viên chức quản lý tại đoạn cuối Khoản 3 Điều 25."
-      },
-      memoryTip: "Dám nghĩ, dám làm, đổi mới sáng tạo = đánh giá CHUNG cho mọi viên chức; Riêng quản lý = 3 ý (Kết quả đơn vị + Tổ chức triển khai + Tập hợp, đoàn kết)."
-    },
-    {
-      id: "V1A-025",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về đào tạo, bồi dưỡng viên chức theo Điều 28 và Điều 29 Luật Viên chức số 129/2025/QH15:\n(I) Đối với các chương trình đào tạo, bồi dưỡng theo yêu cầu của cơ quan có thẩm quyền, kinh phí được lấy từ nguồn tài chính của cơ quan, đơn vị sự nghiệp công lập hoặc từ các nguồn khác theo quy định của pháp luật.\n(II) Viên chức được cử tham gia đào tạo, bồi dưỡng được hưởng tiền lương và chế độ theo quy định của pháp luật và quy chế của đơn vị sự nghiệp công lập.\n(III) Thời gian viên chức được cử đi đào tạo, bồi dưỡng tập trung trên 06 tháng không được tính là thời gian công tác liên tục để xét nâng lương.\n(IV) Viên chức được đào tạo nếu tự ý bỏ việc hoặc đơn phương chấm dứt hợp đồng thì phải đền bù chi phí đào tạo theo quy định của pháp luật.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 03 nhận định đúng."
-      ],
-      answer: 3,
-      citation: "Khoản 3 Điều 28 và Khoản 2, Khoản 3 Điều 29 Luật Viên chức số 129/2025/QH15",
-      explanation: "(I) Đúng theo K3 Điều 28; (II) Đúng theo K2 Điều 29; (III) Sai vì K2 Điều 29 khẳng định 'thời gian đào tạo, bồi dưỡng được tính là thời gian công tác liên tục' (không có ngoại lệ trên 06 tháng); (IV) Đúng theo K3 Điều 29.",
-      distractorMap: {
-        0: "Sai vì bỏ sót một trong ba nhận định đúng tại Điều 28 và Điều 29.",
-        1: "Sai vì nhận định (III) bịa đặt ngoại lệ 'trên 06 tháng không tính công tác liên tục', trái Khoản 2 Điều 29.",
-        2: "Sai vì có 03 nhận định hoàn toàn chính xác là (I), (II) và (IV)."
-      },
-      memoryTip: "Điều 29: Đi học được cử -> hưởng lương theo PL & quy chế đơn vị + TÍNH công tác liên tục; tự ý bỏ việc/đơn phương chấm dứt -> đền bù chi phí ĐÀO TẠO."
-    },
-    {
-      id: "V1A-026",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Chị E đang giữ chức vụ Trưởng phòng Kỹ thuật (nhiệm kỳ 05 năm, còn 02 năm nữa mới hết thời hạn bổ nhiệm) tại Trung tâm A thuộc Sở KH&CN. Tháng 9/2026, Giám đốc Sở KH&CN ban hành quyết định bổ nhiệm chị E giữ chức vụ Phó Giám đốc Trung tâm A (quyết định không ghi nội dung kiêm nhiệm). Theo Khoản 1 Điều 30 Luật Viên chức số 129/2025/QH15, địa vị pháp lý đối với chức vụ Trưởng phòng Kỹ thuật của chị E được xử lý thế nào?",
-      options: [
-        "Chị E được giữ đồng thời cả hai chức vụ quản lý trong thời hạn chuyển tiếp 90 ngày để bàn giao công việc rồi mới thôi chức vụ cũ.",
-        "Chị E vẫn tiếp tục giữ nguyên chức vụ Trưởng phòng Kỹ thuật cho đến khi cấp có thẩm quyền ban hành thêm một quyết định miễn nhiệm riêng bằng văn bản theo trình tự thủ tục quy định.",
-        "Chị E đương nhiên thôi giữ chức vụ Trưởng phòng Kỹ thuật đang đảm nhiệm kể từ khi được bổ nhiệm chức vụ quản lý mới (vì không thuộc trường hợp kiêm nhiệm).",
-        "Chị E bắt buộc phải làm đơn xin từ chức Trưởng phòng Kỹ thuật gửi Giám đốc Sở trong vòng 05 ngày làm việc kể từ ngày nhận quyết định bổ nhiệm chức vụ Phó Giám đốc Trung tâm A."
-      ],
-      answer: 2,
-      citation: "Khoản 1 Điều 30 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 1 Điều 30 quy định dứt khoát: 'Trường hợp được bổ nhiệm chức vụ quản lý mới thì đương nhiên thôi giữ chức vụ quản lý đang đảm nhiệm, trừ trường hợp kiêm nhiệm'. Do quyết định không ghi kiêm nhiệm nên chị E đương nhiên thôi chức Trưởng phòng mà không cần thủ tục miễn nhiệm hay đơn từ chức.",
-      distractorMap: {
-        0: "Sai vì Luật không có quy định giữ song song 02 chức vụ trong thời hạn chuyển tiếp 90 ngày.",
-        1: "Sai vì không cần ban hành quyết định miễn nhiệm riêng; việc thôi giữ chức vụ cũ xảy ra đương nhiên theo luật.",
-        3: "Sai vì không bắt buộc cá nhân phải nộp đơn xin từ chức khi đã được bổ nhiệm chức vụ quản lý mới."
-      },
-      memoryTip: "Khoản 1 Điều 30: Bổ nhiệm chức vụ quản lý mới -> ĐƯƠNG NHIÊN thôi chức vụ cũ (trừ trường hợp kiêm nhiệm)."
-    },
-    {
-      id: "V1A-027",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 Điều 30 Luật Viên chức số 129/2025/QH15, quy định về thời hạn bổ nhiệm viên chức giữ chức vụ quản lý và việc xem xét khi hết thời hạn bổ nhiệm nào sau đây là ĐÚNG?",
-      options: [
-        "Thời hạn bổ nhiệm ấn định cứng là 05 năm đối với mọi chức danh viên chức quản lý tại đơn vị sự nghiệp công lập, tuyệt đối không có ngoại lệ cho thời hạn bổ nhiệm dưới 05 năm.",
-        "Thời hạn bổ nhiệm đối với người đứng đầu đơn vị sự nghiệp công lập là 05 năm, còn đối với cấp phó của người đứng đầu và trưởng phòng chuyên môn trực thuộc chỉ áp dụng thời hạn 03 năm.",
-        "Khi hết thời hạn bổ nhiệm, viên chức giữ chức vụ quản lý được tự động gia hạn nhiệm kỳ thêm 05 năm tiếp theo nếu trong nhiệm kỳ đã có ít nhất 03 năm liên tục xếp loại hoàn thành tốt nhiệm vụ.",
-        "Thời hạn bổ nhiệm là 05 năm trừ trường hợp pháp luật hoạt động nghề nghiệp quy định khác; thời hạn dưới 05 năm áp dụng với một số chức danh đặc thù theo pháp luật liên quan hoặc cấp có thẩm quyền."
-      ],
-      answer: 3,
-      citation: "Khoản 2 Điều 30 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 2 Điều 30 quy định: Thời hạn bổ nhiệm VC giữ chức vụ quản lý là 05 năm, trừ trường hợp PL về hoạt động nghề nghiệp có quy định khác; thời hạn dưới 05 năm áp dụng đối với một số chức danh đặc thù theo PL có liên quan hoặc quy định của cấp có thẩm quyền. Khi hết thời hạn phải xem xét bổ nhiệm lại hoặc không bổ nhiệm lại.",
-      distractorMap: {
-        0: "Sai vì Khoản 2 Điều 30 quy định rõ ngoại lệ cho pháp luật hoạt động nghề nghiệp và trường hợp dưới 05 năm cho chức danh đặc thù.",
-        1: "Sai vì Luật không chia mốc 05 năm cho người đứng đầu và 03 năm cho cấp phó hay trưởng phòng.",
-        2: "Sai vì không bao giờ có cơ chế 'tự động gia hạn'; cấp có thẩm quyền phải xem xét bổ nhiệm lại hoặc không bổ nhiệm lại."
-      },
-      memoryTip: "Điều 30 K2: Chuẩn 05 năm, nhưng CÓ ngoại lệ dưới 05 năm với chức danh đặc thù; hết hạn PHẢI xem xét bổ nhiệm lại/không bổ nhiệm lại."
-    },
-    {
-      id: "V1A-028",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 Điều 33 Luật Viên chức số 129/2025/QH15, viên chức được khen thưởng do có thành tích xuất sắc hoặc công trạng được hưởng ĐẦY ĐỦ những quyền lợi nào sau đây?",
-      options: [
-        "Chỉ được hưởng tiền thưởng một lần từ quỹ khen thưởng cấp tỉnh theo Luật Thi đua, khen thưởng mà không gắn với nâng lương trước thời hạn hay ưu tiên khi xem xét bổ nhiệm chức vụ cao hơn.",
-        "Được nâng lương trước thời hạn, được hưởng tiền thưởng từ quỹ tiền thưởng của đơn vị sự nghiệp công lập hoặc từ nguồn khác, được ưu tiên khi xem xét bổ nhiệm chức vụ cao hơn theo quy định.",
-        "Được xem xét nâng lương trước thời hạn và hưởng tiền thưởng từ nguồn ngân sách trung ương cấp riêng, nhưng không được tính làm tiêu chí ưu tiên khi xem xét bổ nhiệm chức vụ quản lý cao hơn.",
-        "Được nâng vượt 02 bậc nghề nghiệp, được đặc cách bổ nhiệm thẳng vào vị trí quản lý không cần qua quy hoạch và được hưởng thêm 30% phụ cấp công vụ."
-      ],
-      answer: 1,
-      citation: "Khoản 2 Điều 33 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 2 Điều 33 quy định đúng 03 quyền lợi cho viên chức được khen thưởng do có thành tích xuất sắc hoặc công trạng: (1) nâng lương trước thời hạn; (2) hưởng tiền thưởng từ quỹ tiền thưởng của ĐVSNCL hoặc từ nguồn khác; (3) ưu tiên khi xem xét bổ nhiệm chức vụ cao hơn theo quy định của PL và quy chế chi tiêu nội bộ.",
-      distractorMap: {
-        0: "Sai vì bỏ sót cả quyền nâng lương trước thời hạn lẫn quyền ưu tiên khi xem xét bổ nhiệm chức vụ cao hơn.",
-        2: "Sai vì tiền thưởng lấy từ quỹ tiền thưởng của ĐVSNCL hoặc nguồn khác, và CÓ quyền ưu tiên khi xem xét bổ nhiệm.",
-        3: "Sai vì Luật không quy định nâng vượt 02 bậc nghề nghiệp, không đặc cách bỏ quy hoạch và viên chức không hưởng phụ cấp công vụ."
-      },
-      memoryTip: "Điều 33 K2 (3 quyền khi có thành tích xuất sắc/công trạng): Nâng lương trước hạn + Tiền thưởng (quỹ đơn vị/nguồn khác) + Ưu tiên bổ nhiệm cao hơn."
-    },
-    {
-      id: "V1A-029",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về loại trừ, miễn, giảm trách nhiệm đối với viên chức theo Điều 34 Luật Viên chức số 129/2025/QH15 (liên hệ Điều 4 Nghị định số 234/2026/NĐ-CP):\n(I) Viên chức đã thực hiện theo đúng quy định về thẩm quyền, trình tự, thủ tục, không vụ lợi nhưng vẫn gây ra thiệt hại vì lý do khách quan được xem xét loại trừ, miễn, giảm trách nhiệm.\n(II) Viên chức tự ý thử nghiệm sáng kiến đổi mới sáng tạo chưa được cơ quan có thẩm quyền cho phép nhưng có động cơ trong sáng vẫn đương nhiên được miễn trách nhiệm kỷ luật.\n(III) Viên chức gây thiệt hại do bất khả kháng theo quy định của pháp luật thuộc diện được xem xét loại trừ, miễn, giảm trách nhiệm.\n(IV) Đề xuất đổi mới sáng tạo phải được cơ quan, tổ chức, đơn vị có thẩm quyền cho phép và được cấp có thẩm quyền xác định đã thực hiện đúng chủ trương, động cơ trong sáng, vì lợi ích chung.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(II), (III) và (IV).",
-        "(I), (III) và (IV).",
-        "(I), (II), (III) và (IV).",
-        "(I) và (II)."
-      ],
-      answer: 1,
-      citation: "Khoản 1 Điều 34 Luật Viên chức số 129/2025/QH15 và Điều 4 Nghị định số 234/2026/NĐ-CP",
-      explanation: "(I) Đúng theo Điểm a K1 Điều 34; (II) Sai vì Điểm b K1 Điều 34 yêu cầu đề xuất đổi mới, sáng tạo PHẢI 'được cơ quan, tổ chức, đơn vị có thẩm quyền cho phép', không bảo vệ hành vi tự ý làm khi chưa được cho phép; (III) Đúng theo Điểm c K1 Điều 34; (IV) Đúng theo Điểm b K1 Điều 34.",
-      distractorMap: {
-        0: "Sai vì bao gồm nhận định (II) không đúng và bỏ sót nhận định (I).",
-        2: "Sai vì bao gồm nhận định (II) làm sai lệch điều kiện bảo vệ người đổi mới sáng tạo.",
-        3: "Sai vì nhận định (II) thiếu điều kiện tiên quyết 'được cơ quan có thẩm quyền cho phép'."
-      },
-      memoryTip: "Bảo vệ đổi mới sáng tạo (Điều 34 K1b): BẮT BUỘC được cấp có thẩm quyền cho phép + đúng chủ trương + động cơ trong sáng + vì lợi ích chung!"
-    },
-    {
-      id: "V1A-030",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Ông G là Trưởng phòng của một Trung tâm sự nghiệp công lập thuộc Sở KH&CN. Trong một vụ tai nạn giao thông nghiêm trọng ngoài giờ hành chính, ông G bị Tòa án kết án 18 tháng tù nhưng CHO HƯỞNG ÁN TREO và bản án đã có hiệu lực pháp luật (không phải tội tham nhũng). Theo Khoản 3 Điều 35 Luật Viên chức số 129/2025/QH15 và Khoản 3 Điều 7 Nghị định số 234/2026/NĐ-CP, hệ quả pháp lý nào phát sinh ĐƯƠNG NHIÊN đối với ông G kể từ ngày bản án có hiệu lực?",
-      options: [
-        "Ông G không đương nhiên bị buộc thôi việc, nhưng đương nhiên thôi giữ chức vụ Trưởng phòng được bổ nhiệm kể từ ngày bản án có hiệu lực pháp luật.",
-        "Ông G vẫn được giữ nguyên chức vụ Trưởng phòng và vị trí viên chức hiện tại do được Tòa án cho hưởng án treo và tội phạm không thuộc nhóm tham nhũng.",
-        "Ông G đương nhiên bị buộc thôi việc kể từ ngày bản án có hiệu lực vì đã bị Tòa án kết án phạt tù bằng bản án hình sự có hiệu lực pháp luật.",
-        "Ông G đương nhiên bị xử lý bằng hình thức giáng chức xuống làm Phó Trưởng phòng trong toàn bộ thời gian thử thách của hình phạt tù cho hưởng án treo."
-      ],
-      answer: 0,
-      citation: "Khoản 3 Điều 35 Luật Viên chức số 129/2025/QH15 và Khoản 3 Điều 7 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Khoản 3 Điều 35 tách rành mạch hai vế bẫy cực hiểm: Vế 1 — bị phạt tù KHÔNG hưởng án treo hoặc kết án tội tham nhũng mới ĐƯƠNG NHIÊN BUỘC THÔI VIỆC; Vế 2 — 'viên chức quản lý phạm tội bị Tòa án kết án và bản án, quyết định đã có hiệu lực pháp luật thì ĐƯƠNG NHIÊN THÔI GIỮ CHỨC VỤ ĐƯỢC BỔ NHIỆM' (áp dụng cho MỌI tội phạm, kể cả hưởng án treo!).",
-      distractorMap: {
-        1: "Sai vì viên chức quản lý hễ bị Tòa án kết án bằng bản án có hiệu lực (kể cả án treo) là đương nhiên thôi giữ chức vụ quản lý.",
-        2: "Sai vì chỉ phạt tù KHÔNG được hưởng án treo hoặc tội phạm tham nhũng mới đương nhiên bị buộc thôi việc.",
-        3: "Sai vì Luật Viên chức 129/2025 không có hình thức kỷ luật giáng chức và hậu quả luật định là đương nhiên thôi giữ chức vụ."
-      },
-      memoryTip: "Bẫy đôi Điều 35 K3: Tù KHÔNG treo hoặc Tham nhũng -> đương nhiên BUỘC THÔI VIỆC; VC quản lý bị kết án (kể cả án treo!) -> đương nhiên THÔI GIỮ CHỨC VỤ!"
-    },
-    {
-      id: "V1A-031",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "So sánh quy định về thời hiệu và thời hạn xử lý kỷ luật viên chức tại Điều 36 Luật Viên chức số 129/2025/QH15 với Luật Viên chức năm 2010 (sửa đổi năm 2019), cặp mốc thời gian nào sau đây phản ánh ĐÚNG luật mới 2025?",
-      options: [
-        "Thời hiệu: 02 năm (khiển trách) và 05 năm (các hình thức khác); Thời hạn xử lý kỷ luật: tối đa 90 ngày, kéo dài không quá 150 ngày.",
-        "Thời hiệu: 05 năm (khiển trách) và 10 năm (các hình thức khác); Thời hạn xử lý kỷ luật: tối đa 90 ngày, phức tạp kéo dài không quá 150 ngày.",
-        "Thời hiệu: 03 năm (khiển trách) và 10 năm (các hình thức khác); Thời hạn xử lý kỷ luật: tối đa 90 ngày, phức tạp kéo dài không quá 180 ngày.",
-        "Thời hiệu: 05 năm (khiển trách) và 10 năm (các hình thức khác); Thời hạn xử lý kỷ luật: tối đa 60 ngày, phức tạp kéo dài không quá 120 ngày."
-      ],
-      answer: 1,
-      citation: "Khoản 1 và Khoản 3 Điều 36 Luật Viên chức số 129/2025/QH15",
-      explanation: "Luật 52/2019 cũ quy định thời hiệu 02 năm / 05 năm. Khoản 1 Điều 36 Luật 129/2025 đồng bộ với kỷ luật Đảng nâng thời hiệu lên 05 năm (khiển trách) và 10 năm (không thuộc trường hợp khiển trách); Khoản 3 Điều 36 quy định thời hạn xử lý kỷ luật không quá 90 ngày, phức tạp kéo dài không quá 150 ngày.",
-      distractorMap: {
-        0: "Sai vì 02 năm và 05 năm là thời hiệu cũ của Luật số 52/2019/QH14 đã hết hiệu lực.",
-        2: "Sai vì đổi nhầm thời hiệu khiển trách thành 03 năm và thời hạn kéo dài thành 180 ngày.",
-        3: "Sai vì đổi nhầm thời hạn xử lý kỷ luật thành 60/120 ngày thay vì 90/150 ngày."
-      },
-      memoryTip: "Số vàng Điều 36: Thời hiệu 5–10 năm (cũ 2–5); Thời hạn 90–150 ngày."
-    },
-    {
-      id: "V1A-032",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 2 Điều 36 Luật Viên chức số 129/2025/QH15, hành vi vi phạm nào sau đây VẪN ÁP DỤNG thời hiệu xử lý kỷ luật (tức KHÔNG thuộc danh mục 04 nhóm hành vi không áp dụng thời hiệu)?",
-      options: [
-        "Viên chức là đảng viên có hành vi vi phạm đến mức phải kỷ luật bằng hình thức khai trừ khỏi Đảng.",
-        "Viên chức không phải là đảng viên có hành vi gây thất thoát tài sản công nghiêm trọng nhưng chưa đến mức bị truy cứu trách nhiệm hình sự.",
-        "Viên chức có hành vi vi phạm quy định về công tác bảo vệ chính trị nội bộ hoặc xâm hại lợi ích quốc gia về quốc phòng, an ninh, đối ngoại.",
-        "Viên chức sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp trong quá trình tuyển dụng hoặc bổ nhiệm."
-      ],
-      answer: 1,
-      citation: "Khoản 2 Điều 36 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 2 Điều 36 liệt kê ĐÚNG 04 nhóm hành vi KHÔNG áp dụng thời hiệu: (a) đảng viên vi phạm đến mức khai trừ; (b) vi phạm bảo vệ chính trị nội bộ; (c) xâm hại lợi ích quốc gia về quốc phòng, an ninh, đối ngoại; (d) sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp. Hành vi gây thất thoát tài sản công của người không phải đảng viên không nằm trong 4 nhóm này nên vẫn áp dụng thời hiệu 10 năm.",
-      distractorMap: {
-        0: "Thuộc Điểm a Khoản 2 Điều 36 — không áp dụng thời hiệu xử lý kỷ luật.",
-        2: "Thuộc Điểm b và Điểm c Khoản 2 Điều 36 — không áp dụng thời hiệu xử lý kỷ luật.",
-        3: "Thuộc Điểm d Khoản 2 Điều 36 — không áp dụng thời hiệu xử lý kỷ luật."
-      },
-      memoryTip: "4 nhóm KHÔNG thời hiệu (Điều 36 K2): (1) Đảng viên khai trừ; (2) Chính trị nội bộ; (3) QP–AN–Đối ngoại; (4) Bằng cấp/chứng chỉ giả."
-    },
-    {
-      id: "V1A-033",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Ông H là Phó Giám đốc một đơn vị sự nghiệp công lập bị xử lý kỷ luật bằng hình thức CÁCH CHỨC do hành vi tham nhũng vào năm 2027. Đến năm 2030, sau khi quyết định kỷ luật đã hết hiệu lực hơn 02 năm và ông H có nhiều thành tích chuyên môn tốt, đơn vị dự kiến bổ nhiệm lại ông H vào chức vụ Trưởng phòng. Theo Khoản 3 Điều 37 Luật Viên chức số 129/2025/QH15, phương án bổ nhiệm này có hợp pháp không?",
-      options: [
-        "Không hợp pháp vì Luật quy định dứt khoát viên chức bị kỷ luật cách chức do tham nhũng thì không được bổ nhiệm vào vị trí viên chức quản lý.",
-        "Hợp pháp vì quyết định kỷ luật đã hết hiệu lực 12 tháng theo Nghị định 234/2026 và ông H đã đủ thời gian thử thách quá 24 tháng kể từ ngày bị cách chức.",
-        "Hợp pháp nếu bổ nhiệm vào chức vụ Trưởng phòng (thấp hơn chức vụ Phó Giám đốc trước đây) và được cấp trên quản lý trực tiếp đồng ý bằng văn bản.",
-        "Không hợp pháp ở năm 2030, nhưng sẽ trở nên hợp pháp sau đủ 05 năm kể từ ngày quyết định kỷ luật cách chức có hiệu lực thi hành."
-      ],
-      answer: 0,
-      citation: "Khoản 3 Điều 37 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 3 Điều 37 quy định không có giới hạn thời gian hay ngoại lệ hạ bậc chức vụ: 'Viên chức bị kỷ luật cách chức do tham nhũng thì không được bổ nhiệm vào vị trí viên chức quản lý'. Do đó không được bổ nhiệm ông H vào chức vụ Trưởng phòng dù đã qua nhiều năm.",
-      distractorMap: {
-        1: "Sai vì mốc 12 tháng là thời hạn hiệu lực quyết định kỷ luật thông thường, không xóa bỏ lệnh cấm bổ nhiệm quản lý khi bị cách chức do tham nhũng.",
-        2: "Sai vì Trưởng phòng vẫn là vị trí viên chức quản lý; Khoản 3 Điều 37 cấm bổ nhiệm vào mọi vị trí viên chức quản lý.",
-        3: "Sai vì Luật không quy định mốc thời gian 05 năm để được bổ nhiệm lại đối với trường hợp cách chức do tham nhũng."
-      },
-      memoryTip: "Điều 37 K3: Cách chức do THAM NHŨNG -> CẤM TUYỆT ĐỐI bổ nhiệm vào vị trí viên chức quản lý (không phụ thuộc chức cao hay thấp, không có mốc 24 tháng hay 5 năm)."
-    },
-    {
-      id: "V1A-034",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về các hạn chế pháp lý liên quan đến kỷ luật viên chức theo Điều 37 Luật Viên chức số 129/2025/QH15 kết hợp Điều 21 Nghị định số 234/2026/NĐ-CP:\n(I) Viên chức đang trong thời hạn xử lý kỷ luật hoặc đang bị điều tra, truy tố, xét xử thì không được ứng cử, đề cử, bổ nhiệm, điều động, biệt phái, đào tạo, bồi dưỡng.\n(II) Viên chức đang trong thời hạn xử lý kỷ luật hoặc đang bị điều tra, truy tố, xét xử mà đến tuổi nghỉ hưu thì vẫn thực hiện giải quyết thủ tục hưởng chế độ hưu trí.\n(III) Nếu viên chức bị cấm hành nghề hoặc bị hạn chế hoạt động nghề nghiệp trong một thời hạn nhất định thì đơn vị sự nghiệp công lập phải lập tức buộc thôi việc mà không được bố trí công việc khác.\n(IV) Trường hợp đơn vị không có vị trí việc làm khác phù hợp không liên quan đến hoạt động nghề nghiệp bị cấm hoặc bị hạn chế thì chấm dứt hợp đồng làm việc theo quy định của pháp luật.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(II), (III) và (IV).",
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về vị trí việc làm viên chức theo Điều 23 và Điều 24 Luật Viên chức số 129/2025/QH15 (kết hợp Nghị định số 232/2026/NĐ-CP):\n(I) Một trong các căn cứ xác định vị trí việc làm là mức độ hiện đại hóa phương tiện, trang bị, thiết bị, điều kiện làm việc và ứng dụng khoa học, công nghệ, chuyển đổi số.\n(II) Vị trí việc làm viên chức gồm 02 nội dung chính: Tên gọi vị trí việc làm; Bản mô tả công việc và khung năng lực của vị trí việc làm.\n(III) Phân loại vị trí việc làm viên chức gồm 03 nhóm: vị trí việc làm quản lý; vị trí việc làm chuyên môn, nghiệp vụ; vị trí việc làm hỗ trợ.\n(IV) Viên chức được chuyển sang vị trí việc làm mới ngay khi đáp ứng đủ tiêu chuẩn, điều kiện của vị trí đó kể cả khi đơn vị không còn nhu cầu về vị trí việc làm.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
         "(I), (II) và (IV).",
-        "(I), (II) và (III).",
-        "(I) và (III)."
-      ],
-      answer: 1,
-      citation: "Khoản 2, Khoản 4 Điều 37 Luật Viên chức số 129/2025/QH15 và Khoản 1 Điều 21 Nghị định số 234/2026/NĐ-CP",
-      explanation: "(I) Đúng nguyên văn K2 Điều 37 Luật 129/2025; (II) Đúng nguyên văn K1 Điều 21 NĐ 234/2026 (rất dễ nhầm tưởng bị dừng nghỉ hưu!); (III) Sai vì K4 Điều 37 yêu cầu ĐVSNCL bố trí viên chức vào VTVL khác không liên quan trước; (IV) Đúng theo K4 Điều 37.",
-      distractorMap: {
-        0: "Sai vì chứa nhận định (III) sai và bỏ sót nhận định (I) đúng tại Khoản 2 Điều 37.",
-        2: "Sai vì nhận định (III) không đúng; không lập tức buộc thôi việc khi còn VTVL phù hợp để bố trí.",
-        3: "Sai vì nhận định (III) trái trực tiếp với Khoản 4 Điều 37 (ưu tiên bố trí VTVL khác không liên quan)."
-      },
-      memoryTip: "Bẫy liên luật: Đang XLKL cấm 7 việc (ứng cử, đề cử, bổ nhiệm, điều động, biệt phái, đào tạo, bồi dưỡng) NHƯNG VẪN giải quyết nghỉ hưu (Điều 21 K1 NĐ 234)!"
-    },
-    {
-      id: "V1A-035",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC02"],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 2 Điều 39 và Khoản 2 Điều 40 Luật Viên chức số 129/2025/QH15 (đặt trong bối cảnh mô hình chính quyền 02 cấp), điểm khác biệt tinh tế về chủ thể giữa 'trách nhiệm quản lý nhà nước về viên chức' và 'thẩm quyền quản lý viên chức' là gì?",
-      options: [
-        "Đơn vị sự nghiệp công lập vừa là chủ thể trực tiếp thực hiện trách nhiệm quản lý nhà nước về viên chức tại Điều 39, vừa có thẩm quyền quản lý viên chức tại Khoản 2 Điều 40 của Luật.",
-        "Trách nhiệm quản lý nhà nước về viên chức chỉ giao Bộ Nội vụ và UBND cấp xã thực hiện; còn thẩm quyền quản lý viên chức chỉ giao riêng cho người đứng đầu đơn vị sự nghiệp công lập.",
-        "Quản lý nhà nước về viên chức do Chính phủ thống nhất quản lý và phân công, phân cấp cho Bộ, cơ quan ngang Bộ, UBND cấp tỉnh; thẩm quyền quản lý viên chức gồm thêm cơ quan thuộc Chính phủ và ĐVSNCL.",
-        "Cả Điều 39 và Điều 40 đều quy định UBND cấp tỉnh và UBND cấp xã có thẩm quyền ngang nhau trong ban hành văn bản quy phạm pháp luật cũng như quản lý nhà nước về viên chức tại địa phương."
-      ],
-      answer: 2,
-      citation: "Khoản 2 Điều 39 và Khoản 2 Điều 40 Luật Viên chức số 129/2025/QH15",
-      explanation: "Đối chiếu nguyên văn: Điều 39 K2 (QLNN về VC) gồm Chính phủ -> Bộ, cơ quan ngang Bộ, UBND cấp tỉnh (KHÔNG có cơ quan thuộc Chính phủ, KHÔNG có ĐVSNCL). Còn Điều 40 K2 (thẩm quyền quản lý VC) gồm: (a) Bộ, cơ quan ngang Bộ, CƠ QUAN THUỘC CHÍNH PHỦ, UBND cấp tỉnh; (b) ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP.",
-      distractorMap: {
-        0: "Sai vì đơn vị sự nghiệp công lập KHÔNG thực hiện quản lý nhà nước tại Điều 39, mà chỉ có thẩm quyền quản lý viên chức tại Điểm b Khoản 2 Điều 40.",
-        1: "Sai vì Chính phủ thống nhất QLNN về viên chức và Điều 39 không giao QLNN cho UBND cấp xã.",
-        3: "Sai vì UBND cấp xã không được nhắc đến tại Điều 39 và không có thẩm quyền ban hành VBQPPL quản lý nhà nước về viên chức."
-      },
-      memoryTip: "Điều 39 (QLNN): Chính phủ + Bộ, CQ ngang Bộ + UBND cấp tỉnh. Điều 40 (QL viên chức): thêm CQ thuộc Chính phủ + ĐVSNCL!"
-    },
-    {
-      id: "V1A-036",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC03"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tieu-tiet",
-      question: "Theo Điều 41 Luật Viên chức số 129/2025/QH15 (kết hợp Điều 19 và Điều 20 Nghị định số 27/2026/NĐ-CP), quy định nào sau đây là CHÍNH XÁC về thành phần hồ sơ viên chức và trách nhiệm cập nhật thông tin cá nhân?",
-      options: [
-        "Kể từ ngày 01/7/2026, hồ sơ viên chức chỉ còn tồn tại duy nhất dưới dạng hồ sơ điện tử tập trung trên CSDLQG về viên chức, bãi bỏ và tiêu hủy toàn bộ hệ thống hồ sơ giấy tại các đơn vị sự nghiệp.",
-        "Viên chức không có quyền tự khai báo hay bổ sung thông tin cá nhân trên hệ thống khi có biến động mà phải chờ kỳ rà soát định kỳ cuối năm do Sở Nội vụ cử cán bộ trực tiếp nhập liệu và xác nhận.",
-        "Ngay sau khi viên chức tự kê khai bổ sung thông tin cá nhân lên hệ thống thông tin quản lý thì dữ liệu đương nhiên có giá trị pháp lý chính thức trên CSDLQG mà không cần bước cơ quan có thẩm quyền phê duyệt.",
-        "Hồ sơ viên chức gồm hồ sơ giấy và hồ sơ điện tử, được quản lý trên hệ thống thông tin và cập nhật vào CSDLQG; viên chức tự bổ sung thông tin cá nhân khi thay đổi để cơ quan có thẩm quyền phê duyệt, đồng bộ."
-      ],
-      answer: 3,
-      citation: "Khoản 1, Khoản 2 Điều 41 Luật Viên chức số 129/2025/QH15 và Điều 19 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Khoản 1 Điều 41 nêu rõ 'Hồ sơ viên chức bao gồm hồ sơ giấy và hồ sơ điện tử' (chưa hủy bỏ hồ sơ giấy!). Khoản 2 Điều 41 quy định viên chức có trách nhiệm bổ sung thông tin cá nhân khi có thay đổi; cơ quan, tổ chức, đơn vị có thẩm quyền phê duyệt, cập nhật vào hồ sơ viên chức và đồng bộ với CSDLQG.",
-      distractorMap: {
-        0: "Sai vì Khoản 1 Điều 41 vẫn quy định song hành cả hồ sơ giấy và hồ sơ điện tử (dù Điều 20 NĐ 27 cho phép thành phần hồ sơ điện tử thay thế khi sử dụng).",
-        1: "Sai vì Khoản 2 Điều 41 quy định viên chức chủ động có trách nhiệm bổ sung thông tin cá nhân khi có thay đổi.",
-        2: "Sai vì bắt buộc phải có bước cơ quan, tổ chức, đơn vị có thẩm quyền phê duyệt (bằng chữ ký số chuyên dùng công vụ trong 02 ngày làm việc theo NĐ 27)."
-      },
-      memoryTip: "Điều 41: Hồ sơ VC = Giấy + Điện tử; VC tự bổ sung khi thay đổi -> CQCTQ phê duyệt -> cập nhật & đồng bộ CSDLQG."
-    },
-    {
-      id: "V1A-037",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 3 Điều 42 Luật Viên chức số 129/2025/QH15, khi phát hiện viên chức đã nghỉ việc hoặc nghỉ hưu có hành vi vi phạm trong thời gian công tác thì hình thức kỷ luật nào sau đây KHÔNG nằm trong danh mục áp dụng?",
-      options: [
-        "Khiển trách gắn với hệ quả pháp lý tương ứng theo quy định của Chính phủ.",
-        "Cắt toàn bộ chế độ lương hưu hằng tháng và thu hồi quyết định nghỉ hưu đã ban hành.",
-        "Cảnh cáo gắn với hệ quả pháp lý tương ứng theo quy định của Chính phủ.",
-        "Xóa tư cách chức vụ đã đảm nhiệm gắn với hệ quả pháp lý tương ứng với hình thức kỷ luật."
-      ],
-      answer: 1,
-      citation: "Khoản 3 Điều 42 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 3 Điều 42 quy định đúng 03 hình thức kỷ luật áp dụng đối với viên chức đã nghỉ việc, nghỉ hưu: Khiển trách, Cảnh cáo, Xóa tư cách chức vụ đã đảm nhiệm gắn với hệ quả pháp lý tương ứng. Không có hình thức kỷ luật 'cắt toàn bộ lương hưu' hay 'thu hồi quyết định nghỉ hưu'.",
-      distractorMap: {
-        0: "Là một trong 03 hình thức kỷ luật quy định rõ tại Khoản 3 Điều 42 đối với người đã nghỉ việc, nghỉ hưu.",
-        2: "Là một trong 03 hình thức kỷ luật quy định rõ tại Khoản 3 Điều 42 đối với người đã nghỉ việc, nghỉ hưu.",
-        3: "Là hình thức kỷ luật cao nhất tại Khoản 3 Điều 42 áp dụng cho người đã nghỉ việc, nghỉ hưu."
-      },
-      memoryTip: "Kỷ luật người đã nghỉ việc/nghỉ hưu (Điều 42 K3): Chỉ 3 hình thức = Khiển trách, Cảnh cáo, Xóa tư cách chức vụ đã đảm nhiệm."
-    },
-    {
-      id: "V1A-038",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC04"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "luat-cu-moi",
-      question: "Đối chiếu các mốc thời gian chuyển tiếp cực kỳ dễ nhầm tại Điều 43 Luật Viên chức số 129/2025/QH15 (kết hợp Điều 18 Nghị định số 232/2026/NĐ-CP), tổ hợp mốc thời gian nào sau đây CHÍNH XÁC?",
-      options: [
-        "Luật có hiệu lực từ 01/7/2026; hoàn thành bố trí VTVL và xếp lương chậm nhất 01/3/2027; viên chức đang tập sự tiếp tục hoàn thành đủ 12 tháng tập sự theo luật cũ.",
-        "Luật có hiệu lực từ 01/7/2026; hoàn thành bố trí VTVL và xếp lương chậm nhất 31/12/2026; viên chức tuyển dụng trước 01/7/2003 phải ký lại hợp đồng xác định thời hạn.",
-        "Luật có hiệu lực từ 01/7/2026; hoàn thành bố trí VTVL và xếp lương chậm nhất 01/7/2027; viên chức tuyển dụng trước 01/7/2003 được quản lý như hợp đồng không xác định thời hạn.",
-        "Luật có hiệu lực từ 01/01/2026; hoàn thành bố trí VTVL và xếp lương chậm nhất 01/7/2027; viên chức tuyển dụng trước 01/7/2020 được quản lý như hợp đồng không xác định thời hạn."
-      ],
-      answer: 2,
-      citation: "Khoản 1, Khoản 3, Khoản 4 và Khoản 5 Điều 43 Luật Viên chức số 129/2025/QH15",
-      explanation: "Điều 43 ấn định 4 mốc then chốt: (1) Hiệu lực 01/7/2026 (K1); (2) Chậm nhất 01/7/2027 hoàn thành bố trí VTVL và xếp lương đối với VC tuyển dụng trước 01/7/2026 (K3); (3) Từ 01/7/2026 người đang tập sự được xếp lương tương ứng VTVL tuyển dụng (K4); (4) VC tuyển dụng trước 01/7/2003 được quản lý như HĐLV không xác định thời hạn (K5).",
-      distractorMap: {
-        0: "Sai mốc 01/3/2027 (nhầm sang mốc chuyển tiếp của Luật CQĐP 72/2025) và sai chế độ người đang tập sự tại Khoản 4.",
-        1: "Sai mốc hoàn thành bố trí VTVL (chậm nhất 01/7/2027, không phải 31/12/2026) và sai chế độ của VC tuyển trước 01/7/2003.",
-        3: "Sai ngày hiệu lực (01/7/2026 chứ không phải 01/01/2026) và sai mốc 01/7/2020 (bẫy mốc cũ của Luật 52/2019; Luật 129/2025 giữ mốc 01/7/2003)."
-      },
-      memoryTip: "4 mốc vàng Điều 43 Luật VC 129/2025: 01/7/2026 (HL & hết tập sự) — 01/7/2027 (xong bố trí VTVL) — 01/7/2003 (như HĐ không XĐTH)."
-    },
-    {
-      id: "V1A-039",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Chị N được tuyển dụng vào làm viên chức tại một đơn vị sự nghiệp công lập từ tháng 04/2018 (trước ngày 01/7/2026) theo hợp đồng làm việc xác định thời hạn 36 tháng, sau đó đã ký tiếp hợp đồng không xác định thời hạn từ năm 2021. Kể từ ngày 01/7/2026 khi Luật Viên chức số 129/2025/QH15 có hiệu lực, hợp đồng làm việc của chị N được xử lý như thế nào theo Khoản 5 Điều 43?",
-      options: [
-        "Đương nhiên chuyển đổi sang chế độ hợp đồng lao động điều chỉnh bởi Bộ luật Lao động do chị N được tuyển dụng sau mốc chuyển tiếp ngày 01/7/2003.",
-        "Chỉ được phép tiếp tục thực hiện hợp đồng làm việc đã ký đến hết ngày 01/7/2027, sau đó bắt buộc tham gia kỳ sát hạch lại để ký hợp đồng mới.",
-        "Tiếp tục thực hiện hợp đồng làm việc đã ký kết với ĐVSNCL, có các quyền, nghĩa vụ và được quản lý theo Luật 129/2025 và pháp luật liên quan.",
-        "Bị chấm dứt hiệu lực hợp đồng cũ để đơn vị tổ chức ký lại hợp đồng xác định thời hạn mới gắn với vị trí việc làm chậm nhất vào ngày 30/11/2026."
-      ],
-      answer: 2,
-      citation: "Khoản 5 Điều 43 Luật Viên chức số 129/2025/QH15",
-      explanation: "Đoạn 2 Khoản 5 Điều 43 quy định rất rõ cho nhóm tuyển dụng từ 01/7/2003 đến trước ngày 01/7/2026: 'tiếp tục thực hiện hợp đồng làm việc đã ký kết với đơn vị sự nghiệp công lập, có các quyền, nghĩa vụ và được quản lý theo quy định của Luật này và quy định của pháp luật có liên quan'.",
-      distractorMap: {
-        0: "Sai vì mốc 01/7/2003 chỉ để công nhận người chưa có HĐLV (tuyển trước 01/7/2003) như HĐ không XĐTH, không đẩy người sau 01/7/2003 sang HĐLĐ.",
-        1: "Sai vì 01/7/2027 là hạn bố trí VTVL và xếp lương tương ứng, không phải hạn hết hiệu lực hợp đồng hay sát hạch lại.",
-        3: "Sai vì Luật bảo toàn hiệu lực hợp đồng làm việc đã ký kết, không bắt chấm dứt để ký lại hợp đồng xác định thời hạn."
-      },
-      memoryTip: "Khoản 5 Điều 43: Tuyển trước 01/7/2003 -> như HĐ không XĐTH; Từ 01/7/2003 đến trước 01/7/2026 -> TIẾP TỤC thực hiện HĐLV đã ký!"
-    },
-    {
-      id: "V1A-040",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về nguyên tắc hoạt động nghề nghiệp và nghĩa vụ khi phục vụ Nhân dân theo Điều 2 và Điều 8 Luật Viên chức số 129/2025/QH15:\n(I) Hoạt động nghề nghiệp của viên chức phải gắn với lĩnh vực hoạt động của đơn vị sự nghiệp công lập.\n(II) Trong hoạt động nghề nghiệp, viên chức chỉ chịu sự kiểm tra, giám sát của cơ quan có thẩm quyền, không chịu sự giám sát của Nhân dân.\n(III) Khi phục vụ Nhân dân, viên chức phải có thái độ lịch sự, tôn trọng Nhân dân; có tinh thần hợp tác, tác phong khiêm tốn; không hách dịch, cửa quyền, gây khó khăn, phiền hà.\n(IV) Viên chức phải bảo đảm chất lượng, hiệu quả và tiến độ công việc được giao, không ngừng học tập, rèn luyện nâng cao trình độ chuyên môn, nghiệp vụ.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 01 nhận định đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
-      ],
-      answer: 1,
-      citation: "Khoản 1, Khoản 3, Khoản 5 Điều 2 và Khoản 4 Điều 8 Luật Viên chức số 129/2025/QH15",
-      explanation: "(I) Đúng theo K1 Điều 2; (II) Sai vì K3 Điều 2 nêu rõ 'chịu sự kiểm tra, giám sát của cơ quan có thẩm quyền VÀ CỦA NHÂN DÂN'; (III) Đúng theo K4 Điều 8; (IV) Đúng theo K5 Điều 2.",
-      distractorMap: {
-        0: "Sai vì có 03 nhận định đúng là (I), (III) và (IV).",
-        2: "Sai vì bỏ sót một trong ba nhận định đúng tại Điều 2 và Điều 8.",
-        3: "Sai vì nhận định (II) loại bỏ trái luật vai trò giám sát của Nhân dân tại Khoản 3 Điều 2."
-      },
-      memoryTip: "Khoản 3 Điều 2: Kiểm tra, giám sát kép = Cơ quan có thẩm quyền + Nhân dân."
-    },
-    {
-      id: "V1A-041",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 1 Điều 16 Luật Viên chức số 129/2025/QH15, nguyên tắc tuyển dụng viên chức đòi hỏi người được tuyển dụng phải đáp ứng yêu cầu nào sau đây so với cơ chế tập sự trước đây?",
-      options: [
-        "Phải hoàn thành khóa bồi dưỡng và có đầy đủ chứng chỉ tiêu chuẩn chức danh nghề nghiệp hạng tương ứng ngay trước thời điểm nộp hồ sơ đăng ký dự tuyển.",
-        "Chỉ yêu cầu đáp ứng tối thiểu 80% khung năng lực tại thời điểm trúng tuyển và được phép hoàn thiện 20% tiêu chuẩn còn lại trong 01 năm thử việc bắt buộc.",
-        "Phải trải qua thời gian tập sự bắt buộc từ 06 đến 12 tháng tại vị trí việc làm dự tuyển trước khi được xét công nhận hết tập sự và hưởng đủ 100% lương.",
-        "Phải đáp ứng ngay yêu cầu của vị trí việc làm dự tuyển (bảo đảm tuyển dụng đúng nhu cầu thực tế, công khai, minh bạch, khách quan, cạnh tranh, bình đẳng)."
-      ],
-      answer: 3,
-      citation: "Điều 16 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 3 Điều 16 Luật Viên chức 129/2025/QH15 ghi nhận nguyên tắc mới mang tính nền tảng cho việc bãi bỏ chế độ tập sự: 'Người được tuyển dụng phải đáp ứng ngay yêu cầu của vị trí việc làm dự tuyển', đi cùng K1 (công khai, minh bạch, khách quan, cạnh tranh, bình đẳng, đúng PL) và K2 (đúng nhu cầu sử dụng thực tế).",
-      distractorMap: {
-        0: "Sai vì Điều 16 không đặt điều kiện bắt buộc có chứng chỉ chức danh nghề nghiệp trước khi nộp hồ sơ (Phụ lục IV NĐ 232 còn quy định bồi dưỡng sau khi bố trí bậc).",
-        1: "Sai vì Luật không có quy định ngưỡng 80% năng lực hay thời hạn 01 năm thử việc bắt buộc.",
-        2: "Sai vì Luật Viên chức 129/2025 đã bãi bỏ quy định tập sự đối với người mới trúng tuyển."
-      },
-      memoryTip: "Nguyên tắc K3 Điều 16: 'Đáp ứng NGAY yêu cầu của vị trí việc làm dự tuyển' -> cơ sở pháp lý để xóa bỏ tập sự."
-    },
-    {
-      id: "V1A-042",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Trung tâm Kiểm nghiệm thuộc Sở KH&CN là đơn vị sự nghiệp công lập được Chính phủ quy định có thẩm quyền tự tổ chức tuyển dụng viên chức theo Khoản 2 Điều 18 Luật Viên chức số 129/2025/QH15. Tuy nhiên năm 2026 Trung tâm chỉ tuyển 02 kỹ sư chuyên ngành mới và không đủ nhân lực tổ chức hội đồng thi độc lập. Theo Khoản 3 Điều 18 Luật Viên chức số 129/2025/QH15, Trung tâm xử lý như thế nào cho đúng pháp luật?",
-      options: [
-        "Đề xuất cơ quan quản lý đơn vị sự nghiệp công lập có thẩm quyền theo phân cấp, ủy quyền tại Khoản 1 Điều 18 thực hiện việc tuyển dụng.",
-        "Bắt buộc phải tự thành lập Hội đồng tuyển dụng bằng mọi giá vì khi đã được giao thẩm quyền tuyển dụng thì không được chuyển giao ngược lên cấp trên.",
-        "Ký hợp đồng thuê một doanh nghiệp cung ứng nhân sự tư nhân tổ chức kỳ thi tuyển viên chức và ban hành quyết định công nhận trúng tuyển thay Trung tâm.",
-        "Hủy bỏ chỉ tiêu tuyển dụng năm 2026 và chuyển toàn bộ sang ký hợp đồng dịch vụ không xác định thời hạn để thay thế vị trí viên chức."
-      ],
-      answer: 0,
-      citation: "Khoản 1, Khoản 2 và Khoản 3 Điều 18 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 3 Điều 18 dự liệu rất linh hoạt tình huống này: 'Trường hợp đơn vị sự nghiệp công lập quy định tại khoản 2 Điều này có nhu cầu tuyển dụng nhưng không tự mình thực hiện việc tuyển dụng thì đề xuất cơ quan có thẩm quyền quy định tại khoản 1 Điều này thực hiện'.",
-      distractorMap: {
-        1: "Sai vì Khoản 3 Điều 18 cho phép cơ chế đề xuất ngược lên cơ quan quản lý ĐVSNCL tại Khoản 1 thực hiện.",
-        2: "Sai vì doanh nghiệp tư nhân không có thẩm quyền ban hành quyết định công nhận trúng tuyển viên chức.",
-        3: "Sai vì không bắt buộc hủy chỉ tiêu tuyển dụng khi pháp luật đã có cơ chế đề xuất cơ quan tại Khoản 1 tổ chức tuyển."
-      },
-      memoryTip: "Điều 18 K3: ĐVSNCL có quyền tự tuyển nhưng không tự làm được -> ĐỀ XUẤT cơ quan quản lý tại K1 thực hiện giúp."
-    },
-    {
-      id: "V1A-043",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 1, Khoản 2 và Khoản 3 Điều 22 Luật Viên chức số 129/2025/QH15, điểm cải cách lớn về kỹ thuật lập pháp trong quy định đơn phương chấm dứt hợp đồng làm việc so với Luật Viên chức năm 2010 là gì?",
-      options: [
-        "Tước bỏ hoàn toàn quyền đơn phương chấm dứt hợp đồng làm việc của viên chức trong thời hạn 05 năm đầu tiên kể từ ngày ký kết hợp đồng nhằm ổn định nguồn nhân lực sự nghiệp công lập.",
-        "Vẫn tiếp tục liệt kê chi tiết đủ 06 trường hợp đơn phương chấm dứt hợp đồng và ấn định cứng thời hạn báo trước 30 ngày hoặc 45 ngày ngay trong nội dung Điều 22 của Luật Viên chức.",
-        "Dẫn chiếu thống nhất việc chấm dứt và đơn phương chấm dứt hợp đồng làm việc, hợp đồng lao động, hợp đồng dịch vụ theo Luật này, pháp luật lao động, pháp luật dân sự và pháp luật liên quan.",
-        "Trao quyền cho người đứng đầu đơn vị sự nghiệp công lập được đơn phương chấm dứt hợp đồng làm việc theo đánh giá chủ quan nội bộ mà không cần đối chiếu căn cứ của pháp luật về lao động."
-      ],
-      answer: 2,
-      citation: "Khoản 1, Khoản 2 và Khoản 3 Điều 22 Luật Viên chức số 129/2025/QH15",
-      explanation: "Thay vì chép lại dài dòng các mốc báo trước 30/45 ngày hay các trường hợp đơn phương chấm dứt như Điều 29 Luật 2010, Điều 22 Luật 129/2025 dẫn chiếu đồng bộ sang pháp luật về lao động, pháp luật về dân sự và pháp luật liên quan (và chỉ nêu thêm 03 trường hợp đặc thù chấm dứt HĐLV tại Khoản 4).",
-      distractorMap: {
-        0: "Sai vì Khoản 2 Điều 22 khẳng định rõ viên chức có quyền đơn phương chấm dứt hợp đồng theo pháp luật về lao động.",
-        1: "Sai vì cách liệt kê chi tiết 6 trường hợp và mốc báo trước 30/45 ngày là của Điều 29 Luật Viên chức 2010 cũ.",
-        3: "Sai vì Khoản 3 Điều 22 nhấn mạnh ĐVSNCL CHỈ được đơn phương chấm dứt trong các trường hợp tương ứng theo PL lao động, dân sự và PL liên quan."
-      },
-      memoryTip: "Điều 22 Luật 129/2025: Dẫn chiếu đồng bộ Bộ luật Lao động & Dân sự, chỉ quy định riêng 3 trường hợp đặc thù ở K4 (buộc thôi việc / KHTNV CMNV / luật ngành-thỏa thuận)."
-    },
-    {
-      id: "V1A-044",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về hợp đồng làm việc và hợp đồng lao động/dịch vụ tại Điều 20 và Điều 21 Luật Viên chức số 129/2025/QH15:\n(I) Hợp đồng làm việc chỉ có thể ký kết bằng văn bản giữa viên chức hoặc người được tuyển dụng với người đứng đầu đơn vị sự nghiệp công lập.\n(II) Luật Viên chức 129/2025 ấn định trực tiếp trong văn bản luật thời hạn hợp đồng xác định thời hạn là từ đủ 12 tháng đến 60 tháng.\n(III) Đơn vị sự nghiệp công lập có thể ký hợp đồng lao động hoặc hợp đồng dịch vụ với luật sư giỏi, doanh nhân tiêu biểu để thực hiện công việc của vị trí việc làm quản lý, điều hành.\n(IV) Người đứng đầu đơn vị sự nghiệp công lập tự quyết định theo thẩm quyền hoặc báo cáo cơ quan có thẩm quyền trước khi ký kết hợp đồng lao động, hợp đồng dịch vụ quy định tại Điều 21.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 03 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng."
-      ],
-      answer: 0,
-      citation: "Điều 20 và Khoản 1 Điều 21 Luật Viên chức số 129/2025/QH15",
-      explanation: "(I) Đúng theo K1 Điều 20; (II) Sai vì K3–K4 Điều 20 chỉ nêu gồm HĐ xác định thời hạn và HĐ không xác định thời hạn rồi giao Chính phủ quy định chi tiết, KHÔNG còn ấn định cứng '12 đến 60 tháng' trong Luật như Luật 52/2019!; (III) Đúng theo Điểm a K1 Điều 21; (IV) Đúng theo K1 Điều 21.",
-      distractorMap: {
-        1: "Sai vì nhận định (II) dùng bẫy luật cũ 52/2019 (12–60 tháng); Điều 20 Luật 129/2025 không ghi khung 12–60 tháng.",
-        2: "Sai vì có tới 03 nhận định đúng là (I), (III) và (IV).",
-        3: "Sai vì bỏ sót một trong ba nhận định đúng tại Điều 20 và Điều 21."
-      },
-      memoryTip: "Bẫy siêu tinh vi Điều 20: Luật 129/2025 KHÔNG còn con số '12 đến 60 tháng' trong luật -> giao Chính phủ quy định chi tiết!"
-    },
-    {
-      id: "V1A-045",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Tháng 08/2026, anh T (viên chức tại đơn vị sự nghiệp thuộc Sở KH&CN) bị cơ quan điều tra khởi tố về một hành vi sai phạm tài chính xảy ra năm 2023. Quá trình điều tra, truy tố kéo dài 02 năm; đến tháng 08/2028 Viện kiểm sát ban hành quyết định đình chỉ vụ án vì hành vi chưa đến mức cấu thành tội phạm nhưng có dấu hiệu vi phạm kỷ luật đến mức khiển trách. Theo Khoản 1 và Khoản 4 Điều 36 Luật Viên chức số 129/2025/QH15, thời hiệu xử lý kỷ luật đối với anh T được tính như thế nào?",
-      options: [
-        "Hành vi sai phạm tài chính của anh T đã từng bị cơ quan điều tra khởi tố hình sự nên đương nhiên thuộc nhóm không áp dụng thời hiệu xử lý kỷ luật tại Khoản 2 Điều 36.",
-        "Đã hết thời hiệu 05 năm tính từ năm 2023 đến tháng 08/2028 nên đơn vị tuyệt đối không được xem xét xử lý kỷ luật anh T.",
-        "Vẫn còn thời hiệu xử lý kỷ luật vì thời gian 02 năm điều tra, truy tố theo thủ tục tố tụng hình sự không được tính vào thời hiệu xử lý kỷ luật.",
-        "Thời hiệu được cộng thêm cố định 90 ngày kể từ ngày Viện kiểm sát ký quyết định đình chỉ vụ án để hoàn tất việc xử lý kỷ luật."
-      ],
-      answer: 2,
-      citation: "Khoản 1 và Khoản 4 Điều 36 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 4 Điều 36 quy định rõ: Trường hợp viên chức đã bị khởi tố, truy tố hoặc có quyết định đưa ra xét xử nhưng sau đó đình chỉ điều tra/đình chỉ vụ án mà hành vi có dấu hiệu vi phạm kỷ luật thì bị xem xét xử lý kỷ luật; 'Thời gian điều tra, truy tố, xét xử theo thủ tục tố tụng hình sự không được tính vào thời hiệu xử lý kỷ luật'. Trừ 02 năm (2026–2028) thì thời gian đã trôi qua chỉ là 03 năm (< 05 năm), vẫn còn thời hiệu!",
-      distractorMap: {
-        0: "Sai vì bị khởi tố rồi đình chỉ vụ án không làm hành vi biến thành diện không áp dụng thời hiệu tại Khoản 2.",
-        1: "Sai vì quên trừ khoảng thời gian 02 năm điều tra, truy tố theo Khoản 4 Điều 36.",
-        3: "Sai vì 90 ngày là thời hạn xử lý kỷ luật tính từ khi phát hiện vi phạm, không phải quy tắc cộng thời hiệu."
-      },
-      memoryTip: "Khoản 4 Điều 36: Đình chỉ điều tra/vụ án -> VẪN xem xét kỷ luật + Thời gian điều tra, truy tố, xét xử KHÔNG tính vào thời hiệu!"
-    },
-    {
-      id: "V1A-046",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 Điều 38 Luật Viên chức số 129/2025/QH15, căn cứ để người đứng đầu cơ quan, tổ chức, đơn vị có thẩm quyền quyết định 'tạm đình chỉ công tác' đối với viên chức là gì?",
-      options: [
-        "Khi viên chức có 02 tháng liên tiếp bị chấm điểm theo dõi, đánh giá chất lượng thấp hơn mức hoàn thành tốt nhiệm vụ theo quy chế đánh giá nội bộ.",
-        "Chỉ khi đã có quyết định khởi tố bị can của Cơ quan điều tra có thẩm quyền hoặc đã ban hành quyết định thành lập Hội đồng kỷ luật viên chức.",
-        "Chỉ khi cơ quan tiếp nhận được đơn tố cáo nặc danh của công dân phản ánh về thái độ phục vụ của viên chức trong quá trình cung ứng dịch vụ công.",
-        "Khi phát hiện viên chức có dấu hiệu vi phạm trong thực hiện nhiệm vụ, hoạt động nghề nghiệp hoặc theo đề nghị của cơ quan, tổ chức, đơn vị có thẩm quyền."
-      ],
-      answer: 3,
-      citation: "Khoản 1 Điều 38 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 1 Điều 38 quy định 02 căn cứ tạm đình chỉ công tác: (1) phát hiện viên chức có dấu hiệu vi phạm trong thực hiện nhiệm vụ, hoạt động nghề nghiệp; HOẶC (2) theo đề nghị của cơ quan, tổ chức, đơn vị có thẩm quyền.",
-      distractorMap: {
-        0: "Sai vì điểm đánh giá tháng không phải là căn cứ pháp lý để tạm đình chỉ công tác tại Điều 38.",
-        1: "Sai vì không đòi hỏi phải chờ khởi tố bị can hay lập xong Hội đồng kỷ luật; chỉ cần có dấu hiệu vi phạm hoặc đề nghị của CQCTQ.",
-        2: "Sai vì đơn tố cáo nặc danh không phải căn cứ đương nhiên để ra quyết định tạm đình chỉ công tác."
-      },
-      memoryTip: "Điều 38 K1 (2 căn cứ tạm đình chỉ): Dấu hiệu vi phạm trong nhiệm vụ/HĐNN HOẶC đề nghị của cơ quan, tổ chức, đơn vị có thẩm quyền."
-    },
-    {
-      id: "V1A-047",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1 Điều 39 Luật Viên chức số 129/2025/QH15 về nội dung quản lý nhà nước về viên chức, công việc nào sau đây KHÔNG thuộc Điều 39 mà thuộc nội dung quản lý viên chức tại Khoản 1 Điều 40?",
-      options: [
-        "Ban hành danh mục, bản mô tả công việc và khung năng lực của vị trí việc làm; ban hành quy tắc ứng xử của viên chức thuộc ngành, lĩnh vực quản lý theo thẩm quyền.",
-        "Quản lý công tác thống kê về viên chức; hướng dẫn việc lập, quản lý hồ sơ viên chức; xây dựng, vận hành hệ thống cơ sở dữ liệu quốc gia về viên chức.",
-        "Ban hành văn bản quy phạm pháp luật về viên chức và quy hoạch, kế hoạch phát triển đội ngũ viên chức.",
-        "Thực hiện quy hoạch, bổ nhiệm, bổ nhiệm lại, điều động, biệt phái, tạm đình chỉ công tác, cho thôi giữ chức vụ, từ chức, miễn nhiệm đối với viên chức."
-      ],
-      answer: 3,
-      citation: "Khoản 1 Điều 39 và Điểm c Khoản 1 Điều 40 Luật Viên chức số 129/2025/QH15",
-      explanation: "Điều 39 là tầm vĩ mô 'Quản lý nhà nước về viên chức' (ban hành VBQPPL, quy hoạch phát triển, ban hành danh mục/QTXU, thống kê/hướng dẫn hồ sơ/xây dựng CSDLQG, thanh tra kiểm tra QLNN). Còn tác nghiệp nhân sự trực tiếp như 'Quy hoạch, bổ nhiệm, bổ nhiệm lại, điều động, biệt phái, tạm đình chỉ, từ chức, miễn nhiệm' nằm ở Điểm c Khoản 1 Điều 40 (Nội dung quản lý viên chức).",
-      distractorMap: {
-        0: "Thuộc Điểm c Khoản 1 Điều 39 (nội dung quản lý nhà nước về viên chức).",
-        1: "Thuộc Điểm d Khoản 1 Điều 39 (nội dung quản lý nhà nước về viên chức).",
-        2: "Thuộc Điểm a và Điểm b Khoản 1 Điều 39 (nội dung quản lý nhà nước về viên chức)."
-      },
-      memoryTip: "Phân biệt nhanh: Điều 39 (QLNN) = 'Ban hành, hướng dẫn, xây dựng CSDLQG, thanh tra QLNN'; Điều 40 (QL viên chức) = 'Tuyển, ký HĐ, bổ nhiệm, đánh giá, kỷ luật, nghỉ hưu'."
-    },
-    {
-      id: "V1A-048",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC05"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau khi liên kết Điều 26 Luật Viên chức số 129/2025/QH15 với Điều 16 Nghị định số 233/2026/NĐ-CP về việc sử dụng kết quả đánh giá, xếp loại chất lượng viên chức:\n(I) Trường hợp đơn vị sự nghiệp công lập có quy định riêng về đánh giá, xếp loại chất lượng thì phải quy định mức độ tương ứng với 04 mức xếp loại chất lượng theo Luật Viên chức.\n(II) Kết quả xếp loại chất lượng hằng năm phải được thông báo đến cá nhân viên chức, công khai trong đơn vị và lưu vào hồ sơ viên chức.\n(III) Kết quả theo dõi, đánh giá viên chức định kỳ (quý, 06 tháng) chỉ dùng để nhắc nhở nội bộ, tuyệt đối không được dùng làm căn cứ xác định tiền thu nhập tăng thêm hay tiền thưởng.\n(IV) Căn cứ kết quả đánh giá, xếp loại chất lượng định kỳ hoặc hằng năm, cấp có thẩm quyền có thể xem xét bố trí vào vị trí việc làm phù hợp ở trình độ thấp hơn đối với trường hợp không đáp ứng yêu cầu nhiệm vụ.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 02 nhận định đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
-      ],
-      answer: 1,
-      citation: "Khoản 1, Khoản 2 Điều 26 Luật Viên chức số 129/2025/QH15 và Điều 16 Nghị định số 233/2026/NĐ-CP",
-      explanation: "(I) Đúng theo đoạn 3 K1 Điều 26 Luật 129/2025; (II) Đúng theo đoạn 2 K1 Điều 26; (III) Sai vì K1 và K2 Điều 16 NĐ 233/2026 quy định rõ kết quả theo dõi, đánh giá hằng quý và 06 tháng ĐƯỢC dùng làm căn cứ xác định tiền thu nhập tăng thêm, tiền thưởng từ quỹ tiền thưởng hằng năm của đơn vị (nếu có); (IV) Đúng theo Điểm c K2 Điều 26 Luật 129/2025.",
-      distractorMap: {
-        0: "Sai vì bỏ sót một trong ba nhận định đúng quy định trực tiếp tại Điều 26 Luật 129/2025.",
-        2: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (IV).",
-        3: "Sai vì nhận định (III) trái với Khoản 1 và Khoản 2 Điều 16 Nghị định 233/2026/NĐ-CP."
-      },
-      memoryTip: "Kết quả theo dõi hằng quý / 06 tháng cũng được dùng tính thu nhập tăng thêm, tiền thưởng; quy định riêng của ĐVSNCL phải ánh xạ về đúng 4 mức của Luật!"
-    },
-    {
-      id: "V1A-049",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 4 Điều 16 Luật Viên chức số 129/2025/QH15, nhóm đối tượng nào sau đây được liệt kê cụ thể trong Luật thuộc diện hưởng chính sách ưu tiên trong tuyển dụng viên chức?",
-      options: [
-        "Người có công với cách mạng, thân nhân của người có công với cách mạng, người dân tộc thiểu số, sĩ quan, quân nhân chuyên nghiệp phục viên và các đối tượng chính sách khác theo quy định của pháp luật.",
-        "Người có bằng tiến sĩ đào tạo ở nước ngoài, con ruột của viên chức đã công tác trên 20 năm tại chính đơn vị tuyển dụng và công dân có đăng ký thường trú tại địa bàn cấp xã nơi đơn vị đóng trụ sở.",
-        "Toàn bộ người lao động đang ký hợp đồng dịch vụ ngắn hạn tại doanh nghiệp nhà nước và sinh viên tốt nghiệp loại khá trở lên tại các trường đại học công lập.",
-        "Chỉ bao gồm các đối tượng là Anh hùng Lực lượng vũ trang, Anh hùng Lao động, thương binh và con liệt sĩ; Luật mới không còn quy định ưu tiên cho người dân tộc thiểu số hay sĩ quan, quân nhân chuyên nghiệp phục viên."
-      ],
-      answer: 0,
-      citation: "Khoản 4 Điều 16 Luật Viên chức số 129/2025/QH15",
-      explanation: "Khoản 4 Điều 16 liệt kê chính xác: 'Thực hiện ưu tiên trong tuyển dụng đối với người có công với cách mạng, thân nhân của người có công với cách mạng, người dân tộc thiểu số, sĩ quan, quân nhân chuyên nghiệp phục viên và các đối tượng chính sách khác theo quy định của pháp luật'.",
-      distractorMap: {
-        1: "Sai vì 'con ruột của viên chức' hay 'người thường trú tại xã' không phải đối tượng ưu tiên luật định (vi phạm nguyên tắc công bằng, cạnh tranh).",
-        2: "Sai vì lao động doanh nghiệp nhà nước và sinh viên tốt nghiệp loại khá không thuộc nhóm đối tượng ưu tiên tại Khoản 4 Điều 16.",
-        3: "Sai vì loại bỏ trái luật người dân tộc thiểu số và sĩ quan, quân nhân chuyên nghiệp phục viên khỏi Khoản 4 Điều 16."
-      },
-      memoryTip: "Khoản 4 Điều 16: Người có công + Thân nhân người có công + DTTS + Sĩ quan, QNCN phục viên + Đối tượng chính sách khác."
-    },
-    {
-      id: "V1A-050",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC01",
-      relatedDocIds: ["DOC04","DOC05","DOC06"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định tổng hợp liên văn bản giữa Luật Viên chức số 129/2025/QH15 và ba Nghị định hướng dẫn số 232, 233, 234 năm 2026:\n(I) Cả Luật Viên chức 129/2025/QH15 và ba Nghị định số 232/2026, 233/2026, 234/2026 đều có chung ngày có hiệu lực thi hành là ngày 01 tháng 7 năm 2026.\n(II) Luật Viên chức 129/2025/QH15 giữ nguyên mô hình quản lý viên chức theo 04 hạng chức danh nghề nghiệp (hạng I đến hạng IV) như Luật 2010 để đồng bộ với Nghị định 232/2026.\n(III) Quyền nghỉ hưu ở tuổi thấp hơn hoặc ở tuổi cao hơn của viên chức được thực hiện theo quy định của pháp luật về hoạt động nghề nghiệp hoặc quy định của cấp có thẩm quyền.\n(IV) Viên chức làm việc tại đơn vị sự nghiệp công lập trong lĩnh vực khoa học và công nghệ được thực hiện đồng thời quyền hoạt động kinh doanh tại Điều 13 và các quyền khác theo pháp luật về khoa học, công nghệ và đổi mới sáng tạo.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 03 nhận định đúng."
-      ],
-      answer: 3,
-      citation: "Khoản 5 Điều 13, Khoản 2 Điều 32, Khoản 1 Điều 43 Luật 129/2025/QH15; Điều 16 NĐ 232, Điều 19 NĐ 233, Điều 25 NĐ 234/2026/NĐ-CP",
-      explanation: "(I) Đúng — cả Luật 129/2025 và ba NĐ 232, 233, 234/2026 (cùng NĐ 27/2026!) đều có hiệu lực từ 01/7/2026; (II) Sai vì Luật 129/2025 và NĐ 232/2026 chuyển sang vị trí việc làm gắn với 05 bậc nghề nghiệp (bậc 1 đến bậc 5), bỏ mô hình hạng chức danh nghề nghiệp cũ; (III) Đúng theo K2 Điều 32; (IV) Đúng theo K5 Điều 13.",
-      distractorMap: {
-        0: "Sai vì có tới 03 nhận định đúng là (I), (III) và (IV).",
-        1: "Sai vì bỏ sót một trong ba nhận định đúng liên văn bản.",
-        2: "Sai vì nhận định (II) nhầm mô hình hạng CDNN cũ với mô hình 05 bậc nghề nghiệp mới của NĐ 232/2026."
-      },
-      memoryTip: "Đại đồng bộ 01/7/2026: Luật VC 129/2025 + NĐ 27 + NĐ 232 + NĐ 233 + NĐ 234 cùng có hiệu lực 01/7/2026; chuyển từ 4 hạng CDNN -> 5 bậc nghề nghiệp!"
-    },
-    {
-      id: "V1A-051",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Điều 1 và Điều 2 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, nhận định nào sau đây phản ánh CHÍNH XÁC cơ cấu đơn vị hành chính và cấp chính quyền địa phương?",
-      options: [
-        "Đơn vị hành chính gồm 02 cấp (cấp tỉnh và cấp xã gồm xã, phường, đặc khu); mọi ĐVHC đều tổ chức cấp CQĐP gồm HĐND và UBND, trừ đặc khu thuộc Điều 28.",
-        "Đơn vị hành chính gồm 02 cấp (cấp tỉnh và cấp xã gồm xã, phường, thị trấn, đặc khu); cấp tỉnh và cấp xã bắt buộc đều phải tổ chức đầy đủ HĐND và UBND.",
-        "Đơn vị hành chính gồm 03 cấp tại nông thôn (tỉnh, huyện, xã) và 02 cấp tại đô thị, hải đảo nhằm duy trì mô hình chính quyền đô thị thí điểm cũ.",
-        "Đơn vị hành chính gồm cấp tỉnh, cấp xã và đơn vị hành chính - kinh tế đặc biệt do Chính phủ thành lập và tổ chức thống nhất cấp CQĐP theo Điều 2."
-      ],
-      answer: 0,
-      citation: "Điều 1, Điều 2 và Khoản 1 Điều 28 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điều 1 tổ chức ĐVHC thành 02 cấp: cấp tỉnh (tỉnh, TP trực thuộc TW) và cấp xã (xã, phường, đặc khu — bỏ cấp huyện và bỏ thị trấn). Điều 2 quy định CQĐP tại các ĐVHC này là cấp CQĐP gồm HĐND và UBND, TRỪ ĐVHC quy định tại Điều 28 (đặc khu dân số thường trú dưới 1.000 người).",
-      distractorMap: {
-        1: "Sai vì cấp xã không còn 'thị trấn' và có ngoại lệ không tổ chức HĐND tại đặc khu thuộc Điều 28.",
-        2: "Sai vì mô hình 03 cấp có cấp huyện và các Nghị quyết thí điểm chính quyền đô thị đã bị bãi bỏ tại Điều 51 và Điều 52.",
-        3: "Sai vì đơn vị hành chính - kinh tế đặc biệt do Quốc hội (không phải Chính phủ) quyết định thành lập và quy định tổ chức CQĐP riêng."
-      },
-      memoryTip: "Luật 72/2025: 02 cấp (Tỉnh + Xã/Phường/Đặc khu), bỏ huyện & thị trấn; ngoại lệ không có HĐND duy nhất là đặc khu < 1.000 dân (Điều 28)."
-    },
-    {
-      id: "V1A-052",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 Điều 3 và Điểm đ Khoản 2 Điều 8 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, thẩm quyền quy định 'tiêu chí phân loại đơn vị hành chính' và 'tiêu chuẩn của đơn vị hành chính' thuộc về hai chủ thể nào tương ứng?",
-      options: [
-        "Cả tiêu chí phân loại ĐVHC và tiêu chuẩn của ĐVHC đều do Ủy ban Thường vụ Quốc hội thống nhất ban hành nghị quyết quy định.",
-        "Tiêu chí phân loại ĐVHC do Ủy ban Thường vụ Quốc hội ban hành nghị quyết quy định; còn tiêu chuẩn của ĐVHC ở nông thôn, đô thị, hải đảo do Chính phủ quy định chi tiết.",
-        "Cả tiêu chí phân loại ĐVHC lẫn tiêu chuẩn của ĐVHC phù hợp đặc điểm nông thôn, đô thị, hải đảo đều do Chính phủ thống nhất quy định chi tiết bằng nghị định.",
-        "Phân loại ĐVHC thực hiện theo quy định của Chính phủ; còn tiêu chuẩn của ĐVHC phù hợp đặc điểm nông thôn, đô thị, hải đảo do Ủy ban Thường vụ Quốc hội quy định."
-      ],
-      answer: 3,
-      citation: "Khoản 2 Điều 3 và Điểm đ Khoản 2 Điều 8 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Cặp thẩm quyền cực dễ bị đánh tráo: Khoản 2 Điều 3 quy định phân loại ĐVHC theo quy định của CHÍNH PHỦ; trong khi Điểm đ Khoản 2 Điều 8 quy định việc thành lập, nhập, chia, điều chỉnh địa giới phải căn cứ tiêu chuẩn ĐVHC theo quy định của ỦY BAN THƯỜNG VỤ QUỐC HỘI.",
-      distractorMap: {
-        0: "Sai vì Ủy ban Thường vụ Quốc hội chỉ quy định tiêu chuẩn ĐVHC (Điều 8), không quy định phân loại ĐVHC (Điều 3 thuộc Chính phủ).",
-        1: "Sai vì đảo ngược hoàn toàn hai thẩm quyền giữa Chính phủ và Ủy ban Thường vụ Quốc hội.",
-        2: "Sai vì Chính phủ chỉ quy định phân loại ĐVHC theo Khoản 2 Điều 3, còn tiêu chuẩn ĐVHC thuộc thẩm quyền UBTVQH."
-      },
-      memoryTip: "Cặp đối xứng bẫy chết người: Phân loại ĐVHC (Điều 3) = CHÍNH PHỦ; Tiêu chuẩn ĐVHC (Điều 8 K2đ) = UBTVQH!"
-    },
-    {
-      id: "V1A-053",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 5 Điều 5 và Khoản 3 Điều 6 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, thẩm quyền ban hành 'Quy chế làm việc mẫu của Hội đồng nhân dân' và 'Quy chế làm việc mẫu của Ủy ban nhân dân' được phân công chính xác như thế nào?",
-      options: [
-        "Quốc hội ban hành Quy chế làm việc mẫu của HĐND cấp tỉnh; Ủy ban Thường vụ Quốc hội ban hành Quy chế làm việc mẫu của HĐND và UBND cấp xã.",
-        "Chính phủ thống nhất ban hành cả Quy chế làm việc mẫu của HĐND lẫn Quy chế làm việc mẫu của UBND để bảo đảm đồng bộ hành chính.",
-        "Ủy ban Thường vụ Quốc hội ban hành Quy chế làm việc mẫu của HĐND; Chính phủ ban hành Quy chế làm việc mẫu của UBND.",
-        "Ủy ban Thường vụ Quốc hội ban hành cả Quy chế làm việc mẫu của HĐND lẫn Quy chế làm việc mẫu của UBND ở hai cấp chính quyền địa phương."
-      ],
-      answer: 2,
-      citation: "Khoản 5 Điều 5 và Khoản 3 Điều 6 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Khoản 5 Điều 5 quy định Ủy ban Thường vụ Quốc hội giám sát, hướng dẫn hoạt động HĐND và ban hành Quy chế làm việc mẫu của HĐND (còn Chính phủ hướng dẫn, kiểm tra HĐND thực hiện văn bản của CQNN cấp trên). Khoản 3 Điều 6 quy định Chính phủ ban hành Quy chế làm việc mẫu của UBND.",
-      distractorMap: {
-        0: "Sai vì Quốc hội không ban hành Quy chế làm việc mẫu của HĐND tỉnh và UBTVQH không ban hành Quy chế mẫu của UBND xã.",
-        1: "Sai vì Chính phủ không ban hành Quy chế làm việc mẫu của HĐND mà chỉ hướng dẫn, kiểm tra HĐND thực hiện văn bản cấp trên.",
-        3: "Sai vì Quy chế làm việc mẫu của UBND do Chính phủ ban hành theo Khoản 3 Điều 6, không phải UBTVQH."
-      },
-      memoryTip: "Quy chế làm việc mẫu: HĐND -> UBTVQH (K5 Điều 5); UBND -> Chính phủ (K3 Điều 6)."
-    },
-    {
-      id: "V1A-054",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 3 Điều 5 Luật Tổ chức chính quyền địa phương số 72/2025/QH15 về tiêu chuẩn đại biểu Hội đồng nhân dân, nội dung nào sau đây KHÔNG ĐÚNG với nguyên văn luật?",
-      options: [
-        "Chỉ có một quốc tịch là quốc tịch Việt Nam theo đúng tiêu chuẩn bắt buộc tại Điểm b Khoản 3 Điều 5.",
-        "Liên hệ chặt chẽ với Nhân dân, lắng nghe ý kiến, nguyện vọng của Nhân dân, được Nhân dân tín nhiệm và gương mẫu chấp hành nghiêm chỉnh pháp luật.",
-        "Bắt buộc phải đồng thời vừa đăng ký thường trú vừa đang công tác tại cơ quan nhà nước đóng trên địa bàn đơn vị hành chính đó.",
-        "Có trình độ học vấn, chuyên môn, đủ năng lực, sức khỏe, kinh nghiệm công tác và uy tín để thực hiện đầy đủ nhiệm vụ của người đại biểu Hội đồng nhân dân."
-      ],
-      answer: 2,
-      citation: "Khoản 3 Điều 5 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điểm đ Khoản 3 Điều 5 quy định tiêu chuẩn là 'Cư trú HOẶC công tác tại cơ quan, tổ chức, đơn vị, doanh nghiệp ở đơn vị hành chính mà mình là đại biểu HĐND'. Dùng từ 'bắt buộc phải đồng thời vừa thường trú vừa công tác tại cơ quan nhà nước' là sai cả liên từ 'hoặc' lẫn phạm vi chủ thể (bao gồm cả tổ chức, doanh nghiệp).",
-      distractorMap: {
-        0: "Là quy định chính xác tại Điểm b Khoản 3 Điều 5 yêu cầu đại biểu HĐND chỉ có một quốc tịch là quốc tịch Việt Nam.",
-        1: "Là quy định chính xác tại Điểm c và Điểm e Khoản 3 Điều 5 về phẩm chất đạo đức và mối liên hệ với Nhân dân.",
-        3: "Là quy định chính xác tại Điểm d Khoản 3 Điều 5 về năng lực, trình độ, kinh nghiệm và uy tín của đại biểu HĐND."
-      },
-      memoryTip: "Điểm đ K3 Điều 5: 'Cư trú HOẶC công tác' (cả cơ quan, tổ chức, đơn vị, doanh nghiệp), KHÔNG phải 'đồng thời cả hai'!"
-    },
-    {
-      id: "V1A-055",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về thẩm quyền và trình tự thành lập, giải thể, nhập, chia, điều chỉnh địa giới, đổi tên ĐVHC theo Điều 8, Điều 9 và Điều 10 Luật số 72/2025/QH15:\n(I) Quốc hội quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới và đổi tên ĐVHC cấp tỉnh; Ủy ban Thường vụ Quốc hội quyết định đối với ĐVHC cấp xã.\n(II) Việc giải thể ĐVHC chỉ được thực hiện trong 03 trường hợp: yêu cầu phát triển KT-XH và QP-AN; thay đổi yếu tố địa lý, địa hình; tổ chức lại ĐVHC theo định hướng cấp có thẩm quyền.\n(III) Đối với đề án nhập, chia ĐVHC cấp xã, sau khi lấy ý kiến Nhân dân chỉ cần gửi HĐND cấp xã liên quan trực tiếp cho ý kiến, không cần gửi HĐND cấp tỉnh.\n(IV) Đề án do UBND cấp tỉnh xây dựng phải được thẩm định trước khi trình Chính phủ và được thẩm tra trước khi trình Quốc hội, Ủy ban Thường vụ Quốc hội.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 03 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng."
-      ],
-      answer: 0,
-      citation: "Khoản 3 Điều 8, Điều 9 và Khoản 4, Khoản 5 Điều 10 Luật số 72/2025/QH15",
-      explanation: "(I) Đúng theo Điều 9; (II) Đúng theo K3 Điều 8; (III) Sai vì K4 Điều 10 quy định đề án ĐVHC cấp xã phải gửi cả 'Hội đồng nhân dân cấp tỉnh VÀ Hội đồng nhân dân cấp xã ở các ĐVHC có liên quan trực tiếp để xem xét, cho ý kiến'; (IV) Đúng theo K5 Điều 10.",
-      distractorMap: {
-        1: "Sai vì nhận định (III) lược bỏ vai trò xem xét, cho ý kiến của HĐND cấp tỉnh theo Khoản 4 Điều 10.",
-        2: "Sai vì có 03 nhận định đúng là (I), (II) và (IV).",
-        3: "Sai vì bỏ sót một trong ba nhận định đúng tại Điều 8, Điều 9 và Điều 10."
-      },
-      memoryTip: "Điều 10: Đề án cấp tỉnh -> HĐND tỉnh; Đề án cấp xã -> HĐND tỉnh + HĐND xã liên quan; Thẩm ĐỊNH trước trình CP -> Thẩm TRA trước trình QH/UBTVQH."
-    },
-    {
-      id: "V1A-056",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Một dự án hạ tầng trạm quan trắc môi trường liên vùng triển khai trên địa bàn 02 phường liền kề thuộc tỉnh X nhưng phát sinh vướng mắc giải phóng mặt bằng và thủ tục cấp phép kéo dài gây đình trệ cho doanh nghiệp. Căn cứ Điểm g Khoản 2 và Khoản 3 Điều 11 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, nhận định nào ĐÚNG về thẩm quyền giải quyết?",
-      options: [
-        "Vấn đề liên quan phạm vi từ 02 phường trở lên mặc nhiên thuộc thẩm quyền giải quyết của cơ quan nhà nước ở trung ương nên UBND tỉnh X phải chờ Thủ tướng Chính phủ giao nhiệm vụ chủ trì bằng văn bản.",
-        "Hai phường có thẩm quyền tự thỏa thuận thành lập Ban liên phường để ban hành quyết định hành chính chung về giải phóng mặt bằng mà không chịu sự điều phối trực tiếp của chính quyền địa phương cấp tỉnh.",
-        "UBND cấp tỉnh tuyệt đối không được trực tiếp chỉ đạo, điều hành giải quyết công việc đang thuộc nhiệm vụ của UBND phường vì hành động can thiệp này sẽ vi phạm nguyên tắc tự chủ địa phương tại Điều 4.",
-        "Vấn đề liên quan từ 02 ĐVHC cấp xã trở lên thuộc thẩm quyền CQĐP cấp tỉnh; cấp tỉnh có thể giao một phường liên quan chủ trì hoặc UBND, Chủ tịch UBND tỉnh trực tiếp chỉ đạo điều hành khi cần thiết."
-      ],
-      answer: 3,
-      citation: "Điểm g Khoản 2 và Khoản 3 Điều 11 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điểm g K2 Điều 11 quy định vấn đề liên quan từ 02 ĐVHC cấp xã trở lên thuộc thẩm quyền CQĐP cấp tỉnh (và căn cứ thực tiễn có thể giao một trong các ĐVHC cấp xã liên quan chủ trì); K3 Điều 11 cho phép trường hợp cần thiết, UBND, Chủ tịch UBND cấp tỉnh trực tiếp chỉ đạo, điều hành giải quyết để không đình trệ, ùn tắc thủ tục cho người dân, doanh nghiệp.",
-      distractorMap: {
-        0: "Sai vì chỉ vấn đề liên quan từ 02 ĐVHC cấp tỉnh trở lên mới thuộc thẩm quyền của cơ quan nhà nước ở trung ương.",
-        1: "Sai vì Luật không có thiết chế 'Ban liên phường' tự quyết thay thẩm quyền của CQĐP cấp tỉnh.",
-        2: "Sai vì Khoản 3 Điều 11 trao rõ cơ chế can thiệp trực tiếp cho UBND và Chủ tịch UBND cấp tỉnh khi cần thiết để chống ùn tắc."
-      },
-      memoryTip: "Điều 11 K2g–K3: >=2 xã -> Cấp tỉnh (>=2 tỉnh -> Trung ương); được giao 1 nơi chủ trì; cần thiết UBND/Chủ tịch tỉnh trực tiếp chỉ đạo để chống ùn tắc!"
-    },
-    {
-      id: "V1A-057",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định so sánh giữa 'Phân quyền' (Điều 12), 'Phân cấp' (Điều 13) và 'Ủy quyền' (Điều 14) theo Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Phân quyền phải được quy định trong luật, nghị quyết của Quốc hội; chủ thể được phân quyền được phép phân cấp, ủy quyền tiếp trừ trường hợp luật, nghị quyết của Quốc hội cấm.\n(II) Phân cấp phải được quy định trong văn bản quy phạm pháp luật của cơ quan, cá nhân phân cấp; chủ thể được phân cấp không được phân cấp tiếp.\n(III) Ủy quyền phải thực hiện bằng văn bản xác định cụ thể nội dung, phạm vi, thời hạn; chủ thể nhận ủy quyền không được ủy quyền tiếp.\n(IV) Ủy ban nhân dân cấp tỉnh chỉ được phân cấp cho UBND cấp xã, không có thẩm quyền phân cấp cho đơn vị sự nghiệp công lập thuộc phạm vi quản lý.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
         "(II), (III) và (IV).",
-        "(I), (II), (III) và (IV).",
-        "(I) và (IV).",
+        "(I), (III) và (IV).",
         "(I), (II) và (III)."
       ],
-      answer: 3,
-      citation: "Điều 12, Khoản 1, 2, 4 Điều 13 và Khoản 2, 5 Điều 14 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "(I) Đúng theo K1–K2 Điều 12; (II) Đúng theo K2 & K4 Điều 13; (III) Đúng theo K2 & K5 Điều 14; (IV) Sai vì đoạn 2 K1 Điều 13 quy định rõ UBND cấp tỉnh, Chủ tịch UBND cấp tỉnh được phân cấp cho ĐVSNCL thuộc phạm vi quản lý thực hiện liên tục, thường xuyên nhiệm vụ để tăng quyền tự chủ quản trị và cung ứng dịch vụ công.",
-      distractorMap: {
-        0: "Sai vì chứa nhận định (IV) sai và bỏ sót nhận định (I) đúng tại Điều 12.",
-        1: "Sai vì bao gồm nhận định (IV) sai về phạm vi chủ thể nhận phân cấp.",
-        2: "Sai vì nhận định (IV) trái trực tiếp với đoạn 2 Khoản 1 Điều 13 về phân cấp cho đơn vị sự nghiệp công lập."
+      "answer": 3,
+      "citation": "Điều 23 và Khoản 1 Điều 24 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) Đúng theo Điểm d K1 Điều 23; (II) Đúng theo K2 Điều 23; (III) Đúng theo K3 Điều 23; (IV) Sai vì K1 Điều 24 yêu cầu đồng thời hai điều kiện: đáp ứng đủ tiêu chuẩn, điều kiện của VTVL mới VÀ 'đơn vị còn nhu cầu về vị trí việc làm'.",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (III) về 03 nhóm phân loại VTVL và chọn nhầm nhận định sai (IV).",
+        "1": "Sai vì bỏ sót nhận định đúng (I) về căn cứ hiện đại hóa thiết bị và chọn nhầm nhận định sai (IV).",
+        "2": "Sai vì bỏ sót nhận định đúng (II) về 02 nội dung chính của VTVL và chọn nhầm nhận định sai (IV)."
       },
-      memoryTip: "Chuỗi vàng Điều 12–14: Phân quyền (Luật/NQ QH -> ĐƯỢC phân cấp/ủy quyền tiếp) | Phân cấp (VBQPPL -> KHÔNG phân cấp tiếp; có phân cấp cho ĐVSNCL!) | Ủy quyền (Văn bản có thời hạn -> KHÔNG ủy quyền tiếp)."
+      "memoryTip": "Điều 23: 4 căn cứ — 2 nội dung chính — 3 nhóm phân loại (Quản lý / CMNV / Hỗ trợ); Điều 24: Đổi VTVL cần đủ chuẩn + đơn vị còn nhu cầu."
     },
     {
-      id: "V1A-058",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Sở KH&CN tỉnh X chủ động có văn bản đề xuất với UBND tỉnh phân cấp cho Sở thực hiện thường xuyên một nhóm thủ tục hành chính về tiêu chuẩn đo lường chất lượng và cam kết tự bảo đảm kinh phí, nhân lực thực hiện. Căn cứ Khoản 2, Khoản 3, Khoản 5 và Khoản 6 Điều 13 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, nhận định nào ĐÚNG?",
-      options: [
-        "Sở KH&CN có quyền đề xuất nhận phân cấp; nếu UBND tỉnh không đồng ý phải trả lời bằng văn bản nêu rõ lý do; nếu phân cấp thì UBND tỉnh không phải bảo đảm điều kiện do Sở tự bảo đảm.",
-        "Nếu UBND tỉnh không đồng ý với đề xuất nhận phân cấp của Sở KH&CN thì chỉ cần lưu hồ sơ mà không cần văn bản trả lời vì Sở là cơ quan chuyên môn trực thuộc.",
-        "Kể cả khi Sở KH&CN chủ động có văn bản đề nghị nhận phân cấp và cam kết tự bảo đảm kinh phí, UBND tỉnh vẫn bắt buộc cấp thêm ngân sách riêng và chịu toàn bộ trách nhiệm kết quả thực hiện.",
-        "Sở KH&CN không thuộc diện chủ thể được quyền đề xuất nhận phân cấp theo quy định tại Khoản 5 Điều 13 vì quyền đề xuất nhận phân cấp chỉ được Luật trao riêng cho chính quyền địa phương cấp xã."
+      "id": "V1A-013",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [
+        "DOC06"
       ],
-      answer: 0,
-      citation: "Khoản 2, Khoản 3, Khoản 5 và Khoản 6 Điều 13 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "K5 Điều 13 cho phép cơ quan, tổ chức, đơn vị, cá nhân có thẩm quyền ở địa phương (gồm Sở chuyên môn) đề xuất với HĐND/UBND/Chủ tịch UBND cấp tỉnh phân cấp cho mình nếu đáp ứng điều kiện. K6 buộc cấp nhận đề xuất nếu không đồng ý phải trả lời bằng văn bản và nêu rõ lý do. K2 nêu ngoại lệ bên phân cấp không phải bảo đảm điều kiện khi bên được phân cấp 'có đề nghị và tự bảo đảm điều kiện'.",
-      distractorMap: {
-        1: "Sai vì Khoản 6 Điều 13 quy định bắt buộc: trường hợp không đồng ý thì phải trả lời bằng văn bản và nêu rõ lý do.",
-        2: "Sai vì Khoản 2 Điều 13 quy định ngoại lệ miễn bảo đảm điều kiện khi bên được phân cấp có đề nghị và tự bảo đảm điều kiện.",
-        3: "Sai vì Khoản 5 Điều 13 trao quyền đề xuất cho mọi cơ quan, tổ chức, đơn vị, cá nhân có thẩm quyền ở địa phương, không riêng UBND cấp xã."
-      },
-      memoryTip: "Bẫy ngoại lệ Điều 13 K2: Thông thường bên phân cấp bảo đảm điều kiện, TRỪ khi bên nhận phân cấp có đề nghị và tự bảo đảm điều kiện!"
-    },
-    {
-      id: "V1A-059",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 7 Điều 13 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, khi cần thay đổi trình tự, thủ tục, thẩm quyền đang quy định trong văn bản quy phạm pháp luật của cơ quan nhà nước cấp trên để thực hiện việc phân cấp tại địa phương thì giới hạn bắt buộc và trách nhiệm sau đó là gì?",
-      options: [
-        "Cấp tỉnh chỉ được phép điều chỉnh trình tự, thủ tục sau khi đã gửi hồ sơ xin thẩm định trước của Bộ Tư pháp và được Thủ tướng Chính phủ phê duyệt bằng văn bản trước ngày ban hành văn bản phân cấp.",
-        "HĐND, UBND, Chủ tịch UBND tỉnh được điều chỉnh ngay tại VBQPPL phân cấp nhưng không tăng thành phần hồ sơ, điều kiện, thời gian giải quyết; Chủ tịch UBND tỉnh công khai TTHC thay đổi và báo cáo trung ương.",
-        "HĐND, UBND, Chủ tịch UBND cấp tỉnh tuyệt đối không được điều chỉnh quy trình đã nêu trong VBQPPL của cấp trên mà phải dừng kế hoạch phân cấp để chờ Quốc hội hoặc Chính phủ sửa đổi luật, nghị định.",
-        "HĐND, UBND, Chủ tịch UBND cấp tỉnh được quyền điều chỉnh quy trình theo hướng bổ sung thêm thành phần hồ sơ và kéo dài tối đa 05 ngày làm việc nhằm tăng cường kiểm soát rủi ro nghiệp vụ sau phân cấp."
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Ông G là Trưởng phòng của một Trung tâm sự nghiệp công lập thuộc Sở KH&CN. Trong một vụ tai nạn giao thông nghiêm trọng ngoài giờ hành chính, ông G bị Tòa án kết án 18 tháng tù nhưng CHO HƯỞNG ÁN TREO và bản án đã có hiệu lực pháp luật (không phải tội tham nhũng). Theo Khoản 3 Điều 35 Luật Viên chức số 129/2025/QH15 và Khoản 3 Điều 7 Nghị định số 234/2026/NĐ-CP, hệ quả pháp lý nào phát sinh ĐƯƠNG NHIÊN đối với ông G kể từ ngày bản án có hiệu lực?",
+      "options": [
+        "Ông G không đương nhiên bị buộc thôi việc, nhưng đương nhiên thôi giữ chức vụ Trưởng phòng được bổ nhiệm kể từ ngày bản án có hiệu lực pháp luật.",
+        "Ông G đương nhiên bị buộc thôi việc kể từ ngày bản án có hiệu lực vì đã bị Tòa án kết án phạt tù bằng bản án hình sự có hiệu lực pháp luật.",
+        "Ông G vẫn được giữ nguyên chức vụ Trưởng phòng và vị trí viên chức hiện tại do được Tòa án cho hưởng án treo và tội phạm không thuộc nhóm tham nhũng.",
+        "Ông G đương nhiên bị xử lý bằng hình thức giáng chức xuống làm Phó Trưởng phòng trong toàn bộ thời gian thử thách của hình phạt tù cho hưởng án treo."
       ],
-      answer: 1,
-      citation: "Khoản 7 Điều 13 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Khoản 7 Điều 13 tạo cơ chế đột phá tháo gỡ điểm nghẽn: HĐND, UBND, Chủ tịch UBND cấp tỉnh điều chỉnh trình tự, thủ tục, thẩm quyền tại chính VBQPPL phân cấp với 3 'KHÔNG' (không thêm thành phần hồ sơ, không tăng yêu cầu/điều kiện, không tăng thời gian giải quyết), sau đó Chủ tịch UBND cấp tỉnh công khai TTHC và báo cáo cơ quan QLNN ở trung ương.",
-      distractorMap: {
-        0: "Sai vì không đòi hỏi xin duyệt trước từ Bộ Tư pháp hay Thủ tướng, mà thực hiện cơ chế hậu kiểm: công khai và tổng hợp báo cáo cơ quan QLNN trung ương.",
-        2: "Sai vì Khoản 7 Điều 13 trao thẳng quyền điều chỉnh trong VBQPPL phân cấp của cấp tỉnh để tháo gỡ vướng mắc kịp thời.",
-        3: "Sai vì Luật cấm tuyệt đối việc quy định thêm thành phần hồ sơ hoặc tăng thêm yêu cầu, điều kiện, thời gian giải quyết."
+      "answer": 0,
+      "citation": "Khoản 3 Điều 35 Luật Viên chức số 129/2025/QH15 và Khoản 3 Điều 7 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 3 Điều 35 tách rành mạch hai vế bẫy cực hiểm: Vế 1 — bị phạt tù KHÔNG hưởng án treo hoặc kết án tội tham nhũng mới ĐƯƠNG NHIÊN BUỘC THÔI VIỆC; Vế 2 — 'viên chức quản lý phạm tội bị Tòa án kết án và bản án, quyết định đã có hiệu lực pháp luật thì ĐƯƠNG NHIÊN THÔI GIỮ CHỨC VỤ ĐƯỢC BỔ NHIỆM' (áp dụng cho MỌI tội phạm, kể cả hưởng án treo!).",
+      "distractorMap": {
+        "1": "Sai vì chỉ phạt tù KHÔNG được hưởng án treo hoặc tội phạm tham nhũng mới đương nhiên bị buộc thôi việc.",
+        "2": "Sai vì viên chức quản lý hễ bị Tòa án kết án bằng bản án có hiệu lực (kể cả án treo) là đương nhiên thôi giữ chức vụ quản lý.",
+        "3": "Sai vì Luật Viên chức 129/2025 không có hình thức kỷ luật giáng chức và hậu quả luật định là đương nhiên thôi giữ chức vụ."
       },
-      memoryTip: "Khoản 7 Điều 13 (3 KHÔNG khi tỉnh tự chỉnh TTHC để phân cấp): Không thêm hồ sơ + Không tăng điều kiện + Không tăng thời gian -> Công khai & báo cáo TW."
+      "memoryTip": "Bẫy đôi Điều 35 K3: Tù KHÔNG treo hoặc Tham nhũng -> đương nhiên BUỘC THÔI VIỆC; VC quản lý bị kết án (kể cả án treo!) -> đương nhiên THÔI GIỮ CHỨC VỤ!"
     },
     {
-      id: "V1A-060",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: ["DOC07"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Chủ tịch UBND phường Y (tỉnh X) ủy quyền bằng văn bản cho một công chức thuộc UBND phường Y thực hiện và ký thừa ủy quyền một nhóm thủ tục hành chính trong phạm vi được phép. Căn cứ Khoản 7, Khoản 8 và Khoản 9 Điều 14 Luật số 72/2025/QH15 (kết hợp Điều 13 Nghị định số 30/2020/NĐ-CP), quy định về con dấu và cơ quan quy định chi tiết phạm vi nhiệm vụ được ủy quyền trong trường hợp này là gì?",
-      options: [
-        "Công chức được giao ký thừa ủy quyền sử dụng con dấu của UBND cấp xã; Hội đồng nhân dân cấp tỉnh quy định chi tiết phạm vi nhiệm vụ, quyền hạn được ủy quyền cho công chức thuộc UBND cấp xã.",
-        "Công chức thuộc UBND cấp xã không được ký thừa ủy quyền văn bản có đóng dấu của UBND cấp xã mà chỉ được ký nháy để trình Phó Chủ tịch UBND xã ký chính thức.",
-        "Công chức được giao ký thừa ủy quyền sử dụng con dấu của UBND cấp xã; còn Ủy ban nhân dân cấp tỉnh ban hành quyết định quy định chi tiết phạm vi nhiệm vụ, quyền hạn được ủy quyền cho công chức cấp xã.",
-        "Công chức được giao ký thừa ủy quyền văn bản của UBND xã và có quyền ủy quyền lại bằng văn bản cho viên chức biệt phái tại phường trong trường hợp công chức đó đi tập huấn chuyên môn dài ngày."
-      ],
-      answer: 0,
-      citation: "Khoản 5, Khoản 7, Khoản 8 Điều 14 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Khoản 8 Điều 14 là điểm cực kỳ đặc thù của mô hình chính quyền 2 cấp: Công chức thuộc UBND cấp xã được Chủ tịch UBND cấp xã ủy quyền và giao ký thừa ủy quyền thì được sử dụng con dấu của UBND cấp xã; và HỘI ĐỒNG NHÂN DÂN CẤP TỈNH (chú ý: không phải UBND cấp tỉnh!) quy định chi tiết phạm vi nhiệm vụ, quyền hạn được ủy quyền này.",
-      distractorMap: {
-        1: "Sai vì Khoản 1 và Khoản 8 Điều 14 cho phép Chủ tịch UBND xã ủy quyền trực tiếp cho công chức ký thừa ủy quyền và đóng dấu UBND xã.",
-        2: "Sai bẫy thẩm quyền: Khoản 8 Điều 14 giao HỘI ĐỒNG NHÂN DÂN CẤP TỈNH quy định chi tiết phạm vi, không phải UBND cấp tỉnh.",
-        3: "Sai vì Khoản 5 Điều 14 cấm tuyệt đối việc ủy quyền tiếp nhiệm vụ, quyền hạn đã nhận ủy quyền."
-      },
-      memoryTip: "Bẫy siêu hiểm K8 Điều 14: Công chức xã ký TUQ -> đóng dấu UBND xã; cơ quan quy định chi tiết phạm vi là HĐND CẤP TỈNH (không phải UBND tỉnh!)."
-    },
-    {
-      id: "V1A-061",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Chủ tịch UBND tỉnh X ủy quyền hợp pháp bằng văn bản cho Giám đốc Sở KH&CN cấp một loại giấy phép trong thời hạn 01 năm kèm giới hạn phạm vi cụ thể. Trong tháng thứ 14 (đã hết thời hạn ủy quyền 02 tháng), Sở KH&CN vẫn tự ý cấp giấy phép này gây thiệt hại cho doanh nghiệp. Chiếu theo Khoản 3 và Khoản 4 Điều 14 Luật số 72/2025/QH15, trách nhiệm pháp lý được phân định như thế nào?",
-      options: [
-        "Cả cá nhân Chủ tịch UBND tỉnh và tập thể UBND tỉnh cùng phải chịu trách nhiệm hành chính chính yếu trước pháp luật, còn Giám đốc Sở KH&CN chỉ chịu trách nhiệm kiểm điểm nội bộ trước Chủ tịch UBND tỉnh.",
-        "Chủ tịch UBND tỉnh với tư cách là chủ thể đã ban hành văn bản ủy quyền phải liên đới chịu trách nhiệm trước pháp luật về mọi kết quả thực hiện kể cả khi Sở KH&CN thực hiện vượt quá thời hạn ủy quyền.",
-        "Sở KH&CN chịu trách nhiệm trước pháp luật về kết quả thực hiện do làm không đúng thời hạn ủy quyền; Chủ tịch UBND tỉnh không phải chịu trách nhiệm về việc thực hiện sai thời hạn này.",
-        "Giấy phép cấp ngoài thời hạn vẫn giữ nguyên hiệu lực pháp lý nếu Sở KH&CN kịp gửi báo cáo bổ sung cho Chủ tịch UBND tỉnh trong vòng 10 ngày làm việc."
-      ],
-      answer: 2,
-      citation: "Khoản 3 và Khoản 4 Điều 14 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Khoản 3 và Khoản 4 Điều 14 vạch ranh giới trách nhiệm rất rõ: Bình thường bên ủy quyền chịu trách nhiệm trước pháp luật về tính hợp pháp và kết quả ủy quyền; NHƯNG nếu bên nhận ủy quyền thực hiện KHÔNG ĐÚNG nội dung, phạm vi, thời hạn đã ủy quyền thì BÊN NHẬN ỦY QUYỀN chịu trách nhiệm trước pháp luật và BÊN ỦY QUYỀN KHÔNG PHẢI CHỊU TRÁCH NHIỆM về việc thực hiện sai đó.",
-      distractorMap: {
-        0: "Sai vì khi vượt quá thời hạn ủy quyền, bên nhận ủy quyền phải trực tiếp chịu trách nhiệm trước pháp luật chứ không chỉ chịu trách nhiệm nội bộ.",
-        1: "Sai vì Khoản 3 và Khoản 4 Điều 14 loại trừ rõ trách nhiệm của bên ủy quyền khi bên nhận làm sai nội dung, phạm vi hoặc thời hạn.",
-        3: "Sai vì Luật không có quy định hợp thức hóa hành vi vượt thời hạn ủy quyền bằng báo cáo bổ sung trong 10 ngày."
-      },
-      memoryTip: "Ranh giới trách nhiệm Điều 14 K3–K4: Làm ĐÚNG phạm vi/thời hạn -> bên ủy quyền chịu TN trước PL; làm SAI nội dung/phạm vi/thời hạn -> bên nhận tự chịu TN trước PL, bên ủy quyền miễn TN!"
-    },
-    {
-      id: "V1A-062",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Điểm c Khoản 1 Điều 15 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, để Hội đồng nhân dân tỉnh quyết định áp dụng thí điểm các chính sách đặc thù, đặc biệt chưa được quy định trong pháp luật phù hợp khả năng cân đối ngân sách địa phương, điều kiện thủ tục tiên quyết là gì?",
-      options: [
-        "Căn cứ chủ trương của Đảng và phải báo cáo, được Ủy ban Thường vụ Quốc hội ban hành nghị quyết cho phép thí điểm trước.",
-        "Chỉ cần căn cứ nghị quyết của Ban Thường vụ Tỉnh ủy và được quá hai phần ba tổng số đại biểu HĐND tỉnh biểu quyết tán thành.",
-        "Căn cứ vào chủ trương của Đảng, sau khi đã báo cáo và được Thủ tướng Chính phủ cho phép.",
-        "Căn cứ chủ trương của Đảng và được Bộ Tài chính cùng Bộ Tư pháp đồng thẩm định, không cần báo cáo Thủ tướng Chính phủ."
-      ],
-      answer: 2,
-      citation: "Điểm c Khoản 1 Điều 15 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điểm c Khoản 1 Điều 15 quy định chính xác chủ thể cho phép thí điểm chính sách đặc thù cấp tỉnh chưa có trong pháp luật: 'Căn cứ vào chủ trương của Đảng, quyết định áp dụng thí điểm các chính sách đặc thù, đặc biệt, chưa được quy định trong pháp luật... sau khi đã báo cáo và được THỦ TƯỚNG CHÍNH PHỦ cho phép'.",
-      distractorMap: {
-        0: "Sai vì chủ thể cho phép theo Điểm c Khoản 1 Điều 15 là Thủ tướng Chính phủ, không phải Ủy ban Thường vụ Quốc hội.",
-        1: "Sai vì thiếu điều kiện báo cáo và được Thủ tướng Chính phủ cho phép theo nguyên văn Luật 72/2025.",
-        3: "Sai vì bắt buộc phải báo cáo và được Thủ tướng Chính phủ cho phép, không thay thế bằng thẩm định liên bộ."
-      },
-      memoryTip: "Điều 15 K1c: HĐND tỉnh thí điểm chính sách đặc thù chưa có trong PL -> Chủ trương Đảng + Báo cáo & được THỦ TƯỚNG CHÍNH PHỦ cho phép!"
-    },
-    {
-      id: "V1A-063",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Điểm đ Khoản 1 Điều 15 và Khoản 19, Khoản 20 Điều 17 Luật số 72/2025/QH15, thẩm quyền xử lý 'văn bản trái pháp luật của Hội đồng nhân dân cấp xã' được phân công chính xác như thế nào?",
-      options: [
-        "Chủ tịch UBND cấp tỉnh đình chỉ việc thi hành văn bản trái pháp luật của HĐND cấp xã, báo cáo UBND cấp mình để đề nghị HĐND cấp tỉnh bãi bỏ.",
-        "HĐND cấp tỉnh đình chỉ việc thi hành văn bản trái pháp luật của HĐND cấp xã rồi trình Chính phủ xem xét bãi bỏ.",
-        "Tập thể UBND cấp tỉnh trực tiếp ban hành quyết định hành chính vừa đình chỉ thi hành vừa bãi bỏ toàn bộ văn bản trái pháp luật của cả HĐND cấp xã lẫn UBND cấp xã.",
-        "Chủ tịch UBND cấp tỉnh có toàn quyền trực tiếp ban hành quyết định bãi bỏ ngay toàn bộ văn bản trái pháp luật của HĐND cấp xã nhằm kịp thời bảo đảm kỷ cương hành chính."
-      ],
-      answer: 0,
-      citation: "Điểm đ Khoản 1 Điều 15 và Khoản 20 Điều 17 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Quy trình hai nhịp rất chặt chẽ: Khoản 20 Điều 17 trao quyền cho CHỦ TỊCH UBND CẤP TỈNH 'Đình chỉ việc thi hành văn bản trái pháp luật của HĐND cấp xã, báo cáo UBND cấp mình để đề nghị HĐND cùng cấp bãi bỏ'. Còn Điểm đ Khoản 1 Điều 15 trao quyền cho HĐND CẤP TỈNH 'bãi bỏ một phần hoặc toàn bộ văn bản trái pháp luật của HĐND cấp xã' (còn với UBND/Chủ tịch UBND xã thì Chủ tịch UBND tỉnh tự đình chỉ VÀ bãi bỏ theo K19 Điều 17!).",
-      distractorMap: {
-        1: "Sai vì Chính phủ không bãi bỏ văn bản HĐND cấp xã; thẩm quyền bãi bỏ thuộc HĐND cấp tỉnh.",
-        2: "Sai vì thẩm quyền đình chỉ văn bản HĐND xã thuộc cá nhân Chủ tịch UBND tỉnh (không phải tập thể UBND tỉnh) và bãi bỏ thuộc HĐND tỉnh.",
-        3: "Sai vì Chủ tịch UBND tỉnh chỉ có quyền ĐÌNH CHỈ văn bản của HĐND xã, KHÔNG có quyền tự bãi bỏ (chỉ được tự bãi bỏ văn bản của UBND/Chủ tịch UBND xã và cơ quan chuyên môn cấp tỉnh)."
-      },
-      memoryTip: "Xử lý văn bản trái PL của HĐND xã: Chủ tịch UBND tỉnh ĐÌNH CHỈ -> báo cáo UBND tỉnh -> đề nghị HĐND tỉnh BÃI BỎ!"
-    },
-    {
-      id: "V1A-064",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Đối chiếu phân định thẩm quyền tổ chức bộ máy giữa HĐND tỉnh (Điều 15) và UBND tỉnh (Điều 16) theo Luật số 72/2025/QH15, nhận định nào sau đây KHÔNG ĐÚNG?",
-      options: [
-        "HĐND tỉnh quyết định thành lập, tổ chức lại, thay đổi tên gọi, giải thể cơ quan chuyên môn, tổ chức hành chính khác thuộc UBND cùng cấp.",
-        "UBND tỉnh quyết định thành lập, tổ chức lại, thay đổi tên gọi, giải thể và quy định tổ chức bộ máy của đơn vị sự nghiệp công lập thuộc UBND cấp mình.",
-        "UBND tỉnh quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan chuyên môn, tổ chức hành chính khác thuộc UBND cấp mình.",
-        "HĐND tỉnh trực tiếp quyết định thành lập, giải thể từng đơn vị sự nghiệp công lập thuộc UBND tỉnh và ban hành Quy chế làm việc của UBND tỉnh."
-      ],
-      answer: 3,
-      citation: "Điểm c Khoản 2 Điều 15 và Khoản 6, Khoản 9 Điều 16 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Khoản 6 Điều 16 giao UBND TỈNH quyết định thành lập, tổ chức lại, thay đổi tên gọi, giải thể, quy định tổ chức bộ máy ĐVSNCL thuộc UBND cấp mình; và Khoản 9 Điều 16 giao UBND TỈNH tự ban hành Quy chế làm việc của UBND cấp mình. HĐND tỉnh chỉ quyết định thành lập/giải thể cơ quan chuyên môn, tổ chức hành chính khác (Điểm c K2 Điều 15).",
-      distractorMap: {
-        0: "Là thẩm quyền đúng của HĐND tỉnh quy định tại Điểm c Khoản 2 Điều 15.",
-        1: "Là thẩm quyền đúng của UBND tỉnh quy định tại Khoản 6 Điều 16 đối với đơn vị sự nghiệp công lập trực thuộc.",
-        2: "Là thẩm quyền đúng của UBND tỉnh quy định tại Khoản 6 Điều 16."
-      },
-      memoryTip: "Tách thẩm quyền tỉnh: Thành lập Sở (CQCM) -> HĐND tỉnh; Chức năng Sở + Thành lập ĐVSNCL + Quy chế làm việc UBND -> UBND tỉnh!"
-    },
-    {
-      id: "V1A-065",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Một cơn bão siêu mạnh đổ bộ trực tiếp vào tỉnh X gây sạt lở cô lập nhiều xã ven biển. Trước tình huống tối khẩn cấp đe dọa tính mạng Nhân dân, Chủ tịch UBND tỉnh cần quyết định ngay một biện pháp ứng phó cấp bách khác với quy trình luật định hiện hành và vượt thẩm quyền thông thường. Theo Khoản 14 Điều 17 Luật số 72/2025/QH15, Chủ tịch UBND tỉnh có quyền quyết định không và phải thực hiện nghĩa vụ nào sau đó?",
-      options: [
-        "Chỉ có quyền quyết định áp dụng biện pháp vượt thẩm quyền sau khi Thường trực Hội đồng nhân dân cấp tỉnh ban hành nghị quyết thống nhất chủ trương bằng văn bản và sau khi thực hiện phải gửi báo cáo giải trình về Bộ Nội vụ.",
-        "Có quyền quyết định áp dụng biện pháp cấp bách khác luật hoặc vượt thẩm quyền khi thật cần thiết vì lợi ích quốc gia, phòng chống thiên tai, dịch bệnh, bảo vệ tính mạng, tài sản Nhân dân; sau đó báo cáo Đảng và Thủ tướng sớm nhất.",
-        "Không có quyền quyết định vượt thẩm quyền trong bất kỳ tình huống khẩn cấp nào; bắt buộc phải triệu tập phiên họp bất thường của tập thể UBND tỉnh biểu quyết thông qua và chờ Thủ tướng Chính phủ ban hành chỉ thị riêng.",
-        "Có quyền chủ động quyết định biện pháp vượt thẩm quyền để ứng phó thiên tai nhưng quyết định đó mặc nhiên hết hiệu lực và phải dừng thi hành sau 48 giờ nếu chưa được Quốc hội hoặc Ủy ban Thường vụ Quốc hội phê chuẩn."
-      ],
-      answer: 1,
-      citation: "Khoản 14 Điều 17 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Khoản 14 Điều 17 là điểm đổi mới nổi bật trao thực quyền ứng phó khẩn cấp cho Chủ tịch UBND cấp tỉnh: được quyết định áp dụng biện pháp cấp bách khác quy định của PL hoặc vượt thẩm quyền trong trường hợp thật cần thiết vì lợi ích quốc gia, phòng chống thiên tai, dịch bệnh, bảo đảm tính mạng tài sản Nhân dân, sau đó báo cáo cơ quan có thẩm quyền của Đảng và Thủ tướng Chính phủ trong thời gian sớm nhất.",
-      distractorMap: {
-        0: "Sai vì không phải chờ nghị quyết trước của Thường trực HĐND tỉnh và đầu mối báo cáo là cơ quan có thẩm quyền của Đảng và Thủ tướng Chính phủ.",
-        2: "Sai vì Khoản 14 Điều 17 trao thẳng thẩm quyền cá nhân quyết đoán cho Chủ tịch UBND cấp tỉnh trong tình huống khẩn cấp.",
-        3: "Sai vì Luật không quy định thời hạn tự động đình chỉ 48 giờ hay yêu cầu UBTVQH phê chuẩn."
-      },
-      memoryTip: "Điều 17 K14: Chủ tịch UBND tỉnh được quyết biện pháp cấp bách KHÁC PL / VƯỢT THẨM QUYỀN -> báo cáo CQCTQ của Đảng + Thủ tướng sớm nhất!"
-    },
-    {
-      id: "V1A-066",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về thẩm quyền của Chủ tịch UBND tỉnh theo Điều 17 và Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Chủ tịch UBND tỉnh quyết định bổ nhiệm, miễn nhiệm, điều động, cách chức, khen thưởng, kỷ luật người đứng đầu và cấp phó của cơ quan chuyên môn, ĐVSNCL thuộc UBND tỉnh.\n(II) Chủ tịch UBND tỉnh có quyền tạm đình chỉ công tác đối với Phó Chủ tịch UBND cấp mình và Chủ tịch UBND cấp xã.\n(III) Chủ tịch UBND tỉnh được thay mặt UBND cấp mình quyết định mọi vấn đề thuộc thẩm quyền UBND, bao gồm cả dự thảo nghị quyết trình HĐND tỉnh và kế hoạch đầu tư công.\n(IV) Chủ tịch UBND tỉnh quyết định điều động, cách chức Chủ tịch, Phó Chủ tịch UBND cấp xã và giao quyền Chủ tịch UBND cấp xã.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 03 nhận định đúng.",
+      "id": "V1A-014",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về nguyên tắc hoạt động nghề nghiệp và nghĩa vụ khi phục vụ Nhân dân theo Điều 2 và Điều 8 Luật Viên chức số 129/2025/QH15:\n(I) Hoạt động nghề nghiệp của viên chức phải gắn với lĩnh vực hoạt động của đơn vị sự nghiệp công lập.\n(II) Trong hoạt động nghề nghiệp, viên chức chỉ chịu sự kiểm tra, giám sát của cơ quan có thẩm quyền, không chịu sự giám sát của Nhân dân.\n(III) Khi phục vụ Nhân dân, viên chức phải có thái độ lịch sự, tôn trọng Nhân dân; có tinh thần hợp tác, tác phong khiêm tốn; không hách dịch, cửa quyền, gây khó khăn, phiền hà.\n(IV) Viên chức phải bảo đảm chất lượng, hiệu quả và tiến độ công việc được giao, không ngừng học tập, rèn luyện nâng cao trình độ chuyên môn, nghiệp vụ.\nCó bao nhiêu nhận định ĐÚNG?",
+      "options": [
         "Có 01 nhận định đúng.",
         "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
+        "Cả 04 nhận định đều đúng.",
+        "Có 03 nhận định đúng."
       ],
-      answer: 0,
-      citation: "Khoản 13, Khoản 17, Khoản 21 Điều 17 và Khoản 2 Điều 40 Luật số 72/2025/QH15",
-      explanation: "(I) Đúng theo K13 Điều 17; (II) Đúng theo K17 Điều 17; (III) Sai vì K21 Điều 17 trừ rõ các nội dung bắt buộc tập thể UBND thảo luận, quyết định tại K2 Điều 40 (gồm dự thảo NQ HĐND, kế hoạch đầu tư công, dự toán ngân sách, cơ cấu tổ chức...); (IV) Đúng theo K17 Điều 17 và Điều 41–42.",
-      distractorMap: {
-        1: "Sai vì có 03 nhận định đúng là (I), (II) và (IV).",
-        2: "Sai vì bỏ sót một trong ba thẩm quyền mới rất quan trọng của Chủ tịch UBND tỉnh tại Điều 17.",
-        3: "Sai vì nhận định (III) vi phạm vùng cấm tại Khoản 21 Điều 17 (trừ các nội dung tại Khoản 2 Điều 40)."
+      "answer": 3,
+      "citation": "Khoản 1, Khoản 3, Khoản 5 Điều 2 và Khoản 4 Điều 8 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) Đúng theo K1 Điều 2; (II) Sai vì K3 Điều 2 nêu rõ 'chịu sự kiểm tra, giám sát của cơ quan có thẩm quyền VÀ CỦA NHÂN DÂN'; (III) Đúng theo K4 Điều 8; (IV) Đúng theo K5 Điều 2.",
+      "distractorMap": {
+        "0": "Sai vì có 03 nhận định đúng là (I), (III) và (IV).",
+        "1": "Sai vì bỏ sót một trong ba nhận định đúng tại Điều 2 và Điều 8.",
+        "2": "Sai vì nhận định (II) loại bỏ trái luật vai trò giám sát của Nhân dân tại Khoản 3 Điều 2."
       },
-      memoryTip: "Điều 17 K21: Chủ tịch UBND được thay mặt UBND quyết định, TRỪ 6 nhóm việc tập thể tại Khoản 2 Điều 40, và phải báo cáo tại phiên họp gần nhất!"
+      "memoryTip": "Khoản 3 Điều 2: Kiểm tra, giám sát kép = Cơ quan có thẩm quyền + Nhân dân."
     },
     {
-      id: "V1A-067",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Theo Điều 27 và Điều 28 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, tổ chức chính quyền địa phương ở 'đặc khu' được phân biệt theo hai ngưỡng thực tế nào sau đây?",
-      options: [
-        "Đặc khu có dân số dưới 5.000 người thì không tổ chức Hội đồng nhân dân; đặc khu có dân số từ 5.000 người trở lên được tổ chức và thực hiện nhiệm vụ, quyền hạn hoàn toàn như một chính quyền cấp tỉnh.",
-        "Đặc khu thực hiện nhiệm vụ như cấp xã (nếu được công nhận loại đô thị thì như phường); riêng đặc khu dân số thường trú dưới 1.000 người không tổ chức cấp CQĐP mà có UBND đặc khu do UBND cấp tỉnh thành lập.",
-        "Mọi đặc khu hải đảo không phân biệt quy mô dân số đều không tổ chức Hội đồng nhân dân mà chỉ bố trí UBND đặc khu do Thủ tướng Chính phủ trực tiếp quyết định thành lập nhằm bảo đảm quốc phòng, an ninh.",
-        "Đặc khu có dân số thường trú dưới 1.000 người vẫn phải tổ chức Hội đồng nhân dân đầy đủ nhưng thu gọn cơ cấu xuống còn 09 đại biểu hoạt động chuyên trách và do Thường trực Hội đồng nhân dân cấp tỉnh chỉ định."
+      "id": "V1A-015",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Khoản 1 Điều 16 Luật Viên chức số 129/2025/QH15, nguyên tắc tuyển dụng viên chức đòi hỏi người được tuyển dụng phải đáp ứng yêu cầu nào sau đây so với cơ chế tập sự trước đây?",
+      "options": [
+        "Phải đáp ứng ngay yêu cầu của vị trí việc làm dự tuyển (bảo đảm tuyển dụng đúng nhu cầu thực tế, công khai, minh bạch, khách quan, cạnh tranh, bình đẳng).",
+        "Chỉ yêu cầu đáp ứng tối thiểu 80% khung năng lực tại thời điểm trúng tuyển và được phép hoàn thiện 20% tiêu chuẩn còn lại trong 01 năm thử việc bắt buộc.",
+        "Phải hoàn thành khóa bồi dưỡng và có đầy đủ chứng chỉ tiêu chuẩn chức danh nghề nghiệp hạng tương ứng ngay trước thời điểm nộp hồ sơ đăng ký dự tuyển.",
+        "Phải trải qua thời gian tập sự bắt buộc từ 06 đến 12 tháng tại vị trí việc làm dự tuyển trước khi được xét công nhận hết tập sự và hưởng đủ 100% lương."
       ],
-      answer: 1,
-      citation: "Khoản 1 Điều 27 và Khoản 1 Điều 28 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điều 27 K1: Đặc khu thực hiện nhiệm vụ, quyền hạn như xã; nếu được công nhận loại đô thị thì thực hiện như phường. Điều 28 K1: Tại đặc khu có dân số thường trú DƯỚI 1.000 người thì KHÔNG tổ chức cấp CQĐP; UBND đặc khu là cơ quan hành chính nhà nước do UBND CẤP TỈNH quyết định thành lập.",
-      distractorMap: {
-        0: "Sai mốc dân số (dưới 1.000 người chứ không phải 5.000 người) và đặc khu thuộc cấp xã, không phải cấp tỉnh.",
-        2: "Sai vì chỉ đặc khu dưới 1.000 dân thường trú mới không tổ chức cấp CQĐP, và thẩm quyền thành lập UBND đặc khu thuộc UBND cấp tỉnh (không phải Thủ tướng).",
-        3: "Sai vì đặc khu dưới 1.000 dân thường trú không tổ chức HĐND (không tổ chức cấp chính quyền địa phương)."
+      "answer": 0,
+      "citation": "Điều 16 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 3 Điều 16 Luật Viên chức 129/2025/QH15 ghi nhận nguyên tắc mới mang tính nền tảng cho việc bãi bỏ chế độ tập sự: 'Người được tuyển dụng phải đáp ứng ngay yêu cầu của vị trí việc làm dự tuyển', đi cùng K1 (công khai, minh bạch, khách quan, cạnh tranh, bình đẳng, đúng PL) và K2 (đúng nhu cầu sử dụng thực tế).",
+      "distractorMap": {
+        "1": "Sai vì Luật không có quy định ngưỡng 80% năng lực hay thời hạn 01 năm thử việc bắt buộc.",
+        "2": "Sai vì Điều 16 không đặt điều kiện bắt buộc có chứng chỉ chức danh nghề nghiệp trước khi nộp hồ sơ (Phụ lục IV NĐ 232 còn quy định bồi dưỡng sau khi bố trí bậc).",
+        "3": "Sai vì Luật Viên chức 129/2025 đã bãi bỏ quy định tập sự đối với người mới trúng tuyển."
       },
-      memoryTip: "Đặc khu (Điều 27–28): Bình thường như Xã (đô thị hóa thì như Phường); < 1.000 dân thường trú -> KHÔNG có HĐND, UBND đặc khu do UBND TỈNH lập!"
+      "memoryTip": "Nguyên tắc K3 Điều 16: 'Đáp ứng NGAY yêu cầu của vị trí việc làm dự tuyển' -> cơ sở pháp lý để xóa bỏ tập sự."
     },
     {
-      id: "V1A-068",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Điểm a Khoản 3 Điều 29 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, điểm mới về cơ cấu các Ban của Hội đồng nhân dân cấp xã so với mô hình cũ là gì?",
-      options: [
-        "Hội đồng nhân dân cấp xã không thành lập Ban chuyên trách mà chỉ lập Tổ đại biểu HĐND cấp xã theo từng thôn, tổ dân phố.",
-        "Hội đồng nhân dân cấp xã ở phường thành lập thêm Ban Đô thị, còn ở xã miền núi thành lập thêm Ban Dân tộc cấp xã.",
-        "Hội đồng nhân dân cấp xã thành lập 02 Ban gồm Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội (không thành lập Ban Pháp chế như cấp tỉnh).",
-        "Hội đồng nhân dân cấp xã vẫn thành lập đủ 03 Ban chuyên trách gồm Ban Pháp chế, Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội tương tự như cơ cấu của Hội đồng nhân dân cấp tỉnh."
+      "id": "V1A-016",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Trung tâm Kiểm nghiệm thuộc Sở KH&CN là đơn vị sự nghiệp công lập được Chính phủ quy định có thẩm quyền tự tổ chức tuyển dụng viên chức theo Khoản 2 Điều 18 Luật Viên chức số 129/2025/QH15. Tuy nhiên năm 2026 Trung tâm chỉ tuyển 02 kỹ sư chuyên ngành mới và không đủ nhân lực tổ chức hội đồng thi độc lập. Theo Khoản 3 Điều 18 Luật Viên chức số 129/2025/QH15, Trung tâm xử lý như thế nào cho đúng pháp luật?",
+      "options": [
+        "Hủy bỏ chỉ tiêu tuyển dụng năm 2026 và chuyển toàn bộ sang ký hợp đồng dịch vụ không xác định thời hạn để thay thế vị trí viên chức.",
+        "Đề xuất cơ quan quản lý đơn vị sự nghiệp công lập có thẩm quyền theo phân cấp, ủy quyền tại Khoản 1 Điều 18 thực hiện việc tuyển dụng.",
+        "Bắt buộc phải tự thành lập Hội đồng tuyển dụng bằng mọi giá vì khi đã được giao thẩm quyền tuyển dụng thì không được chuyển giao ngược lên cấp trên.",
+        "Ký hợp đồng thuê một doanh nghiệp cung ứng nhân sự tư nhân tổ chức kỳ thi tuyển viên chức và ban hành quyết định công nhận trúng tuyển thay Trung tâm."
       ],
-      answer: 2,
-      citation: "Điểm a Khoản 3 Điều 29 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điểm a Khoản 3 Điều 29 quy định cơ cấu Ban của HĐND rất gọn: Tỉnh = 3 Ban (Pháp chế, KT-NS, VH-XH); Thành phố = 4 Ban (thêm Ban Đô thị); Tỉnh/TP nhiều DTTS được lập thêm Ban Dân tộc; Cấp xã = CHỈ 02 Ban là Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội.",
-      distractorMap: {
-        0: "Sai vì HĐND cấp xã vẫn thành lập 02 Ban chuyên môn chứ không bỏ hết các Ban.",
-        1: "Sai vì Ban Đô thị chỉ có ở HĐND thành phố trực thuộc TW và Ban Dân tộc chỉ ở HĐND tỉnh, thành phố nhiều DTTS.",
-        3: "Sai vì Luật 72/2025 bỏ Ban Pháp chế ở cấp xã; HĐND cấp xã chỉ có Ban Kinh tế - Ngân sách và Ban Văn hóa - Xã hội."
+      "answer": 1,
+      "citation": "Khoản 1, Khoản 2 và Khoản 3 Điều 18 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 3 Điều 18 dự liệu rất linh hoạt tình huống này: 'Trường hợp đơn vị sự nghiệp công lập quy định tại khoản 2 Điều này có nhu cầu tuyển dụng nhưng không tự mình thực hiện việc tuyển dụng thì đề xuất cơ quan có thẩm quyền quy định tại khoản 1 Điều này thực hiện'.",
+      "distractorMap": {
+        "0": "Sai vì không bắt buộc hủy chỉ tiêu tuyển dụng khi pháp luật đã có cơ chế đề xuất cơ quan tại Khoản 1 tổ chức tuyển.",
+        "2": "Sai vì Khoản 3 Điều 18 cho phép cơ chế đề xuất ngược lên cơ quan quản lý ĐVSNCL tại Khoản 1 thực hiện.",
+        "3": "Sai vì doanh nghiệp tư nhân không có thẩm quyền ban hành quyết định công nhận trúng tuyển viên chức."
       },
-      memoryTip: "Số Ban HĐND (Điều 29 K3a): Xã = 2 Ban (KT-NS + VH-XH, bỏ Pháp chế); Tỉnh = 3 Ban; TP trực thuộc TW = 4 Ban (+ Đô thị); Tỉnh/TP nhiều DTTS (+ Dân tộc)."
+      "memoryTip": "Điều 18 K3: ĐVSNCL có quyền tự tuyển nhưng không tự làm được -> ĐỀ XUẤT cơ quan quản lý tại K1 thực hiện giúp."
     },
     {
-      id: "V1A-069",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Điều 29 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, quy định nào sau đây KHÔNG ĐÚNG về kiêm nhiệm chức vụ trong cơ cấu tổ chức của Hội đồng nhân dân?",
-      options: [
-        "Thành viên của Thường trực Hội đồng nhân dân không thể đồng thời là thành viên của Ủy ban nhân dân cùng cấp.",
-        "Ủy viên của các Ban của Hội đồng nhân dân cấp xã bắt buộc phải bố trí đại biểu HĐND hoạt động chuyên trách giống như cấp tỉnh.",
-        "Trưởng Ban, Phó Trưởng Ban của Hội đồng nhân dân không thể đồng thời là người đứng đầu cơ quan chuyên môn thuộc Ủy ban nhân dân cùng cấp.",
-        "Chủ tịch, Phó Chủ tịch HĐND và Trưởng Ban, Phó Trưởng Ban HĐND cấp tỉnh, cấp xã có thể là đại biểu HĐND hoạt động chuyên trách."
+      "id": "V1A-017",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Khoản 1, Khoản 2 và Khoản 3 Điều 22 Luật Viên chức số 129/2025/QH15, điểm cải cách lớn về kỹ thuật lập pháp trong quy định đơn phương chấm dứt hợp đồng làm việc so với Luật Viên chức năm 2010 là gì?",
+      "options": [
+        "Trao quyền cho người đứng đầu đơn vị sự nghiệp công lập được đơn phương chấm dứt hợp đồng làm việc theo đánh giá chủ quan nội bộ mà không cần đối chiếu căn cứ của pháp luật về lao động.",
+        "Tước bỏ hoàn toàn quyền đơn phương chấm dứt hợp đồng làm việc của viên chức trong thời hạn 05 năm đầu tiên kể từ ngày ký kết hợp đồng nhằm ổn định nguồn nhân lực sự nghiệp công lập.",
+        "Dẫn chiếu thống nhất việc chấm dứt và đơn phương chấm dứt hợp đồng làm việc, hợp đồng lao động, hợp đồng dịch vụ theo Luật này, pháp luật lao động, pháp luật dân sự và pháp luật liên quan.",
+        "Vẫn tiếp tục liệt kê chi tiết đủ 06 trường hợp đơn phương chấm dứt hợp đồng và ấn định cứng thời hạn báo trước 30 ngày hoặc 45 ngày ngay trong nội dung Điều 22 của Luật Viên chức."
       ],
-      answer: 1,
-      citation: "Khoản 2 và Khoản 3 Điều 29 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điểm d Khoản 3 Điều 29 quy định chỉ 'Ủy viên của các Ban của Hội đồng nhân dân CẤP TỈNH có thể là đại biểu HĐND hoạt động chuyên trách' (không mở rộng sang Ủy viên Ban HĐND cấp xã và cũng là 'có thể' chứ không phải 'bắt buộc'). Ba phương án còn lại hoàn toàn chính xác nguyên văn K2 và K3 Điều 29.",
-      distractorMap: {
-        0: "Là quy định chính xác tại Khoản 2 Điều 29 để bảo đảm kiểm soát quyền lực giữa cơ quan giám sát và cơ quan chấp hành.",
-        2: "Là quy định chính xác tại Điểm c Khoản 3 Điều 29 về nguyên tắc không kiêm nhiệm của Trưởng Ban, Phó Trưởng Ban HĐND.",
-        3: "Là quy định chính xác tại Khoản 2 và Điểm c Khoản 3 Điều 29 (dùng từ 'có thể' hoạt động chuyên trách)."
+      "answer": 2,
+      "citation": "Khoản 1, Khoản 2 và Khoản 3 Điều 22 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Thay vì chép lại dài dòng các mốc báo trước 30/45 ngày hay các trường hợp đơn phương chấm dứt như Điều 29 Luật 2010, Điều 22 Luật 129/2025 dẫn chiếu đồng bộ sang pháp luật về lao động, pháp luật về dân sự và pháp luật liên quan (và chỉ nêu thêm 03 trường hợp đặc thù chấm dứt HĐLV tại Khoản 4).",
+      "distractorMap": {
+        "0": "Sai vì Khoản 3 Điều 22 nhấn mạnh ĐVSNCL CHỈ được đơn phương chấm dứt trong các trường hợp tương ứng theo PL lao động, dân sự và PL liên quan.",
+        "1": "Sai vì Khoản 2 Điều 22 khẳng định rõ viên chức có quyền đơn phương chấm dứt hợp đồng theo pháp luật về lao động.",
+        "3": "Sai vì cách liệt kê chi tiết 6 trường hợp và mốc báo trước 30/45 ngày là của Điều 29 Luật Viên chức 2010 cũ."
       },
-      memoryTip: "Kiểm soát quyền lực Điều 29: Thường trực HĐND ≠ Thành viên UBND; Trưởng/Phó Ban HĐND ≠ Giám đốc Sở/Trưởng phòng UBND; Ủy viên Ban chuyên trách chỉ có ở CẤP TỈNH."
+      "memoryTip": "Điều 22 Luật 129/2025: Dẫn chiếu đồng bộ Bộ luật Lao động & Dân sự, chỉ quy định riêng 3 trường hợp đặc thù ở K4 (buộc thôi việc / KHTNV CMNV / luật ngành-thỏa thuận)."
     },
     {
-      id: "V1A-070",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Một tỉnh thuộc diện sáp nhập có quy mô dân số là 1.700.000 dân; trong tỉnh có một đặc khu hải đảo dân số 8.000 dân và một phường thuộc tỉnh có dân số 26.000 dân. Căn cứ Điều 30 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, số lượng đại biểu Hội đồng nhân dân được bầu tương ứng tại tỉnh, đặc khu và phường này là bao nhiêu?",
-      options: [
-        "Tỉnh bầu 85 đại biểu; đặc khu bầu 15 đại biểu; phường bầu 30 đại biểu.",
-        "Tỉnh bầu 75 đại biểu; đặc khu bầu 20 đại biểu; phường bầu 25 đại biểu.",
-        "Tỉnh bầu 55 đại biểu; đặc khu bầu 17 đại biểu; phường bầu 19 đại biểu.",
-        "Tỉnh bầu 60 đại biểu; đặc khu bầu 18 đại biểu; phường bầu 21 đại biểu."
+      "id": "V1A-018",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [
+        "DOC05"
       ],
-      answer: 3,
-      citation: "Điểm a Khoản 1 và Điểm c, Điểm đ Khoản 2 Điều 30 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Tính chính xác từng công thức tại Điều 30: (1) Tỉnh: 1.000.000 dân = 50 ĐB, dư 700.000 / 70.000 = +10 ĐB -> 60 ĐB (tối đa 85); (2) Đặc khu: 5.000 dân = 15 ĐB, dư 3.000 / 1.000 = +3 ĐB -> 18 ĐB (tối đa 30); (3) Phường thuộc tỉnh: 10.000 dân = 15 ĐB, từ 10.000–20.000 cứ 2.000 dân +1 ĐB = +5 ĐB (tổng 20 ĐB), dư 6.000 / 6.000 = +1 ĐB -> 21 ĐB (tối đa 30)!",
-      distractorMap: {
-        0: "Sai vì 85 và 30 là mức trần tối đa chứ không phải kết quả tính toán cho quy mô dân số 1,7 triệu / 8.000 / 26.000.",
-        1: "Sai công thức chia bậc dân số vượt mức tại Điều 30 (tỉnh chia 70.000, đặc khu chia 1.000, phường thuộc tỉnh chia 2.000 rồi 6.000).",
-        2: "Sai phép cộng phần dân số tăng thêm của cả ba đơn vị hành chính."
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau khi liên kết Điều 26 Luật Viên chức số 129/2025/QH15 với Điều 16 Nghị định số 233/2026/NĐ-CP về việc sử dụng kết quả đánh giá, xếp loại chất lượng viên chức:\n(I) Trường hợp đơn vị sự nghiệp công lập có quy định riêng về đánh giá, xếp loại chất lượng thì phải quy định mức độ tương ứng với 04 mức xếp loại chất lượng theo Luật Viên chức.\n(II) Kết quả xếp loại chất lượng hằng năm phải được thông báo đến cá nhân viên chức, công khai trong đơn vị và lưu vào hồ sơ viên chức.\n(III) Kết quả theo dõi, đánh giá viên chức định kỳ (quý, 06 tháng) chỉ dùng để nhắc nhở nội bộ, tuyệt đối không được dùng làm căn cứ xác định tiền thu nhập tăng thêm hay tiền thưởng.\n(IV) Căn cứ kết quả đánh giá, xếp loại chất lượng định kỳ hoặc hằng năm, cấp có thẩm quyền có thể xem xét bố trí vào vị trí việc làm phù hợp ở trình độ thấp hơn đối với trường hợp không đáp ứng yêu cầu nhiệm vụ.\nCó bao nhiêu nhận định ĐÚNG?",
+      "options": [
+        "Có 03 nhận định đúng.",
+        "Cả 04 nhận định đều đúng.",
+        "Có 01 nhận định đúng.",
+        "Có 02 nhận định đúng."
+      ],
+      "answer": 0,
+      "citation": "Khoản 1, Khoản 2 Điều 26 Luật Viên chức số 129/2025/QH15 và Điều 16 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "(I) Đúng theo đoạn 3 K1 Điều 26 Luật 129/2025; (II) Đúng theo đoạn 2 K1 Điều 26; (III) Sai vì K1 và K2 Điều 16 NĐ 233/2026 quy định rõ kết quả theo dõi, đánh giá hằng quý và 06 tháng ĐƯỢC dùng làm căn cứ xác định tiền thu nhập tăng thêm, tiền thưởng từ quỹ tiền thưởng hằng năm của đơn vị (nếu có); (IV) Đúng theo Điểm c K2 Điều 26 Luật 129/2025.",
+      "distractorMap": {
+        "1": "Sai vì nhận định (III) trái với Khoản 1 và Khoản 2 Điều 16 Nghị định 233/2026/NĐ-CP.",
+        "2": "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (IV).",
+        "3": "Sai vì bỏ sót một trong ba nhận định đúng quy định trực tiếp tại Điều 26 Luật 129/2025."
       },
-      memoryTip: "Công thức Điều 30: Tỉnh (1tr=50, +70k=+1, max 85; Hà Nội/TP.HCM = 125); Đặc khu/Xã miền núi (5k=15, 5–10k: +1k=+1, >10k: +3k=+1, max 30); Phường thuộc tỉnh (10k=15, 10–20k: +2k=+1, >20k: +6k=+1, max 30)."
+      "memoryTip": "Kết quả theo dõi hằng quý / 06 tháng cũng được dùng tính thu nhập tăng thêm, tiền thưởng; quy định riêng của ĐVSNCL phải ánh xạ về đúng 4 mức của Luật!"
     },
     {
-      id: "V1A-071",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "So sánh tỷ lệ cử tri cấp xã ký tên yêu cầu theo Khoản 4 Điều 34 (yêu cầu HĐND cấp xã họp chuyên đề/đột xuất) và Khoản 1 Điều 43 (yêu cầu chính quyền cấp xã tổ chức hội nghị đối thoại với Nhân dân) Luật số 72/2025/QH15, cặp mốc nào sau đây CHÍNH XÁC tuyệt đối?",
-      options: [
-        "Yêu cầu HĐND cấp xã họp: ít nhất 10% tổng số cử tri; Yêu cầu tổ chức đối thoại với Nhân dân: trên 10% tổng số cử tri.",
-        "Yêu cầu HĐND cấp xã họp: ít nhất một phần ba tổng số cử tri; Yêu cầu tổ chức đối thoại với Nhân dân: trên 10% tổng số cử tri.",
-        "Yêu cầu HĐND cấp xã họp: trên 10% tổng số cử tri; Yêu cầu tổ chức đối thoại với Nhân dân: ít nhất 10% tổng số cử tri.",
-        "Cả hai trường hợp đều yêu cầu chính xác ít nhất 15% tổng số cử tri của đơn vị hành chính cấp xã ký tên kiến nghị."
+      "id": "V1A-019",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Khoản 4 Điều 16 Luật Viên chức số 129/2025/QH15, nhóm đối tượng nào sau đây được liệt kê cụ thể trong Luật thuộc diện hưởng chính sách ưu tiên trong tuyển dụng viên chức?",
+      "options": [
+        "Chỉ bao gồm các đối tượng là Anh hùng Lực lượng vũ trang, Anh hùng Lao động, thương binh và con liệt sĩ; Luật mới không còn quy định ưu tiên cho người dân tộc thiểu số hay sĩ quan, quân nhân chuyên nghiệp phục viên.",
+        "Người có bằng tiến sĩ đào tạo ở nước ngoài, con ruột của viên chức đã công tác trên 20 năm tại chính đơn vị tuyển dụng và công dân có đăng ký thường trú tại địa bàn cấp xã nơi đơn vị đóng trụ sở.",
+        "Toàn bộ người lao động đang ký hợp đồng dịch vụ ngắn hạn tại doanh nghiệp nhà nước và sinh viên tốt nghiệp loại khá trở lên tại các trường đại học công lập.",
+        "Người có công với cách mạng, thân nhân của người có công với cách mạng, người dân tộc thiểu số, sĩ quan, quân nhân chuyên nghiệp phục viên và các đối tượng chính sách khác theo quy định của pháp luật."
       ],
-      answer: 2,
-      citation: "Khoản 4 Điều 34 và Khoản 1 Điều 43 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Bẫy ngôn từ siêu nhỏ giữa 'trên 10%' và 'ít nhất 10%': Khoản 4 Điều 34 quy định đơn yêu cầu HĐND cấp xã họp phải có chữ ký của 'TRÊN 10% tổng số cử tri của cấp xã'; trong khi Khoản 1 Điều 43 quy định tổ chức đối thoại khi có 'ÍT NHẤT 10% tổng số cử tri của cấp xã yêu cầu'.",
-      distractorMap: {
-        0: "Sai vì đảo ngược hai cụm từ 'trên 10%' (Điều 34) và 'ít nhất 10%' (Điều 43).",
-        1: "Sai vì 'ít nhất một phần ba' là tỷ lệ của đại biểu HĐND yêu cầu họp chuyên đề (Khoản 3 Điều 34), không phải tỷ lệ cử tri.",
-        3: "Sai mốc tỷ lệ (Luật dùng mốc 10%, không phải 15%)."
+      "answer": 3,
+      "citation": "Khoản 4 Điều 16 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 4 Điều 16 liệt kê chính xác: 'Thực hiện ưu tiên trong tuyển dụng đối với người có công với cách mạng, thân nhân của người có công với cách mạng, người dân tộc thiểu số, sĩ quan, quân nhân chuyên nghiệp phục viên và các đối tượng chính sách khác theo quy định của pháp luật'.",
+      "distractorMap": {
+        "0": "Sai vì loại bỏ trái luật người dân tộc thiểu số và sĩ quan, quân nhân chuyên nghiệp phục viên khỏi Khoản 4 Điều 16.",
+        "1": "Sai vì 'con ruột của viên chức' hay 'người thường trú tại xã' không phải đối tượng ưu tiên luật định (vi phạm nguyên tắc công bằng, cạnh tranh).",
+        "2": "Sai vì lao động doanh nghiệp nhà nước và sinh viên tốt nghiệp loại khá không thuộc nhóm đối tượng ưu tiên tại Khoản 4 Điều 16."
       },
-      memoryTip: "Bẫy vi phẫu Luật 72/2025: Cử tri đòi HĐND xã họp = TRÊN 10% (Điều 34 K4); Cử tri đòi đối thoại = ÍT NHẤT 10% (Điều 43 K1)!"
+      "memoryTip": "Khoản 4 Điều 16: Người có công + Thân nhân người có công + DTTS + Sĩ quan, QNCN phục viên + Đối tượng chính sách khác."
     },
     {
-      id: "V1A-072",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1, Khoản 2 và Khoản 3 Điều 43 Luật Tổ chức chính quyền địa phương số 72/2025/QH15 về đối thoại giữa chính quyền địa phương cấp xã với Nhân dân, bộ mốc thời gian và hình thức tổ chức nào sau đây là ĐÚNG?",
-      options: [
-        "Ít nhất 06 tháng một lần; chỉ tổ chức trực tiếp tại hội trường; thông báo trước chậm nhất 05 ngày và công khai kết quả chậm nhất 07 ngày.",
-        "Ít nhất mỗi năm một lần do cá nhân Chủ tịch UBND cấp xã độc lập tổ chức và chủ trì; thông báo kế hoạch trước chậm nhất 03 ngày làm việc và niêm yết công khai kết quả trong 05 ngày làm việc.",
-        "Ít nhất mỗi năm hai lần (tổ chức theo hình thức trực tiếp hoặc trực tuyến, không tổ chức qua mạng xã hội); thông báo trước chậm nhất 10 ngày; công khai kết quả đối thoại chậm nhất 15 ngày.",
-        "Ít nhất mỗi năm một lần (trực tiếp, trực tuyến hoặc qua mạng xã hội hợp pháp); thông báo trước chậm nhất 07 ngày; thông báo kết quả chậm nhất 10 ngày kể từ ngày tổ chức hội nghị."
+      "id": "V1A-020",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 12 Luật Viên chức số 129/2025/QH15, cơ sở cốt lõi để xác định quyền hưởng tiền lương, tiền thưởng và các khoản thu nhập khác của viên chức là gì?",
+      "options": [
+        "Trên cơ sở thâm niên công tác liên tục trong khu vực công, hệ số chức danh nghề nghiệp hạng cao nhất và định mức biên chế do cơ quan cấp trên giao hằng năm.",
+        "Trên cơ sở kết quả, hiệu quả công việc theo vị trí việc làm đảm nhiệm.",
+        "Trên cơ sở bằng cấp đào tạo cao nhất đã đăng ký trong hồ sơ điện tử, bậc lương theo ngạch hành chính tương ứng và tỷ lệ tự chủ tài chính của đơn vị.",
+        "Trên cơ sở thời gian ký hợp đồng làm việc không xác định thời hạn kết hợp số giờ làm việc thực tế hằng tháng do thủ trưởng đơn vị xác nhận định kỳ."
       ],
-      answer: 3,
-      citation: "Khoản 1, Khoản 2 và Khoản 3 Điều 43 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điều 43 quy định rất cụ thể: (1) Tần suất ít nhất mỗi năm 01 lần hoặc >=10% cử tri yêu cầu; (2) Hình thức trực tiếp, trực tuyến HOẶC MẠNG XÃ HỘI HỢP PHÁP; (3) UBND cấp xã phối hợp UBMTTQVN cùng cấp tổ chức, cùng đại diện Thường trực HĐND cùng cấp chủ trì; (4) Thông báo trước chậm nhất 07 ngày; (5) Thông báo kết quả chậm nhất 10 ngày kể từ ngày tổ chức.",
-      distractorMap: {
-        0: "Sai cả tần suất (mỗi năm 1 lần), hình thức (có trực tuyến & MXH hợp pháp) lẫn hai mốc ngày (07 ngày và 10 ngày).",
-        1: "Sai vì UBND cấp xã phối hợp UBMTTQVN tổ chức và cùng đại diện Thường trực HĐND chủ trì; các mốc là 07 ngày và 10 ngày (không có chữ 'làm việc').",
-        2: "Sai vì Luật cho phép đối thoại qua mạng xã hội hợp pháp và hai mốc là 07 ngày trước / 10 ngày sau."
+      "answer": 1,
+      "citation": "Khoản 1 Điều 12 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1 Điều 12 Luật Viên chức 129/2025/QH15 quy định viên chức được hưởng tiền lương, tiền thưởng và các khoản thu nhập khác trên cơ sở kết quả, hiệu quả công việc theo vị trí việc làm đảm nhiệm.",
+      "distractorMap": {
+        "0": "Sai vì Luật 129/2025 không xác định tiền lương, tiền thưởng theo thâm niên công tác hay hệ số hạng chức danh nghề nghiệp cũ mà gắn với vị trí việc làm và hiệu quả công việc.",
+        "2": "Sai vì bằng cấp hay ngạch hành chính không phải căn cứ trực tiếp quyết định quyền hưởng lương, thưởng của viên chức tại Khoản 1 Điều 12.",
+        "3": "Sai vì Luật không lấy loại hợp đồng làm việc hay số giờ làm việc đơn thuần làm cơ sở hưởng tiền lương, tiền thưởng thay cho kết quả, hiệu quả công việc."
       },
-      memoryTip: "Điều 43 Đối thoại cấp xã: 1 lần/năm + cho phép MXH hợp pháp + báo trước 07 ngày + công khai kết quả 10 ngày!"
+      "memoryTip": "Khoản 1 Điều 12: Tiền lương, tiền thưởng, thu nhập khác = kết quả, hiệu quả công việc theo VTVL đảm nhiệm."
     },
     {
-      id: "V1A-073",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về bầu, phê chuẩn và không thực hiện thủ tục miễn nhiệm/bãi nhiệm tại HĐND theo Điều 36, Điều 37 và Điều 41 Luật số 72/2025/QH15:\n(I) Thành viên của Ủy ban nhân dân không nhất thiết là đại biểu Hội đồng nhân dân.\n(II) Trong thời hạn 05 ngày làm việc kể từ ngày bầu Chủ tịch, Phó Chủ tịch HĐND/UBND, Thường trực HĐND gửi kết quả để phê chuẩn; cơ quan có thẩm quyền phê chuẩn trong thời hạn 10 ngày làm việc.\n(III) Khi Chủ tịch UBND cấp xã được Chủ tịch UBND cấp tỉnh quyết định điều động hoặc cách chức, HĐND cấp xã vẫn phải họp biểu quyết miễn nhiệm hoặc bãi nhiệm để hoàn tất thủ tục.\n(IV) Người được HĐND bầu mà được cơ quan có thẩm quyền quyết định cho nghỉ hưu hoặc từ trần thì không phải thực hiện thủ tục miễn nhiệm tại HĐND.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I), (II), (III) và (IV).",
-        "(I) và (III).",
+      "id": "V1A-021",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với Điều 12 Luật Viên chức năm 2010, Khoản 1 và Khoản 2 Điều 12 Luật Viên chức số 129/2025/QH15 bổ sung và làm rõ điểm mới nào về chế độ tiền lương, tiền thưởng của viên chức?",
+      "options": [
+        "Bãi bỏ hoàn toàn quyền hưởng tiền làm thêm giờ và công tác phí của viên chức, chuyển toàn bộ sang cơ chế khoán chi cố định theo định mức biên chế ngân sách giao hằng năm.",
+        "Ghi nhận hưởng lương, thưởng, thu nhập khác theo kết quả công việc của vị trí việc làm; làm thêm giờ, ban đêm, công tác phí gắn với quy chế chi tiêu nội bộ.",
+        "Chỉ cho phép viên chức tại đơn vị sự nghiệp công lập tự bảo đảm chi đầu tư và chi thường xuyên mới được hưởng tiền thưởng định kỳ và tiền lương làm việc vào ban đêm.",
+        "Quy định thống nhất một mức tiền thưởng cố định bằng ba tháng lương cơ sở từ ngân sách trung ương, không phụ thuộc vào quy chế chi tiêu nội bộ của đơn vị sự nghiệp công lập."
+      ],
+      "answer": 1,
+      "citation": "Khoản 1 và Khoản 2 Điều 12 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Điều 12 Luật 129/2025 đổi mới rõ rệt: Khoản 1 gắn tiền lương, tiền thưởng và các khoản thu nhập khác với kết quả, hiệu quả công việc theo VTVL đảm nhiệm; Khoản 2 quy định tiền làm thêm giờ, làm việc vào ban đêm, công tác phí và chế độ khác thực hiện theo quy định của pháp luật và quy chế chi tiêu nội bộ của đơn vị.",
+      "distractorMap": {
+        "0": "Sai vì Khoản 2 Điều 12 vẫn khẳng định rõ quyền hưởng tiền làm thêm giờ, tiền lương làm việc vào ban đêm và công tác phí của viên chức.",
+        "2": "Sai vì Khoản 1 và Khoản 2 Điều 12 áp dụng chung cho viên chức, không giới hạn quyền hưởng thưởng hay tiền làm ban đêm ở riêng đơn vị tự chủ nhóm 1.",
+        "3": "Sai vì Luật 129/2025 không ấn định mức tiền thưởng cứng theo tháng lương cơ sở mà gắn với kết quả công việc và quy chế chi tiêu nội bộ."
+      },
+      "memoryTip": "Đổi mới Điều 12 Luật 129/2025: Lương + thưởng + thu nhập khác theo kết quả VTVL; làm thêm/ban đêm/công tác phí theo PL + quy chế chi tiêu nội bộ."
+    },
+    {
+      "id": "V1A-022",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 3 Điều 12 Luật Viên chức số 129/2025/QH15, trường hợp làm việc nào sau đây KHÔNG nằm trong nhóm được liệt kê hưởng chính sách ưu đãi về tiền lương và chế độ liên quan?",
+      "options": [
+        "Viên chức làm việc tại các đơn vị sự nghiệp công lập đóng trụ sở ở đô thị loại đặc biệt có mức độ tự chủ tài chính cao.",
+        "Viên chức làm việc ở miền núi, biên giới, hải đảo, vùng sâu, vùng xa, vùng dân tộc thiểu số hoặc vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn.",
+        "Viên chức làm việc trong các nghề, công việc nặng nhọc, độc hại, nguy hiểm theo danh mục pháp luật quy định.",
+        "Viên chức làm việc trong các lĩnh vực sự nghiệp đặc thù được Nhà nước quy định cơ chế ưu đãi riêng."
+      ],
+      "answer": 0,
+      "citation": "Khoản 3 Điều 12 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 3 Điều 12 liệt kê chính sách ưu đãi cho viên chức làm việc ở miền núi, biên giới, hải đảo, vùng sâu, vùng xa, vùng dân tộc thiểu số, vùng có điều kiện KT-XH đặc biệt khó khăn hoặc trong các nghề, công việc nặng nhọc, độc hại, nguy hiểm, lĩnh vực sự nghiệp đặc thù. Không có nhóm đô thị loại đặc biệt có mức độ tự chủ cao.",
+      "distractorMap": {
+        "1": "Là nhóm đối tượng địa bàn được liệt kê trực tiếp tại Khoản 3 Điều 12 Luật 129/2025 được hưởng chính sách ưu đãi.",
+        "2": "Là nhóm nghề, công việc nặng nhọc, độc hại, nguy hiểm được quy định cụ thể tại Khoản 3 Điều 12 Luật 129/2025.",
+        "3": "Là nhóm lĩnh vực sự nghiệp đặc thù được bổ sung trực tiếp vào diện hưởng chính sách ưu đãi tại Khoản 3 Điều 12."
+      },
+      "memoryTip": "Khoản 3 Điều 12: Ưu đãi = (1) Địa bàn khó khăn/miền núi/biên giới/hải đảo/DTTS; (2) Nghề nặng nhọc, độc hại, nguy hiểm; (3) Lĩnh vực sự nghiệp đặc thù."
+    },
+    {
+      "id": "V1A-023",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 và Khoản 2 Điều 20 Luật Viên chức số 129/2025/QH15, chủ thể có thẩm quyền trực tiếp ký hợp đồng làm việc và bố trí người trúng tuyển vào vị trí việc làm là ai?",
+      "options": [
+        "Chủ tịch Hội đồng tuyển dụng viên chức phối hợp với trưởng bộ phận tổ chức cán bộ của cơ quan chủ quản.",
+        "Người đứng đầu đơn vị sự nghiệp công lập nơi tiếp nhận và sử dụng viên chức.",
+        "Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc Bộ trưởng bộ quản lý ngành đối với mọi trường hợp trúng tuyển.",
+        "Người đứng đầu cơ quan quản lý đơn vị sự nghiệp công lập cấp trên trực tiếp ra quyết định tuyển dụng."
+      ],
+      "answer": 1,
+      "citation": "Khoản 1 và Khoản 2 Điều 20 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1 và Khoản 2 Điều 20 quy định hợp đồng làm việc là sự thỏa thuận bằng văn bản giữa viên chức hoặc người được tuyển dụng vào làm viên chức với người đứng đầu đơn vị sự nghiệp công lập; căn cứ kết quả tuyển dụng, người đứng đầu đơn vị sự nghiệp công lập ký hợp đồng làm việc và bố trí người trúng tuyển vào vị trí việc làm.",
+      "distractorMap": {
+        "0": "Sai vì Hội đồng tuyển dụng chỉ thực hiện nhiệm vụ tổ chức thi/xét tuyển, không có tư cách pháp lý ký hợp đồng làm việc thay người đứng đầu ĐVSNCL.",
+        "2": "Sai vì Chủ tịch UBND cấp tỉnh hay Bộ trưởng thực hiện quản lý nhà nước, không trực tiếp ký từng HĐLV của mọi viên chức trúng tuyển tại các ĐVSNCL.",
+        "3": "Sai vì cơ quan quản lý cấp trên có thể tổ chức tuyển dụng theo phân cấp, nhưng chủ thể trực tiếp ký HĐLV và bố trí vào VTVL là người đứng đầu ĐVSNCL."
+      },
+      "memoryTip": "Điều 20: Hợp đồng làm việc = thỏa thuận BẰNG VĂN BẢN + Người đứng đầu ĐVSNCL ký và bố trí vào VTVL."
+    },
+    {
+      "id": "V1A-024",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về Hợp đồng làm việc đối với viên chức theo Điều 20 Luật Viên chức số 129/2025/QH15:\n(I) Hợp đồng làm việc là sự thỏa thuận bằng văn bản giữa viên chức hoặc người được tuyển dụng vào làm viên chức với người đứng đầu đơn vị sự nghiệp công lập.\n(II) Nội dung thỏa thuận của hợp đồng làm việc bao gồm vị trí việc làm, tiền lương, chế độ đãi ngộ, điều kiện làm việc, quyền, nghĩa vụ và các nội dung khác có liên quan.\n(III) Hợp đồng làm việc đối với viên chức bao gồm hai loại là hợp đồng xác định thời hạn và hợp đồng không xác định thời hạn.\n(IV) Luật Viên chức số 129/2025/QH15 trực tiếp ấn định khung thời hạn cố định từ 12 tháng đến 60 tháng đối với hợp đồng làm việc xác định thời hạn ngay tại Khoản 3 Điều 20.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV)."
+      ],
+      "answer": 0,
+      "citation": "Điều 20 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) và (II) đúng nguyên văn Khoản 1 Điều 20; (III) đúng nguyên văn Khoản 3 Điều 20. (IV) sai vì Điều 20 Luật 129/2025 không ấn định khung 12–60 tháng ngay trong Luật (đó là quy định cũ tại Luật 52/2019), mà Khoản 4 Điều 20 giao Chính phủ quy định chi tiết Điều này.",
+      "distractorMap": {
+        "1": "Sai vì thiếu nhận định đúng (I) về hình thức thỏa thuận bằng văn bản và chủ thể ký kết, đồng thời chọn nhầm nhận định sai (IV).",
+        "2": "Sai vì vừa bỏ sót nhận định đúng (II) vừa đưa vào nhận định sai (IV) về khung thời hạn 12–60 tháng trong Luật.",
+        "3": "Sai vì nhận định (IV) nhầm quy định cũ của Luật sửa đổi năm 2019; Luật 129/2025 giao Chính phủ quy định chi tiết thời hạn hợp đồng tại Khoản 4 Điều 20."
+      },
+      "memoryTip": "Điều 20 Luật 129/2025: (1) Thỏa thuận bằng văn bản với người đứng đầu ĐVSNCL; (2) Ký & bố trí VTVL; (3) Có 2 loại (XĐTH & KXĐTH); (4) Chính phủ quy định chi tiết."
+    },
+    {
+      "id": "V1A-025",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Chị B vừa trúng tuyển kỳ thi tuyển viên chức do Sở KH&CN tỉnh X tổ chức để làm việc tại Trung tâm Ứng dụng tiến bộ KH&CN (đơn vị sự nghiệp công lập trực thuộc Sở). Trong giai đoạn hoàn tất thủ tục nhận việc, Trung tâm yêu cầu chị B ký hợp đồng bằng lời nói thử việc 02 tháng rồi mới trình Giám đốc Sở ký hợp đồng làm việc chính thức. Xử lý nào sau đây ĐÚNG theo Điều 20 Luật Viên chức số 129/2025/QH15?",
+      "options": [
+        "Giám đốc Sở KH&CN là cơ quan tổ chức tuyển dụng nên phải trực tiếp ký hợp đồng làm việc bằng văn bản với chị B trong thời hạn 30 ngày kể từ ngày công bố kết quả.",
+        "Giám đốc Trung tâm được thỏa thuận bằng lời nói trong 02 tháng đầu để kiểm tra năng lực thực tế trước khi ký hợp đồng làm việc bằng văn bản chính thức với chị B.",
+        "Giám đốc Trung tâm căn cứ kết quả tuyển dụng ký hợp đồng làm việc bằng văn bản với chị B và bố trí vào vị trí việc làm trúng tuyển.",
+        "Phòng Tổ chức cán bộ của Sở KH&CN cùng Giám đốc Trung tâm đồng ký hợp đồng làm việc ba bên với chị B nhằm bảo đảm tính thống nhất về thẩm quyền quản lý biên chế."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1 và Khoản 2 Điều 20 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Theo Khoản 1 và Khoản 2 Điều 20, hợp đồng làm việc bắt buộc là sự thỏa thuận bằng văn bản với người đứng đầu ĐVSNCL; căn cứ kết quả tuyển dụng, người đứng đầu ĐVSNCL (Giám đốc Trung tâm) ký hợp đồng làm việc và bố trí người trúng tuyển vào vị trí việc làm.",
+      "distractorMap": {
+        "0": "Sai vì Sở KH&CN là cơ quan quản lý tổ chức tuyển dụng, còn thẩm quyền ký hợp đồng làm việc và bố trí VTVL thuộc người đứng đầu ĐVSNCL.",
+        "1": "Sai vì Khoản 1 Điều 20 bắt buộc hợp đồng làm việc phải là sự thỏa thuận bằng văn bản, không chấp nhận giao kết bằng lời nói.",
+        "3": "Sai vì Luật không quy định mô hình hợp đồng làm việc ba bên có Phòng Tổ chức cán bộ của cơ quan chủ quản đồng ký."
+      },
+      "memoryTip": "Trúng tuyển về ĐVSNCL -> Người đứng đầu ĐVSNCL ký HĐLV BẰNG VĂN BẢN và bố trí vào VTVL (không giao kết miệng, không phải cấp trên ký thay)."
+    },
+    {
+      "id": "V1A-026",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về thôi việc và nghỉ hưu đối với viên chức theo Điều 32 Luật Viên chức số 129/2025/QH15:\n(I) Viên chức được thôi việc nếu thuộc một trong các trường hợp chấm dứt hợp đồng làm việc, đơn phương chấm dứt hợp đồng làm việc theo pháp luật về lao động hoặc thuộc một trong các trường hợp tại Khoản 4 Điều 22 của Luật này.\n(II) Chế độ trợ cấp thôi việc, trợ cấp mất việc làm, trợ cấp thất nghiệp đối với viên chức được thực hiện theo quy định của pháp luật.\n(III) Viên chức chỉ được nghỉ hưu đúng tuổi theo Bộ luật Lao động, tuyệt đối không được nghỉ hưu ở tuổi cao hơn trong bất kỳ lĩnh vực hoạt động nghề nghiệp nào.\n(IV) Chính phủ quy định thẩm quyền, trình tự, thủ tục thôi việc, nghỉ hưu và các trường hợp chưa được chấm dứt hợp đồng làm việc.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 0,
+      "citation": "Điều 32 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) đúng theo Khoản 1 Điều 32; (II) đúng theo Khoản 1 Điều 32; (IV) đúng theo Khoản 3 Điều 32. (III) sai vì Khoản 2 Điều 32 cho phép việc nghỉ hưu ở tuổi thấp hơn hoặc ở tuổi cao hơn được thực hiện theo quy định của pháp luật về hoạt động nghề nghiệp hoặc quy định của cấp có thẩm quyền.",
+      "distractorMap": {
+        "1": "Sai vì bỏ sót nhận định đúng (I) về căn cứ thôi việc gắn với Khoản 4 Điều 22 và chọn nhầm nhận định sai (III).",
+        "2": "Sai vì chọn nhầm nhận định sai (III) và bỏ sót nhận định đúng (II) về ba loại trợ cấp tại Khoản 1 Điều 32.",
+        "3": "Sai vì nhận định (III) phủ nhận quy định cho phép nghỉ hưu ở tuổi thấp hơn hoặc cao hơn tại Khoản 2 Điều 32, đồng thời bỏ sót ý đúng (IV)."
+      },
+      "memoryTip": "Điều 32: (1) Thôi việc gắn với chấm dứt HĐLV theo PL lao động & K4 Đ22 + 3 loại trợ cấp; (2) Nghỉ hưu có thể thấp hơn/cao hơn tuổi; (3) Chính phủ quy định trường hợp chưa được chấm dứt HĐLV."
+    },
+    {
+      "id": "V1A-027",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Ông D là nghiên cứu viên cao cấp tại một Viện nghiên cứu khoa học công lập trực thuộc Sở KH&CN tỉnh X sắp đến tuổi nghỉ hưu theo Bộ luật Lao động, nhưng vẫn đang chủ trì đề tài khoa học công nghệ cấp tỉnh và có nguyện vọng tiếp tục làm việc thêm thời gian. Theo Khoản 2 Điều 32 Luật Viên chức số 129/2025/QH15, việc xem xét nghỉ hưu ở tuổi cao hơn đối với ông D được thực hiện theo căn cứ nào?",
+      "options": [
+        "Chỉ cần Giám đốc Viện và ông D tự thỏa thuận ký phụ lục gia hạn hợp đồng làm việc thêm tối đa 05 năm mà không cần văn bản pháp luật chuyên ngành nào.",
+        "Không thể xem xét kéo dài tuổi nghỉ hưu vì Luật Viên chức 129/2025 chỉ cho phép nghỉ hưu ở tuổi thấp hơn đối với ngành nghề nặng nhọc, độc hại.",
+        "Bắt buộc chấm dứt hợp đồng làm việc đúng ngày đủ tuổi nghỉ hưu rồi mới xem xét ký hợp đồng làm việc mới có thời hạn 12 tháng với ông D.",
+        "Thực hiện theo quy định của pháp luật về hoạt động nghề nghiệp hoặc quy định của cấp có thẩm quyền về nghỉ hưu ở tuổi cao hơn."
+      ],
+      "answer": 3,
+      "citation": "Khoản 2 Điều 32 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 2 Điều 32 Luật Viên chức 129/2025/QH15 quy định viên chức được nghỉ hưu theo quy định của pháp luật về lao động và pháp luật về bảo hiểm xã hội; việc nghỉ hưu ở tuổi thấp hơn hoặc ở tuổi cao hơn được thực hiện theo quy định của pháp luật về hoạt động nghề nghiệp hoặc quy định của cấp có thẩm quyền.",
+      "distractorMap": {
+        "0": "Sai vì việc nghỉ hưu ở tuổi cao hơn không thể chỉ dựa vào tự thỏa thuận nội bộ giữa Giám đốc Viện và viên chức mà phải theo PL về hoạt động nghề nghiệp hoặc quy định của cấp có thẩm quyền.",
+        "1": "Sai vì Khoản 2 Điều 32 quy định rõ cả hai chiều là nghỉ hưu ở tuổi thấp hơn HOẶC ở tuổi cao hơn.",
+        "2": "Sai vì Điều 32 không bắt buộc chấm dứt hợp đồng để ký lại hợp đồng làm việc mới khi đủ điều kiện nghỉ hưu ở tuổi cao hơn."
+      },
+      "memoryTip": "Khoản 2 Điều 32: Nghỉ hưu ở tuổi thấp hơn HOẶC tuổi cao hơn -> theo PL về hoạt động nghề nghiệp hoặc quy định của cấp có thẩm quyền."
+    },
+    {
+      "id": "V1A-028",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với Luật Viên chức năm 2010 (sửa đổi năm 2019), Điều 32 Luật Viên chức số 129/2025/QH15 đã thiết kế lại cơ chế giải quyết chế độ thôi việc theo hướng nào?",
+      "options": [
+        "Loại bỏ hoàn toàn trợ cấp mất việc làm và trợ cấp thất nghiệp, chỉ duy trì duy nhất chế độ trợ cấp thôi việc do đơn vị sự nghiệp công lập tự chi trả toàn bộ từ nguồn thu dịch vụ.",
+        "Cho phép viên chức đang bị xem xét xử lý kỷ luật hoặc đang bị thanh tra công vụ được quyền tự do đơn phương chấm dứt hợp đồng làm việc để hưởng đủ trợ cấp thôi việc ngay lập tức.",
+        "Tách riêng toàn bộ chế độ nghỉ hưu và trợ cấp thôi việc của viên chức khỏi Bộ luật Lao động và Luật Bảo hiểm xã hội để áp dụng bảng tuổi nghỉ hưu độc lập do Bộ Nội vụ ban hành.",
+        "Dẫn chiếu thống nhất thôi việc theo pháp luật lao động và Khoản 4 Điều 22; thực hiện đủ trợ cấp thôi việc, mất việc làm, thất nghiệp; Chính phủ quy định trường hợp chưa được chấm dứt."
+      ],
+      "answer": 3,
+      "citation": "Điều 32 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Điều 32 Luật 129/2025 thiết kế tinh gọn và đồng bộ với pháp luật lao động: Khoản 1 dẫn chiếu thôi việc theo PL lao động và Khoản 4 Điều 22, quy định thực hiện chế độ trợ cấp thôi việc, trợ cấp mất việc làm, trợ cấp thất nghiệp theo PL; Khoản 3 giao Chính phủ quy định thẩm quyền, trình tự, thủ tục và các trường hợp chưa được chấm dứt HĐLV.",
+      "distractorMap": {
+        "0": "Sai vì Khoản 1 Điều 32 ghi nhận đầy đủ cả ba chế độ: trợ cấp thôi việc, trợ cấp mất việc làm và trợ cấp thất nghiệp theo quy định pháp luật.",
+        "1": "Sai vì Khoản 3 Điều 32 giao Chính phủ quy định các trường hợp chưa được chấm dứt hợp đồng làm việc, không cho phép tự do thôi việc để né kỷ luật.",
+        "2": "Sai vì Khoản 2 Điều 32 khẳng định viên chức vẫn nghỉ hưu theo pháp luật về lao động và pháp luật về bảo hiểm xã hội."
+      },
+      "memoryTip": "Điều 32 Luật 129/2025 đồng bộ với PL lao động: 3 trợ cấp (thôi việc, mất việc làm, thất nghiệp) + Chính phủ quy định trường hợp chưa được chấm dứt HĐLV."
+    },
+    {
+      "id": "V1A-029",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 2 Luật Viên chức số 129/2025/QH15, nguyên tắc trong hoạt động nghề nghiệp của viên chức đặt ra yêu cầu nào về phạm vi gắn kết và cơ chế giám sát?",
+      "options": [
+        "Được thực hiện độc lập ngoài lĩnh vực hoạt động của đơn vị nếu không sử dụng ngân sách nhà nước và chỉ chịu sự giám sát chuyên môn định kỳ của tổ chức xã hội nghề nghiệp cùng ngành.",
+        "Gắn trực tiếp với quyết định phân công công tác của cơ quan quản lý hành chính cấp trên và chịu sự thanh tra định kỳ hằng năm của cơ quan thanh tra chuyên ngành theo quy định pháp luật.",
+        "Gắn với lĩnh vực hoạt động của đơn vị sự nghiệp công lập; tuân thủ quy trình, đạo đức nghề nghiệp, quy tắc ứng xử; chịu sự kiểm tra, giám sát của cơ quan có thẩm quyền và Nhân dân.",
+        "Chỉ gắn với chuyên ngành ghi trên văn bằng đào tạo ban đầu khi tuyển dụng và chỉ chịu sự kiểm tra, giám sát nội bộ hằng năm của người đứng đầu đơn vị sự nghiệp công lập quản lý."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1 và Khoản 3 Điều 2 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1 Điều 2 quy định hoạt động nghề nghiệp của viên chức phải gắn với lĩnh vực hoạt động của ĐVSNCL; Khoản 3 quy định thực hiện đúng quy trình chuyên môn, nghiệp vụ, tuân thủ đạo đức nghề nghiệp và quy tắc ứng xử, chịu sự kiểm tra, giám sát của cơ quan có thẩm quyền và của Nhân dân.",
+      "distractorMap": {
+        "0": "Sai vì nguyên tắc đầu tiên tại Khoản 1 Điều 2 yêu cầu hoạt động nghề nghiệp phải gắn với lĩnh vực hoạt động của ĐVSNCL.",
+        "1": "Sai vì đã bỏ sót yếu tố cốt lõi là tuân thủ đạo đức nghề nghiệp, quy tắc ứng xử và sự giám sát của Nhân dân tại Khoản 3 Điều 2.",
+        "3": "Sai vì Luật gắn hoạt động nghề nghiệp với lĩnh vực hoạt động của ĐVSNCL và chịu sự kiểm tra, giám sát của cả cơ quan có thẩm quyền lẫn Nhân dân, không chỉ nội bộ."
+      },
+      "memoryTip": "Điều 2 (5 nguyên tắc HĐNN): (1) Gắn lĩnh vực ĐVSNCL; (2) Tuân thủ HP-PL; (3) Quy trình + ĐĐNN + QTXỨ + giám sát CQCTQ & Nhân dân; (4) Phục vụ Nhân dân bình đẳng; (5) Chất lượng, hiệu quả, tiến độ."
+    },
+    {
+      "id": "V1A-030",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với Luật Viên chức năm 2010, Khoản 4 Điều 2 Luật Viên chức số 129/2025/QH15 bổ sung yêu cầu nổi bật nào trong nguyên tắc phục vụ Nhân dân khi thực hiện hoạt động nghề nghiệp?",
+      "options": [
+        "Thay thế hoàn toàn nghĩa vụ phục vụ Nhân dân bằng nghĩa vụ tối đa hóa doanh thu dịch vụ sự nghiệp công nhằm tăng nguồn thu hợp pháp và quỹ thu nhập tăng thêm cho đơn vị.",
+        "Phục vụ Nhân dân với thái độ tôn trọng, tận tụy, văn minh, lịch sự; không gây phiền hà; bảo đảm công bằng, bình đẳng quyền tiếp cận dịch vụ công.",
+        "Quy định viên chức phải cung cấp miễn phí toàn bộ dịch vụ sự nghiệp công thiết yếu cho mọi công dân thường trú trên địa bàn nơi đơn vị sự nghiệp đóng trụ sở.",
+        "Chỉ áp dụng yêu cầu về thái độ tận tụy, lịch sự và bình đẳng đối với viên chức trực tiếp làm việc tại bộ phận một cửa tiếp nhận hồ sơ thủ tục hành chính hằng ngày."
+      ],
+      "answer": 1,
+      "citation": "Khoản 4 Điều 2 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 4 Điều 2 Luật 129/2025 nâng tầm nguyên tắc phục vụ Nhân dân thành chuẩn mực cụ thể: thái độ tôn trọng, tận tụy, văn minh, lịch sự; không gây phiền hà, khó khăn; bảo đảm công bằng, bình đẳng về quyền tiếp cận dịch vụ công của Nhân dân.",
+      "distractorMap": {
+        "0": "Sai vì ĐVSNCL hoạt động không vì mục tiêu lợi nhuận và phục vụ Nhân dân vẫn là nguyên tắc trọng tâm tại Khoản 4 Điều 2.",
+        "2": "Sai vì bảo đảm công bằng, bình đẳng về quyền tiếp cận dịch vụ công không đồng nghĩa với việc miễn phí toàn bộ mọi loại dịch vụ sự nghiệp công.",
+        "3": "Sai vì nguyên tắc này áp dụng chung cho hoạt động nghề nghiệp của viên chức, không giới hạn riêng ở bộ phận một cửa."
+      },
+      "memoryTip": "Khoản 4 Điều 2: Tôn trọng, tận tụy, văn minh, lịch sự + không phiền hà + công bằng, bình đẳng quyền tiếp cận dịch vụ công."
+    },
+    {
+      "id": "V1A-031",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Trong quá trình vận hành hệ thống phần mềm cung cấp dịch vụ công của Trung tâm thuộc Sở KH&CN tỉnh X, viên chức C phát hiện đồng nghiệp cố ý tạo lỗ hổng để ưu tiên xử lý hồ sơ cho một doanh nghiệp quen biết trái quy chế. Theo Điều 8 Luật Viên chức số 129/2025/QH15, hành động bắt buộc nào thể hiện đúng nghĩa vụ trong hoạt động nghề nghiệp của viên chức C?",
+      "options": [
+        "Giữ im lặng để bảo vệ tinh thần đoàn kết nội bộ theo Khoản 3 Điều 8, chỉ góp ý riêng bằng miệng khi kết thúc năm công tác.",
+        "Báo cáo người có thẩm quyền về hành vi vi phạm pháp luật phát hiện trong đơn vị, đồng thời bảo đảm công bằng, đúng quy trình chuyên môn.",
+        "Tự ý khóa toàn bộ tài khoản quản trị của đồng nghiệp và công bố trực tiếp thông tin nội bộ vụ việc lên mạng xã hội để Nhân dân cùng giám sát.",
+        "Chuyển toàn bộ trách nhiệm xử lý sang Thanh tra tỉnh mà không cần báo cáo người đứng đầu đơn vị sự nghiệp công lập nơi mình đang làm việc."
+      ],
+      "answer": 1,
+      "citation": "Khoản 2 Điều 8 và Khoản 4 Điều 2 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 2 Điều 8 Luật Viên chức 129/2025/QH15 quy định rõ nghĩa vụ của viên chức trong hoạt động nghề nghiệp: có ý thức tổ chức kỷ luật; nghiêm chỉnh chấp hành nội quy, quy chế của đơn vị; báo cáo người có thẩm quyền khi phát hiện hành vi vi phạm pháp luật trong đơn vị.",
+      "distractorMap": {
+        "0": "Sai vì giữ gìn đoàn kết nội bộ không được đánh đồng với bao che hành vi vi phạm pháp luật; Khoản 2 Điều 8 buộc phải báo cáo người có thẩm quyền.",
+        "2": "Sai vì tự ý phát tán thông tin nội bộ lên mạng xã hội có thể vi phạm quy chế đơn vị và Khoản 1 Điều 10 về phát ngôn, đăng tải thông tin sai lệch hoặc trái quy định.",
+        "3": "Sai vì viên chức có nghĩa vụ báo cáo người có thẩm quyền theo đúng phân cấp tổ chức kỷ luật, không bỏ qua trách nhiệm báo cáo trong đơn vị."
+      },
+      "memoryTip": "Khoản 2 Điều 8: Ý thức tổ chức kỷ luật + chấp hành nội quy, quy chế + BÁO CÁO người có thẩm quyền khi phát hiện vi phạm PL trong đơn vị."
+    },
+    {
+      "id": "V1A-032",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về nghĩa vụ chung và nghĩa vụ trong hoạt động nghề nghiệp của viên chức theo Điều 7 và Điều 8 Luật Viên chức số 129/2025/QH15:\n(I) Bảo vệ bí mật nhà nước; giữ gìn và bảo vệ tài sản công, sử dụng hiệu quả, tiết kiệm tài sản được giao là nghĩa vụ chung của viên chức tại Điều 7.\n(II) Ứng dụng khoa học, công nghệ, chuyển đổi số trong thực hiện nhiệm vụ được quy định trực tiếp trong nghĩa vụ hoạt động nghề nghiệp tại Khoản 1 Điều 8.\n(III) Khi phục vụ Nhân dân, viên chức phải có tinh thần hợp tác, tác phong khiêm tốn và không hách dịch, cửa quyền, gây khó khăn, phiền hà.\n(IV) Viên chức có thể đồng thời ký kết hợp đồng làm việc với tối đa 02 đơn vị sự nghiệp công lập cùng ngành nếu được người đứng đầu hai đơn vị đồng ý bằng văn bản.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 3,
+      "citation": "Điều 7 và Điều 8 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) đúng theo Khoản 4 Điều 7; (II) đúng theo Khoản 1 Điều 8; (III) đúng theo Điểm b, c Khoản 4 Điều 8. (IV) sai vì Khoản 5 Điều 8 quy định chặt chẽ: viên chức CHỈ được ký kết hợp đồng làm việc với 01 đơn vị sự nghiệp công lập và chịu sự quản lý của đơn vị sự nghiệp công lập đó (chỉ được ký HĐLĐ/HĐDV với nơi khác theo Điều 13, không phải ký 02 HĐLV).",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) trái Khoản 5 Điều 8: viên chức chỉ được ký HĐLV với duy nhất 01 ĐVSNCL, dù có đồng ý bằng văn bản cũng không được ký 02 HĐLV.",
+        "1": "Sai vì bỏ sót nhận định đúng (I) tại Khoản 4 Điều 7 và chọn nhầm nhận định sai (IV).",
+        "2": "Sai vì bỏ sót nhận định đúng (II) về ứng dụng KH, CN, CĐS tại Khoản 1 Điều 8 và chọn nhầm nhận định sai (IV)."
+      },
+      "memoryTip": "Khoản 5 Điều 8: CHỈ ký HĐLV với 01 ĐVSNCL; Khoản 1 Điều 8: Chủ động nâng cao năng lực + ứng dụng KH, CN, CĐS."
+    },
+    {
+      "id": "V1A-033",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 9 Luật Viên chức số 129/2025/QH15 về nghĩa vụ của viên chức quản lý, nội dung nào sau đây KHÔNG được quy định là nghĩa vụ riêng bổ sung của viên chức quản lý tại Điều này?",
+      "options": [
+        "Thường xuyên rà soát, chuẩn hóa quy trình nội bộ để cắt giảm tối đa thủ tục hành chính (nếu có) và chịu trách nhiệm về giải quyết thủ tục hành chính của đơn vị.",
+        "Chịu trách nhiệm về việc để xảy ra quan liêu, tham nhũng, tiêu cực, lãng phí trong đơn vị thuộc phạm vi quản lý.",
+        "Giải quyết kịp thời theo thẩm quyền hoặc kiến nghị cơ quan, người có thẩm quyền giải quyết khiếu nại, tố cáo và kiến nghị của cá nhân, tổ chức.",
+        "Trực tiếp ban hành văn bản quy phạm pháp luật điều chỉnh mức phí, lệ phí dịch vụ sự nghiệp công áp dụng thống nhất trên toàn địa bàn cấp tỉnh."
+      ],
+      "answer": 3,
+      "citation": "Điều 9 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Điều 9 quy định viên chức quản lý thực hiện nghĩa vụ tại Điều 7, Điều 8 và 8 nghĩa vụ quản lý (trong đó có Khoản 3 về trách nhiệm để xảy ra quan liêu, tham nhũng, tiêu cực, lãng phí; Khoản 5 về rà soát quy trình nội bộ, cắt giảm TTHC; Khoản 6 về giải quyết khiếu nại, tố cáo, kiến nghị). Viên chức quản lý không có thẩm quyền ban hành văn bản quy phạm pháp luật về phí, lệ phí cấp tỉnh.",
+      "distractorMap": {
+        "0": "Là nghĩa vụ được quy định trực tiếp tại Khoản 5 Điều 9 Luật Viên chức 129/2025/QH15.",
+        "1": "Là nghĩa vụ được quy định trực tiếp tại Khoản 3 Điều 9 Luật Viên chức 129/2025/QH15.",
+        "2": "Là nghĩa vụ được quy định trực tiếp tại Khoản 6 Điều 9 Luật Viên chức 129/2025/QH15."
+      },
+      "memoryTip": "Điều 9: VC quản lý = Đ7 + Đ8 + 8 khoản (lãnh đạo-chịu TN kết quả; kiểm tra đôn đốc; TN quan liêu-TN-TC-LP; xử lý vi phạm; chuẩn hóa quy trình cắt giảm TTHC; KN-TC; phát triển NNL & CSVC-tài chính)."
+    },
+    {
+      "id": "V1A-034",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Bà E là Giám đốc một Trung tâm sự nghiệp công lập thuộc Sở KH&CN tỉnh X. Trong năm công tác, tại Trung tâm xảy ra tình trạng lãng phí thiết bị kiểm định đã đầu tư nhưng không vận hành và tồn đọng kéo dài nhiều đơn kiến nghị của tổ chức, doanh nghiệp. Căn cứ Điều 9 Luật Viên chức số 129/2025/QH15, bà E đã vi phạm trực tiếp nhóm nghĩa vụ nào của viên chức quản lý?",
+      "options": [
+        "Vi phạm trách nhiệm để xảy ra lãng phí trong đơn vị, nghĩa vụ quản lý hiệu quả cơ sở vật chất, tài chính và nghĩa vụ giải quyết kịp thời kiến nghị theo thẩm quyền.",
+        "Không vi phạm Điều 9 nếu bà E đã ban hành quyết định phân công nhiệm vụ bằng văn bản giao toàn bộ việc quản lý thiết bị kiểm định và tiếp nhận đơn thư cho cấp phó phụ trách.",
+        "Chỉ vi phạm nghĩa vụ giữ gìn đoàn kết nội bộ theo Khoản 3 Điều 8, còn việc vận hành thiết bị kiểm định và giải quyết đơn kiến nghị thuộc trách nhiệm riêng của trưởng phòng chuyên môn.",
+        "Chỉ phát sinh trách nhiệm pháp lý khi cơ quan thanh tra chuyên ngành kết luận bà E có hành vi trực tiếp trục lợi cá nhân từ số thiết bị kiểm định bị bỏ không lãng phí."
+      ],
+      "answer": 0,
+      "citation": "Khoản 3, Khoản 6 và Khoản 7 Điều 9 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Theo Điều 9 Luật Viên chức 129/2025/QH15, viên chức quản lý phải chịu trách nhiệm về việc để xảy ra quan liêu, tham nhũng, tiêu cực, lãng phí trong đơn vị thuộc phạm vi quản lý (K3); giải quyết kịp thời theo thẩm quyền hoặc kiến nghị giải quyết khiếu nại, tố cáo, kiến nghị của cá nhân, tổ chức (K6); và quản lý, sử dụng có hiệu quả cơ sở vật chất, tài chính trong đơn vị được giao quản lý (K7).",
+      "distractorMap": {
+        "1": "Sai vì phân công cho cấp phó không loại trừ trách nhiệm chung của người đứng đầu trong việc kiểm tra, đôn đốc và chịu trách nhiệm kết quả hoạt động của đơn vị.",
+        "2": "Sai vì Điều 9 gắn trách nhiệm trực tiếp của viên chức quản lý đối với tình trạng lãng phí, quản lý CSVC và giải quyết kiến nghị trong phạm vi quản lý.",
+        "3": "Sai vì Khoản 3 và Khoản 7 Điều 9 không đòi hỏi yếu tố trực tiếp trục lợi cá nhân mới phát sinh trách nhiệm quản lý khi để xảy ra lãng phí."
+      },
+      "memoryTip": "Khoản 3-6-7 Điều 9: Chịu TN quan liêu/tham nhũng/tiêu cực/lãng phí + Giải quyết kịp thời KN, TC, kiến nghị + Quản lý hiệu quả CSVC, tài chính."
+    },
+    {
+      "id": "V1A-035",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các hành vi sau theo Điều 10 (Những việc viên chức không được làm) Luật Viên chức số 129/2025/QH15:\n(I) Đăng tải, phát tán, phát ngôn thông tin sai lệch làm ảnh hưởng đến hình ảnh, uy tín của đất nước, địa phương, đơn vị nơi công tác.\n(II) Sử dụng tài sản công, tài sản của Nhân dân trái pháp luật.\n(III) Phân biệt đối xử dân tộc, giới tính, độ tuổi, khuyết tật, tôn giáo, tín ngưỡng, thành phần xã hội dưới mọi hình thức trong thực hiện nhiệm vụ.\n(IV) Góp vốn vào doanh nghiệp công nghệ ngoài công lập dù không thuộc trường hợp pháp luật về phòng, chống tham nhũng, pháp luật về doanh nghiệp hay pháp luật chuyên ngành cấm.\nTổ hợp hành vi nào thuộc nhóm VIÊN CHỨC KHÔNG ĐƯỢC LÀM tại Điều 10?",
+      "options": [
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
         "(II), (III) và (IV).",
         "(I), (II) và (IV)."
       ],
-      answer: 3,
-      citation: "Khoản 2, Khoản 7 Điều 36; Khoản 6 Điều 37 và Khoản 4 Điều 41 Luật số 72/2025/QH15",
-      explanation: "(I) Đúng theo K2 Điều 36; (II) Đúng theo K7 Điều 36; (III) Sai vì K4 Điều 41 quy định rõ 'Hội đồng nhân dân KHÔNG thực hiện thủ tục miễn nhiệm, bãi nhiệm' đối với trường hợp Chủ tịch, Phó Chủ tịch UBND bị điều động, cách chức (Thường trực HĐND chỉ báo cáo tại kỳ họp gần nhất); (IV) Đúng theo K6 Điều 37.",
-      distractorMap: {
-        0: "Sai vì nhận định (III) trái với cơ chế tinh gọn mới tại Khoản 4 Điều 41.",
-        1: "Sai vì nhận định (III) trái trực tiếp với Khoản 4 Điều 41 và bỏ sót (II), (IV).",
-        2: "Sai vì chứa nhận định (III) sai về thủ tục sau khi Chủ tịch/Phó Chủ tịch UBND bị điều động hoặc cách chức."
+      "answer": 0,
+      "citation": "Khoản 1, Khoản 4, Khoản 5 Điều 10 và Khoản 3 Điều 13 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) cấm tại Khoản 1 Điều 10; (II) cấm tại Khoản 4 Điều 10; (III) cấm tại Khoản 5 Điều 10. Riêng (IV) KHÔNG bị cấm vì Khoản 3 Điều 13 cho phép viên chức được góp vốn, tham gia quản lý, điều hành doanh nghiệp nếu pháp luật PCTN, pháp luật doanh nghiệp hoặc pháp luật ngành, lĩnh vực không có quy định khác.",
+      "distractorMap": {
+        "1": "Sai vì bỏ sót hành vi bị cấm (II) tại Khoản 4 Điều 10 và đưa nhầm hành vi được phép (IV) vào nhóm cấm.",
+        "2": "Sai vì bỏ sót hành vi bị cấm (I) tại Khoản 1 Điều 10 và chọn nhầm hành vi (IV).",
+        "3": "Sai vì hành vi (IV) là quyền được phép thực hiện tại Khoản 3 Điều 13 nếu không thuộc trường hợp pháp luật liên quan quy định khác."
       },
-      memoryTip: "4 trường hợp KHÔNG cần HĐND làm thủ tục miễn nhiệm/bãi nhiệm (chỉ báo cáo kỳ họp gần nhất): Nghỉ hưu + Từ trần (Điều 37 K6) + Điều động + Cách chức (Điều 41 K4)!"
+      "memoryTip": "Điều 10 Luật 129/2025 bổ sung mạnh: cấm đăng tải/phát tán/phát ngôn sai lệch (K1) + cấm sử dụng tài sản công/Nhân dân trái PL (K4) + cấm phân biệt đối xử 7 tiêu chí (K5)."
     },
     {
-      id: "V1A-074",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 Điều 34, Khoản 2 Điều 35 và Khoản 3 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, bộ quy tắc biểu quyết và tổ chức kỳ họp nào sau đây CHÍNH XÁC?",
-      options: [
-        "Kỳ họp thứ nhất HĐND khóa mới chậm nhất 45 ngày kể từ ngày bầu cử; khi tập thể UBND biểu quyết có số phiếu ngang nhau thì bắt buộc bỏ phiếu lại lần hai cho đến khi đạt quá nửa.",
-        "Kỳ họp thứ nhất HĐND chậm nhất 45 ngày từ ngày bầu cử; bãi nhiệm đại biểu HĐND cần ít nhất 2/3 tổng số đại biểu; UBND biểu quyết ngang nhau thì theo ý kiến Chủ tịch UBND.",
-        "HĐND họp thường lệ mỗi năm ít nhất 04 kỳ; UBND họp thường kỳ mỗi quý 01 lần; mọi nghị quyết của HĐND đều được thông qua khi có quá nửa tổng số đại biểu có mặt tại kỳ họp tán thành.",
-        "Kỳ họp thứ nhất HĐND khóa mới tổ chức chậm nhất 30 ngày kể từ ngày bầu cử; nghị quyết bãi nhiệm đại biểu HĐND thông qua khi quá nửa tổng số đại biểu tán thành."
+      "id": "V1A-036",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với Điều 19 Luật Viên chức năm 2010, Khoản 1 và Khoản 7 Điều 10 Luật Viên chức số 129/2025/QH15 đã mở rộng và chuẩn hóa hành vi nghiêm cấm nào đối với viên chức?",
+      "options": [
+        "Thu hẹp phạm vi cấm phân biệt đối xử khi thực hiện nhiệm vụ chỉ còn yếu tố dân tộc và tôn giáo, bỏ các tiêu chí về giới tính, độ tuổi, khuyết tật và thành phần xã hội.",
+        "Bổ sung cấm đăng tải, phát tán, phát ngôn thông tin sai lệch ảnh hưởng uy tín; dẫn chiếu quy định cấm của luật phòng chống tham nhũng, tiết kiệm, doanh nghiệp, bí mật nhà nước.",
+        "Bãi bỏ quy định cấm viên chức tham gia đình công và cho phép viên chức tự ý nghỉ việc tối đa 05 ngày làm việc mỗi năm không cần lý do chính đáng hay báo cáo trước.",
+        "Cho phép viên chức xúc phạm danh dự người khác trên không gian mạng ngoài giờ hành chính miễn là không sử dụng tài khoản cơ quan hoặc không mặc đồng phục của đơn vị sự nghiệp."
       ],
-      answer: 1,
-      citation: "Khoản 1, 2 Điều 34; Khoản 2 Điều 35 và Khoản 1, 3 Điều 40 Luật số 72/2025/QH15",
-      explanation: "Đối chiếu chuẩn xác: (1) Kỳ họp thứ nhất HĐND chậm nhất 45 ngày từ ngày bầu cử (K1 Điều 34); (2) Nghị quyết HĐND thông qua khi quá nửa TỔNG SỐ đại biểu, riêng bãi nhiệm đại biểu cần ít nhất 2/3 tổng số đại biểu (K2 Điều 35); (3) UBND họp mỗi tháng 01 lần, quyết định quá nửa tổng số thành viên, nếu ngang nhau thì theo ý kiến Chủ tịch UBND đã biểu quyết (K1 & K3 Điều 40).",
-      distractorMap: {
-        0: "Sai quy tắc hòa phiếu tại UBND: Khoản 3 Điều 40 quy định thực hiện theo ý kiến mà Chủ tịch UBND đã biểu quyết.",
-        2: "Sai cả tần suất họp (HĐND ít nhất 02 kỳ/năm; UBND 01 lần/tháng) lẫn mẫu số biểu quyết (tổng số đại biểu chứ không phải số đại biểu có mặt).",
-        3: "Sai cả mốc 30 ngày (đúng là 45 ngày) lẫn tỷ lệ bãi nhiệm đại biểu HĐND (phải ít nhất 2/3 tổng số đại biểu)."
+      "answer": 1,
+      "citation": "Khoản 1, Khoản 5, Khoản 6 và Khoản 7 Điều 10 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Điều 10 Luật 129/2025 bổ sung rõ hành vi cấm đăng tải, phát tán, phát ngôn thông tin sai lệch làm ảnh hưởng hình ảnh, uy tín của đất nước, địa phương, đơn vị nơi công tác (K1), đồng thời quy định cụ thể tại K7 dẫn chiếu những việc không được làm theo pháp luật về PCTN, tiết kiệm chống lãng phí, doanh nghiệp, bảo vệ BMNN và quy định khác.",
+      "distractorMap": {
+        "0": "Sai vì Khoản 5 Điều 10 liệt kê đủ cả 7 yếu tố: dân tộc, giới tính, độ tuổi, khuyết tật, tôn giáo, tín ngưỡng, thành phần xã hội.",
+        "2": "Sai vì Khoản 1 Điều 10 vẫn nghiêm cấm cả hành vi tự ý nghỉ việc, bỏ việc và tham gia đình công.",
+        "3": "Sai vì Khoản 6 Điều 10 cấm xúc phạm danh dự, nhân phẩm, uy tín của người khác khi thực hiện HĐNN, còn K1 cấm phát tán thông tin sai lệch ảnh hưởng uy tín đất nước, địa phương, đơn vị."
       },
-      memoryTip: "Con số vàng Điều 34–35–40: Kỳ họp 1 <= 45 ngày; HĐND >= 2 kỳ/năm; UBND 1 lần/tháng; bãi nhiệm ĐB >= 2/3; UBND hòa phiếu -> theo Chủ tịch UBND!"
+      "memoryTip": "Điểm mới Điều 10: K1 thêm 'đăng tải, phát tán, phát ngôn sai lệch'; K7 dẫn chiếu 4 đạo luật (PCTN, TKCĐLP, Doanh nghiệp, Bảo vệ BMNN)."
     },
     {
-      id: "V1A-075",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Trong năm 2026, do khuyết đồng thời cả Chủ tịch và Phó Chủ tịch HĐND phường M (tỉnh X) nên chưa có người điều hành hoạt động của HĐND phường. Song song đó, UBND phường N liền kề cũng đang khuyết Chủ tịch UBND phường. Căn cứ Khoản 4 Điều 32 và Điều 42 Luật số 72/2025/QH15, thẩm quyền chỉ định người điều hành HĐND phường M và quyết định giao quyền Chủ tịch UBND phường N thuộc về hai chủ thể nào tương ứng?",
-      options: [
-        "Thường trực HĐND cấp tỉnh vừa có thẩm quyền chỉ định người điều hành HĐND phường M trong số đại biểu HĐND phường, vừa trực tiếp ban hành quyết định giao quyền Chủ tịch UBND phường N trong thời gian khuyết.",
-        "Chủ tịch UBND cấp tỉnh đồng thời ra quyết định chỉ định người điều hành HĐND phường M và quyết định giao quyền Chủ tịch UBND phường N nhằm bảo đảm sự chỉ đạo, điều hành hành chính tập trung thống nhất.",
-        "Thường trực HĐND cấp tỉnh chỉ định người điều hành HĐND phường M (trong số đại biểu HĐND phường M); Chủ tịch UBND cấp tỉnh giao quyền Chủ tịch UBND phường N theo đề nghị của Thường trực HĐND phường N.",
-        "Ủy ban Thường vụ Quốc hội ban hành nghị quyết chỉ định người điều hành HĐND phường M; còn Thủ tướng Chính phủ trực tiếp ban hành quyết định giao quyền Chủ tịch UBND phường N theo đề nghị của UBND tỉnh."
+      "id": "V1A-037",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 11 Luật Viên chức số 129/2025/QH15, quyền nào sau đây thể hiện rõ sự bảo vệ tính độc lập chuyên môn và cơ chế khuyến khích dám nghĩ, dám làm của viên chức trong hoạt động nghề nghiệp?",
+      "options": [
+        "Được tự quyết định mức thu dịch vụ sự nghiệp công ngoài khung giá nhà nước và được miễn trừ đương nhiên mọi trách nhiệm hình sự khi triển khai đề xuất đổi mới sáng tạo.",
+        "Được tự ý ký hợp đồng chuyển giao công nghệ mang tên cá nhân đối với toàn bộ kết quả nghiên cứu khoa học sử dụng 100% kinh phí ngân sách nhà nước giao cho đơn vị chủ trì.",
+        "Được quyết định vấn đề chuyên môn gắn với nhiệm vụ; từ chối công việc nếu cho rằng trái pháp luật; được xem xét loại trừ, miễn, giảm trách nhiệm.",
+        "Được quyền từ chối thực hiện mọi nhiệm vụ đột xuất do người đứng đầu đơn vị sự nghiệp công lập phân công nếu đơn vị không chi trả phụ cấp trách nhiệm bổ sung hằng tháng."
       ],
-      answer: 2,
-      citation: "Khoản 4 Điều 32 và Điều 42 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Hai kênh quyền lực tách bạch rất rõ: (1) Theo K4 Điều 32, khuyết cả Chủ tịch và PCT HĐND cấp xã -> THƯỜNG TRỰC HĐND CẤP TỈNH chỉ định người điều hành trong số đại biểu HĐND cấp xã; (2) Theo Điều 42, khuyết Chủ tịch UBND cấp xã -> Thường trực HĐND cấp xã trình CHỦ TỊCH UBND CẤP TỈNH quyết định giao quyền Chủ tịch UBND cấp xã.",
-      distractorMap: {
-        0: "Sai vì thẩm quyền quyết định giao quyền Chủ tịch UBND cấp xã thuộc Chủ tịch UBND cấp tỉnh, không thuộc Thường trực HĐND cấp tỉnh.",
-        1: "Sai vì Chủ tịch UBND tỉnh thuộc nhánh hành chính, không có quyền chỉ định người điều hành HĐND cấp xã.",
-        3: "Sai vì UBTVQH và Thủ tướng chỉ xử lý tương ứng đối với cấp TỈNH khi khuyết lãnh đạo HĐND/UBND tỉnh."
+      "answer": 2,
+      "citation": "Khoản 5, Khoản 6 và Khoản 8 Điều 11 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Điều 11 ghi nhận các quyền quan trọng bảo vệ viên chức trong hoạt động nghề nghiệp: quyết định vấn đề mang tính chuyên môn gắn với công việc/nhiệm vụ được giao (K5); từ chối thực hiện công việc/nhiệm vụ nếu cho rằng trái quy định của pháp luật (K6); xem xét loại trừ, miễn, giảm trách nhiệm theo quy định của pháp luật và của cấp có thẩm quyền (K8).",
+      "distractorMap": {
+        "0": "Sai vì viên chức không có quyền tự định giá dịch vụ trái quy định và việc loại trừ, miễn, giảm trách nhiệm phải được xem xét theo điều kiện luật định, không miễn trừ đương nhiên mọi trách nhiệm hình sự.",
+        "1": "Sai vì tài sản và kết quả nghiên cứu sử dụng ngân sách nhà nước phải tuân thủ pháp luật về tài sản công và KH&CN, không thuộc quyền định đoạt tự do của cá nhân viên chức.",
+        "3": "Sai vì Khoản 6 Điều 11 chỉ cho phép từ chối nếu cho rằng công việc hoặc nhiệm vụ đó trái với quy định của pháp luật, không phải vì thiếu phụ cấp."
       },
-      memoryTip: "Song song 2 nhánh cấp xã: Khuyết cả CT+PCT HĐND xã -> Thường trực HĐND tỉnh chỉ định; Khuyết CT UBND xã -> Thường trực HĐND xã trình Chủ tịch UBND tỉnh giao quyền!"
+      "memoryTip": "Bộ 3 quyền bảo vệ tại Điều 11: K5 (quyết định chuyên môn) + K6 (từ chối việc trái PL) + K8 (xem xét loại trừ, miễn, giảm trách nhiệm)."
     },
     {
-      id: "V1A-076",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Điều 38 Luật Tổ chức chính quyền địa phương số 72/2025/QH15 về tạm đình chỉ, thôi làm nhiệm vụ, bãi nhiệm và mất quyền đại biểu HĐND, nhận định nào sau đây KHÔNG ĐÚNG?",
-      options: [
-        "Đại biểu HĐND bị kết tội bằng bản án, quyết định của Tòa án thì đương nhiên mất quyền đại biểu kể từ ngày bản án, quyết định đó có hiệu lực pháp luật.",
-        "Đại biểu HĐND không còn công tác và không còn cư trú tại đơn vị hành chính mà mình đang là đại biểu thì được HĐND (hoặc Thường trực HĐND giữa hai kỳ họp) xem xét chấp thuận cho thôi làm nhiệm vụ đại biểu.",
-        "Đại biểu HĐND là công chức, viên chức có cơ sở bị kỷ luật từ hình thức khiển trách trở lên là đủ điều kiện để Thường trực HĐND tạm đình chỉ quyền đại biểu theo đề nghị cơ quan thanh tra.",
-        "Thường trực HĐND quyết định tạm đình chỉ việc thực hiện nhiệm vụ, quyền hạn của đại biểu HĐND khi đại biểu đó bị khởi tố."
+      "id": "V1A-038",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Anh K là kỹ sư CNTT tại một Trung tâm thuộc Sở KH&CN tỉnh X. Ngoài giờ hành chính, anh K muốn tự mình nhận hợp đồng tư vấn thiết kế website độc lập với tư cách cá nhân cho một hợp tác xã nông nghiệp ở địa phương. Hợp đồng làm việc của anh K không cấm công việc này. Theo Khoản 2 Điều 13 Luật Viên chức số 129/2025/QH15, anh K cần bảo đảm đồng thời những điều kiện nào?",
+      "options": [
+        "Phải làm đơn tạm đình chỉ hợp đồng làm việc không hưởng lương tại Trung tâm trong suốt thời gian thực hiện gói hợp đồng tư vấn thiết kế website với tư cách cá nhân.",
+        "Chỉ cần không sử dụng máy tính và thời gian làm việc của cơ quan trong giờ hành chính, còn quy định về xung đột lợi ích chỉ áp dụng riêng cho viên chức giữ chức vụ quản lý.",
+        "Pháp luật ngành, lĩnh vực không cấm; không xung đột lợi ích theo pháp luật phòng, chống tham nhũng; không vi phạm đạo đức nghề nghiệp.",
+        "Phải xin giấy phép hành nghề kinh doanh của Sở Nội vụ tỉnh X và trích nộp tối thiểu 30% tổng thù lao tư vấn vào quỹ phát triển hoạt động sự nghiệp của Trung tâm."
       ],
-      answer: 2,
-      citation: "Điểm b Khoản 1, Khoản 3 và Khoản 6 Điều 38 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Điểm b Khoản 1 Điều 38 đặt ngưỡng kỷ luật để tạm đình chỉ nhiệm vụ, quyền hạn đại biểu HĐND là 'có cơ sở xác định phải xử lý kỷ luật TỪ CẢNH CÁO TRỞ LÊN' (không phải từ khiển trách trở lên!) đối với đại biểu là CBCCVC và có văn bản đề nghị của cơ quan thanh tra, kiểm tra, kiểm toán, điều tra, truy tố, xét xử, thi hành án.",
-      distractorMap: {
-        0: "Là quy định đúng tại Khoản 6 Điều 38 về đương nhiên mất quyền đại biểu khi có bản án kết tội có hiệu lực.",
-        1: "Là quy định đúng tại Điểm a Khoản 3 Điều 38 khi đại biểu không còn cả công tác lẫn cư trú tại địa bàn.",
-        3: "Là quy định đúng tại Điểm a Khoản 1 Điều 38 khi đại biểu HĐND bị khởi tố."
+      "answer": 2,
+      "citation": "Khoản 2 Điều 13 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 2 Điều 13 quy định viên chức được hành nghề với tư cách cá nhân nếu: (1) pháp luật về ngành, lĩnh vực không cấm; (2) bảo đảm không xung đột lợi ích theo quy định của pháp luật về phòng, chống tham nhũng; và (3) không vi phạm đạo đức nghề nghiệp.",
+      "distractorMap": {
+        "0": "Sai vì Luật cho phép viên chức hành nghề với tư cách cá nhân song song khi đáp ứng đủ 3 điều kiện, không buộc tạm dừng hợp đồng làm việc.",
+        "1": "Sai vì điều kiện không xung đột lợi ích theo pháp luật về phòng, chống tham nhũng áp dụng cho mọi viên chức hành nghề cá nhân tại Khoản 2 Điều 13.",
+        "3": "Sai vì Khoản 2 Điều 13 không yêu cầu xin giấy phép của Sở Nội vụ hay trích nộp phần trăm thù lao vào quỹ đơn vị."
       },
-      memoryTip: "Bẫy mức kỷ luật Điều 38 K1b: Tạm đình chỉ đại biểu HĐND là CBCCVC cần ngưỡng từ CẢNH CÁO trở lên (không phải khiển trách!)."
+      "memoryTip": "Khoản 2 Điều 13 (Hành nghề cá nhân = 3 KHÔNG): PL ngành/lĩnh vực KHÔNG cấm + KHÔNG xung đột lợi ích (PCTN) + KHÔNG vi phạm đạo đức nghề nghiệp."
     },
     {
-      id: "V1A-077",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Tháng 09/2026, xã A (khóa VIII) và xã B (khóa IX) được nhập thành một đơn vị hành chính mới mang tên mới là xã C. Sau sáp nhập 04 tháng, do nhiều đại biểu nghỉ hưu và chuyển đi nơi khác, số đại biểu HĐND xã C chỉ còn 55% tổng số đại biểu được bầu theo luật (lớn hơn 1/3 nhưng dưới 2/3), trong khi thời gian còn lại của nhiệm kỳ chỉ còn đúng 16 tháng. Căn cứ Điều 49 Luật số 72/2025/QH15, việc xác định khóa HĐND, bầu bổ sung và tỷ lệ biểu quyết của HĐND xã C được giải quyết như thế nào?",
-      options: [
-        "HĐND xã C bị Ủy ban Thường vụ Quốc hội giải tán ngay lập tức do số đại biểu giảm xuống dưới 2/3 và Chủ tịch UBND cấp tỉnh ban hành quyết định chỉ định UBND xã C lâm thời điều hành.",
-        "HĐND xã C tính lại từ khóa I vì đổi tên gọi; không bầu cử bổ sung do nhiệm kỳ còn <= 18 tháng; mọi quyết định phải được trên 2/3 tổng số đại biểu HĐND hiện có biểu quyết tán thành.",
-        "HĐND xã C giữ nguyên khóa IX theo đơn vị có số khóa cao hơn; bắt buộc tổ chức bầu cử bổ sung đại biểu; nghị quyết thông qua khi quá nửa tổng số đại biểu hiện có tán thành.",
-        "HĐND xã C tính lại từ khóa I theo tên gọi mới; vẫn phải bầu cử bổ sung do nhiệm kỳ còn trên 12 tháng; nghị quyết thông qua khi ít nhất 2/3 tổng số đại biểu theo khung luật định tán thành."
+      "id": "V1A-039",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 và Khoản 2 Điều 13 Luật Viên chức số 129/2025/QH15, điểm khác biệt về thủ tục ràng buộc giữa việc viên chức ký hợp đồng lao động/hợp đồng dịch vụ với tổ chức khác (Khoản 1) và việc hành nghề với tư cách cá nhân (Khoản 2) là gì?",
+      "options": [
+        "Hành nghề với tư cách cá nhân bắt buộc phải có văn bản đồng ý của cấp trên quản lý trực tiếp của đơn vị sự nghiệp công lập, còn ký hợp đồng lao động với tổ chức khác thì không cần.",
+        "Cả hai hình thức hoạt động nghề nghiệp và kinh doanh tại Khoản 1 và Khoản 2 Điều 13 đều không chịu sự điều chỉnh của quy định về xung đột lợi ích theo pháp luật phòng, chống tham nhũng.",
+        "Ký hợp đồng dịch vụ với tổ chức khác chỉ áp dụng cho viên chức quản lý có từ 05 năm công tác trở lên, còn hành nghề với tư cách cá nhân chỉ áp dụng cho ngành y tế và giáo dục.",
+        "Ký hợp đồng lao động/dịch vụ với nơi khác không được trái thỏa thuận hợp đồng làm việc; nếu chưa có thỏa thuận thì phải được người đứng đầu (hoặc cấp trên trực tiếp) đồng ý bằng văn bản."
       ],
-      answer: 1,
-      citation: "Điểm b Khoản 1 và Điểm b Khoản 2 Điều 49 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Kết hợp 3 chốt khóa tại Điều 49: (1) Đổi tên gọi (hoặc đổi loại ĐVHC) -> khóa tính lại từ đầu (khóa I) (K1b); (2) Thời gian nhiệm kỳ còn <= 18 tháng (16 tháng) -> KHÔNG bầu cử bổ sung (K2b); (3) Do số đại biểu >= 1/3 tổng số được bầu (55%) nên HĐND vẫn hoạt động nhưng mọi quyết định phải được TRÊN HAI PHẦN BA tổng số đại biểu HĐND HIỆN CÓ biểu quyết tán thành!",
-      distractorMap: {
-        0: "Sai vì chỉ khi không đủ 1/3 mới theo quy định UBTVQH; từ 1/3 trở lên HĐND vẫn hoạt động bình thường với tỷ lệ biểu quyết trên 2/3.",
-        2: "Sai cả 3 yếu tố: đổi tên phải về khóa I, <=18 tháng không bầu bổ sung, và ngưỡng biểu quyết nâng lên trên 2/3 số đại biểu hiện có.",
-        3: "Sai mốc bầu bổ sung (luật quy định mốc 18 tháng, không phải 12 tháng) và sai mẫu số biểu quyết (số đại biểu hiện có)."
+      "answer": 3,
+      "citation": "Khoản 1 và Khoản 2 Điều 13 Luật Viên chức số 129/2025/QH15",
+      "explanation": "So sánh trực tiếp Khoản 1 và Khoản 2 Điều 13: Cả hai đều yêu cầu PL ngành/lĩnh vực không cấm, không xung đột lợi ích theo PL PCTN, không vi phạm ĐĐNN; riêng Khoản 1 (ký HĐLĐ/HĐDV với CQ, TC, ĐV khác) có thêm yêu cầu không trái thỏa thuận tại HĐLV và nếu chưa có thỏa thuận trong HĐLV thì phải có sự đồng ý bằng văn bản của người đứng đầu ĐVSNCL (đối với người đứng đầu thì cấp trên quản lý trực tiếp đồng ý bằng văn bản).",
+      "distractorMap": {
+        "0": "Sai vì đã đảo ngược yêu cầu văn bản đồng ý giữa Khoản 1 và Khoản 2 Điều 13.",
+        "1": "Sai vì cả Khoản 1 và Khoản 2 Điều 13 đều quy định bắt buộc điều kiện 'bảo đảm không xung đột lợi ích theo quy định của pháp luật về phòng, chống tham nhũng'.",
+        "2": "Sai vì Luật không giới hạn đối tượng theo hướng phân chia cứng giữa viên chức quản lý và chuyên môn y tế/giáo dục như vậy."
       },
-      memoryTip: "Điều 49 bộ 3 nhớ nhanh: Đổi tên/loại -> Khóa I; Thiếu 2/3 mà còn <= 18 tháng -> KHÔNG bầu bổ sung + biểu quyết TRÊN 2/3 số hiện có (nếu còn >= 1/3)!"
+      "memoryTip": "So sánh K1 vs K2 Điều 13: K1 (ký HĐLĐ/HĐDV với tổ chức khác) chặt hơn ở 2 chỗ: không trái HĐLV + chưa thỏa thuận trong HĐLV thì phải có đồng ý bằng văn bản."
     },
     {
-      id: "V1A-078",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về giải tán Hội đồng nhân dân theo Điều 50 Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Ủy ban Thường vụ Quốc hội giải tán HĐND cấp tỉnh; HĐND cấp tỉnh giải tán HĐND cấp xã và nghị quyết đó phải trình Ủy ban Thường vụ Quốc hội phê chuẩn.\n(II) Hội đồng nhân dân cấp xã bị giải tán chấm dứt hoạt động kể từ ngày HĐND cấp tỉnh thông qua nghị quyết giải tán mà không cần chờ phê chuẩn.\n(III) Khi Hội đồng nhân dân bị giải tán chấm dứt hoạt động thì Ủy ban nhân dân cùng cấp cũng chấm dứt hoạt động.\n(IV) Khi HĐND cấp xã bị giải tán, Chủ tịch UBND cấp tỉnh chỉ định Quyền Chủ tịch UBND và UBND cấp xã lâm thời; Thường trực HĐND cấp tỉnh quyết định và công bố ngày bầu cử đại biểu HĐND mới.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I) và (II).",
+      "id": "V1A-040",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về quyền nghỉ ngơi và các quyền khác của viên chức theo Điều 14 Luật Viên chức số 129/2025/QH15:\n(I) Viên chức được nghỉ hằng năm, nghỉ lễ, tết, nghỉ việc riêng, nghỉ không hưởng lương theo quy định của pháp luật về lao động.\n(II) Nếu viên chức tự ý không nghỉ phép hằng năm dù không có yêu cầu công việc của đơn vị thì vẫn đương nhiên được thanh toán tiền cho những ngày chưa nghỉ.\n(III) Viên chức được học tập, nghiên cứu khoa học ở trong và ngoài nước, tham gia các hoạt động kinh tế - xã hội, trừ các hoạt động quy định tại Khoản 7 Điều 10 của Luật này.\n(IV) Viên chức bị thương hoặc hy sinh trong khi thực hiện nhiệm vụ thì được xem xét hưởng chế độ, chính sách như thương binh hoặc được xem xét để công nhận là liệt sĩ theo quy định của pháp luật.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV)."
+      ],
+      "answer": 3,
+      "citation": "Điều 14 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) đúng theo đoạn 1 Khoản 1 Điều 14; (III) đúng theo Khoản 2 Điều 14; (IV) đúng theo Khoản 2 Điều 14. (II) sai vì đoạn 2 Khoản 1 Điều 14 chỉ cho thanh toán tiền những ngày không nghỉ khi 'do yêu cầu công việc' và phải 'theo quy chế chi tiêu nội bộ của đơn vị và phù hợp với khả năng tài chính của đơn vị'.",
+      "distractorMap": {
+        "0": "Sai vì chọn nhầm nhận định sai (II) và bỏ sót nhận định đúng (IV) về chế độ thương binh, liệt sĩ tại Khoản 2 Điều 14.",
+        "1": "Sai vì nhận định (II) bỏ qua điều kiện bắt buộc 'do yêu cầu công việc', 'theo quy chế chi tiêu nội bộ' và 'phù hợp khả năng tài chính của đơn vị'.",
+        "2": "Sai vì bỏ sót nhận định đúng (I) và chọn nhầm nhận định sai (II)."
+      },
+      "memoryTip": "Điều 14: K1 thanh toán phép chưa nghỉ CHỈ khi 'do yêu cầu công việc' + theo quy chế chi tiêu nội bộ + phù hợp tài chính; K2 học tập/NCKH/HĐ KT-XH (trừ K7 Đ10) + thương binh/liệt sĩ."
+    },
+    {
+      "id": "V1A-041",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 1 và Khoản 3 Điều 19 Luật Viên chức số 129/2025/QH15, trường hợp nào sau đây KHÔNG thuộc diện bị cấm đăng ký dự tuyển viên chức?",
+      "options": [
+        "Người mất hoặc bị hạn chế năng lực hành vi dân sự hoặc người có khó khăn trong nhận thức, làm chủ hành vi theo quyết định của Tòa án.",
+        "Người đang chấp hành biện pháp xử lý hành chính tại cơ sở cai nghiện bắt buộc hoặc cơ sở giáo dục bắt buộc theo quyết định có hiệu lực.",
+        "Người dưới 18 tuổi dự tuyển vào ngành, nghề đặc thù được pháp luật chuyên ngành cho phép.",
+        "Người đang bị truy cứu trách nhiệm hình sự hoặc đang chấp hành bản án, quyết định về hình sự của Tòa án nhưng chưa được xóa án tích."
+      ],
+      "answer": 2,
+      "citation": "Điểm c Khoản 1 và Khoản 3 Điều 19 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Điểm c Khoản 1 Điều 19 quy định người đăng ký dự tuyển phải 'Đủ 18 tuổi trở lên, trừ trường hợp theo quy định của pháp luật về ngành, lĩnh vực đối với các ngành, nghề đặc thù'. Do đó người dưới 18 tuổi thuộc ngành nghề đặc thù được PL cho phép không thuộc diện bị cấm dự tuyển. Các trường hợp còn lại đều thuộc Khoản 3 Điều 19 (không được đăng ký dự tuyển).",
+      "distractorMap": {
+        "0": "Thuộc diện KHÔNG được đăng ký dự tuyển theo Điểm a Khoản 3 Điều 19 (bao gồm cả người có khó khăn trong nhận thức, làm chủ hành vi).",
+        "1": "Thuộc diện KHÔNG được đăng ký dự tuyển theo Điểm b Khoản 3 Điều 19 Luật Viên chức 129/2025/QH15.",
+        "3": "Thuộc diện KHÔNG được đăng ký dự tuyển theo Điểm b Khoản 3 Điều 19 Luật Viên chức 129/2025/QH15."
+      },
+      "memoryTip": "Điểm c K1 Điều 19: Ngoại lệ tuổi dưới 18 cho ngành, nghề đặc thù theo PL ngành, lĩnh vực (văn hóa, nghệ thuật, thể thao...)."
+    },
+    {
+      "id": "V1A-042",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 Điều 23 Luật Viên chức số 129/2025/QH15, căn cứ xác định vị trí việc làm viên chức KHÔNG dừng ở chức năng, nhiệm vụ của đơn vị mà bao gồm đủ bao nhiêu nhóm căn cứ và yếu tố hiện đại hóa nào được luật hóa rõ?",
+      "options": [
+        "Gồm 04 nhóm căn cứ; Điểm d quy định mức độ hiện đại hóa thiết bị, điều kiện làm việc và ứng dụng khoa học, công nghệ, chuyển đổi số.",
+        "Gồm 03 nhóm căn cứ cơ bản; trong đó yếu tố mới được bổ sung là tỷ lệ tự chủ tài chính và tổng quỹ tiền thưởng dự kiến hằng năm của đơn vị sự nghiệp công lập.",
+        "Gồm 04 nhóm căn cứ; trong đó Điểm d quy định định mức chỉ tiêu biên chế sự nghiệp do Bộ Nội vụ phân bổ cứng cho từng địa phương trong chu kỳ ổn định 05 năm.",
+        "Gồm 05 nhóm căn cứ; trong đó Điểm đ quy định cơ cấu độ tuổi, giới tính và trình độ ngoại ngữ trung bình của đội ngũ viên chức hiện hữu tại thời điểm xây dựng đề án."
+      ],
+      "answer": 0,
+      "citation": "Khoản 1 Điều 23 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1 Điều 23 liệt kê 04 nhóm căn cứ (Điểm a, b, c, d) xác định VTVL viên chức: (a) chức năng, nhiệm vụ, cơ cấu tổ chức ĐVSNCL; (b) mức độ phức tạp, tính chất, đặc điểm, quy mô hoạt động, phạm vi, đối tượng phục vụ, quy trình quản lý CMNV; (c) CMNV của ngành, lĩnh vực HĐNN và ngành, lĩnh vực khác; (d) mức độ hiện đại hóa phương tiện, trang bị, thiết bị, điều kiện làm việc và ứng dụng khoa học, công nghệ, chuyển đổi số.",
+      "distractorMap": {
+        "1": "Sai về số lượng nhóm căn cứ (04 chứ không phải 03) và sai nội dung yếu tố mới (không phải quỹ tiền thưởng hay tỷ lệ tự chủ tài chính).",
+        "2": "Sai vì Điểm d Khoản 1 Điều 23 quy định mức độ hiện đại hóa thiết bị và ứng dụng KH, CN, CĐS chứ không phải định mức biên chế cứng 05 năm.",
+        "3": "Sai vì Khoản 1 Điều 23 chỉ có 04 điểm (a đến d), không lấy cơ cấu độ tuổi, giới tính hay ngoại ngữ hiện hữu làm căn cứ xác định VTVL."
+      },
+      "memoryTip": "Khoản 1 Điều 23: 4 căn cứ VTVL (a: CN-NV-CCTC; b: phức tạp-quy mô-quy trình; c: CMNV ngành & liên quan; d: hiện đại hóa thiết bị + KH, CN, CĐS)."
+    },
+    {
+      "id": "V1A-043",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại ĐVSNCL M thuộc Sở KH&CN tỉnh X, viên chức R đang đảm nhiệm vị trí việc làm hỗ trợ (Hành chính - Tổng hợp) vừa hoàn thành bằng đại học CNTT và đáp ứng đủ tiêu chuẩn, điều kiện của vị trí việc làm chuyên môn 'Ứng dụng công nghệ thông tin và chuyển đổi số'. Tuy nhiên, vị trí CNTT của đơn vị hiện đã đủ nhân sự và không còn nhu cầu bổ sung. Theo Điều 24 Luật Viên chức số 129/2025/QH15, yêu cầu chuyển vị trí việc làm của viên chức R được giải quyết như thế nào?",
+      "options": [
+        "Chưa đủ điều kiện chuyển vì Khoản 1 Điều 24 đòi hỏi đồng thời đủ tiêu chuẩn, điều kiện vị trí mới VÀ đơn vị còn nhu cầu vị trí đó.",
+        "Viên chức R được bố trí chuyển tạm thời sang vị trí CNTT trong 12 tháng rồi mới tiến hành điều chỉnh danh mục vị trí việc làm của đơn vị cho phù hợp thực tế sử dụng.",
+        "Đơn vị bắt buộc phải chuyển ngay viên chức R sang vị trí việc làm CNTT vì viên chức đã tự chủ động nâng cao trình độ và đáp ứng đủ tiêu chuẩn, điều kiện của vị trí mới.",
+        "Viên chức R bắt buộc phải làm đơn thôi việc ở vị trí việc làm hỗ trợ hiện tại và đăng ký thi tuyển lại từ đầu theo Điều 17 mới được chuyển sang vị trí chuyên môn, nghiệp vụ."
+      ],
+      "answer": 0,
+      "citation": "Khoản 1 và Khoản 2 Điều 24 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1 Điều 24 quy định rõ hai điều kiện cần và đủ để thay đổi vị trí việc làm: viên chức đáp ứng đủ tiêu chuẩn, điều kiện của vị trí việc làm mới VÀ đơn vị còn nhu cầu về vị trí việc làm. Do ĐVSNCL M không còn nhu cầu nên chưa đủ điều kiện chuyển sang vị trí mới; đồng thời việc thay đổi VTVL phải do cấp có thẩm quyền quyết định công khai, minh bạch, khách quan, đúng PL (K2).",
+      "distractorMap": {
+        "1": "Sai vì Điều 24 không quy định cơ chế chuyển tạm thời 12 tháng khi đơn vị không có nhu cầu về vị trí việc làm.",
+        "2": "Sai vì chỉ đáp ứng tiêu chuẩn cá nhân là chưa đủ; Luật bắt buộc phải có điều kiện 'và đơn vị còn nhu cầu về vị trí việc làm'.",
+        "3": "Sai vì Điều 24 cho phép thay đổi VTVL do cấp có thẩm quyền quyết định khi đủ hai điều kiện mà không bắt buộc phải thôi việc thi tuyển lại từ đầu."
+      },
+      "memoryTip": "Điều 24: Thay đổi VTVL = (1) Đủ tiêu chuẩn, điều kiện VTVL mới + (2) Đơn vị CÒN NHU CẦU + (3) Cấp có thẩm quyền quyết định công khai, minh bạch."
+    },
+    {
+      "id": "V1A-044",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về xếp loại chất lượng và sử dụng kết quả đánh giá, xếp loại chất lượng viên chức theo Điều 26 Luật Viên chức số 129/2025/QH15:\n(I) Kết quả xếp loại chất lượng hằng năm của viên chức phải được thông báo đến cá nhân viên chức, công khai trong đơn vị và lưu vào hồ sơ viên chức.\n(II) Trường hợp đơn vị sự nghiệp công lập có quy định riêng về đánh giá, xếp loại chất lượng thì được áp dụng thang mức độc lập mà không cần quy định mức độ tương ứng với 04 mức tại Khoản 1 Điều 26.\n(III) Căn cứ kết quả đánh giá, xếp loại chất lượng định kỳ hoặc hằng năm, cấp có thẩm quyền quyết định việc đào tạo, bồi dưỡng, quy hoạch, điều động, bổ nhiệm, bổ nhiệm lại và thực hiện chế độ tiền lương, thu nhập tăng thêm, tiền thưởng.\n(IV) Căn cứ kết quả đánh giá, xếp loại định kỳ hoặc hằng năm, cấp có thẩm quyền có thể xem xét bố trí vào vị trí việc làm phù hợp ở trình độ thấp hơn hoặc cho thôi việc nếu không hoàn thành nhiệm vụ hoặc không đáp ứng yêu cầu nhiệm vụ.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
         "(I), (III) và (IV).",
-        "(I), (II), (III) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 1,
+      "citation": "Điều 26 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) đúng theo đoạn 2 Khoản 1 Điều 26; (III) đúng theo Điểm a, b Khoản 2 Điều 26; (IV) đúng theo Điểm c Khoản 2 Điều 26. (II) sai vì đoạn 3 Khoản 1 Điều 26 bắt buộc: 'Trường hợp đơn vị sự nghiệp công lập có quy định riêng về đánh giá, xếp loại chất lượng thì phải quy định mức độ tương ứng với các mức xếp loại chất lượng theo quy định tại khoản này'.",
+      "distractorMap": {
+        "0": "Sai vì chọn nhầm nhận định sai (II) và bỏ sót nhận định đúng (III) về sử dụng kết quả định kỳ/hằng năm.",
+        "2": "Sai vì bỏ sót nhận định đúng (I) về 3 nghĩa vụ bắt buộc (thông báo, công khai, lưu hồ sơ) và chọn nhầm (II).",
+        "3": "Sai vì nhận định (II) trái đoạn 3 Khoản 1 Điều 26 (bắt buộc phải quy định mức độ tương ứng với 4 mức chuẩn), đồng thời bỏ sót ý đúng (IV)."
+      },
+      "memoryTip": "Điều 26: K1 bắt buộc 3 bước (thông báo cá nhân + công khai đơn vị + lưu hồ sơ) & quy định riêng PHẢI quy đổi tương ứng 4 mức; K2 dùng kết quả ĐỊNH KỲ HOẶC HẰNG NĂM."
+    },
+    {
+      "id": "V1A-045",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "luat-cu-moi",
+      "question": "So sánh Khoản 3 Điều 35 Luật Viên chức số 129/2025/QH15 với quy định xử lý viên chức phạm tội trước đây, điểm phân định pháp lý chuẩn xác giữa trường hợp 'đương nhiên bị buộc thôi việc' và 'đương nhiên thôi giữ chức vụ được bổ nhiệm' là gì?",
+      "options": [
+        "Mọi viên chức bị Tòa án kết án về bất kỳ tội danh nào, kể cả khi được hưởng án treo hoặc phạt cải tạo không giam giữ, đều đương nhiên bị buộc thôi việc kể từ ngày khởi tố bị can.",
+        "Án tù không treo hoặc tội tham nhũng: đương nhiên buộc thôi việc; viên chức quản lý bị Tòa án kết án có hiệu lực: đương nhiên thôi giữ chức vụ.",
+        "Chỉ viên chức bị kết án phạt tù từ 03 năm trở lên không hưởng án treo mới đương nhiên buộc thôi việc; còn viên chức quản lý hưởng án treo vẫn tiếp tục giữ chức vụ đến hết nhiệm kỳ.",
+        "Viên chức phạm tội tham nhũng nhưng được Tòa án cho hưởng án treo thì chỉ bị đương nhiên thôi giữ chức vụ quản lý chứ không thuộc diện đương nhiên bị buộc thôi việc theo Điều 35."
+      ],
+      "answer": 1,
+      "citation": "Khoản 3 Điều 35 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 3 Điều 35 quy định rạch ròi 02 mốc hiệu lực từ ngày bản án, quyết định của Tòa án có hiệu lực pháp luật: (1) Bị kết án phạt tù mà không được hưởng án treo HOẶC bị kết án về tội phạm tham nhũng (kể cả hưởng án treo hay cải tạo không giam giữ) -> đương nhiên bị buộc thôi việc; (2) Viên chức quản lý phạm tội bị Tòa án kết án (bất kể hình phạt, kể cả án treo) -> đương nhiên thôi giữ chức vụ được bổ nhiệm.",
+      "distractorMap": {
+        "0": "Sai cả hai điểm: thời điểm hiệu lực là từ ngày bản án, quyết định có hiệu lực pháp luật (không phải ngày khởi tố), và tội không phải tham nhũng được hưởng án treo không đương nhiên buộc thôi việc.",
+        "2": "Sai vì Luật không đặt ngưỡng 03 năm tù và viên chức quản lý phạm tội bị Tòa án kết án có hiệu lực thì đương nhiên thôi giữ chức vụ dù được hưởng án treo.",
+        "3": "Sai vì tội phạm tham nhũng thuộc diện đương nhiên bị buộc thôi việc theo Khoản 3 Điều 35 không phân biệt hình phạt tù giam hay án treo."
+      },
+      "memoryTip": "Khoản 3 Điều 35: (1) Tù không treo HOẶC tội tham nhũng -> đương nhiên BUỘC THÔI VIỆC; (2) VC quản lý phạm tội bị kết án -> đương nhiên THÔI GIỮ CHỨC VỤ (mốc = bản án có hiệu lực PL)."
+    },
+    {
+      "id": "V1A-046",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về tuyển dụng và chấm dứt hợp đồng theo Điều 18, Điều 19 và Điều 22 Luật Viên chức số 129/2025/QH15:\n(I) Cơ quan quản lý đơn vị sự nghiệp công lập thực hiện việc tuyển dụng viên chức theo phân cấp, ủy quyền của Bộ, ngành, Ủy ban nhân dân cấp tỉnh, trừ trường hợp Chính phủ quy định thẩm quyền tuyển dụng cho đơn vị sự nghiệp công lập.\n(II) Người đăng ký dự tuyển vào vị trí việc làm viên chức quản lý trong mọi trường hợp đều bắt buộc phải có đủ tiêu chuẩn, điều kiện bổ nhiệm mà không có bất kỳ ngoại lệ nào.\n(III) Viên chức, người ký hợp đồng lao động, hợp đồng dịch vụ với đơn vị sự nghiệp công lập có quyền đơn phương chấm dứt hợp đồng theo pháp luật về lao động, pháp luật về dân sự và pháp luật có liên quan.\n(IV) Đơn vị sự nghiệp công lập chỉ được đơn phương chấm dứt hợp đồng làm việc, hợp đồng lao động, hợp đồng dịch vụ trong các trường hợp tương ứng theo quy định của pháp luật về lao động, pháp luật về dân sự và pháp luật có liên quan.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(I), (III) và (IV)."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1 Điều 18, Khoản 2 Điều 19 và Khoản 2, Khoản 3 Điều 22 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) đúng theo Khoản 1 Điều 18; (III) đúng theo Khoản 2 Điều 22; (IV) đúng theo Khoản 3 Điều 22. (II) sai vì Khoản 2 Điều 19 có quy định ngoại lệ rõ ràng: 'trừ trường hợp thực hiện theo quyết định của cấp có thẩm quyền'.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (II) phủ nhận ngoại lệ 'trừ trường hợp thực hiện theo quyết định của cấp có thẩm quyền' tại Khoản 2 Điều 19, đồng thời bỏ sót ý đúng (IV).",
+        "1": "Sai vì bỏ sót nhận định đúng (I) về thẩm quyền tuyển dụng tại Khoản 1 Điều 18 và chọn nhầm nhận định sai (II).",
+        "2": "Sai vì chọn nhầm nhận định sai (II) và bỏ sót nhận định đúng (III) về quyền đơn phương chấm dứt của viên chức tại Khoản 2 Điều 22."
+      },
+      "memoryTip": "Khoản 2 Điều 19: Dự tuyển VC quản lý = điều kiện K1 + tiêu chuẩn bổ nhiệm, TRỪ trường hợp thực hiện theo quyết định của cấp có thẩm quyền."
+    },
+    {
+      "id": "V1A-047",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định tổng hợp về định nghĩa, nghĩa vụ và vị trí việc làm viên chức theo Điều 1, Điều 7, Điều 23 và Điều 24 Luật Viên chức số 129/2025/QH15:\n(I) Nguồn trả lương của viên chức bao gồm quỹ tiền lương của đơn vị sự nghiệp công lập và các nguồn thu hợp pháp khác theo quy định của pháp luật.\n(II) Tu dưỡng, rèn luyện đạo đức nghề nghiệp và thực hiện quy tắc ứng xử của viên chức thuộc nhóm nghĩa vụ chung tại Điều 7.\n(III) Ba nhóm phân loại vị trí việc làm viên chức tại Khoản 3 Điều 23 là vị trí việc làm quản lý, vị trí việc làm chuyên môn nghiệp vụ và vị trí việc làm hỗ trợ.\n(IV) Việc thay đổi vị trí việc làm của viên chức do người lao động tự đăng ký điều chuyển giữa các đơn vị sự nghiệp công lập khác nhau mà không cần quyết định của cấp có thẩm quyền.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV)."
+      ],
+      "answer": 0,
+      "citation": "Điều 1, Khoản 5 Điều 7, Khoản 3 Điều 23 và Khoản 2 Điều 24 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) đúng theo Điều 1; (II) đúng theo Khoản 5 Điều 7; (III) đúng theo Khoản 3 Điều 23. (IV) sai vì Khoản 2 Điều 24 quy định việc thay đổi vị trí việc làm do cấp có thẩm quyền quyết định, bảo đảm công khai, minh bạch, khách quan và đúng pháp luật.",
+      "distractorMap": {
+        "1": "Sai vì nhận định (IV) trái Khoản 2 Điều 24: thay đổi vị trí việc làm phải do cấp có thẩm quyền quyết định chứ không phải cá nhân tự điều chuyển.",
+        "2": "Sai vì bỏ sót nhận định đúng (I) tại Điều 1 và chọn nhầm nhận định sai (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (II) về đạo đức nghề nghiệp, quy tắc ứng xử tại Khoản 5 Điều 7 và chọn nhầm (IV)."
+      },
+      "memoryTip": "Liên kết Điều 1-7-23-24: Lương từ quỹ ĐVSNCL + nguồn thu hợp pháp khác; ĐĐNN & QTXỨ ở Đ7; 3 nhóm VTVL ở Đ23; đổi VTVL do cấp có thẩm quyền quyết định ở Đ24."
+    },
+    {
+      "id": "V1A-048",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 22 Luật Viên chức số 129/2025/QH15 về chấm dứt hợp đồng, trường hợp nào sau đây KHÔNG nằm trong 03 điểm liệt kê riêng về chấm dứt hợp đồng làm việc tại Khoản 4 Điều này?",
+      "options": [
+        "Viên chức bị xử lý kỷ luật bằng hình thức cảnh cáo lần đầu nhưng có thời gian công tác dưới 03 năm.",
+        "Viên chức bị xếp loại chất lượng ở mức không hoàn thành nhiệm vụ vì lý do chuyên môn, nghiệp vụ hoặc không đáp ứng yêu cầu của vị trí việc làm.",
+        "Các trường hợp khác theo quy định của pháp luật về ngành, lĩnh vực hoặc theo thỏa thuận giữa các bên.",
+        "Viên chức bị xử lý kỷ luật bằng hình thức buộc thôi việc theo quyết định của cấp có thẩm quyền."
+      ],
+      "answer": 0,
+      "citation": "Khoản 4 Điều 22 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 4 Điều 22 liệt kê 03 điểm riêng chấm dứt hợp đồng làm việc (ngoài Khoản 1): (a) bị xử lý kỷ luật buộc thôi việc; (b) bị xếp loại KHT nhiệm vụ vì lý do CMNV hoặc không đáp ứng yêu cầu VTVL; (c) trường hợp khác theo PL về ngành, lĩnh vực hoặc theo thỏa thuận. Bị kỷ luật cảnh cáo lần đầu không phải căn cứ chấm dứt HĐLV tại Khoản 4 Điều 22.",
+      "distractorMap": {
+        "1": "Là trường hợp chấm dứt HĐLV được quy định trực tiếp tại Điểm b Khoản 4 Điều 22.",
+        "2": "Là trường hợp chấm dứt HĐLV được quy định trực tiếp tại Điểm c Khoản 4 Điều 22.",
+        "3": "Là trường hợp chấm dứt HĐLV được quy định trực tiếp tại Điểm a Khoản 4 Điều 22."
+      },
+      "memoryTip": "Khoản 4 Điều 22 (3 điểm chấm dứt HĐLV): (a) Kỷ luật buộc thôi việc; (b) KHT nhiệm vụ vì CMNV / không đáp ứng VTVL; (c) Theo PL ngành hoặc thỏa thuận."
+    },
+    {
+      "id": "V1A-049",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về mối liên hệ giữa nghĩa vụ, quyền tiền lương và kỷ luật viên chức theo Điều 8, Điều 12, Điều 20 và Điều 35 Luật Viên chức số 129/2025/QH15:\n(I) Viên chức phải chủ động nâng cao năng lực, trình độ chuyên môn, nghiệp vụ và ứng dụng khoa học, công nghệ, chuyển đổi số trong thực hiện nhiệm vụ.\n(II) Viên chức làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn hoặc lĩnh vực sự nghiệp đặc thù được hưởng chính sách ưu đãi theo quy định của pháp luật.\n(III) Hợp đồng làm việc đối với viên chức chỉ còn một loại duy nhất là hợp đồng xác định thời hạn nhằm tăng tính linh hoạt trong quản lý nhân sự.\n(IV) Viên chức bị xử lý kỷ luật bằng một trong các hình thức tại Khoản 1 Điều 35 còn có thể bị hạn chế thực hiện hoạt động nghề nghiệp theo quy định của pháp luật có liên quan.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (III) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (II) và (IV).",
         "(II), (III) và (IV)."
       ],
-      answer: 1,
-      citation: "Khoản 2, Khoản 3, Khoản 4, Khoản 5 và Khoản 6 Điều 50 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "(I) Đúng theo K2–K3 Điều 50; (II) Sai vì K4 Điều 50 quy định HĐND cấp xã bị giải tán chỉ chấm dứt hoạt động 'kể từ ngày nghị quyết giải tán HĐND cấp xã được Ủy ban Thường vụ Quốc hội PHÊ CHUẨN'; (III) Đúng theo đoạn 3 K4 Điều 50; (IV) Đúng theo K5–K6 Điều 50.",
-      distractorMap: {
-        0: "Sai vì nhận định (II) trái với Khoản 4 Điều 50 (chỉ chấm dứt hoạt động sau khi UBTVQH phê chuẩn).",
-        2: "Sai vì nhận định (II) nhầm thời điểm chấm dứt hoạt động của HĐND cấp xã bị giải tán.",
-        3: "Sai vì bao gồm nhận định (II) sai và bỏ sót nhận định (I)."
+      "answer": 2,
+      "citation": "Khoản 1 Điều 8, Khoản 3 Điều 12, Khoản 3 Điều 20 và Khoản 2 Điều 35 Luật Viên chức số 129/2025/QH15",
+      "explanation": "(I) đúng theo Khoản 1 Điều 8; (II) đúng theo Khoản 3 Điều 12; (IV) đúng theo Khoản 2 Điều 35. (III) sai vì Khoản 3 Điều 20 khẳng định hợp đồng làm việc đối với viên chức vẫn bao gồm 02 loại: hợp đồng xác định thời hạn và hợp đồng không xác định thời hạn.",
+      "distractorMap": {
+        "0": "Sai vì chọn nhầm nhận định sai (III) và bỏ sót nhận định đúng (II) về chính sách ưu đãi tại Khoản 3 Điều 12.",
+        "1": "Sai vì nhận định (III) trái Khoản 3 Điều 20 (vẫn duy trì đủ 02 loại HĐLV xác định thời hạn và không xác định thời hạn) và bỏ sót ý đúng (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (I) tại Khoản 1 Điều 8 và chọn nhầm nhận định sai (III)."
       },
-      memoryTip: "Điều 50 Giải tán HĐND xã: HĐND tỉnh ra NQ -> UBTVQH phê chuẩn mới chấm dứt -> UBND xã cũng chấm dứt -> Chủ tịch UBND tỉnh chỉ định UBND lâm thời + Thường trực HĐND tỉnh công bố ngày bầu cử."
+      "memoryTip": "Khoản 3 Điều 20: Vẫn có ĐỦ 02 loại HĐLV (xác định thời hạn & không xác định thời hạn); đừng sập bẫy 'chỉ còn hợp đồng xác định thời hạn'."
     },
     {
-      id: "V1A-079",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Điều 51 và Điều 54 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, bộ mốc thời gian hiệu lực và chuyển tiếp lịch sử nào sau đây là CHÍNH XÁC tuyệt đối?",
-      options: [
-        "Luật 72/2025 có hiệu lực thi hành từ ngày 01/7/2025, thay thế trực tiếp Luật số 77/2015/QH13; chính quyền cấp huyện bàn giao hồ sơ và chính thức kết thúc hoạt động từ ngày 01/01/2026.",
-        "Luật 72/2025 có hiệu lực thi hành từ 01/7/2026 để đồng bộ với Luật Viên chức số 129/2025/QH15; cấp huyện bàn giao tài sản chậm nhất 31/12/2025 và chính thức kết thúc hoạt động từ 01/7/2026.",
-        "Luật 72/2025 có hiệu lực thi hành từ 16/6/2025, thay thế Luật số 65/2025/QH15; cấp huyện chấm dứt toàn bộ hoạt động ngay từ 16/6/2025; hoàn thành sửa đổi VBQPPL liên quan chậm nhất 01/7/2027.",
-        "Luật 72/2025 có hiệu lực từ 16/6/2025, thay thế Luật 65/2025/QH15; cấp huyện bàn giao xong chậm nhất 30/6/2025 và kết thúc hoạt động từ 01/7/2025; sửa đổi VBQPPL liên quan chậm nhất 01/3/2027."
+      "id": "V1A-050",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 Điều 18 và Khoản 2 Điều 24 Luật Viên chức số 129/2025/QH15, nguyên tắc chung trong thực hiện thẩm quyền tuyển dụng và thẩm quyền thay đổi vị trí việc làm viên chức là gì?",
+      "options": [
+        "Người đứng đầu đơn vị sự nghiệp công lập được toàn quyền tự quyết định cả tuyển dụng lẫn thay đổi vị trí việc làm mà không cần quy định của Chính phủ hay phân cấp, ủy quyền.",
+        "Cơ quan quản lý tuyển dụng theo phân cấp, ủy quyền (trừ đơn vị được Chính phủ giao thẩm quyền); thay đổi vị trí việc làm do cấp có thẩm quyền quyết định công khai, khách quan.",
+        "Cả tuyển dụng viên chức và thay đổi vị trí việc làm đều do Hội đồng nhân dân cấp tỉnh ban hành nghị quyết cá biệt phê duyệt cho từng trường hợp cụ thể hằng năm.",
+        "Chỉ Bộ trưởng Bộ Nội vụ mới có thẩm quyền phê duyệt từng quyết định thay đổi vị trí việc làm viên chức tại các đơn vị sự nghiệp công lập trực thuộc địa phương."
       ],
-      answer: 3,
-      citation: "Điều 51 và Khoản 1, Khoản 7 Điều 54 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Chuỗi mốc cực dễ bị gài bẫy: Thông qua & hiệu lực ngay ngày 16/6/2025 (K1 Điều 51); thay thế Luật số 65/2025/QH15 (không phải Luật 2015 — K2 Điều 51!); cấp huyện bàn giao xong chậm nhất 30/6/2025 (K7 Điều 54) và kết thúc hoạt động từ 01/7/2025 (K3 Điều 51); hạn chót sửa VBQPPL là 01/3/2027 (K1 Điều 54)!",
-      distractorMap: {
-        0: "Sai 3 điểm: ngày hiệu lực (16/6/2025), tên luật hết hiệu lực (65/2025/QH15) và ngày cấp huyện kết thúc (01/7/2025).",
-        1: "Sai vì nhầm ngày hiệu lực của Luật Viên chức 129/2025 (01/7/2026) sang Luật CQĐP 72/2025.",
-        2: "Sai ngày kết thúc cấp huyện (01/7/2025 chứ không phải 16/6/2025) và hạn sửa VBQPPL (01/3/2027 chứ không phải 01/7/2027)."
+      "answer": 1,
+      "citation": "Khoản 1, Khoản 2 Điều 18 và Khoản 2 Điều 24 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1, 2 Điều 18 quy định cơ quan quản lý ĐVSNCL thực hiện tuyển dụng theo phân cấp, ủy quyền của Bộ, ngành, UBND cấp tỉnh, trừ trường hợp ĐVSNCL được Chính phủ quy định thẩm quyền tuyển dụng; Khoản 2 Điều 24 quy định việc thay đổi VTVL do cấp có thẩm quyền quyết định, bảo đảm công khai, minh bạch, khách quan và đúng pháp luật.",
+      "distractorMap": {
+        "0": "Sai vì thẩm quyền tuyển dụng của ĐVSNCL phụ thuộc quy định của Chính phủ theo quy mô, lĩnh vực và năng lực tại Khoản 2 Điều 18.",
+        "2": "Sai vì HĐND cấp tỉnh không ban hành nghị quyết tuyển dụng hay thay đổi vị trí việc làm đối với từng cá nhân viên chức.",
+        "3": "Sai vì Bộ Nội vụ không phê duyệt từng quyết định thay đổi VTVL của địa phương; thẩm quyền thuộc cấp có thẩm quyền theo phân cấp."
       },
-      memoryTip: "4 mốc lịch sử Luật 72/2025: 16/6/2025 (HL, bãi bỏ Luật 65/2025) -> 30/6/2025 (huyện bàn giao) -> 01/7/2025 (huyện chấm dứt) -> 01/3/2027 (xong sửa VBQPPL)."
+      "memoryTip": "Đ18 (Tuyển dụng): CQ quản lý theo phân cấp/ủy quyền hoặc ĐVSNCL theo QĐ Chính phủ; Đ24 (Đổi VTVL): Cấp có thẩm quyền quyết định công khai, minh bạch, khách quan."
     },
     {
-      id: "V1A-080",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Sau khi cấp huyện kết thúc hoạt động từ 01/7/2025, UBND tỉnh X rà soát phát hiện một số thỏa thuận quốc tế do UBND một thành phố thuộc tỉnh (cấp huyện cũ) ký kết năm 2024 vẫn đang còn hiệu lực, đồng thời số lượng Phó Giám đốc tại Sở KH&CN sau sắp xếp đang nhiều hơn 01 người so với quy định khung. Căn cứ Khoản 3 và Khoản 6 Điều 54 Luật số 72/2025/QH15, hai vấn đề này được xử lý ra sao?",
-      options: [
-        "UBND cấp tỉnh kế thừa các thỏa thuận quốc tế do UBND cấp huyện ký trước 01/7/2025 và cập nhật tên ĐVHC mới; số lượng cấp phó dôi dư sau sắp xếp có thời hạn chậm nhất 05 năm để bố trí đúng quy định.",
-        "UBND cấp xã mới nơi đặt trụ sở của cơ quan hành chính cấp huyện cũ kế thừa trực tiếp các thỏa thuận quốc tế; số lượng cấp phó dôi dư tại Sở phải sắp xếp đúng quy định chậm nhất trong 03 năm.",
-        "Toàn bộ thỏa thuận quốc tế của UBND cấp huyện cũ đương nhiên chấm dứt hiệu lực pháp lý từ ngày 01/7/2025; số lượng cấp phó dôi dư tại Sở KH&CN phải cắt giảm xong ngay trong thời hạn 12 tháng.",
-        "Bộ Ngoại giao chủ trì thu hồi toàn bộ thỏa thuận quốc tế của UBND cấp huyện cũ để tổ chức đàm phán ký mới lại từ đầu; số lượng cấp phó dôi dư được giữ nguyên vĩnh viễn cho đến khi người đó nghỉ hưu."
+      "id": "V1A-051",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "luat-cu-moi",
+      "question": "So với Luật Viên chức năm 2010, nhóm quy định về quyền hoạt động kinh doanh và khoa học công nghệ tại Khoản 3 và Khoản 5 Điều 13 Luật Viên chức số 129/2025/QH15 tạo ra bước ngoặt pháp lý nào cho viên chức trong lĩnh vực khoa học và công nghệ?",
+      "options": [
+        "Chỉ cho phép viên chức trong lĩnh vực khoa học và công nghệ được góp vốn thụ động, tuyệt đối nghiêm cấm mọi hình thức tham gia quản lý, điều hành doanh nghiệp khởi nguồn.",
+        "Cho phép viên chức lĩnh vực khoa học và công nghệ được tự do sử dụng toàn bộ kinh phí nghiên cứu ngân sách nhà nước làm vốn góp thành lập doanh nghiệp tư nhân không cần kiểm toán.",
+        "Cho phép góp vốn, tham gia quản lý, điều hành doanh nghiệp, tổ chức nghiên cứu ngoài công lập (nếu luật liên quan không cấm) và hưởng thêm quyền theo pháp luật KH, CN và ĐMST.",
+        "Bãi bỏ toàn bộ rào cản kiểm soát xung đột lợi ích trong Luật Phòng, chống tham nhũng đối với viên chức đang giữ chức vụ Giám đốc viện nghiên cứu khoa học công lập."
       ],
-      answer: 0,
-      citation: "Khoản 3 và Khoản 6 Điều 54 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Khoản 3 Điều 54 quy định từ 01/7/2025, UBND CẤP TỈNH kế thừa các thỏa thuận quốc tế do UBND cấp huyện ký trước 01/7/2025 và điều chỉnh, cập nhật tên gọi mới. Khoản 6 Điều 54 quy định cấp phó dôi dư tại ĐVHC cấp tỉnh sau sắp xếp có thể nhiều hơn quy định, chậm nhất là 05 NĂM kể từ ngày Luật có hiệu lực phải thực hiện đúng quy định.",
-      distractorMap: {
-        1: "Sai chủ thể kế thừa (UBND cấp tỉnh chứ không phải UBND cấp xã) và sai thời hạn (05 năm chứ không phải 03 năm).",
-        2: "Sai cả hai vế: thỏa thuận quốc tế được UBND tỉnh kế thừa và thời hạn sắp xếp cấp phó dôi dư là chậm nhất 05 năm.",
-        3: "Sai vì không chuyển Bộ Ngoại giao thu hồi và không giữ dôi dư vĩnh viễn mà có trần 05 năm."
+      "answer": 2,
+      "citation": "Khoản 3 và Khoản 5 Điều 13 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Luật 129/2025 tháo gỡ nút thắt cũ của Luật 2010: Khoản 3 Điều 13 cho phép viên chức góp vốn, tham gia quản lý, điều hành DN, HTX, bệnh viện, CSGD, tổ chức NCKH ngoài công lập (trừ trường hợp PL PCTN, PL DN, PL ngành quy định khác); Khoản 5 Điều 13 bổ sung quyền cho viên chức ĐVSNCL lĩnh vực KH&CN và cơ sở GDĐH công lập theo PL về KH, CN và ĐMST, PL DN và PL liên quan.",
+      "distractorMap": {
+        "0": "Sai vì chỉ góp vốn thụ động là giới hạn của Luật 2010 cũ; Luật 129/2025 đã mở rộng sang 'tham gia quản lý, điều hành' khi PL liên quan không cấm.",
+        "1": "Sai vì tài sản và ngân sách nhà nước luôn chịu sự kiểm soát nghiêm ngặt, không cho phép cá nhân tự do dùng làm vốn góp tư nhân không kiểm toán.",
+        "3": "Sai vì Khoản 3 Điều 13 vẫn giữ nguyên điều khoản loại trừ theo pháp luật về phòng, chống tham nhũng và pháp luật doanh nghiệp."
       },
-      memoryTip: "Chuyển tiếp Điều 54: Thỏa thuận quốc tế của huyện -> UBND TỈNH kế thừa; Cấp phó dôi dư cấp tỉnh -> tối đa 05 năm sắp xếp đúng khung."
+      "memoryTip": "Đột phá Khoản 3 & 5 Điều 13 Luật 129/2025: Mở quyền góp vốn + quản lý, điều hành + liên thông quyền theo Luật KH, CN & ĐMST cho ĐVSNCL KH&CN và GDĐH công lập."
     },
     {
-      id: "V1A-081",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 1 Điều 52 và Khoản 1 Điều 53 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, hai nội dung cải cách nổi bật được sửa đổi, bãi bỏ đồng bộ cùng Luật này là gì?",
-      options: [
-        "Bổ sung Luật Biển Việt Nam giao Chính phủ phân định ranh giới hành chính trên biển và bãi bỏ mô hình chính quyền đô thị không có HĐND phường (từ 01/7/2025 phường ở Hà Nội, TP.HCM, Đà Nẵng tổ chức cả HĐND và UBND).",
-        "Giao UBND cấp tỉnh tự phân định ranh giới quản lý hành chính trên biển thuộc phạm vi địa phương và tiếp tục duy trì mô hình không tổ chức HĐND phường tại Hà Nội, TP. Hồ Chí Minh, Đà Nẵng.",
-        "Bổ sung thẩm quyền của Quốc hội trực tiếp xác lập địa giới các khu vực bãi bồi, khu vực lấn biển ven bờ và chuyển đổi đồng loạt toàn bộ các phường nội đô thuộc TP. Hồ Chí Minh thành mô hình đặc khu đô thị trực thuộc thành phố.",
-        "Bãi bỏ toàn bộ Luật Thủ đô năm 2024 cùng các nghị quyết thí điểm của Quốc hội, đồng thời chấm dứt toàn bộ mọi cơ chế, chính sách đặc thù phát triển kinh tế - xã hội đang áp dụng tại Thành phố Hồ Chí Minh và thành phố Đà Nẵng."
+      "id": "V1A-052",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC01",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "ĐVSNCL M áp dụng chế độ đánh giá viên chức theo sản phẩm đầu ra hàng quý và ban hành thang điểm riêng gồm 05 hạng (A+, A, B, C, D) trong Quy chế đánh giá của đơn vị. Cuối năm 2026, đơn vị chỉ công bố bảng xếp hạng A+ đến D mà không quy đổi sang 04 mức chuẩn theo Luật Viên chức, đồng thời chỉ gửi kết quả riêng qua email cá nhân mà không công khai trong đơn vị. Theo Khoản 1 Điều 26 Luật Viên chức số 129/2025/QH15, ĐVSNCL M đã vi phạm những yêu cầu bắt buộc nào?",
+      "options": [
+        "Vi phạm hai yêu cầu: không công khai kết quả xếp loại trong đơn vị và không quy định mức độ tương ứng với 04 mức chuẩn tại Khoản 1 Điều 26.",
+        "Không vi phạm vì quyền tự chủ toàn diện của đơn vị sự nghiệp công lập cho phép giữ kín kết quả xếp loại nội bộ và dùng thang 05 hạng độc lập không cần quy đổi.",
+        "Chỉ vi phạm ở chỗ tự ý xây dựng quy định riêng, vì Luật Viên chức số 129/2025/QH15 nghiêm cấm mọi đơn vị sự nghiệp công lập ban hành thang đánh giá riêng.",
+        "Chỉ vi phạm nghĩa vụ gửi kết quả báo cáo trực tiếp về Bộ Nội vụ trước ngày 31/12 hằng năm, còn việc không công khai trong đơn vị là đúng quy định bảo vệ dữ liệu cá nhân."
       ],
-      answer: 0,
-      citation: "Khoản 1, Khoản 3 Điều 52 và Khoản 1 Điều 53 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Khoản 1 Điều 52 bổ sung K3 Điều 7 Luật Biển Việt Nam giao CHÍNH PHỦ phân định ranh giới quản lý hành chính trên biển cấp tỉnh, cấp xã, giao đảo và xác lập địa giới bãi bồi/lấn biển. Khoản 3 Điều 52 và Điều 53 bãi bỏ các NQ chính quyền đô thị (131/2020 TP.HCM, 169/2024 Hải Phòng, một số điều Luật Thủ đô/NQ 136 Đà Nẵng) để từ 01/7/2025 phường ở Hà Nội, TP.HCM, Đà Nẵng CÓ ĐẦY ĐỦ cả HĐND và UBND!",
-      distractorMap: {
-        1: "Sai cả hai vế: ranh giới trên biển do Chính phủ phân định (không phải UBND tỉnh) và mô hình không có HĐND phường đã bị bãi bỏ từ 01/7/2025.",
-        2: "Sai vì Chính phủ xác lập địa giới khu vực lấn biển và phường thuộc TP.HCM không chuyển thành đặc khu.",
-        3: "Sai vì Điều 52 chỉ sửa đổi, bãi bỏ một số điều về chính quyền đô thị, không bãi bỏ toàn bộ Luật Thủ đô 2024 hay toàn bộ cơ chế đặc thù."
+      "answer": 0,
+      "citation": "Khoản 1 Điều 26 Luật Viên chức số 129/2025/QH15",
+      "explanation": "Khoản 1 Điều 26 quy định rõ: (1) Kết quả xếp loại chất lượng phải được thông báo đến cá nhân viên chức, CÔNG KHAI trong đơn vị và lưu vào hồ sơ viên chức; (2) Trường hợp ĐVSNCL có quy định riêng về đánh giá, xếp loại chất lượng thì PHẢI quy định mức độ tương ứng với 04 mức xếp loại chất lượng theo quy định tại Khoản 1.",
+      "distractorMap": {
+        "1": "Sai vì Luật bắt buộc công khai kết quả xếp loại trong đơn vị và bắt buộc quy định mức độ tương ứng khi có thang đánh giá riêng.",
+        "2": "Sai vì đoạn 3 Khoản 1 Điều 26 cho phép ĐVSNCL có quy định riêng về đánh giá, xếp loại nhưng kèm điều kiện phải quy định mức độ tương ứng.",
+        "3": "Sai vì việc công khai kết quả xếp loại trong đơn vị là yêu cầu luật định tại Khoản 1 Điều 26, không trái quy định bảo vệ dữ liệu cá nhân."
       },
-      memoryTip: "Điều 52–53 (cực hay bị bẫy kiến thức cũ): Từ 01/7/2025 phường ở Hà Nội, TP.HCM, Đà Nẵng, Hải Phòng QUAY LẠI có cả HĐND & UBND; Chính phủ phân định ranh giới trên biển & lấn biển!"
+      "memoryTip": "Khoản 1 Điều 26: Quy định riêng ĐƯỢC PHÉP nhưng PHẢI quy đổi tương ứng 4 mức + bắt buộc Thông báo cá nhân + Công khai đơn vị + Lưu hồ sơ."
     },
     {
-      id: "V1A-082",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về cơ chế ban hành văn bản hành chính hướng dẫn xử lý vấn đề phát sinh khi chuyển sang chính quyền 02 cấp theo Khoản 9 và Khoản 10 Điều 54 Luật số 72/2025/QH15:\n(I) Cơ quan, người có thẩm quyền có thể ban hành văn bản hành chính để hướng dẫn kịp thời vấn đề phát sinh, đồng thời phải xây dựng VBQPPL để điều chỉnh thay thế.\n(II) Văn bản hành chính hướng dẫn đó không được quy định thêm yêu cầu, điều kiện hoặc làm tăng thời gian giải quyết, phát sinh chi phí, gây khó khăn cho cá nhân, tổ chức.\n(III) Văn bản hành chính hướng dẫn tự động hết hiệu lực từ ngày 01/3/2027 hoặc kể từ ngày VBQPPL thay thế có hiệu lực, tùy thời điểm nào đến trước.\n(IV) Văn bản hướng dẫn của các Sở, ngành cấp tỉnh chỉ cần gửi nội bộ qua email công vụ, không bắt buộc công khai tập trung trên Cổng thông tin điện tử của UBND cấp tỉnh.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Cả 04 nhận định đều đúng.",
+      "id": "V1A-053",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 5 Điều 5 và Khoản 3 Điều 6 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, thẩm quyền ban hành 'Quy chế làm việc mẫu của Hội đồng nhân dân' và 'Quy chế làm việc mẫu của Ủy ban nhân dân' được phân công chính xác như thế nào?",
+      "options": [
+        "Ủy ban Thường vụ Quốc hội ban hành Quy chế làm việc mẫu của HĐND; Chính phủ ban hành Quy chế làm việc mẫu của UBND.",
+        "Quốc hội ban hành Quy chế làm việc mẫu của HĐND cấp tỉnh; Ủy ban Thường vụ Quốc hội ban hành Quy chế làm việc mẫu của HĐND và UBND cấp xã.",
+        "Ủy ban Thường vụ Quốc hội ban hành cả Quy chế làm việc mẫu của HĐND lẫn Quy chế làm việc mẫu của UBND ở hai cấp chính quyền địa phương.",
+        "Chính phủ thống nhất ban hành cả Quy chế làm việc mẫu của HĐND lẫn Quy chế làm việc mẫu của UBND để bảo đảm đồng bộ hành chính."
+      ],
+      "answer": 0,
+      "citation": "Khoản 5 Điều 5 và Khoản 3 Điều 6 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 5 Điều 5 quy định Ủy ban Thường vụ Quốc hội giám sát, hướng dẫn hoạt động HĐND và ban hành Quy chế làm việc mẫu của HĐND (còn Chính phủ hướng dẫn, kiểm tra HĐND thực hiện văn bản của CQNN cấp trên). Khoản 3 Điều 6 quy định Chính phủ ban hành Quy chế làm việc mẫu của UBND.",
+      "distractorMap": {
+        "1": "Sai vì Quốc hội không ban hành Quy chế làm việc mẫu của HĐND tỉnh và UBTVQH không ban hành Quy chế mẫu của UBND xã.",
+        "2": "Sai vì Quy chế làm việc mẫu của UBND do Chính phủ ban hành theo Khoản 3 Điều 6, không phải UBTVQH.",
+        "3": "Sai vì Chính phủ không ban hành Quy chế làm việc mẫu của HĐND mà chỉ hướng dẫn, kiểm tra HĐND thực hiện văn bản cấp trên."
+      },
+      "memoryTip": "Quy chế làm việc mẫu: HĐND -> UBTVQH (K5 Điều 5); UBND -> Chính phủ (K3 Điều 6)."
+    },
+    {
+      "id": "V1A-054",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 3 Điều 5 Luật Tổ chức chính quyền địa phương số 72/2025/QH15 về tiêu chuẩn đại biểu Hội đồng nhân dân, nội dung nào sau đây KHÔNG ĐÚNG với nguyên văn luật?",
+      "options": [
+        "Có trình độ học vấn, chuyên môn, đủ năng lực, sức khỏe, kinh nghiệm công tác và uy tín để thực hiện đầy đủ nhiệm vụ của người đại biểu Hội đồng nhân dân.",
+        "Bắt buộc phải đồng thời vừa đăng ký thường trú vừa đang công tác tại cơ quan nhà nước đóng trên địa bàn đơn vị hành chính đó.",
+        "Chỉ có một quốc tịch là quốc tịch Việt Nam theo đúng tiêu chuẩn bắt buộc tại Điểm b Khoản 3 Điều 5.",
+        "Liên hệ chặt chẽ với Nhân dân, lắng nghe ý kiến, nguyện vọng của Nhân dân, được Nhân dân tín nhiệm và gương mẫu chấp hành nghiêm chỉnh pháp luật."
+      ],
+      "answer": 1,
+      "citation": "Khoản 3 Điều 5 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Điểm đ Khoản 3 Điều 5 quy định tiêu chuẩn là 'Cư trú HOẶC công tác tại cơ quan, tổ chức, đơn vị, doanh nghiệp ở đơn vị hành chính mà mình là đại biểu HĐND'. Dùng từ 'bắt buộc phải đồng thời vừa thường trú vừa công tác tại cơ quan nhà nước' là sai cả liên từ 'hoặc' lẫn phạm vi chủ thể (bao gồm cả tổ chức, doanh nghiệp).",
+      "distractorMap": {
+        "0": "Là quy định chính xác tại Điểm d Khoản 3 Điều 5 về năng lực, trình độ, kinh nghiệm và uy tín của đại biểu HĐND.",
+        "2": "Là quy định chính xác tại Điểm b Khoản 3 Điều 5 yêu cầu đại biểu HĐND chỉ có một quốc tịch là quốc tịch Việt Nam.",
+        "3": "Là quy định chính xác tại Điểm c và Điểm e Khoản 3 Điều 5 về phẩm chất đạo đức và mối liên hệ với Nhân dân."
+      },
+      "memoryTip": "Điểm đ K3 Điều 5: 'Cư trú HOẶC công tác' (cả cơ quan, tổ chức, đơn vị, doanh nghiệp), KHÔNG phải 'đồng thời cả hai'!"
+    },
+    {
+      "id": "V1A-055",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Một cơn bão siêu mạnh đổ bộ trực tiếp vào tỉnh X gây sạt lở cô lập nhiều xã ven biển. Trước tình huống tối khẩn cấp đe dọa tính mạng Nhân dân, Chủ tịch UBND tỉnh cần quyết định ngay một biện pháp ứng phó cấp bách khác với quy trình luật định hiện hành và vượt thẩm quyền thông thường. Theo Khoản 14 Điều 17 Luật số 72/2025/QH15, Chủ tịch UBND tỉnh có quyền quyết định không và phải thực hiện nghĩa vụ nào sau đó?",
+      "options": [
+        "Không có quyền quyết định vượt thẩm quyền trong bất kỳ tình huống khẩn cấp nào; bắt buộc phải triệu tập phiên họp bất thường của tập thể UBND tỉnh biểu quyết thông qua và chờ Thủ tướng Chính phủ ban hành chỉ thị riêng.",
+        "Có quyền chủ động quyết định biện pháp vượt thẩm quyền để ứng phó thiên tai nhưng quyết định đó mặc nhiên hết hiệu lực và phải dừng thi hành sau 48 giờ nếu chưa được Quốc hội hoặc Ủy ban Thường vụ Quốc hội phê chuẩn.",
+        "Chỉ có quyền quyết định áp dụng biện pháp vượt thẩm quyền sau khi Thường trực Hội đồng nhân dân cấp tỉnh ban hành nghị quyết thống nhất chủ trương bằng văn bản và sau khi thực hiện phải gửi báo cáo giải trình về Bộ Nội vụ.",
+        "Có quyền quyết định áp dụng biện pháp cấp bách khác luật hoặc vượt thẩm quyền khi thật cần thiết vì lợi ích quốc gia, phòng chống thiên tai, dịch bệnh, bảo vệ tính mạng, tài sản Nhân dân; sau đó báo cáo Đảng và Thủ tướng sớm nhất."
+      ],
+      "answer": 3,
+      "citation": "Khoản 14 Điều 17 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 14 Điều 17 là điểm đổi mới nổi bật trao thực quyền ứng phó khẩn cấp cho Chủ tịch UBND cấp tỉnh: được quyết định áp dụng biện pháp cấp bách khác quy định của PL hoặc vượt thẩm quyền trong trường hợp thật cần thiết vì lợi ích quốc gia, phòng chống thiên tai, dịch bệnh, bảo đảm tính mạng tài sản Nhân dân, sau đó báo cáo cơ quan có thẩm quyền của Đảng và Thủ tướng Chính phủ trong thời gian sớm nhất.",
+      "distractorMap": {
+        "0": "Sai vì Khoản 14 Điều 17 trao thẳng thẩm quyền cá nhân quyết đoán cho Chủ tịch UBND cấp tỉnh trong tình huống khẩn cấp.",
+        "1": "Sai vì Luật không quy định thời hạn tự động đình chỉ 48 giờ hay yêu cầu UBTVQH phê chuẩn.",
+        "2": "Sai vì không phải chờ nghị quyết trước của Thường trực HĐND tỉnh và đầu mối báo cáo là cơ quan có thẩm quyền của Đảng và Thủ tướng Chính phủ."
+      },
+      "memoryTip": "Điều 17 K14: Chủ tịch UBND tỉnh được quyết biện pháp cấp bách KHÁC PL / VƯỢT THẨM QUYỀN -> báo cáo CQCTQ của Đảng + Thủ tướng sớm nhất!"
+    },
+    {
+      "id": "V1A-056",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về thẩm quyền của Chủ tịch UBND tỉnh theo Điều 17 và Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Chủ tịch UBND tỉnh quyết định bổ nhiệm, miễn nhiệm, điều động, cách chức, khen thưởng, kỷ luật người đứng đầu và cấp phó của cơ quan chuyên môn, ĐVSNCL thuộc UBND tỉnh.\n(II) Chủ tịch UBND tỉnh có quyền tạm đình chỉ công tác đối với Phó Chủ tịch UBND cấp mình và Chủ tịch UBND cấp xã.\n(III) Chủ tịch UBND tỉnh được thay mặt UBND cấp mình quyết định mọi vấn đề thuộc thẩm quyền UBND, bao gồm cả dự thảo nghị quyết trình HĐND tỉnh và kế hoạch đầu tư công.\n(IV) Chủ tịch UBND tỉnh quyết định điều động, cách chức Chủ tịch, Phó Chủ tịch UBND cấp xã và giao quyền Chủ tịch UBND cấp xã.\nCó bao nhiêu nhận định ĐÚNG?",
+      "options": [
         "Có 01 nhận định đúng.",
+        "Cả 04 nhận định đều đúng.",
         "Có 02 nhận định đúng.",
         "Có 03 nhận định đúng."
       ],
-      answer: 3,
-      citation: "Điểm c, Điểm d Khoản 9 và Khoản 10 Điều 54 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "(I) Đúng theo Điểm c K9 Điều 54; (II) Đúng theo Điểm c K10 Điều 54; (III) Đúng theo Điểm d K9 Điều 54; (IV) Sai vì Điểm d K10 Điều 54 yêu cầu bắt buộc công khai trên Cổng/Trang TTĐT cơ quan ban hành VÀ 'phải được công khai tập trung trên Cổng thông tin điện tử của UBND cấp tỉnh đối với thông tin của các cơ quan cấp tỉnh'.",
-      distractorMap: {
-        0: "Sai vì nhận định (IV) trái trực tiếp với yêu cầu công khai tập trung trên Cổng TTĐT UBND cấp tỉnh tại Điểm d Khoản 10 Điều 54.",
-        1: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
-        2: "Sai vì bỏ sót một trong ba nhận định đúng tại Khoản 9 và Khoản 10 Điều 54."
+      "answer": 3,
+      "citation": "Khoản 13, Khoản 17, Khoản 21 Điều 17 và Khoản 2 Điều 40 Luật số 72/2025/QH15",
+      "explanation": "(I) Đúng theo K13 Điều 17; (II) Đúng theo K17 Điều 17; (III) Sai vì K21 Điều 17 trừ rõ các nội dung bắt buộc tập thể UBND thảo luận, quyết định tại K2 Điều 40 (gồm dự thảo NQ HĐND, kế hoạch đầu tư công, dự toán ngân sách, cơ cấu tổ chức...); (IV) Đúng theo K17 Điều 17 và Điều 41–42.",
+      "distractorMap": {
+        "0": "Sai vì có 03 nhận định đúng là (I), (II) và (IV).",
+        "1": "Sai vì nhận định (III) vi phạm vùng cấm tại Khoản 21 Điều 17 (trừ các nội dung tại Khoản 2 Điều 40).",
+        "2": "Sai vì bỏ sót một trong ba thẩm quyền mới rất quan trọng của Chủ tịch UBND tỉnh tại Điều 17."
       },
-      memoryTip: "Điều 54 K9–K10: VB hành chính chuyển tiếp -> Không tăng thủ tục/chi phí + BẮT BUỘC công khai tập trung Cổng TTĐT UBND tỉnh/xã + hết hiệu lực chậm nhất 01/3/2027!"
+      "memoryTip": "Điều 17 K21: Chủ tịch UBND được thay mặt UBND quyết định, TRỪ 6 nhóm việc tập thể tại Khoản 2 Điều 40, và phải báo cáo tại phiên họp gần nhất!"
     },
     {
-      id: "V1A-083",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 1 và Khoản 2 Điều 21 và Khoản 1 Điều 24 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, điểm phân biệt cụ thể giữa thẩm quyền của HĐND xã và HĐND phường đối với thiết chế cộng đồng dân cư dưới cấp xã là gì?",
-      options: [
-        "HĐND xã chỉ có quyền đặt tên, đổi tên thôn thuộc địa bàn quản lý, còn thẩm quyền quyết định thành lập, chia tách hoặc giải thể thôn vẫn phải trình Ủy ban Thường vụ Quốc hội xem xét.",
-        "Cả thôn ở khu vực nông thôn và tổ dân phố ở khu vực đô thị đều thuộc thẩm quyền HĐND cấp tỉnh ban hành nghị quyết thành lập, giải thể và đặt tên theo đề nghị của UBND cấp xã.",
-        "HĐND xã quyết định thành lập, tổ chức lại, giải thể, đặt tên, đổi tên thôn; còn HĐND phường quyết định thành lập, tổ chức lại, giải thể, đặt tên, đổi tên tổ dân phố.",
-        "Chủ tịch UBND xã quyết định thành lập, giải thể, đổi tên thôn; còn Chủ tịch UBND phường quyết định thành lập, giải thể, đổi tên tổ dân phố sau khi báo cáo xin ý kiến Sở Nội vụ."
+      "id": "V1A-057",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Khoản 1 Điều 1 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, hệ thống đơn vị hành chính của nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức lại thành mấy cấp và gồm những loại nào?",
+      "options": [
+        "02 cấp: cấp vùng kinh tế - hành chính và cấp cơ sở (gồm xã, phường, thị trấn, huyện đảo trực thuộc trực tiếp Trung ương).",
+        "03 cấp: cấp tỉnh, cấp đặc khu hành chính - kinh tế và cấp xã (gồm xã, phường, thị trấn trực thuộc tỉnh).",
+        "02 cấp: cấp tỉnh (tỉnh, thành phố trực thuộc Trung ương) và cấp xã (xã, phường, đặc khu trực thuộc cấp tỉnh).",
+        "03 cấp: cấp tỉnh (tỉnh, thành phố trực thuộc Trung ương), cấp huyện (huyện, quận, thị xã, thành phố thuộc tỉnh) và cấp xã (xã, phường, thị trấn)."
       ],
-      answer: 2,
-      citation: "Điểm d Khoản 2 Điều 21 và Khoản 3 Điều 24 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
-      explanation: "Một phân quyền rất mạnh của Luật 72/2025 xuống trực tiếp cấp xã: Điểm d K2 Điều 21 giao HĐND XÃ quyết định thành lập, tổ chức lại, giải thể, đặt tên, đổi tên THÔN; Khoản 3 Điều 24 giao HĐND PHƯỜNG quyết định thành lập, tổ chức lại, giải thể, đặt tên, đổi tên TỔ DÂN PHỐ (trước đây thuộc HĐND cấp tỉnh!).",
-      distractorMap: {
-        0: "Sai vì UBTVQH chỉ quyết định đối với ĐVHC cấp xã (Điều 9), không quyết định việc lập/giải thể thôn.",
-        1: "Sai vì đây là bẫy quy định cũ (trước đây HĐND cấp tỉnh quyết định lập thôn/TDP); Luật 72/2025 đã giao thẳng cho HĐND xã và HĐND phường.",
-        3: "Sai vì thẩm quyền thuộc Hội đồng nhân dân xã/phường, không thuộc cá nhân Chủ tịch UBND xã/phường."
+      "answer": 2,
+      "citation": "Khoản 1 Điều 1 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Bước ngoặt lớn của Luật 72/2025/QH15 tại Khoản 1 Điều 1 là tổ chức đơn vị hành chính thành 02 cấp: cấp tỉnh (tỉnh, thành phố trực thuộc Trung ương) và cấp xã (xã, phường, đặc khu trực thuộc cấp tỉnh), bỏ cấp huyện và thị trấn.",
+      "distractorMap": {
+        "0": "Sai vì Luật 72/2025 không tổ chức cấp vùng kinh tế - hành chính và đã thay 'huyện đảo/thị trấn' bằng 'đặc khu trực thuộc cấp tỉnh'.",
+        "1": "Sai vì đơn vị hành chính - kinh tế đặc biệt được quy định riêng tại Khoản 2 Điều 1, không phải là một trong 03 cấp hành chính phổ biến.",
+        "3": "Sai vì mô hình 03 cấp (có cấp huyện và thị trấn) là quy định cũ trước Luật số 72/2025/QH15."
       },
-      memoryTip: "Luật 72/2025 phân mạnh về cơ sở: Thành lập/đặt tên Thôn -> HĐND xã; Tổ dân phố -> HĐND phường; Đường/phố/quảng trường -> HĐND tỉnh (Điều 15 K2đ)!"
+      "memoryTip": "Điều 1 Luật 72/2025: Mô hình 02 cấp = Cấp tỉnh (tỉnh, TP trực thuộc TW) + Cấp xã (xã, phường, đặc khu trực thuộc cấp tỉnh)."
     },
     {
-      id: "V1A-084",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Điều 23 Luật Tổ chức chính quyền địa phương số 72/2025/QH15 về nhiệm vụ, quyền hạn của Chủ tịch UBND xã, nội dung nào sau đây KHÔNG thuộc thẩm quyền của Chủ tịch UBND xã?",
-      options: [
-        "Quyết định tạm đình chỉ công tác đối với Phó Chủ tịch UBND cấp mình và người đứng đầu cơ quan chuyên môn, ĐVSNCL thuộc UBND cấp mình.",
-        "Quyết định bổ nhiệm, miễn nhiệm, điều động, cách chức người đứng đầu và cấp phó cơ quan chuyên môn, đơn vị sự nghiệp công lập thuộc UBND cấp mình.",
-        "Chịu trách nhiệm cung ứng dịch vụ công thiết yếu trên địa bàn về điện chiếu sáng, cấp nước, xử lý nước thải, rác thải, vệ sinh môi trường, phòng chống cháy nổ.",
-        "Quyết định áp dụng các biện pháp cấp bách khác quy định của pháp luật hoặc vượt thẩm quyền khi có thiên tai rồi báo cáo Thủ tướng Chính phủ."
+      "id": "V1A-058",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 và Khoản 2 Điều 1 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, điểm phân biệt chính xác giữa 'đặc khu' và 'đơn vị hành chính - kinh tế đặc biệt' là gì?",
+      "options": [
+        "Đặc khu là đơn vị hành chính cấp xã ở hải đảo có vị trí quan trọng; đơn vị hành chính - kinh tế đặc biệt có vị trí chiến lược, cơ chế ưu đãi vượt trội do Quốc hội thành lập.",
+        "Đặc khu là đơn vị hành chính ở khu vực biên giới đất liền do Chính phủ quyết định thành lập; đơn vị hành chính - kinh tế đặc biệt là đơn vị ở hải đảo do Ủy ban Thường vụ Quốc hội thành lập.",
+        "Cả đặc khu và đơn vị hành chính - kinh tế đặc biệt đều là đơn vị hành chính cấp tỉnh trực thuộc Trung ương và đều do Thủ tướng Chính phủ quyết định thành lập theo đề nghị của Bộ Nội vụ.",
+        "Đặc khu là tên gọi khác của phường đô thị ven biển có cảng biển quốc tế; còn đơn vị hành chính - kinh tế đặc biệt chỉ thành lập tại các khu công nghệ cao thuộc thành phố trực thuộc Trung ương."
       ],
-      answer: 3,
-      citation: "Khoản 10, Khoản 11, Khoản 12 Điều 23 và Khoản 14 Điều 17 Luật số 72/2025/QH15",
-      explanation: "Đối chiếu Khoản 11 Điều 23 vs Khoản 14 Điều 17: Chủ tịch UBND xã chỉ 'Chỉ đạo, xử lý kịp thời các tình huống khẩn cấp liên quan đến thiên tai, dịch bệnh, thảm họa trên địa bàn' (KHÔNG có thẩm quyền áp dụng biện pháp khác pháp luật/vượt thẩm quyền — quyền đặc biệt này CHỈ trao cho Chủ tịch UBND cấp tỉnh tại Khoản 14 Điều 17!).",
-      distractorMap: {
-        0: "Là thẩm quyền đúng của Chủ tịch UBND xã quy định tại Khoản 10 Điều 23 (tạm đình chỉ cả Phó Chủ tịch UBND xã).",
-        1: "Là thẩm quyền đúng của Chủ tịch UBND xã quy định tại Khoản 10 Điều 23.",
-        2: "Là trách nhiệm đúng của Chủ tịch UBND xã quy định tại Khoản 12 Điều 23."
+      "answer": 0,
+      "citation": "Khoản 1 và Khoản 2 Điều 1 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 1 Điều 1 quy định đặc khu thuộc cấp xã, là đơn vị hành chính ở một số hải đảo có vị trí quan trọng phù hợp điều kiện địa lý, tự nhiên, dân cư, phát triển KT-XH và quốc phòng, an ninh. Khoản 2 Điều 1 quy định đơn vị hành chính - kinh tế đặc biệt là địa bàn có vị trí chiến lược, tổ chức theo mô hình đặc thù, hưởng cơ chế ưu đãi vượt trội và do Quốc hội quyết định thành lập.",
+      "distractorMap": {
+        "1": "Sai cả vị trí địa lý lẫn thẩm quyền thành lập: đặc khu là ở hải đảo (cấp xã), còn ĐVHC-KTĐB do Quốc hội quyết định thành lập.",
+        "2": "Sai vì đặc khu trực thuộc cấp tỉnh (thuộc cấp xã) và Thủ tướng Chính phủ không có thẩm quyền thành lập ĐVHC-KTĐB.",
+        "3": "Sai vì đặc khu là đơn vị hành chính ở hải đảo, không phải tên gọi khác của phường đô thị ven biển."
       },
-      memoryTip: "So sánh Điều 17 K14 vs Điều 23 K11: Quyền ra biện pháp cấp bách KHÁC PL / VƯỢT THẨM QUYỀN chỉ thuộc Chủ tịch UBND CẤP TỈNH, KHÔNG giao cấp xã!"
+      "memoryTip": "Đặc khu = cấp xã ở hải đảo quan trọng; ĐVHC-KTĐB = địa bàn chiến lược, mô hình đặc thù, ưu đãi vượt trội, do QUỐC HỘI thành lập."
     },
     {
-      id: "V1A-085",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC02",
-      relatedDocIds: ["DOC01"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định liên văn bản giữa Luật Tổ chức chính quyền địa phương số 72/2025/QH15 và Luật Viên chức số 129/2025/QH15 trong quản lý đơn vị sự nghiệp công lập tại tỉnh X:\n(I) HĐND tỉnh quyết định tổng biên chế cán bộ, công chức cấp xã và số lượng người làm việc hưởng lương từ NSNN trong các ĐVSNCL thuộc phạm vi quản lý của địa phương theo chỉ tiêu cấp có thẩm quyền giao.\n(II) UBND tỉnh quyết định số lượng Phó Chủ tịch UBND của từng ĐVHC cấp xã nhưng tổng số không vượt quá tổng số lượng tính theo khung của Chính phủ.\n(III) Chủ tịch UBND tỉnh quyết định bổ nhiệm, miễn nhiệm, điều động, cách chức, khen thưởng, kỷ luật người đứng đầu và cấp phó ĐVSNCL thuộc UBND tỉnh.\n(IV) Trong mô hình chính quyền 02 cấp, UBND cấp xã không được phép có đơn vị sự nghiệp công lập trực thuộc mà mọi ĐVSNCL đều phải gom về trực thuộc Sở chuyên môn cấp tỉnh.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I) và (IV).",
+      "id": "V1A-059",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 3 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, mục đích của việc phân loại đơn vị hành chính và cơ quan có thẩm quyền quy định chi tiết tiêu chí phân loại được xác định như thế nào?",
+      "options": [
+        "Làm cơ sở hoạch định chính sách KT-XH, xây dựng tổ chức bộ máy, chế độ cán bộ, công chức phù hợp từng loại đơn vị hành chính; tiêu chí do Chính phủ quy định.",
+        "Làm cơ sở xác định mức thuế suất địa phương và phân bổ số lượng đại biểu Quốc hội bầu tại địa bàn; các tiêu chí phân loại thực hiện theo thông tư hướng dẫn của Bộ Nội vụ.",
+        "Làm cơ sở phân bổ ngân sách dự phòng trung ương và xếp hạng chỉ số năng lực cạnh tranh cấp tỉnh; tiêu chí phân loại thực hiện theo nghị quyết riêng của Hội đồng nhân dân cấp tỉnh.",
+        "Làm cơ sở để chia tách lại địa giới hành chính cấp tỉnh và do Ủy ban Thường vụ Quốc hội ban hành nghị quyết quy định chi tiết các tiêu chí phân loại hằng năm."
+      ],
+      "answer": 0,
+      "citation": "Điều 3 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 1 Điều 3 nêu 03 cơ sở của phân loại ĐVHC: hoạch định chính sách phát triển KT-XH; xây dựng tổ chức bộ máy; chế độ, chính sách đối với cán bộ, công chức của CQĐP phù hợp từng loại ĐVHC. Khoản 2 Điều 3 quy định phân loại dựa trên quy mô dân số, diện tích tự nhiên, điều kiện phát triển KT-XH và yếu tố đặc thù nông thôn, đô thị, hải đảo theo quy định của Chính phủ.",
+      "distractorMap": {
+        "1": "Sai cả mục đích lẫn thẩm quyền ban hành tiêu chí phân loại ĐVHC tại Điều 3.",
+        "2": "Sai vì HĐND cấp tỉnh không có thẩm quyền quy định tiêu chí phân loại ĐVHC áp dụng chung.",
+        "3": "Sai vì UBTVQH quy định tiêu chuẩn ĐVHC (Điều 8), còn tiêu chí PHÂN LOẠI ĐVHC tại Khoản 2 Điều 3 do Chính phủ quy định."
+      },
+      "memoryTip": "Điều 3: Phân loại ĐVHC -> (1) Chính sách KT-XH, tổ chức bộ máy, chế độ CB-CC; (2) 4 tiêu chí (dân số, diện tích, KT-XH, đặc thù nông thôn/đô thị/hải đảo) theo quy định của CHÍNH PHỦ."
+    },
+    {
+      "id": "V1A-060",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về đơn vị hành chính và thẩm quyền điều chỉnh đơn vị hành chính theo Điều 1, Điều 3 và Điều 9 Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Xã là đơn vị hành chính ở nông thôn; phường là đơn vị hành chính ở đô thị; đặc khu là đơn vị hành chính ở một số hải đảo có vị trí quan trọng.\n(II) Phân loại đơn vị hành chính phải dựa trên quy mô dân số, diện tích tự nhiên, điều kiện phát triển kinh tế - xã hội và các yếu tố đặc thù ở nông thôn, đô thị, hải đảo theo quy định của Chính phủ.\n(III) Quốc hội quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới và đổi tên đơn vị hành chính cấp tỉnh.\n(IV) Chính phủ quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới và đổi tên đơn vị hành chính cấp xã theo đề nghị của Ủy ban nhân dân cấp tỉnh.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 3,
+      "citation": "Điều 1, Điều 3 và Điều 9 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "(I) đúng theo Khoản 1 Điều 1; (II) đúng theo Khoản 2 Điều 3; (III) đúng theo Khoản 1 Điều 9. (IV) sai vì Khoản 2 Điều 9 quy định Ủy ban Thường vụ Quốc hội (không phải Chính phủ) quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới và đổi tên đơn vị hành chính cấp xã.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) gán nhầm thẩm quyền của Ủy ban Thường vụ Quốc hội tại Khoản 2 Điều 9 sang cho Chính phủ.",
+        "1": "Sai vì bỏ sót nhận định đúng (II) về 04 tiêu chí phân loại ĐVHC tại Khoản 2 Điều 3 và chọn nhầm (IV).",
+        "2": "Sai vì bỏ sót nhận định đúng (I) về tính chất xã/phường/đặc khu tại Khoản 1 Điều 1 và chọn nhầm (IV)."
+      },
+      "memoryTip": "Điều 9: Thành lập/giải thể/nhập/chia/điều chỉnh địa giới/đổi tên ĐVHC -> Cấp tỉnh = QUỐC HỘI; Cấp xã = UBTVQH."
+    },
+    {
+      "id": "V1A-061",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tỉnh X xây dựng đề án nhập 02 xã ven biển với 01 phường nội thị để thành lập 01 phường mới, đồng thời đề xuất đổi tên tỉnh X thành tên gọi mới cho phù hợp định hướng phát triển vùng. Theo Điều 9 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, cơ quan nào có thẩm quyền quyết định đối với hai đề xuất này?",
+      "options": [
+        "Hội đồng nhân dân tỉnh X quyết định việc nhập các đơn vị hành chính cấp xã trực thuộc; còn Chính phủ quyết định việc đổi tên đơn vị hành chính cấp tỉnh X.",
+        "Ủy ban Thường vụ Quốc hội quyết định nhập đơn vị hành chính cấp xã; Quốc hội quyết định đổi tên đơn vị hành chính cấp tỉnh X.",
+        "Ủy ban Thường vụ Quốc hội có thẩm quyền quyết định cả việc nhập đơn vị hành chính cấp xã lẫn việc đổi tên đơn vị hành chính cấp tỉnh X theo đề nghị của Chính phủ.",
+        "Quốc hội có thẩm quyền quyết định cả hai nội dung trên vì việc nhập xã với phường làm thay đổi phân loại đô thị trong phạm vi quản lý của tỉnh X."
+      ],
+      "answer": 1,
+      "citation": "Khoản 1 và Khoản 2 Điều 9 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Điều 9 phân định dứt khoát thẩm quyền theo cấp hành chính: Khoản 1 giao Quốc hội quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới và đổi tên ĐVHC cấp tỉnh; Khoản 2 giao Ủy ban Thường vụ Quốc hội quyết định các nội dung này đối với ĐVHC cấp xã.",
+      "distractorMap": {
+        "0": "Sai vì HĐND tỉnh chỉ xem xét, cho ý kiến chứ không có thẩm quyền quyết định nhập ĐVHC cấp xã, và Chính phủ không có thẩm quyền đổi tên tỉnh.",
+        "2": "Sai vì đổi tên đơn vị hành chính cấp tỉnh thuộc thẩm quyền riêng của Quốc hội tại Khoản 1 Điều 9, không thuộc UBTVQH.",
+        "3": "Sai vì việc nhập, thành lập phường thuộc cấp xã thuộc thẩm quyền của Ủy ban Thường vụ Quốc hội theo Khoản 2 Điều 9."
+      },
+      "memoryTip": "Mẹo nhớ Điều 9: Cấp TỈNH (mọi biến động kể cả đổi tên) -> Quốc hội; Cấp XÃ (xã/phường/đặc khu) -> UBTVQH."
+    },
+    {
+      "id": "V1A-062",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Khoản 4 và Khoản 5 Điều 5 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, quy định về thời điểm tính nhiệm kỳ, rút ngắn hoặc kéo dài nhiệm kỳ và cơ chế giám sát, kiểm tra Hội đồng nhân dân được xác định chính xác như thế nào?",
+      "options": [
+        "Nhiệm kỳ 05 năm tính từ khai mạc kỳ họp thứ nhất khóa đó đến khóa mới; Quốc hội quyết định rút ngắn/kéo dài theo đề nghị UBTVQH; UBTVQH giám sát, Chính phủ kiểm tra thực hiện văn bản cấp trên.",
+        "Nhiệm kỳ 05 năm tính từ ngày 01 tháng 01 của năm bầu cử; Chính phủ quyết định kéo dài nhiệm kỳ trong trường hợp bất khả kháng; Quốc hội ban hành Quy chế làm việc mẫu của Hội đồng nhân dân các cấp.",
+        "Nhiệm kỳ 05 năm tính từ ngày công bố kết quả bầu cử chính thức; Ủy ban Thường vụ Quốc hội quyết định rút ngắn hoặc kéo dài nhiệm kỳ; Bộ Nội vụ hướng dẫn, kiểm tra Hội đồng nhân dân thực hiện văn bản cấp trên.",
+        "Nhiệm kỳ 05 năm tính từ ngày khai mạc kỳ họp thứ nhất; Chủ tịch nước quyết định rút ngắn hoặc kéo dài nhiệm kỳ; Ủy ban Thường vụ Quốc hội vừa giám sát vừa trực tiếp thanh tra hành chính Hội đồng nhân dân."
+      ],
+      "answer": 0,
+      "citation": "Khoản 4 và Khoản 5 Điều 5 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 4 Điều 5: nhiệm kỳ mỗi khóa HĐND là 05 năm kể từ ngày khai mạc kỳ họp thứ nhất khóa đó đến ngày khai mạc kỳ họp thứ nhất khóa mới; Quốc hội quyết định rút ngắn/kéo dài theo đề nghị của UBTVQH. Khoản 5 Điều 5: UBTVQH giám sát, hướng dẫn hoạt động và ban hành Quy chế làm việc mẫu của HĐND; Chính phủ hướng dẫn, kiểm tra HĐND thực hiện văn bản của CQNN cấp trên và tạo điều kiện cho HĐND.",
+      "distractorMap": {
+        "1": "Sai về mốc tính nhiệm kỳ, chủ thể kéo dài nhiệm kỳ và chủ thể ban hành Quy chế làm việc mẫu của HĐND (là UBTVQH).",
+        "2": "Sai ở cả 3 điểm: mốc tính là ngày khai mạc kỳ họp thứ nhất, Quốc hội mới có quyền rút ngắn/kéo dài nhiệm kỳ, và Chính phủ (không phải Bộ Nội vụ) kiểm tra thực hiện văn bản cấp trên.",
+        "3": "Sai vì Chủ tịch nước không quyết định rút ngắn/kéo dài nhiệm kỳ HĐND và Luật không dùng thẩm quyền thanh tra hành chính của UBTVQH đối với HĐND."
+      },
+      "memoryTip": "Khoản 4-5 Điều 5: Nhiệm kỳ 5 năm (khai mạc kỳ 1 -> khai mạc kỳ 1 mới); Quốc hội rút ngắn/kéo dài theo đề nghị UBTVQH; UBTVQH giám sát + QCLV mẫu; Chính phủ kiểm tra thực hiện VB cấp trên."
+    },
+    {
+      "id": "V1A-063",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về vị trí, tính chất và trách nhiệm của Hội đồng nhân dân và Ủy ban nhân dân theo Điều 5 và Điều 6 Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, chịu trách nhiệm trước Nhân dân địa phương và cơ quan nhà nước cấp trên.\n(II) Đại biểu Hội đồng nhân dân chịu trách nhiệm trước cử tri địa phương và trước Hội đồng nhân dân về việc thực hiện nhiệm vụ, quyền hạn đại biểu của mình.\n(III) Ủy ban nhân dân ở cấp chính quyền địa phương chịu trách nhiệm trước Nhân dân địa phương, Hội đồng nhân dân cùng cấp và cơ quan hành chính nhà nước cấp trên.\n(IV) Khi Hội đồng nhân dân hết nhiệm kỳ, Ủy ban nhân dân đương nhiên chấm dứt toàn bộ hoạt động và bàn giao quyền điều hành tạm thời cho Thường trực Hội đồng nhân dân cho đến khi có khóa mới.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
         "(II), (III) và (IV).",
         "(I), (II) và (III).",
-        "(I), (II), (III) và (IV)."
+        "(I), (III) và (IV)."
       ],
-      answer: 2,
-      citation: "Điểm a Khoản 2 Điều 15, Khoản 8 Điều 16, Khoản 13 Điều 17 và Khoản 5 Điều 22 Luật số 72/2025/QH15",
-      explanation: "(I) Đúng theo Điểm a K2 Điều 15; (II) Đúng theo K8 Điều 16; (III) Đúng theo K13 Điều 17; (IV) Sai hoàn toàn vì K5 Điều 22 Luật 72/2025 (và cả Điều 2 NĐ 232, NĐ 233/2026) khẳng định rõ UBND cấp xã có ĐVSNCL thuộc UBND cấp mình và có quyền thành lập, tổ chức lại, giải thể ĐVSNCL đó theo quy định của pháp luật!",
-      distractorMap: {
-        0: "Sai vì nhận định (IV) trái với Khoản 5 Điều 22 Luật 72/2025 và Điểm b Khoản 1 Điều 2 NĐ 232/2026.",
-        1: "Sai vì chứa nhận định (IV) sai và bỏ sót nhận định (I).",
-        3: "Sai vì UBND cấp xã VẪN CÓ đơn vị sự nghiệp công lập trực thuộc (như trường học, trạm dịch vụ tổng hợp ở cấp xã)."
+      "answer": 2,
+      "citation": "Khoản 1, Khoản 2 Điều 5 và Khoản 1, Khoản 2 Điều 6 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "(I) đúng theo Khoản 1 Điều 5; (II) đúng theo Khoản 2 Điều 5; (III) đúng theo Khoản 1 Điều 6. (IV) sai vì Khoản 2 Điều 6 quy định rõ: khi Hội đồng nhân dân hết nhiệm kỳ, Ủy ban nhân dân TIẾP TỤC làm nhiệm vụ cho đến khi Hội đồng nhân dân khóa mới bầu ra Ủy ban nhân dân khóa mới.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) trái Khoản 2 Điều 6: UBND tiếp tục làm nhiệm vụ cho đến khi HĐND khóa mới bầu ra UBND khóa mới để bảo đảm quản lý liên tục.",
+        "1": "Sai vì bỏ sót nhận định đúng (I) tại Khoản 1 Điều 5 và chọn nhầm nhận định sai (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (II) tại Khoản 2 Điều 5 và chọn nhầm nhận định sai (IV)."
       },
-      memoryTip: "Cấp xã CÓ ĐVSNCL trực thuộc (Khoản 5 Điều 22 Luật 72/2025 + Phụ lục II Mục XIII NĐ 232 'Dịch vụ tổng hợp ở cấp xã'!)."
+      "memoryTip": "Khoản 2 Điều 6: HĐND hết nhiệm kỳ -> UBND TIẾP TỤC làm nhiệm vụ đến khi HĐND khóa mới bầu ra UBND khóa mới."
     },
     {
-      id: "V1A-086",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Điều 2 Nghị định số 27/2026/NĐ-CP quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, đối tượng nào sau đây KHÔNG thuộc phạm vi áp dụng của Nghị định này?",
-      options: [
-        "Viên chức làm việc tại đơn vị sự nghiệp công lập thuộc Kiểm toán nhà nước và Tòa án nhân dân tối cao.",
-        "Cơ quan, tổ chức, người làm việc trong Quân đội nhân dân, Công an nhân dân và tổ chức cơ yếu.",
+      "id": "V1A-064",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 16 Luật Tổ chức chính quyền địa phương số 72/2025/QH15 về nhiệm vụ, quyền hạn của Ủy ban nhân dân tỉnh, nội dung nào sau đây KHÔNG thuộc thẩm quyền quyết định của tập thể Ủy ban nhân dân tỉnh?",
+      "options": [
+        "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan chuyên môn, tổ chức hành chính khác thuộc Ủy ban nhân dân cấp mình.",
+        "Quyết định thành lập, tổ chức lại, thay đổi tên gọi, giải thể cơ quan chuyên môn, tổ chức hành chính khác thuộc Ủy ban nhân dân tỉnh.",
+        "Quyết định thành lập, tổ chức lại, thay đổi tên gọi, giải thể, quy định tổ chức bộ máy, nhiệm vụ, quyền hạn của đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp mình.",
+        "Quyết định số lượng Phó Chủ tịch Ủy ban nhân dân của từng đơn vị hành chính cấp xã bảo đảm tổng số không vượt quá khung quy định của Chính phủ."
+      ],
+      "answer": 1,
+      "citation": "Khoản 1, Khoản 6 và Khoản 8 Điều 16 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Chú ý ranh giới tinh tế tại Khoản 1 và Khoản 6 Điều 16: Đối với cơ quan chuyên môn, tổ chức hành chính khác thuộc UBND tỉnh, UBND tỉnh chỉ xây dựng trình HĐND cùng cấp quyết định thành lập/tổ chức lại/thay đổi tên gọi/giải thể (K1 Đ16 dẫn chiếu Đ15 K2c) và tự mình quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức (K6 Đ16); còn đối với ĐVSNCL thuộc UBND tỉnh thì UBND tỉnh mới trực tiếp quyết định thành lập, tổ chức lại, giải thể (K6 Đ16). Khoản 8 Đ16 giao UBND tỉnh quyết định số lượng PCT UBND từng ĐVHC cấp xã.",
+      "distractorMap": {
+        "0": "Thuộc thẩm quyền trực tiếp của UBND tỉnh theo vế đầu Khoản 6 Điều 16 Luật 72/2025/QH15.",
+        "2": "Thuộc thẩm quyền trực tiếp của UBND tỉnh theo vế hai Khoản 6 Điều 16 Luật 72/2025/QH15.",
+        "3": "Thuộc thẩm quyền trực tiếp của UBND tỉnh theo Khoản 8 Điều 16 Luật 72/2025/QH15."
+      },
+      "memoryTip": "Cạm bẫy Khoản 6 Điều 16: CQ chuyên môn thuộc UBND tỉnh -> HĐND thành lập, UBND tỉnh quy định CN-NV-CCTC; ĐVSNCL thuộc UBND tỉnh -> UBND tỉnh vừa thành lập vừa quy định tổ chức bộ máy!"
+    },
+    {
+      "id": "V1A-065",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tỉnh X dự kiến thành lập mới một Trung tâm Khoa học, Công nghệ và Đổi mới sáng tạo (đơn vị sự nghiệp công lập trực thuộc Ủy ban nhân dân tỉnh X) và đồng thời sửa đổi quy định về chức năng, nhiệm vụ, cơ cấu tổ chức của Sở KH&CN tỉnh X (cơ quan chuyên môn thuộc UBND tỉnh). Theo Khoản 6 Điều 16 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, thẩm quyền thực hiện hai việc này thuộc về chủ thể nào?",
+      "options": [
+        "Ủy ban nhân dân tỉnh X chỉ được lập đề án trình Chính phủ quyết định thành lập Trung tâm trực thuộc tỉnh, còn Bộ KH&CN ban hành quyết định quy định chức năng, nhiệm vụ của Sở KH&CN tỉnh X.",
+        "Ủy ban nhân dân tỉnh X quyết định thành lập, tổ chức bộ máy của Trung tâm trực thuộc tỉnh và quy định chức năng, nhiệm vụ, cơ cấu tổ chức của Sở KH&CN.",
+        "Hội đồng nhân dân tỉnh X quyết định cả việc thành lập Trung tâm sự nghiệp công lập trực thuộc UBND tỉnh lẫn việc ban hành quy định chức năng, nhiệm vụ cụ thể của Sở KH&CN tỉnh X.",
+        "Chủ tịch Ủy ban nhân dân tỉnh X cá nhân ký quyết định thành lập Trung tâm sự nghiệp công lập, còn Hội đồng nhân dân tỉnh X ban hành nghị quyết quy định chức năng, nhiệm vụ của Sở KH&CN."
+      ],
+      "answer": 1,
+      "citation": "Khoản 6 Điều 16 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 6 Điều 16 giao trực tiếp cho Ủy ban nhân dân tỉnh cả hai thẩm quyền: (1) Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan chuyên môn (như Sở KH&CN), tổ chức hành chính khác thuộc UBND cấp mình; (2) Quyết định thành lập, tổ chức lại, thay đổi tên gọi, giải thể, quy định tổ chức bộ máy, nhiệm vụ, quyền hạn của ĐVSNCL thuộc UBND cấp mình.",
+      "distractorMap": {
+        "0": "Sai vì cả hai thẩm quyền này đã được luật hóa trực tiếp cho Ủy ban nhân dân tỉnh tại Khoản 6 Điều 16.",
+        "2": "Sai vì HĐND tỉnh chỉ quyết định thành lập/giải thể cơ quan chuyên môn (Sở), không quyết định thành lập ĐVSNCL thuộc UBND tỉnh và không quy định chi tiết CN-NV của Sở.",
+        "3": "Sai vì thẩm quyền tại Khoản 6 Điều 16 thuộc về tập thể Ủy ban nhân dân tỉnh, không phải cá nhân Chủ tịch UBND tỉnh hay HĐND tỉnh."
+      },
+      "memoryTip": "Khoản 6 Điều 16: UBND tỉnh = Quy định CN-NV-CCTC của Sở (CQCM) + Quyết định thành lập/tổ chức lại/giải thể & tổ chức bộ máy của ĐVSNCL thuộc UBND tỉnh."
+    },
+    {
+      "id": "V1A-066",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Khoản 8 và Khoản 11 Điều 16 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, cơ chế phân quyền linh hoạt mới của Ủy ban nhân dân tỉnh đối với chính quyền địa phương cấp xã được thể hiện ở nội dung nào?",
+      "options": [
+        "Ủy ban nhân dân tỉnh không được ủy quyền trực tiếp cho Chủ tịch Ủy ban nhân dân cấp xã mà chỉ được thực hiện phân cấp thông qua trung gian là các cơ quan chuyên môn thuộc UBND cấp tỉnh.",
+        "Ủy ban nhân dân tỉnh được tự do quyết định tăng thêm số lượng Phó Chủ tịch Ủy ban nhân dân cấp xã vượt khung quy định của Chính phủ nếu nguồn thu ngân sách địa phương tự bảo đảm chi trả.",
+        "Quyết định số lượng Phó Chủ tịch UBND từng đơn vị cấp xã nhưng tổng số không vượt khung Chính phủ quy định; đẩy mạnh phân cấp, ủy quyền cho UBND, Chủ tịch UBND cấp xã.",
+        "Ủy ban nhân dân tỉnh quyết định trực tiếp cơ cấu, số lượng đại biểu Hội đồng nhân dân cấp xã và ban hành Quy chế làm việc mẫu áp dụng thống nhất cho Hội đồng nhân dân cấp xã."
+      ],
+      "answer": 2,
+      "citation": "Khoản 8 và Khoản 11 Điều 16 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 8 Điều 16 giao UBND tỉnh quyền điều tiết linh hoạt số lượng PCT UBND từng ĐVHC cấp xã trong giới hạn tổng số theo khung quy định của Chính phủ; Khoản 11 Điều 16 quy định đẩy mạnh phân cấp, ủy quyền nhiệm vụ, quyền hạn của UBND tỉnh cho UBND, Chủ tịch UBND cấp xã.",
+      "distractorMap": {
+        "0": "Sai vì mô hình 02 cấp tại Khoản 11 Điều 16 cho phép UBND tỉnh phân cấp, ủy quyền trực tiếp cho UBND và Chủ tịch UBND cấp xã.",
+        "1": "Sai vì Khoản 8 Điều 16 đặt trần cứng: tổng số lượng PCT UBND cấp xã của địa phương KHÔNG được vượt quá tổng số tính theo khung quy định của Chính phủ.",
+        "3": "Sai vì UBND tỉnh không có thẩm quyền quyết định cơ cấu đại biểu hay ban hành Quy chế làm việc mẫu của HĐND cấp xã (thuộc UBTVQH)."
+      },
+      "memoryTip": "Khoản 8 Điều 16: UBND tỉnh linh hoạt số PCT từng xã/phường/đặc khu nhưng TỔNG SỐ toàn tỉnh không vượt khung Chính phủ."
+    },
+    {
+      "id": "V1A-067",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại tỉnh X, Hội đồng nhân dân xã A ban hành một nghị quyết trái pháp luật về thu phí sử dụng hạ tầng số trên địa bàn, trong khi Chủ tịch UBND xã B ban hành một quyết định hành chính trái pháp luật về xử phạt vi phạm hành chính. Theo Khoản 19 và Khoản 20 Điều 17 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, Chủ tịch Ủy ban nhân dân tỉnh X có thẩm quyền xử lý hai văn bản trái pháp luật này như thế nào?",
+      "options": [
+        "Chủ tịch UBND tỉnh X phải trình tập thể UBND tỉnh biểu quyết bãi bỏ quyết định của Chủ tịch UBND xã B, đồng thời cá nhân Chủ tịch UBND tỉnh tự bãi bỏ nghị quyết của HĐND xã A.",
+        "Chủ tịch UBND tỉnh X trực tiếp ra quyết định bãi bỏ toàn bộ cả nghị quyết trái pháp luật của HĐND xã A lẫn quyết định hành chính trái pháp luật của Chủ tịch UBND xã B.",
+        "Chủ tịch UBND tỉnh X chỉ có quyền tạm đình chỉ việc thi hành đối với cả hai văn bản trên, còn thẩm quyền bãi bỏ cả hai văn bản trái pháp luật đều thuộc về Thủ tướng Chính phủ.",
+        "Đình chỉ thi hành và bãi bỏ quyết định trái pháp luật của Chủ tịch UBND xã B; còn với nghị quyết của HĐND xã A chỉ đình chỉ thi hành, báo cáo UBND tỉnh đề nghị HĐND tỉnh bãi bỏ."
+      ],
+      "answer": 3,
+      "citation": "Khoản 19 và Khoản 20 Điều 17 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 19 Điều 17 cho phép Chủ tịch UBND tỉnh đình chỉ việc thi hành VÀ bãi bỏ một phần hoặc toàn bộ văn bản trái PL của cơ quan chuyên môn thuộc UBND tỉnh và của UBND, Chủ tịch UBND cấp xã. Riêng với văn bản trái PL của HĐND cấp xã (cơ quan quyền lực nhà nước ở cấp xã), Khoản 20 Điều 17 chỉ cho phép Chủ tịch UBND tỉnh ĐÌNH CHỈ việc thi hành, báo cáo UBND cấp mình để đề nghị HĐND cùng cấp bãi bỏ.",
+      "distractorMap": {
+        "0": "Sai vì đã đảo ngược hoàn toàn ranh giới thẩm quyền giữa Khoản 19 và Khoản 20 Điều 17.",
+        "1": "Sai vì Chủ tịch UBND tỉnh KHÔNG có quyền tự bãi bỏ văn bản của HĐND cấp xã; thẩm quyền bãi bỏ thuộc HĐND cấp tỉnh.",
+        "2": "Sai vì Chủ tịch UBND tỉnh có quyền tự bãi bỏ văn bản trái pháp luật của Chủ tịch UBND cấp xã theo Khoản 19 Điều 17, không cần trình Thủ tướng."
+      },
+      "memoryTip": "Ranh giới Khoản 19 vs 20 Điều 17: Chủ tịch UBND tỉnh với VB trái PL của CQCM/UBND/CT UBND xã = Đình chỉ + BÃI BỎ; với HĐND xã = CHỈ ĐÌNH CHỈ -> báo cáo UBND đề nghị HĐND tỉnh bãi bỏ."
+    },
+    {
+      "id": "V1A-068",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về thẩm quyền công tác cán bộ và ứng dụng chuyển đổi số của Chủ tịch Ủy ban nhân dân tỉnh theo Điều 17 Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Chủ tịch UBND tỉnh chịu trách nhiệm thực hiện hiệu quả ứng dụng công nghệ thông tin, chuyển đổi số trong hoạt động của chính quyền địa phương cấp mình và cấp xã trong giải quyết thủ tục hành chính và cung ứng dịch vụ công.\n(II) Chủ tịch UBND tỉnh quyết định bổ nhiệm, miễn nhiệm, điều động, cách chức, khen thưởng, kỷ luật người đứng đầu, cấp phó của người đứng đầu cơ quan chuyên môn và đơn vị sự nghiệp công lập thuộc UBND cấp mình.\n(III) Chủ tịch UBND tỉnh có thẩm quyền phê chuẩn kết quả bầu, miễn nhiệm, bãi nhiệm và quyết định điều động, cách chức, giao quyền Chủ tịch UBND cấp xã.\n(IV) Chủ tịch UBND tỉnh chỉ có thẩm quyền tạm đình chỉ công tác đối với Chủ tịch UBND cấp xã, không có thẩm quyền tạm đình chỉ công tác đối với Phó Chủ tịch UBND cấp mình.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 3,
+      "citation": "Khoản 3, Khoản 13 và Khoản 17 Điều 17 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "(I) đúng theo Khoản 3 Điều 17; (II) đúng theo Khoản 13 Điều 17; (III) đúng theo Khoản 17 Điều 17. (IV) sai vì Khoản 17 Điều 17 quy định rõ Chủ tịch UBND tỉnh có thẩm quyền quyết định tạm đình chỉ công tác đối với CẢ Phó Chủ tịch UBND cấp mình VÀ Chủ tịch UBND cấp xã.",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (II) tại Khoản 13 Điều 17 và chọn nhầm nhận định sai (IV).",
+        "1": "Sai vì nhận định (IV) trái Khoản 17 Điều 17: Chủ tịch UBND tỉnh có thẩm quyền tạm đình chỉ công tác đối với cả Phó Chủ tịch UBND cấp mình.",
+        "2": "Sai vì bỏ sót nhận định đúng (I) về trách nhiệm CNTT/CĐS tại Khoản 3 Điều 17 và chọn nhầm (IV)."
+      },
+      "memoryTip": "Khoản 17 Điều 17: Chủ tịch UBND tỉnh tạm đình chỉ công tác được cả PHÓ CHỦ TỊCH UBND CẤP MÌNH lẫn Chủ tịch UBND cấp xã!"
+    },
+    {
+      "id": "V1A-069",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 39 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, cơ cấu tổ chức của Ủy ban nhân dân và phương thức tổ chức bộ máy tham mưu ở Ủy ban nhân dân cấp xã được quy định như thế nào?",
+      "options": [
+        "Gồm Chủ tịch, Phó Chủ tịch, Ủy viên; UBND cấp xã căn cứ dân số, diện tích, KT-XH và đặc thù được tổ chức cơ quan chuyên môn, tổ chức hành chính khác hoặc bố trí công chức chuyên môn.",
+        "Ủy ban nhân dân gồm Chủ tịch, Phó Chủ tịch và Ủy viên; khung số lượng cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh và cấp xã do Hội đồng nhân dân cấp tỉnh tự ấn định theo ngân sách.",
+        "Ủy ban nhân dân chỉ gồm Chủ tịch và các Phó Chủ tịch, không còn cơ cấu Ủy viên; Ủy ban nhân dân cấp xã chỉ bố trí công chức chuyên môn đơn lẻ và không được thành lập cơ quan chuyên môn.",
+        "Ủy ban nhân dân gồm Chủ tịch, Phó Chủ tịch và Ủy viên; Ủy ban nhân dân cấp xã bắt buộc thành lập đủ 10 phòng chuyên môn giống nhau trên phạm vi toàn quốc theo quy định của Bộ Nội vụ."
+      ],
+      "answer": 0,
+      "citation": "Điều 39 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Điều 39 quy định: K1 UBND gồm Chủ tịch, Phó Chủ tịch và Ủy viên; K3 căn cứ quy mô dân số, diện tích tự nhiên, điều kiện KT-XH và yếu tố đặc thù nông thôn, đô thị, hải đảo, UBND cấp xã được tổ chức cơ quan chuyên môn, tổ chức hành chính khác HOẶC bố trí các công chức chuyên môn tham mưu theo quy định của Chính phủ; K4 Chính phủ quy định khung số lượng PCT, số lượng & cơ cấu Ủy viên, khung số lượng cơ quan chuyên môn cấp tỉnh và cấp xã.",
+      "distractorMap": {
+        "1": "Sai vì thẩm quyền quy định khung số lượng cơ quan chuyên môn thuộc UBND cấp tỉnh và cấp xã thuộc về Chính phủ theo Khoản 4 Điều 39.",
+        "2": "Sai ở cả hai vế: UBND vẫn có cơ cấu Ủy viên (K1) và UBND cấp xã vẫn được tổ chức cơ quan chuyên môn, tổ chức HC khác (K3).",
+        "3": "Sai vì Luật không áp đặt cứng 10 phòng chuyên môn giống nhau ở mọi cấp xã mà cho phép linh hoạt lập cơ quan chuyên môn/tổ chức HC khác hoặc bố trí công chức chuyên môn."
+      },
+      "memoryTip": "Điều 39: UBND = Chủ tịch + PCT + Ủy viên; Cấp xã = lập CQ chuyên môn/tổ chức HC khác HOẶC bố trí công chức chuyên môn; Chính phủ định khung."
+    },
+    {
+      "id": "V1A-070",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với cơ cấu bộ máy trước mô hình chính quyền địa phương 02 cấp, Khoản 3 và Khoản 4 Điều 39 Luật Tổ chức chính quyền địa phương số 72/2025/QH15 mang lại thay đổi cấu trúc quan trọng nào tại Ủy ban nhân dân cấp xã?",
+      "options": [
+        "Giữ nguyên cơ chế tổ chức cũ theo đó cấp xã chỉ bố trí công chức chuyên môn đơn lẻ và không được thành lập bất kỳ cơ quan chuyên môn hay tổ chức hành chính trực thuộc nào.",
+        "Cho phép UBND cấp xã tổ chức cơ quan chuyên môn, tổ chức hành chính khác hoặc bố trí công chức chuyên môn phù hợp đặc thù nông thôn, đô thị, hải đảo theo quy định Chính phủ.",
+        "Chuyển toàn bộ các sở chuyên môn thuộc Ủy ban nhân dân cấp tỉnh xuống đặt trực thuộc trực tiếp Ủy ban nhân dân cấp xã để thực hiện phân cấp quản lý triệt để tại cơ sở.",
+        "Giao Thủ tướng Chính phủ trực tiếp phê chuẩn kết quả Hội đồng nhân dân cấp xã bầu, miễn nhiệm, bãi nhiệm Chủ tịch và Phó Chủ tịch Ủy ban nhân dân cấp xã trên phạm vi cả nước."
+      ],
+      "answer": 1,
+      "citation": "Khoản 3 và Khoản 4 Điều 39 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khi bỏ cấp huyện theo mô hình 02 cấp, Khoản 3 Điều 39 lần đầu cho phép UBND cấp xã căn cứ dân số, diện tích, KT-XH và đặc thù nông thôn/đô thị/hải đảo được tổ chức các cơ quan chuyên môn, tổ chức hành chính khác hoặc bố trí công chức chuyên môn theo quy định của Chính phủ (K4).",
+      "distractorMap": {
+        "0": "Sai vì đó là thực trạng cũ trước Luật 72/2025; Khoản 3 Điều 39 đã mở cơ chế tổ chức cơ quan chuyên môn, tổ chức hành chính khác ngay tại UBND cấp xã.",
+        "2": "Sai vì theo Khoản 2 Điều 39, UBND cấp tỉnh vẫn tổ chức các cơ quan chuyên môn cấp tỉnh (các Sở) để tham mưu quản lý nhà nước ở địa phương.",
+        "3": "Sai vì kết quả bầu Chủ tịch, Phó Chủ tịch UBND cấp xã do Chủ tịch UBND cấp tỉnh phê chuẩn theo Khoản 17 Điều 17."
+      },
+      "memoryTip": "Đổi mới Khoản 3 Điều 39: Mô hình 02 cấp -> UBND cấp xã được tổ chức cơ quan chuyên môn, tổ chức HC khác hoặc bố trí công chức chuyên môn theo đặc thù."
+    },
+    {
+      "id": "V1A-071",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, chế độ họp thường kỳ và các trường hợp họp chuyên đề hoặc họp đột xuất của Ủy ban nhân dân được quy định chính xác như thế nào?",
+      "options": [
+        "Họp thường kỳ mỗi quý 01 lần; họp chuyên đề hoặc đột xuất khi Chủ tịch UBND quyết định hoặc khi có yêu cầu bằng văn bản của ít nhất một nửa tổng số thành viên UBND.",
+        "Họp thường kỳ mỗi tháng 02 lần vào đầu và giữa tháng; họp chuyên đề theo yêu cầu của Chủ tịch Hội đồng nhân dân cùng cấp hoặc ít nhất một phần tư tổng số thành viên UBND.",
+        "Họp thường kỳ mỗi tháng 01 lần; họp chuyên đề/đột xuất khi Chủ tịch UBND quyết định, theo yêu cầu Thủ tướng (cấp tỉnh)/Chủ tịch UBND tỉnh (cấp xã) hoặc ít nhất 1/3 thành viên UBND.",
+        "Họp thường kỳ mỗi tháng 01 lần; họp chuyên đề hoặc đột xuất chỉ do Chủ tịch UBND quyết định hoặc theo yêu cầu kiểm tra của Bộ trưởng Bộ Nội vụ đối với UBND cấp tỉnh."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 1 Điều 40 quy định UBND họp thường kỳ mỗi tháng 01 lần và họp chuyên đề/giải quyết công việc phát sinh đột xuất trong 03 trường hợp: (a) do Chủ tịch UBND quyết định; (b) theo yêu cầu của Chủ tịch UBND cấp tỉnh (đối với UBND cấp xã) và của Thủ tướng Chính phủ (đối với UBND cấp tỉnh); (c) theo yêu cầu của ít nhất 1/3 tổng số thành viên UBND.",
+      "distractorMap": {
+        "0": "Sai cả chu kỳ họp thường kỳ (mỗi tháng 01 lần, không phải mỗi quý) lẫn tỷ lệ yêu cầu của thành viên (ít nhất 1/3, không phải 1/2).",
+        "1": "Sai chu kỳ (mỗi tháng 01 lần, không phải 02 lần), sai chủ thể yêu cầu và sai tỷ lệ thành viên (1/3 chứ không phải 1/4).",
+        "3": "Sai vì đối với UBND cấp tỉnh là theo yêu cầu của Thủ tướng Chính phủ (không phải Bộ trưởng Bộ Nội vụ) và còn có trường hợp ≥ 1/3 thành viên yêu cầu."
+      },
+      "memoryTip": "Khoản 1 Điều 40: Họp thường kỳ = 1 lần/tháng; Họp chuyên đề/đột xuất = (a) Chủ tịch QĐ; (b) Thủ tướng (cấp tỉnh) / CT UBND tỉnh (cấp xã); (c) ≥ 1/3 tổng thành viên."
+    },
+    {
+      "id": "V1A-072",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại phiên họp thường kỳ của Ủy ban nhân dân tỉnh X gồm 18 thành viên (đủ 18/18 người tham dự biểu quyết) về phương án điều chỉnh dự toán ngân sách địa phương, kết quả biểu quyết có 09 phiếu tán thành (trong đó có phiếu của Chủ tịch UBND tỉnh X) và 09 phiếu không tán thành. Theo Khoản 3 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, phương án này có được thông qua hay không?",
+      "options": [
+        "Được thông qua vì khi biểu quyết ngang nhau (09/09) thì thực hiện theo ý kiến mà Chủ tịch UBND tỉnh X đã biểu quyết.",
+        "Chỉ được thông qua nếu Chủ tịch UBND tỉnh X tổ chức lấy phiếu ý kiến lại bằng văn bản và đạt tối thiểu hai phần ba tổng số thành viên UBND biểu quyết tán thành.",
+        "Phải tạm hoãn phiên họp để trình Chủ tịch Hội đồng nhân dân tỉnh X tham gia bỏ phiếu quyết định lần cuối đối với phương án điều chỉnh ngân sách đang ngang phiếu.",
+        "Không được thông qua vì Khoản 3 Điều 40 bắt buộc tuyệt đối phải đạt từ 10/18 phiếu tán thành trở lên trong mọi trường hợp, không có ngoại lệ khi biểu quyết ngang nhau."
+      ],
+      "answer": 0,
+      "citation": "Khoản 3 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 3 Điều 40 quy định quyết định của UBND phải được quá nửa tổng số thành viên UBND biểu quyết tán thành; tuy nhiên trong trường hợp biểu quyết ngang nhau thì thực hiện theo ý kiến mà Chủ tịch UBND đã biểu quyết. Vì Chủ tịch UBND tỉnh X tán thành trong thế ngang phiếu 9–9 nên phương án được thực hiện theo ý kiến Chủ tịch UBND.",
+      "distractorMap": {
+        "1": "Sai vì Luật không đòi hỏi tỷ lệ 2/3 hay tổ chức lấy phiếu lại khi biểu quyết ngang nhau đã có phiếu của Chủ tịch UBND.",
+        "2": "Sai vì Chủ tịch HĐND không tham gia biểu quyết phá thế ngang phiếu trong phiên họp của tập thể UBND.",
+        "3": "Sai vì đã bỏ qua quy tắc phá thế cân bằng tại câu thứ hai Khoản 3 Điều 40: biểu quyết ngang nhau -> theo ý kiến Chủ tịch UBND đã biểu quyết."
+      },
+      "memoryTip": "Khoản 3 Điều 40: Quá nửa tổng thành viên tán thành; NGANG NHAU -> theo ý kiến Chủ tịch UBND đã biểu quyết."
+    },
+    {
+      "id": "V1A-073",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về những vấn đề Ủy ban nhân dân phải thảo luận tập thể và quyết định theo Khoản 2 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Dự thảo nghị quyết của Hội đồng nhân dân, dự thảo quyết định của Ủy ban nhân dân theo quy định của Luật Ban hành văn bản quy phạm pháp luật.\n(II) Kế hoạch phát triển kinh tế - xã hội 05 năm và hằng năm; kế hoạch đầu tư công; dự toán, phân bổ, điều chỉnh dự toán và quyết toán ngân sách nhà nước.\n(III) Riêng Ủy ban nhân dân cấp tỉnh còn thảo luận và quyết định chiến lược, cơ chế, chính sách, các loại quy hoạch, kế hoạch tài chính 05 năm và kế hoạch tài chính - ngân sách nhà nước 03 năm của tỉnh, thành phố để báo cáo cấp có thẩm quyền.\n(IV) Quyết định bổ nhiệm, điều động, kỷ luật từng công chức, viên chức làm việc tại các phòng chuyên môn thuộc sở.\nTổ hợp nội dung nào ĐÚNG theo Khoản 2 Điều 40?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(I), (II) và (III).",
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV)."
+      ],
+      "answer": 1,
+      "citation": "Khoản 2 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "(I) đúng theo Điểm a Khoản 2 Điều 40; (II) đúng theo đoạn 1 Điểm b Khoản 2 Điều 40; (III) đúng theo đoạn 2 Điểm b Khoản 2 Điều 40. (IV) sai vì công tác bổ nhiệm, điều động, kỷ luật cá nhân CC, VC không thuộc danh mục thảo luận tập thể của UBND tại Khoản 2 Điều 40 (thẩm quyền nhân sự thuộc Chủ tịch UBND hoặc thủ trưởng cơ quan chuyên môn theo phân cấp).",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) không thuộc danh mục 06 nhóm vấn đề thảo luận tập thể của UBND tại Khoản 2 Điều 40.",
+        "2": "Sai vì bỏ sót nhận định đúng (I) về dự thảo VBQPPL tại Điểm a Khoản 2 Điều 40 và chọn nhầm (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (II) về kế hoạch KT-XH và ngân sách tại Điểm b Khoản 2 Điều 40 và chọn nhầm (IV)."
+      },
+      "memoryTip": "Khoản 2 Điều 40 (6 nhóm tập thể UBND quyết định — CT UBND KHÔNG được thay mặt): (a) Dự thảo VBQPPL; (b) KH KT-XH/ĐTC/NS (cấp tỉnh thêm tài chính 5 năm & TC-NS 3 năm); (c) Báo cáo KT-XH; (d) Cơ cấu UBND/CQCM/ĐVHC; (đ) CTCT năm/QCLV; (e) Chủ tịch hoặc ≥1/3 yêu cầu."
+    },
+    {
+      "id": "V1A-074",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về trách nhiệm của Chủ tịch, Phó Chủ tịch và Ủy viên Ủy ban nhân dân theo Điều 17 và Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15:\n(I) Chủ tịch UBND tỉnh được thay mặt UBND cấp mình quyết định những vấn đề thuộc thẩm quyền của UBND, trừ các nội dung thảo luận tập thể tại Khoản 2 Điều 40, và phải báo cáo UBND tại phiên họp gần nhất.\n(II) Phó Chủ tịch UBND chịu trách nhiệm cá nhân trước Chủ tịch UBND và trước pháp luật về các quyết định thuộc lĩnh vực, địa bàn, phạm vi quyền hạn được phân công.\n(III) Khi Chủ tịch UBND vắng mặt, tập thể các Phó Chủ tịch UBND tự họp bầu luân phiên một người điều hành mà không cần sự phân công của Chủ tịch UBND.\n(IV) Ủy viên UBND cùng tập thể UBND quyết định và liên đới chịu trách nhiệm về các vấn đề thảo luận tập thể quy định tại Khoản 2 Điều 40.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(I), (II) và (IV).",
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV)."
+      ],
+      "answer": 1,
+      "citation": "Khoản 21 Điều 17; Khoản 4 và Khoản 5 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "(I) đúng theo Khoản 21 Điều 17; (II) đúng theo đoạn 1 Khoản 4 Điều 40; (IV) đúng theo Khoản 5 Điều 40. (III) sai vì đoạn 2 Khoản 4 Điều 40 quy định khi Chủ tịch UBND vắng mặt thì 01 Phó Chủ tịch UBND được CHỦ TỊCH UBND PHÂN CÔNG thay mặt Chủ tịch UBND lãnh đạo công tác của UBND.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (III) trái đoạn 2 Khoản 4 Điều 40 (do Chủ tịch UBND phân công 01 PCT thay mặt, không phải các PCT tự bầu luân phiên), đồng thời bỏ sót ý đúng (IV).",
+        "2": "Sai vì chọn nhầm nhận định sai (III) và bỏ sót nhận định đúng (II) về trách nhiệm cá nhân của Phó Chủ tịch UBND.",
+        "3": "Sai vì bỏ sót nhận định đúng (I) tại Khoản 21 Điều 17 và chọn nhầm nhận định sai (III)."
+      },
+      "memoryTip": "Khoản 4-5 Điều 40: PCT chịu TN cá nhân trước CT & PL; CT vắng -> 01 PCT do CT phân công thay mặt; Ủy viên UBND -> liên đới chịu TN các vấn đề Khoản 2 Đ40."
+    },
+    {
+      "id": "V1A-075",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Giám đốc Sở KH&CN tỉnh X (là Ủy viên Ủy ban nhân dân tỉnh X) cần giải quyết khẩn cấp một nội dung thuộc thẩm quyền của UBND tỉnh về phê duyệt kế hoạch triển khai hạ tầng số liên vùng, không thuộc danh mục thảo luận tập thể tại Khoản 2 Điều 40. Do chưa đến phiên họp thường kỳ hằng tháng, Chủ tịch UBND tỉnh X dự kiến thay mặt UBND tỉnh quyết định nội dung này. Cách xử lý nào ĐÚNG theo Luật Tổ chức chính quyền địa phương số 72/2025/QH15?",
+      "options": [
+        "Chủ tịch UBND tỉnh X được thay mặt UBND tỉnh quyết định nội dung này vì không thuộc Khoản 2 Điều 40, và phải báo cáo Ủy ban nhân dân tỉnh tại phiên họp gần nhất.",
+        "Chủ tịch UBND tỉnh X không được phép thay mặt UBND tỉnh quyết định bất kỳ vấn đề nào ngoài phiên họp tập thể, buộc phải triệu tập họp đột xuất toàn thể UBND tỉnh.",
+        "Giám đốc Sở KH&CN tỉnh X với tư cách Ủy viên UBND tỉnh được quyền tự thay mặt tập thể UBND tỉnh ký quyết định rồi báo cáo Chủ tịch UBND tỉnh sau.",
+        "Chủ tịch UBND tỉnh X phải xin ý kiến chấp thuận bằng văn bản của Thường trực Hội đồng nhân dân tỉnh trước khi thay mặt UBND tỉnh ban hành quyết định."
+      ],
+      "answer": 0,
+      "citation": "Khoản 21 Điều 17 và Khoản 2 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Khoản 21 Điều 17 Luật 72/2025/QH15 là cơ chế tăng quyền chủ động điều hành nổi bật: Chủ tịch UBND tỉnh được thay mặt UBND cấp mình quyết định những vấn đề thuộc thẩm quyền của UBND, TRỪ những nội dung quy định tại Khoản 2 Điều 40, và báo cáo UBND tại phiên họp gần nhất.",
+      "distractorMap": {
+        "1": "Sai vì Khoản 21 Điều 17 cho phép Chủ tịch UBND tỉnh thay mặt UBND quyết định các vấn đề ngoài danh mục Khoản 2 Điều 40 để bảo đảm kịp thời.",
+        "2": "Sai vì quyền thay mặt tập thể UBND quyết định tại Khoản 21 Điều 17 là thẩm quyền của Chủ tịch UBND tỉnh, không phải của Ủy viên UBND tỉnh.",
+        "3": "Sai vì Luật chỉ yêu cầu báo cáo lại Ủy ban nhân dân tại phiên họp gần nhất, không bắt buộc xin chấp thuận trước của Thường trực HĐND tỉnh."
+      },
+      "memoryTip": "Khoản 21 Điều 17: Chủ tịch UBND tỉnh được thay mặt UBND quyết định việc thuộc thẩm quyền UBND (TRỪ K2 Đ40) + báo cáo tại phiên họp gần nhất."
+    },
+    {
+      "id": "V1A-076",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC02",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 1 và Khoản 2 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15, trường hợp hoặc chủ thể nào sau đây KHÔNG phải là căn cứ hợp lệ để yêu cầu họp chuyên đề hoặc đưa vấn đề ra thảo luận tập thể tại phiên họp Ủy ban nhân dân cấp tỉnh?",
+      "options": [
+        "Theo yêu cầu của Thủ tướng Chính phủ đối với phiên họp Ủy ban nhân dân cấp tỉnh.",
+        "Theo yêu cầu của ít nhất một phần ba tổng số thành viên của Ủy ban nhân dân cấp tỉnh.",
+        "Theo quyết định hoặc yêu cầu trực tiếp của Chủ tịch Ủy ban nhân dân cấp tỉnh.",
+        "Theo yêu cầu độc lập của một phần năm tổng số thành viên Ủy ban nhân dân cấp tỉnh."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1 và Điểm e Khoản 2 Điều 40 Luật Tổ chức chính quyền địa phương số 72/2025/QH15",
+      "explanation": "Cả Điểm c Khoản 1 và Điểm e Khoản 2 Điều 40 đều quy định ngưỡng tối thiểu là 'ít nhất một phần ba (1/3) tổng số thành viên của Ủy ban nhân dân'. Một phần năm (1/5) chưa đạt ngưỡng luật định.",
+      "distractorMap": {
+        "0": "Là căn cứ hợp lệ yêu cầu họp chuyên đề/đột xuất đối với UBND cấp tỉnh theo Điểm b Khoản 1 Điều 40.",
+        "1": "Là ngưỡng hợp lệ theo Điểm c Khoản 1 và Điểm e Khoản 2 Điều 40 (ít nhất 1/3 tổng số thành viên UBND).",
+        "2": "Là căn cứ hợp lệ theo Điểm a Khoản 1 và Điểm e Khoản 2 Điều 40 Luật 72/2025/QH15."
+      },
+      "memoryTip": "Ngưỡng thành viên tại Điều 40: ÍT NHẤT 1/3 tổng số thành viên UBND (dùng cho cả yêu cầu họp đột xuất K1c và yêu cầu đưa vào thảo luận tập thể K2e)."
+    },
+    {
+      "id": "V1A-077",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 2 Nghị định số 27/2026/NĐ-CP quy định về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, đối tượng nào sau đây KHÔNG thuộc phạm vi áp dụng của Nghị định này?",
+      "options": [
         "Viên chức làm việc trong đơn vị sự nghiệp công lập thuộc cơ quan chuyên môn của Ủy ban nhân dân cấp tỉnh.",
-        "Công chức và viên chức làm việc tại Hội đồng nhân dân, Ủy ban nhân dân xã, phường, đặc khu trực thuộc tỉnh."
+        "Công chức và viên chức làm việc tại Hội đồng nhân dân, Ủy ban nhân dân xã, phường, đặc khu trực thuộc tỉnh.",
+        "Cơ quan, tổ chức, người làm việc trong Quân đội nhân dân, Công an nhân dân và tổ chức cơ yếu.",
+        "Viên chức làm việc tại đơn vị sự nghiệp công lập thuộc Kiểm toán nhà nước và Tòa án nhân dân tối cao."
       ],
-      answer: 1,
-      citation: "Khoản 2 và Khoản 3 Điều 2 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Khoản 3 Điều 2 Nghị định 27/2026/NĐ-CP loại trừ dứt khoát: 'Nghị định này KHÔNG áp dụng đối với cơ quan, tổ chức, người làm việc trong Quân đội nhân dân, Công an nhân dân và tổ chức cơ yếu'. (Lưu ý: CBCCVC cơ quan Đảng, MTTQ tại K4 thực hiện theo quy định của cấp có thẩm quyền).",
-      distractorMap: {
-        0: "Thuộc Điểm c và Điểm e Khoản 2 Điều 2 — ĐVSNCL thuộc TAND tối cao, VKSND tối cao, Kiểm toán Nhà nước đều áp dụng.",
-        2: "Thuộc Điểm đ và Điểm e Khoản 2 Điều 2 — nằm trong đối tượng áp dụng của Nghị định 27/2026.",
-        3: "Thuộc Điểm đ Khoản 2 Điều 2 — áp dụng thống nhất từ trung ương đến xã, phường, đặc khu."
+      "answer": 2,
+      "citation": "Khoản 2 và Khoản 3 Điều 2 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Khoản 3 Điều 2 Nghị định 27/2026/NĐ-CP loại trừ dứt khoát: 'Nghị định này KHÔNG áp dụng đối với cơ quan, tổ chức, người làm việc trong Quân đội nhân dân, Công an nhân dân và tổ chức cơ yếu'. (Lưu ý: CBCCVC cơ quan Đảng, MTTQ tại K4 thực hiện theo quy định của cấp có thẩm quyền).",
+      "distractorMap": {
+        "0": "Thuộc Điểm đ và Điểm e Khoản 2 Điều 2 — nằm trong đối tượng áp dụng của Nghị định 27/2026.",
+        "1": "Thuộc Điểm đ Khoản 2 Điều 2 — áp dụng thống nhất từ trung ương đến xã, phường, đặc khu.",
+        "3": "Thuộc Điểm c và Điểm e Khoản 2 Điều 2 — ĐVSNCL thuộc TAND tối cao, VKSND tối cao, Kiểm toán Nhà nước đều áp dụng."
       },
-      memoryTip: "NĐ 27/2026 Khoản 3 Điều 2: KHÔNG áp dụng cho bộ 3 lực lượng đặc thù = Quân đội + Công an + Cơ yếu!"
+      "memoryTip": "NĐ 27/2026 Khoản 3 Điều 2: KHÔNG áp dụng cho bộ 3 lực lượng đặc thù = Quân đội + Công an + Cơ yếu!"
     },
     {
-      id: "V1A-087",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Theo Điều 18 và Điều 19 Nghị định số 27/2026/NĐ-CP, tổ hợp thời hạn tạo lập hồ sơ điện tử, kê khai lần đầu, đồng bộ dữ liệu phát sinh từ hệ thống quản lý và phê duyệt hồ sơ điện tử nào sau đây CHÍNH XÁC từng chữ về 'ngày' và 'ngày làm việc'?",
-      options: [
-        "Tạo lập hồ sơ: 03 ngày; Kê khai lần đầu: 05 ngày làm việc; Dữ liệu phát sinh từ hệ thống quản lý: đồng bộ định kỳ hằng tuần; Phê duyệt bằng chữ ký số chuyên dùng: không quá 01 ngày làm việc.",
-        "Tạo lập: 03 ngày làm việc; Kê khai lần đầu: 03 ngày; Dữ liệu sinh từ hệ thống quản lý: chậm nhất 01 ngày làm việc; Phê duyệt: không quá 02 ngày.",
-        "Tạo lập: 03 ngày; Kê khai lần đầu: 03 ngày làm việc; Dữ liệu sinh từ hệ thống quản lý: chậm nhất 01 ngày; Phê duyệt bằng chữ ký số chuyên dùng công vụ: không quá 02 ngày làm việc.",
-        "Tạo lập hồ sơ: 05 ngày làm việc; Kê khai lần đầu: 05 ngày làm việc; Dữ liệu phát sinh từ hệ thống quản lý: chậm nhất 03 ngày làm việc; Phê duyệt bằng chữ ký số: không quá 03 ngày làm việc."
-      ],
-      answer: 2,
-      citation: "Khoản 2 Điều 18 và Khoản 1, Điểm c Khoản 2, Điểm a Khoản 3 Điều 19 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Bảng bẫy kinh điển 'ngày' vs 'ngày làm việc' trong NĐ 27/2026: (1) Tạo lập = 03 NGÀY (K2 Điều 18); (2) Kê khai lần đầu = 03 NGÀY LÀM VIỆC (K1 Điều 19); (3) Cập nhật nghiệp vụ thủ công của cơ quan sử dụng = 03 NGÀY LÀM VIỆC (K2b Điều 19); (4) Dữ liệu sinh ra từ hệ thống QL CBCCVC = chậm nhất 01 NGÀY (K2c Điều 19); (5) Dữ liệu từ cơ quan, tổ chức khác = ĐỊNH KỲ HẰNG TUẦN (K2d Điều 19); (6) Phê duyệt ký số chuyên dùng công vụ = không quá 02 NGÀY LÀM VIỆC (K3a Điều 19)!",
-      distractorMap: {
-        0: "Sai vì 'định kỳ hằng tuần' áp dụng cho dữ liệu từ nghiệp vụ cơ quan, tổ chức khác (Điểm d K2 Điều 19), không phải từ hệ thống QL CBCCVC.",
-        1: "Sai vì đảo toàn bộ chữ 'ngày' và 'ngày làm việc' ở cả 4 mốc thời hạn trong Điều 18 và Điều 19.",
-        3: "Sai toàn bộ các con số (05 ngày làm việc, 03 ngày làm việc) không tồn tại tại Điều 18–19 NĐ 27/2026."
-      },
-      memoryTip: "Thần chú số ngày NĐ 27/2026: Tạo lập 03 NGÀY — Kê khai/CQ cập nhật 03 NLV — Hệ thống tự sinh 01 NGÀY — CQ khác HẰNG TUẦN — Phê duyệt ký số 02 NLV!"
-    },
-    {
-      id: "V1A-088",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Sở KH&CN tỉnh X tổ chức tuyển dụng viên chức trực tiếp trên Hệ thống thông tin quản lý cán bộ, công chức, viên chức đã kết nối đồng bộ. Theo Khoản 3 Điều 18 Nghị định số 27/2026/NĐ-CP, thời điểm tạo lập hồ sơ điện tử cho viên chức trúng tuyển được thực hiện như thế nào?",
-      options: [
-        "Bắt buộc chờ sau đúng 03 ngày kể từ ngày viên chức đến nhận việc và ký hợp đồng làm việc giấy mới được khởi tạo hồ sơ điện tử.",
-        "Chỉ tạo lập sau khi viên chức hoàn thành kê khai sơ yếu lý lịch giấy và nộp bản sao chứng thực căn cước công dân.",
-        "Do Bộ Nội vụ trực tiếp tạo lập đồng loạt vào ngày cuối cùng hằng tuần sau khi tổng hợp danh sách từ các địa phương.",
-        "Được thực hiện đồng thời cùng với việc ban hành quyết định tuyển dụng (không chờ thời hạn 03 ngày như quy trình ngoài hệ thống)."
-      ],
-      answer: 3,
-      citation: "Khoản 3 Điều 18 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Khoản 2 Điều 18 quy định hạn 03 ngày kể từ ngày công bố/ban hành quyết định; NHƯNG Khoản 3 Điều 18 quy định đặc biệt cho quy trình số hóa: nếu quy trình bổ nhiệm, tiếp nhận, tuyển dụng thực hiện TRÊN HỆ THỐNG THÔNG TIN QUẢN LÝ CBCCVC thì hồ sơ điện tử được tạo lập ĐỒNG THỜI cùng với việc ban hành quyết định!",
-      distractorMap: {
-        0: "Sai vì Khoản 3 Điều 18 rút về thời điểm 'đồng thời cùng việc ban hành quyết định' khi làm trên hệ thống quản lý CBCCVC.",
-        1: "Sai vì đi ngược tinh thần dữ liệu số; hồ sơ điện tử được tạo lập trước rồi viên chức mới kê khai lần đầu trong 03 ngày làm việc.",
-        2: "Sai vì trách nhiệm tạo lập thuộc cơ quan quản lý CBCCVC hoặc cơ quan được phân cấp, ủy quyền (Khoản 1 Điều 18), không phải Bộ Nội vụ."
-      },
-      memoryTip: "Bẫy K2 vs K3 Điều 18 NĐ 27: Ngoài hệ thống -> 03 ngày; Làm ngay TRÊN HỆ THỐNG -> Tạo lập ĐỒNG THỜI lúc ban hành quyết định!"
-    },
-    {
-      id: "V1A-089",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1, Khoản 2 Điều 12 và Điều 26, Điều 27, Điều 28, Điều 29 Nghị định số 27/2026/NĐ-CP, sự phân công vai trò 'Chủ sở hữu', 'Cơ quan chủ quản', 'Vận hành Nền tảng chia sẻ, điều phối dữ liệu' và 'Vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia + Mạng Truyền số liệu chuyên dùng' thuộc về các chủ thể nào tương ứng?",
-      options: [
-        "Chính phủ — Bộ Nội vụ — Bộ Khoa học và Công nghệ — Bộ Công an.",
-        "Bộ Nội vụ — Chính phủ — Bộ Khoa học và Công nghệ — Bộ Công an.",
-        "Chính phủ — Bộ Nội vụ — Bộ Công an — Bộ Khoa học và Công nghệ.",
-        "Chính phủ — Bộ Công an — Bộ Nội vụ — Ban Cơ yếu Chính phủ."
-      ],
-      answer: 2,
-      citation: "Điều 12, Điều 26, Khoản 2 Điều 27 và Khoản 1, Khoản 2 Điều 28 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Phân vai siêu dễ nhầm giữa Bộ Công an và Bộ KH&CN trong NĐ 27/2026: Chính phủ là chủ sở hữu (K1 Điều 12); Bộ Nội vụ là cơ quan chủ quản (K2 Điều 12); BỘ CÔNG AN vận hành hạ tầng tại TTDLQG + Nền tảng chia sẻ, điều phối dữ liệu + chủ trì Quy chế an ninh an toàn hạ tầng (Điều 27); BỘ KHOA HỌC VÀ CÔNG NGHỆ chủ trì bảo đảm an ninh, vận hành Mạng Truyền số liệu chuyên dùng + vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (Điều 28)!",
-      distractorMap: {
-        0: "Sai vì đảo hai nền tảng: Bộ Công an vận hành Nền tảng chia sẻ, điều phối dữ liệu; Bộ KH&CN vận hành Nền tảng tích hợp, chia sẻ DLQG và Mạng TSLCD.",
-        1: "Sai vì đảo ngược chủ sở hữu (Chính phủ) với cơ quan chủ quản (Bộ Nội vụ) và đảo Bộ Công an với Bộ KH&CN.",
-        3: "Sai vì Bộ Công an không phải cơ quan chủ quản CSDLQG CBCCVC và Ban Cơ yếu chỉ chủ trì giải pháp mã hóa, giải mã bí mật nhà nước."
-      },
-      memoryTip: "4 vai NĐ 27/2026: Chủ sở hữu = Chính phủ | Chủ quản = Bộ Nội vụ | TTDLQG & Nền tảng điều phối = Bộ Công an | Mạng TSLCD & NDXP = Bộ KH&CN!"
-    },
-    {
-      id: "V1A-090",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Một cơ quan nhà nước bên ngoài gửi yêu cầu điện tử muốn xem hồ sơ điện tử của chị P (viên chức tại Sở KH&CN) để phục vụ nghiên cứu thống kê không thuộc diện công tác cán bộ. Đồng thời, Phòng Tổ chức - Hành chính của đơn vị chị P cũng truy cập hồ sơ điện tử của chị để làm quy trình rà soát bổ nhiệm. Theo Khoản 4 Điều 20 Nghị định số 27/2026/NĐ-CP, yêu cầu về 'sự đồng ý của cá nhân viên chức' áp dụng cho hai trường hợp này khác nhau thế nào?",
-      options: [
-        "Do cả hai đều là cơ quan hành chính nhà nước nên đều có quyền tự động kết nối, truy cập, tra cứu và xem toàn bộ hồ sơ điện tử của chị P trên hệ thống CSDLQG mà không cần thông báo hay xin ý kiến đồng ý.",
-        "Cơ quan nhà nước bên ngoài được quyền xem dữ liệu nếu hoàn tất nghĩa vụ nộp phí khai thác thông tin cho Bộ Nội vụ; còn đơn vị trực tiếp sử dụng viên chức chỉ được xem sau khi chị P ký văn bản giấy ủy quyền.",
-        "Cả cơ quan nhà nước bên ngoài lẫn đơn vị quản lý, sử dụng phục vụ công tác cán bộ đều bắt buộc phải nhận được thông điệp điện tử đồng ý của chị P trước mỗi lần mở xem dữ liệu hồ sơ.",
-        "Cơ quan bên ngoài chỉ được truy cập, xem khi chị P đồng ý bằng thông điệp điện tử (và có quyền rút lại); còn cơ quan quản lý, sử dụng làm công tác cán bộ được phép truy cập theo thẩm quyền và phải bảo mật."
-      ],
-      answer: 3,
-      citation: "Khoản 4 Điều 20 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Khoản 4 Điều 20 cân bằng rất tinh tế giữa bảo vệ dữ liệu cá nhân và công tác cán bộ: Cơ quan, tổ chức, cá nhân có thẩm quyền khác CHỈ được truy cập, xem khi được CBCCVC đồng ý bằng thông điệp điện tử (và có quyền rút lại đồng ý); RIÊNG trường hợp phục vụ công tác cán bộ thì cơ quan quản lý hoặc cơ quan sử dụng CBCCVC được phép truy cập, xem trong phạm vi thẩm quyền, nhiệm vụ được giao và có nghĩa vụ bảo mật.",
-      distractorMap: {
-        0: "Sai vì bỏ qua quy định bảo vệ dữ liệu cá nhân bắt buộc phải có thông điệp điện tử đồng ý của cá nhân đối với các chủ thể ngoài công tác cán bộ.",
-        1: "Sai vì không có quy định trả phí để vượt qua quyền đồng ý của cá nhân và không cần giấy ủy quyền cho công tác cán bộ.",
-        2: "Sai vì cơ quan quản lý, sử dụng phục vụ công tác cán bộ thuộc diện được phép truy cập trong phạm vi thẩm quyền mà không cần chờ cá nhân bấm đồng ý."
-      },
-      memoryTip: "Điều 20 K4: Ngoài công tác cán bộ -> BẮT BUỘC có thông điệp điện tử đồng ý (được rút lại); Phục vụ công tác cán bộ -> CQ quản lý/sử dụng được xem + phải bảo mật!"
-    },
-    {
-      id: "V1A-091",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau dựa trực tiếp trên Phụ lục (Dữ liệu về CBCCVC trong CSDLQG về CBCCVC) ban hành kèm theo Nghị định số 27/2026/NĐ-CP:\n(I) 'Mã định danh hồ sơ CBCCVC', 'Vị trí việc làm', 'Tiền lương cơ bản', 'Đánh giá, xếp loại chất lượng' và 'Kỷ luật' đều là Dữ liệu chủ có nguồn dữ liệu từ Bộ Nội vụ.\n(II) 'Họ, đệm, tên khai sinh', 'Số định danh cá nhân/CCCD', 'Nơi đăng ký thường trú' và 'Tình trạng hôn nhân' là Dữ liệu tham chiếu có nguồn từ CSDL quốc gia về dân cư.\n(III) 'Mã số bảo hiểm xã hội' và 'Mã thẻ bảo hiểm y tế' là Dữ liệu tham chiếu có nguồn dữ liệu từ Bộ Tài chính.\n(IV) 'Thông tin về tài sản, thu nhập' là Dữ liệu chủ do Bộ Nội vụ tạo lập và chịu trách nhiệm làm nguồn dữ liệu gốc.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 01 nhận định đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
-      ],
-      answer: 1,
-      citation: "Phụ lục ban hành kèm theo Nghị định số 27/2026/NĐ-CP (Mục I, VI, IX)",
-      explanation: "Đối chiếu từng dòng Phụ lục NĐ 27/2026: (I) Đúng (Mục I.1–2, VI.1–5 đều là Dữ liệu chủ, nguồn Bộ Nội vụ); (II) Đúng (Mục I.3–10, 13–19 là Dữ liệu tham chiếu, nguồn CSDLQG về dân cư); (III) Đúng — cực nâng cao vì Bảo hiểm xã hội VN đã về Bộ Tài chính nên Mục I.21–22 ghi rõ nguồn là BỘ TÀI CHÍNH!; (IV) Sai vì Mục IX (tài sản, thu nhập) là DỮ LIỆU THAM CHIẾU có nguồn từ THANH TRA CHÍNH PHỦ!",
-      distractorMap: {
-        0: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
-        2: "Sai vì dễ bị lừa ở nhận định (III) — thực tế Phụ lục Mục I.21–22 ghi chính xác nguồn mã BHXH/BHYT là Bộ Tài chính.",
-        3: "Sai vì nhận định (IV) sai cả vai trò (Dữ liệu tham chiếu) lẫn nguồn dữ liệu (Thanh tra Chính phủ, không phải Bộ Nội vụ)."
-      },
-      memoryTip: "Phụ lục NĐ 27/2026 siêu hay ra bẫy: BHXH/BHYT -> Bộ Tài chính; Tài sản thu nhập -> Thanh tra Chính phủ; Sức khỏe -> Bộ Y tế; Đại biểu QH/HĐND -> Văn phòng Quốc hội!"
-    },
-    {
-      id: "V1A-092",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 và Khoản 3 Điều 20 Nghị định số 27/2026/NĐ-CP, khi do yêu cầu nghiệp vụ phải sử dụng hồ sơ giấy hoặc khi cơ quan quản lý cần thông tin đã có trong CSDLQG về CBCCVC thì quy tắc xử lý chuẩn là gì?",
-      options: [
-        "Viên chức có trách nhiệm tự đăng nhập cổng cá nhân in toàn bộ hồ sơ điện tử, mang đi chứng thực bản sao tại UBND cấp xã rồi nộp lại cho phòng tổ chức cán bộ đối chiếu, lưu trữ.",
-        "Cơ quan quản lý chỉ không được yêu cầu CBCCVC nộp lại bản giấy đối với Sơ yếu lý lịch điện tử, còn các quyết định nâng lương, bổ nhiệm và khen thưởng viên chức vẫn bắt buộc phải tự nộp bản sao.",
-        "Cơ quan quản lý, sử dụng khai thác hồ sơ điện tử trên CSDLQG để chuyển đổi sang bản giấy theo luật giao dịch điện tử; không được yêu cầu CBCCVC nộp lại trừ trường hợp bảo đảm quyền, lợi ích hợp pháp.",
-        "Cơ quan quản lý và sử dụng viên chức tuyệt đối không được phép chuyển đổi dữ liệu hồ sơ điện tử sang bản giấy trong bất kỳ tình huống nghiệp vụ nào vì hồ sơ điện tử đã xóa bỏ hồ sơ giấy."
-      ],
-      answer: 2,
-      citation: "Khoản 2 và Khoản 3 Điều 20 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Khoản 2 Điều 20 nêu rõ: nếu nghiệp vụ cần hồ sơ giấy thì CHÍNH cơ quan quản lý/sử dụng khai thác từ CSDLQG và chuyển đổi sang bản giấy theo pháp luật giao dịch điện tử, CBCCVC không phải chuẩn bị lại. Khoản 3 Điều 20 cấm yêu cầu cung cấp lại thành phần đã có trong CSDLQG, kèm ngoại lệ duy nhất: 'trừ trường hợp cần thiết nhằm bảo đảm quyền, lợi ích hợp pháp của cá nhân, cơ quan, tổ chức'.",
-      distractorMap: {
-        0: "Sai vì Khoản 2 Điều 20 khẳng định CBCCVC không phải chuẩn bị lại các thành phần đã có trong hồ sơ điện tử.",
-        1: "Sai vì nguyên tắc không yêu cầu cung cấp lại áp dụng cho toàn bộ thông tin, thành phần hồ sơ đã có trong CSDLQG, không chỉ riêng Sơ yếu lý lịch.",
-        3: "Sai vì Khoản 2 Điều 20 cho phép chuyển đổi sang bản giấy theo pháp luật về giao dịch điện tử khi nghiệp vụ yêu cầu."
-      },
-      memoryTip: "Điều 20 K2–K3: Cần giấy -> Cơ quan tự chuyển đổi từ CSDLQG; Cấm đòi lại thông tin đã có TRỪ trường hợp cần thiết bảo đảm quyền, lợi ích hợp pháp!"
-    },
-    {
-      id: "V1A-093",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 5 và Khoản 6 Điều 3 Nghị định số 27/2026/NĐ-CP, điểm khác biệt cơ bản giữa khái niệm 'Khai thác dữ liệu' và 'Sử dụng dữ liệu' từ CSDLQG về CBCCVC là gì?",
-      options: [
-        "Khai thác dữ liệu là quá trình kết nối, đối chiếu và cập nhật đồng bộ hai chiều giữa hai cơ sở dữ liệu; còn sử dụng dữ liệu là thao tác kỹ thuật chuyển đổi từ hồ sơ điện tử sang hồ sơ giấy.",
+      "id": "V1A-078",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 5 và Khoản 6 Điều 3 Nghị định số 27/2026/NĐ-CP, điểm khác biệt cơ bản giữa khái niệm 'Khai thác dữ liệu' và 'Sử dụng dữ liệu' từ CSDLQG về CBCCVC là gì?",
+      "options": [
         "Khai thác dữ liệu là truy cập, tra cứu, phân tích, tổng hợp dữ liệu (trực tiếp hoặc gián tiếp); sử dụng dữ liệu là vận dụng thông tin đã khai thác vào quản lý, giải quyết TTHC, dịch vụ công và mục đích hợp pháp khác.",
         "Khai thác dữ liệu là quyền quản trị chỉ dành riêng cho Bộ Nội vụ để tổng hợp báo cáo Chính phủ; còn sử dụng dữ liệu chỉ dành cho cá nhân cán bộ, công chức, viên chức tra cứu thông tin của chính mình.",
+        "Khai thác dữ liệu là quá trình kết nối, đối chiếu và cập nhật đồng bộ hai chiều giữa hai cơ sở dữ liệu; còn sử dụng dữ liệu là thao tác kỹ thuật chuyển đổi từ hồ sơ điện tử sang hồ sơ giấy.",
         "Khai thác dữ liệu bắt buộc phải thực hiện trực tiếp bằng tài khoản trên cổng thông tin web nội bộ; còn sử dụng dữ liệu bắt buộc thực hiện thông qua kết nối chia sẻ API trên Mạng Truyền số liệu chuyên dùng."
       ],
-      answer: 1,
-      citation: "Khoản 5 và Khoản 6 Điều 3 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Khoản 5 Điều 3: Khai thác dữ liệu = truy cập, tra cứu, phân tích, tổng hợp dữ liệu từ CSDLQG (trực tiếp hoặc gián tiếp qua HTTT khác). Khoản 6 Điều 3: Sử dụng dữ liệu = vận dụng, áp dụng thông tin, dữ liệu được khai thác vào công tác quản lý, lãnh đạo, chỉ đạo, điều hành, giải quyết TTHC, cung cấp DVC và mục đích hợp pháp khác.",
-      distractorMap: {
-        0: "Sai vì quá trình kết nối, chia sẻ, đối chiếu cập nhật hai chiều là 'Đồng bộ dữ liệu' quy định tại Khoản 7 Điều 3.",
-        2: "Sai vì cả cơ quan quản lý, Bộ Nội vụ, CBCCVC và tổ chức liên quan đều có thể là chủ thể khai thác và sử dụng theo Điều 13.",
-        3: "Sai vì Khoản 5 Điều 3 quy định khai thác dữ liệu có thể thực hiện cả trực tiếp lẫn gián tiếp qua các hệ thống thông tin khác."
+      "answer": 0,
+      "citation": "Khoản 5 và Khoản 6 Điều 3 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Khoản 5 Điều 3: Khai thác dữ liệu = truy cập, tra cứu, phân tích, tổng hợp dữ liệu từ CSDLQG (trực tiếp hoặc gián tiếp qua HTTT khác). Khoản 6 Điều 3: Sử dụng dữ liệu = vận dụng, áp dụng thông tin, dữ liệu được khai thác vào công tác quản lý, lãnh đạo, chỉ đạo, điều hành, giải quyết TTHC, cung cấp DVC và mục đích hợp pháp khác.",
+      "distractorMap": {
+        "1": "Sai vì cả cơ quan quản lý, Bộ Nội vụ, CBCCVC và tổ chức liên quan đều có thể là chủ thể khai thác và sử dụng theo Điều 13.",
+        "2": "Sai vì quá trình kết nối, chia sẻ, đối chiếu cập nhật hai chiều là 'Đồng bộ dữ liệu' quy định tại Khoản 7 Điều 3.",
+        "3": "Sai vì Khoản 5 Điều 3 quy định khai thác dữ liệu có thể thực hiện cả trực tiếp lẫn gián tiếp qua các hệ thống thông tin khác."
       },
-      memoryTip: "Điều 3 K5–K6: Khai thác = lấy ra (truy cập, tra cứu, phân tích, tổng hợp); Sử dụng = đem áp dụng vào quản lý, TTHC, dịch vụ công."
+      "memoryTip": "Điều 3 K5–K6: Khai thác = lấy ra (truy cập, tra cứu, phân tích, tổng hợp); Sử dụng = đem áp dụng vào quản lý, TTHC, dịch vụ công."
     },
     {
-      id: "V1A-094",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về hạ tầng, an toàn thông tin và nhật ký hồ sơ điện tử theo Điều 7, Điều 19, Điều 24 và Điều 27 Nghị định số 27/2026/NĐ-CP:\n(I) CSDLQG về CBCCVC được lưu trữ, vận hành trên cơ sở hạ tầng của Trung tâm dữ liệu quốc gia.\n(II) Hạ tầng truyền dẫn để kết nối, chia sẻ dữ liệu giữa CSDLQG về CBCCVC với các hệ thống quản lý CBCCVC là Mạng Truyền số liệu chuyên dùng trong các cơ quan Đảng và Nhà nước.\n(III) Khi hồ sơ điện tử có thay đổi, hệ thống bắt buộc ghi nhật ký cập nhật gồm tối thiểu: tổ chức/cá nhân cập nhật, thời gian cập nhật và nội dung thay đổi.\n(IV) Bộ Nội vụ là cơ quan chủ trì xây dựng, ban hành Quy chế phối hợp về bảo đảm an ninh, an toàn và vận hành hạ tầng kỹ thuật phục vụ CSDLQG về CBCCVC.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Cả 04 nhận định đều đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Có 03 nhận định đúng."
+      "id": "V1A-079",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 12 Nghị định số 27/2026/NĐ-CP về quản lý Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, chủ thể nào là 'chủ sở hữu và thống nhất quản lý' và chủ thể nào là 'cơ quan chủ quản' Cơ sở dữ liệu này?",
+      "options": [
+        "Bộ Công an là chủ sở hữu và thống nhất quản lý dữ liệu toàn quốc; Bộ Nội vụ là đơn vị phối hợp vận hành hạ tầng mạng truyền số liệu chuyên dùng.",
+        "Chính phủ là chủ sở hữu, thống nhất quản lý; Bộ Nội vụ là cơ quan chủ quản, chủ trì xây dựng, phát triển, vận hành, khai thác, sử dụng.",
+        "Thủ tướng Chính phủ là cơ quan chủ quản trực tiếp; Ủy ban nhân dân cấp tỉnh đồng sở hữu dữ liệu cán bộ, công chức, viên chức thuộc phạm vi địa phương.",
+        "Bộ Nội vụ vừa là chủ sở hữu vừa là cơ quan chủ quản duy nhất; Bộ Khoa học và Công nghệ thống nhất quản lý toàn bộ dữ liệu nhân sự trên phạm vi cả nước."
       ],
-      answer: 3,
-      citation: "Khoản 2 Điều 7, Khoản 4 Điều 19, Điều 24 và Khoản 5 Điều 27 Nghị định số 27/2026/NĐ-CP",
-      explanation: "(I) Đúng theo K2 Điều 7; (II) Đúng theo Điều 24; (III) Đúng theo K4 Điều 19; (IV) Sai cực hiểm! Theo K5 Điều 27 (và K9 Điều 26), BỘ CÔNG AN mới là cơ quan CHỦ TRÌ, phối hợp với Bộ Nội vụ và Ban Cơ yếu Chính phủ xây dựng, ban hành Quy chế phối hợp về bảo đảm an ninh, an toàn và vận hành hạ tầng kỹ thuật (Bộ Nội vụ chỉ phối hợp!).",
-      distractorMap: {
-        0: "Sai vì bẫy chủ trì/phối hợp ở nhận định (IV): Bộ Công an chủ trì Quy chế an ninh, an toàn hạ tầng (K5 Điều 27), Bộ Nội vụ chỉ phối hợp (K9 Điều 26).",
-        1: "Sai vì có 03 nhận định hoàn toàn chính xác là (I), (II) và (III).",
-        2: "Sai vì bỏ sót một trong ba nhận định đúng tại Điều 7, Điều 19 và Điều 24."
+      "answer": 1,
+      "citation": "Khoản 1 và Khoản 2 Điều 12 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Điều 12 Nghị định 27/2026/NĐ-CP phân định rõ hai vai trò: Khoản 1 quy định Chính phủ là chủ sở hữu và thống nhất quản lý về CSDL quốc gia về CB, CC, VC; Khoản 2 quy định Bộ Nội vụ là cơ quan chủ quản CSDL quốc gia về CB, CC, VC, chủ trì xây dựng, phát triển, quản lý việc vận hành, khai thác, sử dụng.",
+      "distractorMap": {
+        "0": "Sai vì Bộ Công an không phải chủ sở hữu; Bộ Công an đảm bảo hạ tầng tại Trung tâm dữ liệu quốc gia, còn Chính phủ mới là chủ sở hữu.",
+        "2": "Sai vì chủ sở hữu là Chính phủ (không phải đồng sở hữu với UBND tỉnh) và cơ quan chủ quản là Bộ Nội vụ.",
+        "3": "Sai vì Bộ Nội vụ là cơ quan chủ quản chứ không phải chủ sở hữu, và Bộ KH&CN không thống nhất quản lý toàn bộ dữ liệu."
       },
-      memoryTip: "Cực hiểm K9 Điều 26 vs K5 Điều 27: Bộ Nội vụ chủ trì Quy chế QUẢN LÝ, KHAI THÁC, SỬ DỤNG; Bộ Công an chủ trì Quy chế AN NINH, AN TOÀN VÀ VẬN HÀNH HẠ TẦNG!"
+      "memoryTip": "Điều 12 NĐ 27/2026: Chủ sở hữu + thống nhất quản lý = CHÍNH PHỦ; Cơ quan chủ quản = BỘ NỘI VỤ."
     },
     {
-      id: "V1A-095",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 Điều 6 và Điều 14 Nghị định số 27/2026/NĐ-CP, phương thức nào sau đây thuộc 04 phương thức khai thác CSDLQG về CBCCVC nhưng đòi hỏi cơ quan chủ quản phải đối chiếu phạm vi, mục đích sử dụng và tuân thủ pháp luật bảo vệ dữ liệu cá nhân, bí mật nhà nước trước khi cung cấp?",
-      options: [
-        "Kết nối trực tiếp cơ sở dữ liệu qua hệ thống trung gian kết nối chia sẻ dữ liệu mà không cần kiểm soát phân quyền.",
-        "Gửi văn bản yêu cầu cung cấp thông tin về cơ quan chủ quản CSDLQG về cán bộ, công chức, viên chức.",
-        "Tải xuống tự do toàn bộ cơ sở dữ liệu dưới dạng dữ liệu mở công khai từ Cổng Thông tin về cán bộ, công chức, viên chức.",
-        "Yêu cầu trực tiếp Trung tâm dữ liệu quốc gia sao chép bản sao dự phòng định kỳ sang thiết bị lưu trữ rời của cơ quan địa phương."
+      "id": "V1A-080",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 và Khoản 2 Điều 7 Nghị định số 27/2026/NĐ-CP, Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được lưu trữ, vận hành trên cơ sở hạ tầng nào?",
+      "options": [
+        "Trên cơ sở hạ tầng của Trung tâm dữ liệu quốc gia.",
+        "Trên hệ thống máy chủ đặt phân tán tại từng trụ sở Ủy ban nhân dân cấp tỉnh và đồng bộ định kỳ hằng tháng về Bộ Nội vụ.",
+        "Trên trung tâm lưu trữ dự phòng đặt tại Bộ Khoa học và Công nghệ kết hợp kho dữ liệu dùng chung của Văn phòng Chính phủ.",
+        "Trên hạ tầng điện toán đám mây thương mại do các doanh nghiệp viễn thông công ích thuê ngoài độc lập cung cấp."
       ],
-      answer: 1,
-      citation: "Điều 14 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Điều 14 quy định 04 phương thức khai thác: (1) Kết nối qua hệ thống trung gian; (2) Tra cứu, sử dụng dịch vụ qua tài khoản được cấp; (3) Thông qua CSDL tổng hợp quốc gia; (4) Gửi văn bản yêu cầu cung cấp thông tin về cơ quan chủ quản CSDLQG — phương thức thứ 4 nêu rõ căn cứ nội dung, phạm vi, mục đích để cung cấp và bảo đảm tuân thủ PL bảo vệ dữ liệu cá nhân, bí mật nhà nước.",
-      distractorMap: {
-        0: "Sai vì mọi kết nối qua hệ thống trung gian đều phải tuân thủ phân quyền và an toàn, an ninh mạng theo Điều 10 và Điều 11.",
-        2: "Sai vì CSDLQG về CBCCVC chứa dữ liệu cá nhân và có thể chứa bí mật nhà nước, không công bố toàn bộ như dữ liệu mở tự do.",
-        3: "Sai vì không có phương thức yêu cầu TTDLQG sao chép bản dự phòng sang thiết bị lưu trữ rời của địa phương."
+      "answer": 0,
+      "citation": "Khoản 2 Điều 7 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Khoản 2 Điều 7 Nghị định 27/2026/NĐ-CP khẳng định rõ: 'Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được lưu trữ, vận hành trên cơ sở hạ tầng của Trung tâm dữ liệu quốc gia'.",
+      "distractorMap": {
+        "1": "Sai vì CSDL quốc gia được lưu trữ tập trung trên cơ sở hạ tầng của Trung tâm dữ liệu quốc gia, không lưu phân tán tại từng UBND cấp tỉnh.",
+        "2": "Sai vì Bộ KH&CN vận hành Mạng TSLCD và Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (Điều 28), không phải nơi lưu trữ vận hành CSDL này.",
+        "3": "Sai vì Khoản 2 Điều 7 quy định lưu trữ, vận hành trên hạ tầng của Trung tâm dữ liệu quốc gia, không phải đám mây thương mại thuê ngoài độc lập."
       },
-      memoryTip: "4 phương thức khai thác (Điều 14): Kết nối trung gian + Tài khoản tra cứu + CSDL tổng hợp QG + Văn bản gửi cơ quan chủ quản (Bộ Nội vụ)."
+      "memoryTip": "Khoản 2 Điều 7 NĐ 27/2026: Lưu trữ, vận hành CSDLQG về CB, CC, VC = cơ sở hạ tầng của TRUNG TÂM DỮ LIỆU QUỐC GIA."
     },
     {
-      id: "V1A-096",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 3 Điều 16 và Khoản 1 Điều 17 Nghị định số 27/2026/NĐ-CP, mối quan hệ giữa 'Mã định danh hồ sơ điện tử' và 'Mã số sơ yếu lý lịch điện tử' của viên chức được quy định như thế nào?",
-      options: [
-        "Sơ yếu lý lịch điện tử được tạo lập sau khi viên chức làm việc đủ 06 tháng và sử dụng mã số độc lập khác với mã định danh hồ sơ điện tử.",
-        "Thống nhất sử dụng Số định danh cá nhân làm mã định danh hồ sơ điện tử; mã số sơ yếu lý lịch điện tử sử dụng thống nhất với mã định danh hồ sơ điện tử.",
-        "Sử dụng số hiệu viên chức do Bộ Nội vụ cấp làm mã định danh hồ sơ điện tử; chỉ sử dụng Số định danh cá nhân khi liên thông với Bộ Công an.",
-        "Mã định danh hồ sơ điện tử dùng mã số bảo hiểm xã hội 10 số; mã số sơ yếu lý lịch điện tử do từng đơn vị sự nghiệp tự cấp theo năm tuyển dụng."
+      "id": "V1A-081",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 1 Điều 7 Nghị định số 27/2026/NĐ-CP về hạ tầng kỹ thuật Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, thành phần nào sau đây KHÔNG được liệt kê trực tiếp tại Khoản này?",
+      "options": [
+        "Thiết bị lưu trữ dữ liệu, hệ thống đường truyền và các thiết bị kỹ thuật liên quan khác.",
+        "Thiết bị bảo đảm an ninh mạng và thiết bị chuyên dụng để mã hóa dữ liệu.",
+        "Phần mềm kế toán ngân sách và máy in hồ sơ giấy lưu trữ tại cấp xã.",
+        "Hệ thống máy chủ, máy trạm và các trang thiết bị bảo đảm kết nối mạng thông suốt."
       ],
-      answer: 1,
-      citation: "Khoản 3 Điều 16 và Khoản 1 Điều 17 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Khoản 3 Điều 16: 'Thống nhất sử dụng Số định danh cá nhân làm mã định danh hồ sơ điện tử CBCCVC'. Khoản 1 Điều 17: 'Sơ yếu lý lịch điện tử được tạo lập đồng thời với quá trình tạo lập hồ sơ điện tử và gắn với một hồ sơ điện tử duy nhất. Mã số sơ yếu lý lịch điện tử sử dụng thống nhất với mã định danh hồ sơ điện tử'.",
-      distractorMap: {
-        0: "Sai vì Sơ yếu lý lịch điện tử tạo lập ĐỒNG THỜI với hồ sơ điện tử và dùng CHUNG mã định danh.",
-        2: "Sai vì Số hiệu viên chức là một trường dữ liệu riêng (Phụ lục Mục I.1), còn Mã định danh hồ sơ điện tử thống nhất dùng Số định danh cá nhân.",
-        3: "Sai vì không dùng mã BHXH và không để từng đơn vị tự cấp mã sơ yếu lý lịch riêng."
+      "answer": 2,
+      "citation": "Khoản 1 Điều 7 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 7 liệt kê đầy đủ hạ tầng kỹ thuật CSDLQG gồm: hệ thống máy chủ, máy trạm, các trang thiết bị bảo đảm kết nối mạng, thiết bị bảo đảm an ninh mạng, thiết bị mã hóa dữ liệu, thiết bị lưu trữ, hệ thống đường truyền và các thiết bị liên quan khác. Không có phần mềm kế toán ngân sách hay thiết bị in ấn hồ sơ giấy tại xã.",
+      "distractorMap": {
+        "0": "Là các thành phần lưu trữ và truyền dẫn được liệt kê trực tiếp tại Khoản 1 Điều 7 Nghị định 27/2026/NĐ-CP.",
+        "1": "Là hai thành phần bảo mật quan trọng được liệt kê trực tiếp tại Khoản 1 Điều 7 Nghị định 27/2026/NĐ-CP.",
+        "3": "Là các thành phần hạ tầng kỹ thuật được nêu trực tiếp tại Khoản 1 Điều 7 Nghị định 27/2026/NĐ-CP."
       },
-      memoryTip: "Một mã xuyên suốt (Điều 16–17): Số định danh cá nhân = Mã định danh hồ sơ điện tử = Mã số sơ yếu lý lịch điện tử!"
+      "memoryTip": "Khoản 1 Điều 7 (7 nhóm hạ tầng kỹ thuật): Máy chủ, máy trạm + Kết nối mạng + An ninh mạng + Mã hóa dữ liệu + Lưu trữ + Đường truyền + Thiết bị liên quan khác."
     },
     {
-      id: "V1A-097",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: ["DOC05"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Ngày 10/12/2026, Trung tâm Chuyển đổi số tỉnh X ban hành kết quả xếp loại chất lượng viên chức năm 2026 trên phần mềm đánh giá. Cùng ngày, viên chức A tự cập nhật thêm bằng Thạc sĩ mới nhận lên hồ sơ điện tử cá nhân. Chiếu theo Điểm b Khoản 1 Điều 18 Nghị định số 233/2026/NĐ-CP và Điểm a Khoản 3 Điều 19 Nghị định số 27/2026/NĐ-CP, hai thời hạn xử lý tương ứng cho 'đồng bộ kết quả xếp loại chất lượng vào CSDLQG' và 'phê duyệt thông tin bằng cấp viên chức A tự cập nhật' là bao lâu?",
-      options: [
-        "Đồng bộ kết quả xếp loại chất lượng vào CSDLQG chậm nhất 10 ngày làm việc sau khi ban hành; phê duyệt thông tin bằng cấp viên chức A tự cập nhật trong không quá 03 ngày làm việc.",
-        "Cả hai nghiệp vụ cập nhật dữ liệu này đều áp dụng chung chu kỳ đồng bộ định kỳ hằng tuần vào chiều thứ Sáu trên Mạng Truyền số liệu chuyên dùng của cơ quan nhà nước.",
-        "Đồng bộ kết quả xếp loại chất lượng chậm nhất 05 ngày sau khi có kết quả; phê duyệt thông tin bằng cấp viên chức A cập nhật bằng chữ ký số chuyên dùng trong <= 02 ngày làm việc.",
-        "Đồng bộ kết quả xếp loại chất lượng vào CSDLQG chậm nhất 03 ngày làm việc; kiểm tra, phê duyệt thông tin bằng cấp viên chức A cập nhật trong không quá 05 ngày."
+      "id": "V1A-082",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 28 Nghị định số 27/2026/NĐ-CP, hai trách nhiệm cốt lõi của Bộ Khoa học và Công nghệ đối với Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức là gì?",
+      "options": [
+        "Chủ trì (phối hợp Bộ Công an, Ban Cơ yếu CP) vận hành an toàn Mạng Truyền số liệu chuyên dùng; bảo đảm an toàn, vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia.",
+        "Chủ trì vận hành trực tiếp hạ tầng Trung tâm dữ liệu quốc gia và trực tiếp quản lý, vận hành Nền tảng chia sẻ, điều phối dữ liệu quốc gia.",
+        "Chủ trì xây dựng quy chuẩn kỹ thuật, chuẩn dữ liệu cán bộ, công chức, viên chức và trực tiếp cấp tài khoản khai thác dữ liệu cho tất cả cơ quan địa phương.",
+        "Chủ trì thực hiện giải pháp mã hóa, giải mã bảo vệ bí mật nhà nước theo Luật Cơ yếu và chủ trì đồng bộ dữ liệu với Cơ sở dữ liệu quốc gia về dân cư."
       ],
-      answer: 2,
-      citation: "Điểm b Khoản 1 Điều 18 Nghị định số 233/2026/NĐ-CP và Điểm a Khoản 3 Điều 19 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Liên kết cực hay hai Nghị định năm 2026: (1) Điểm b K1 Điều 18 NĐ 233/2026 quy định cập nhật, đồng bộ kết quả theo dõi, đánh giá và xếp loại chất lượng viên chức vào CSDLQG về CBCCVC CHẬM NHẤT 05 NGÀY sau khi có kết quả; (2) Điểm a K3 Điều 19 NĐ 27/2026 quy định cơ quan có thẩm quyền kiểm tra, xác thực và phê duyệt thông tin CBCCVC cập nhật bằng chữ ký số chuyên dùng công vụ trong KHÔNG QUÁ 02 NGÀY LÀM VIỆC!",
-      distractorMap: {
-        0: "Sai vì không có mốc 10 ngày làm việc hay 03 ngày làm việc cho hai nghiệp vụ này.",
-        1: "Sai vì 'định kỳ hằng tuần' chỉ áp dụng cho dữ liệu từ nghiệp vụ cơ quan, tổ chức khác theo Điểm d Khoản 2 Điều 19 NĐ 27.",
-        3: "Sai vì đảo và nhầm cả hai mốc (đồng bộ kết quả xếp loại là 05 ngày; phê duyệt hồ sơ cập nhật là 02 ngày làm việc)."
+      "answer": 0,
+      "citation": "Khoản 1 và Khoản 2 Điều 28 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Điều 28 quy định 02 trách nhiệm trọng tâm của Bộ KH&CN: (1) Chủ trì, phối hợp Bộ Công an, Ban Cơ yếu Chính phủ bảo đảm an toàn, an ninh và phát triển, vận hành thông suốt Mạng Truyền số liệu chuyên dùng trong các cơ quan Đảng và Nhà nước; (2) Bảo đảm an toàn, vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia phục vụ kết nối, đồng bộ, chia sẻ dữ liệu giữa CSDLQG về CB, CC, VC với các CSDL, HTTT liên quan khác.",
+      "distractorMap": {
+        "1": "Sai vì vận hành hạ tầng tại Trung tâm dữ liệu quốc gia và Nền tảng chia sẻ, điều phối dữ liệu là trách nhiệm của Bộ Công an (Điều 27), không phải Bộ KH&CN.",
+        "2": "Sai vì xây dựng quy chuẩn kỹ thuật, chuẩn dữ liệu CB, CC, VC là trách nhiệm của Bộ Nội vụ (Điều 26).",
+        "3": "Sai vì chủ trì giải pháp mã hóa, giải mã theo pháp luật cơ yếu thuộc Ban Cơ yếu Chính phủ (Điều 29), còn đồng bộ CSDL dân cư do Bộ Nội vụ chủ trì phối hợp Bộ Công an."
       },
-      memoryTip: "Liên văn bản NĐ 233 + NĐ 27: Đồng bộ kết quả đánh giá xếp loại vào CSDLQG = chậm nhất 05 NGÀY; Phê duyệt thông tin cá nhân cập nhật = <= 02 NGÀY LÀM VIỆC (ký số công vụ)."
+      "memoryTip": "Điều 28 NĐ 27/2026 (Bộ KH&CN = 2 trụ cột): (1) Chủ trì Mạng Truyền số liệu chuyên dùng (phối hợp BCA + Ban Cơ yếu CP); (2) Vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia."
     },
     {
-      id: "V1A-098",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1 và Khoản 2 Điều 15 Nghị định số 27/2026/NĐ-CP, nội dung nào sau đây KHÔNG thuộc thông tin, dữ liệu cung cấp trực tiếp cho cá nhân cán bộ, công chức, viên chức trên CSDLQG về CBCCVC?",
-      options: [
-        "Tra cứu, trích xuất hồ sơ điện tử, Sơ yếu lý lịch điện tử, trích ngang, trích lục hồ sơ điện tử, diễn biến tiền lương, kết quả thực hiện nhiệm vụ của bản thân.",
-        "Nhận thông báo về nâng lương theo niên hạn, hết thời hạn bổ nhiệm, cập nhật hồ sơ điện tử và tham gia khảo sát ý kiến CBCCVC.",
-        "Tra cứu thông tin văn bản, chính sách liên quan tới cán bộ, công chức, viên chức và quá trình đào tạo, bồi dưỡng, thi đua, khen thưởng của bản thân.",
-        "Tự động tra cứu, trích xuất toàn bộ dữ liệu kê khai tài sản, thu nhập và thông tin kỷ luật của các đồng nghiệp trong cùng đơn vị sự nghiệp công lập."
+      "id": "V1A-083",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về giải thích từ ngữ tại Điều 3 Nghị định số 27/2026/NĐ-CP:\n(I) Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức là cơ sở dữ liệu dùng chung quốc gia, được lưu trữ tập trung, chia sẻ, khai thác sử dụng trên phạm vi toàn quốc.\n(II) Dữ liệu trong Hệ thống thông tin quản lý cán bộ, công chức, viên chức chỉ được phép chứa đúng các trường dữ liệu thuộc Cơ sở dữ liệu quốc gia, không được bổ sung thành phần phục vụ yêu cầu quản lý riêng.\n(III) Hồ sơ điện tử của cán bộ, công chức, viên chức bao gồm các thông tin trong quá trình làm việc, công tác từ khi được bầu cử hoặc tuyển dụng đến khi thôi việc hoặc nghỉ hưu.\n(IV) Sơ yếu lý lịch điện tử là sơ yếu lý lịch được tạo lập, lưu trữ bằng phương thức điện tử, bao gồm các thông tin trong sơ yếu lý lịch theo quy định của pháp luật.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV)."
       ],
-      answer: 3,
-      citation: "Khoản 2 và Khoản 4 Điều 15 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Khoản 2 và Khoản 4 Điều 15 quy định việc cung cấp thông tin cho cá nhân CBCCVC chỉ phục vụ tra cứu, trích xuất hồ sơ của chính họ và nhận thông báo quyền, nghĩa vụ phù hợp thẩm quyền, vai trò, phạm vi khai thác nhằm bảo vệ dữ liệu cá nhân, tránh lạm dụng — tuyệt đối không cho tra cứu dữ liệu tài sản, thu nhập hay kỷ luật của đồng nghiệp.",
-      distractorMap: {
-        0: "Thuộc Điểm a Khoản 2 Điều 15 về thông tin cung cấp cho cá nhân cán bộ, công chức, viên chức.",
-        1: "Thuộc Điểm b Khoản 2 Điều 15 về nhóm thông báo thực hiện quyền, nghĩa vụ cung cấp cho cá nhân CBCCVC.",
-        2: "Thuộc Điểm a và Điểm b Khoản 2 Điều 15 về cung cấp thông tin cá nhân và văn bản chính sách."
+      "answer": 2,
+      "citation": "Khoản 1, Khoản 2, Khoản 3 và Khoản 4 Điều 3 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 1 Điều 3; (III) đúng theo Khoản 3 Điều 3; (IV) đúng theo Khoản 4 Điều 3. (II) sai vì Khoản 2 Điều 3 quy định rõ dữ liệu trong HTTT quản lý CB, CC, VC bao gồm đầy đủ các thành phần dữ liệu thuộc CSDLQG 'và các thành phần khác phục vụ yêu cầu quản lý riêng'.",
+      "distractorMap": {
+        "0": "Sai vì chọn nhầm nhận định sai (II) và bỏ sót nhận định đúng (III) về khoảng thời gian của hồ sơ điện tử.",
+        "1": "Sai vì nhận định (II) trái Khoản 2 Điều 3 (HTTT quản lý CB, CC, VC được bao gồm thêm các thành phần khác phục vụ yêu cầu quản lý riêng), đồng thời bỏ sót ý đúng (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (I) về tính chất lưu trữ tập trung toàn quốc của CSDLQG và chọn nhầm (II)."
       },
-      memoryTip: "Điều 15 K2 & K4: Cá nhân CBCCVC chỉ trích xuất hồ sơ của mình + nhận thông báo quyền/nghĩa vụ (nâng lương, hết nhiệm kỳ, khảo sát...), bảo đảm đúng vai trò và bảo vệ dữ liệu cá nhân."
+      "memoryTip": "Khoản 2 Điều 3: HTTT quản lý CB, CC, VC = Toàn bộ dữ liệu thuộc CSDLQG + các thành phần khác phục vụ yêu cầu quản lý RIÊNG."
     },
     {
-      id: "V1A-099",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về quản lý dữ liệu bí mật nhà nước và yêu cầu hệ thống thông tin quản lý CBCCVC theo Điều 11, Điều 22 và Điều 25 Nghị định số 27/2026/NĐ-CP:\n(I) Hệ thống thông tin quản lý CBCCVC của địa phương phải tuân thủ quy chuẩn kỹ thuật, chuẩn dữ liệu CBCCVC do Bộ Nội vụ ban hành.\n(II) Việc sao lưu, trích xuất, quản lý, sử dụng dữ liệu, hồ sơ điện tử thuộc danh mục bí mật nhà nước thực hiện theo pháp luật về bảo vệ bí mật nhà nước và pháp luật về cơ yếu.\n(III) Khi lưu trữ, truyền tải thông tin, dữ liệu bí mật nhà nước phải thực hiện các giải pháp mã hóa, giải mã dữ liệu theo pháp luật về bảo vệ bí mật nhà nước và pháp luật về cơ yếu.\n(IV) CSDLQG về CBCCVC không được phép lưu trữ bất kỳ dữ liệu nào có liên quan đến thông tin sức khỏe hoặc việc tham gia lực lượng vũ trang của viên chức.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 02 nhận định đúng.",
-        "Có 03 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 01 nhận định đúng."
+      "id": "V1A-084",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về 04 nguồn dữ liệu thu thập, cập nhật vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức theo Điều 8 Nghị định số 27/2026/NĐ-CP:\n(I) Thông tin, dữ liệu do cán bộ, công chức, viên chức cung cấp.\n(II) Thông tin, dữ liệu từ hoạt động nghiệp vụ quản lý, hoạt động số hóa, chuẩn hóa hồ sơ, giấy tờ của các cơ quan, tổ chức, đơn vị.\n(III) Dữ liệu trực tiếp từ hoạt động nghiệp vụ quản lý, hồ sơ điện tử cán bộ, công chức, viên chức trên Hệ thống thông tin quản lý cán bộ, công chức, viên chức.\n(IV) Dữ liệu thu thập tự động từ tài khoản mạng xã hội cá nhân của cán bộ, công chức, viên chức mà không cần sự xác thực của cơ quan quản lý.\nTổ hợp nguồn dữ liệu nào ĐÚNG theo Điều 8?",
+      "options": [
+        "(I), (II) và (III).",
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV)."
       ],
-      answer: 1,
-      citation: "Khoản 1 Điều 5, Điều 11, Điều 22, Điều 25 và Khoản 2 Điều 26 Nghị định số 27/2026/NĐ-CP",
-      explanation: "(I) Đúng theo K3 Điều 11 & K2 Điều 26; (II) Đúng theo K2 Điều 22; (III) Đúng theo K1 Điều 25; (IV) Sai vì Điểm h và Điểm k Khoản 1 Điều 5 (cùng Mục VIII, Mục X Phụ lục) quy định rõ CSDLQG CÓ lưu nhóm dữ liệu về việc đã từng tham gia lực lượng vũ trang và thông tin sức khỏe (chiều cao, cân nặng, nhóm máu — nguồn Bộ Y tế).",
-      distractorMap: {
-        0: "Sai vì bỏ sót một trong ba nhận định đúng về kỹ thuật và bảo mật tại Điều 11, Điều 22, Điều 25.",
-        2: "Sai vì nhận định (IV) trái với Điểm h và Điểm k Khoản 1 Điều 5 về 10 nhóm dữ liệu trong CSDLQG.",
-        3: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III)."
+      "answer": 0,
+      "citation": "Điều 8 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Điều 8 quy định 04 nguồn dữ liệu thu thập, cập nhật: (1) do CB, CC, VC cung cấp; (2) từ hoạt động nghiệp vụ quản lý, số hóa, chuẩn hóa hồ sơ, giấy tờ của CQ, TC, ĐV; (3) dữ liệu trực tiếp từ hoạt động nghiệp vụ quản lý, hồ sơ điện tử trên HTTT quản lý CB, CC, VC; (4) dữ liệu được chia sẻ từ các CSDL, HTTT khác chứa dữ liệu về CB, CC, VC. Do đó (I), (II), (III) đúng; (IV) không có trong Điều 8.",
+      "distractorMap": {
+        "1": "Sai vì bỏ sót nguồn đúng (I) do chính CB, CC, VC cung cấp và chọn nhầm (IV).",
+        "2": "Sai vì bỏ sót nguồn đúng (II) về số hóa, chuẩn hóa hồ sơ giấy tờ và chọn nhầm (IV).",
+        "3": "Sai vì nhận định (IV) không thuộc 04 nguồn dữ liệu hợp pháp tại Điều 8; nguồn thứ tư phải là dữ liệu chia sẻ từ các CSDL, HTTT khác."
       },
-      memoryTip: "Điều 5 K1 có đủ 10 nhóm (a–k), bao gồm cả từng tham gia LLVT (h), tài sản thu nhập (i) và sức khỏe (k: chiều cao, cân nặng, nhóm máu)!"
+      "memoryTip": "4 nguồn dữ liệu Điều 8 NĐ 27/2026: (1) CBCCVC cung cấp; (2) Số hóa/chuẩn hóa hồ sơ giấy tờ; (3) Trực tiếp từ HTTT quản lý CBCCVC; (4) Chia sẻ từ CSDL, HTTT khác."
     },
     {
-      id: "V1A-100",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC03",
-      relatedDocIds: ["DOC01"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "luat-cu-moi",
-      question: "So với cách quản lý hồ sơ cán bộ, công chức, viên chức truyền thống trước đây, sự kết hợp giữa Điều 41 Luật Viên chức số 129/2025/QH15 và Nghị định số 27/2026/NĐ-CP (hiệu lực cùng ngày 01/7/2026) xác lập cơ chế pháp lý mới nào dưới đây?",
-      options: [
-        "Hồ sơ điện tử trên hệ thống chỉ mang giá trị bản sao tham khảo phục vụ thống kê nội bộ, mọi quy trình bổ nhiệm, luân chuyển vẫn bắt buộc viên chức nộp đầy đủ bộ hồ sơ giấy có chứng thực.",
-        "Mỗi Bộ, ngành và địa phương tự thiết kế chuẩn mã định danh hồ sơ viên chức riêng theo mã tỉnh, sau đó định kỳ cuối năm xuất tệp bảng tính gửi qua thư điện tử công vụ về Bộ Nội vụ tổng hợp.",
-        "Chỉ triển khai bắt buộc hồ sơ điện tử đối với đội ngũ công chức hành chính từ cấp tỉnh trở lên, còn viên chức các đơn vị sự nghiệp công lập cấp tỉnh và cấp xã vẫn duy trì độc nhất hồ sơ giấy.",
-        "Hồ sơ điện tử gắn mã định danh duy nhất (Số định danh cá nhân) thay thế thành phần hồ sơ giấy trong quản lý, phê duyệt bằng chữ ký số chuyên dùng công vụ và đồng bộ về CSDLQG tại Trung tâm dữ liệu quốc gia."
+      "id": "V1A-085",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 1 Điều 5 Nghị định số 27/2026/NĐ-CP (gồm 10 nhóm dữ liệu từ Điểm a đến Điểm k), nhóm thông tin nào sau đây KHÔNG thuộc 10 nhóm dữ liệu phản ánh về cán bộ, công chức, viên chức trong Cơ sở dữ liệu quốc gia?",
+      "options": [
+        "Dữ liệu phản ánh thông tin về vị trí việc làm, tiền lương cơ bản, phụ cấp lương, đánh giá xếp loại chất lượng, thi đua khen thưởng, kỷ luật.",
+        "Dữ liệu phản ánh thông tin về việc đã từng tham gia lực lượng vũ trang và tham gia tổ chức chính trị, tổ chức chính trị - xã hội.",
+        "Dữ liệu phản ánh thông tin về tài sản, thu nhập và dữ liệu phản ánh thông tin về sức khỏe.",
+        "Dữ liệu phản ánh lịch sử giao dịch ngân hàng tiêu dùng cá nhân hằng ngày và danh sách khách hàng của doanh nghiệp thuộc thân nhân."
       ],
-      answer: 3,
-      citation: "Điều 41 Luật Viên chức số 129/2025/QH15; Điều 7, Điều 16, Điều 19 và Điều 20 Nghị định số 27/2026/NĐ-CP",
-      explanation: "Nghị định 27/2026/NĐ-CP cùng Điều 41 Luật 129/2025 xác lập bước chuyển số triệt để: mã định danh duy nhất bằng Số định danh cá nhân (Điều 16), phê duyệt bằng chữ ký số chuyên dùng công vụ trong <=02 ngày làm việc (Điều 19), có giá trị thay thế thành phần hồ sơ giấy (Điều 20) và đồng bộ tập trung trên hạ tầng Trung tâm dữ liệu quốc gia (Điều 7).",
-      distractorMap: {
-        0: "Sai vì Khoản 1 Điều 20 NĐ 27/2026 khẳng định thành phần hồ sơ điện tử được sử dụng THAY THẾ các thành phần hồ sơ giấy.",
-        1: "Sai vì phải tuân thủ chuẩn dữ liệu thống nhất do Bộ Nội vụ ban hành, dùng Số định danh cá nhân và đồng bộ tự động qua Mạng TSLCD.",
-        2: "Sai vì Điều 2 NĐ 27/2026 áp dụng cho toàn bộ CBCCVC từ trung ương đến cấp xã, bao gồm mọi ĐVSNCL."
+      "answer": 3,
+      "citation": "Khoản 1 Điều 5 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 5 liệt kê đủ 10 nhóm dữ liệu (Điểm a đến Điểm k), bao gồm: tài sản, thu nhập (i); sức khỏe (k); tham gia tổ chức chính trị, CT-XH (g); đã từng tham gia LLVT (h); cơ quan, VTVL, lương cơ bản, phụ cấp, đánh giá, thi đua khen thưởng, kỷ luật (e). Lịch sử giao dịch ngân hàng tiêu dùng hằng ngày hay danh sách khách hàng doanh nghiệp thân nhân không thuộc Điều 5.",
+      "distractorMap": {
+        "0": "Thuộc Điểm e Khoản 1 Điều 5 Nghị định 27/2026/NĐ-CP.",
+        "1": "Thuộc Điểm g (tổ chức chính trị, CT-XH) và Điểm h (đã từng tham gia LLVT) Khoản 1 Điều 5.",
+        "2": "Thuộc Điểm i (tài sản, thu nhập) và Điểm k (sức khỏe) Khoản 1 Điều 5 Nghị định 27/2026/NĐ-CP."
       },
-      memoryTip: "4 trụ cột chuyển đổi số hồ sơ NĐ 27/2026: Số ĐDCN + Chữ ký số công vụ + Thay thế hồ sơ giấy + TTDLQG & Mạng TSLCD."
+      "memoryTip": "10 nhóm dữ liệu Khoản 1 Điều 5 (a→k): (a) Cơ bản bản thân; (b) Quan hệ gia đình; (c) Lịch sử bản thân; (d) Tuyển dụng-bổ nhiệm-nghỉ hưu; (đ) Học vấn-đào tạo-bồi dưỡng; (e) Đơn vị-VTVL-lương-đánh giá-khen thưởng-kỷ luật; (g) Tổ chức CT/CT-XH; (h) LLVT; (i) Tài sản, thu nhập; (k) Sức khỏe."
     },
     {
-      id: "V1A-101",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 5 Điều 5 và Khoản 4 Điều 7 Nghị định số 232/2026/NĐ-CP, quy định nào sau đây phản ánh CHÍNH XÁC mối quan hệ giữa vị trí việc làm quản lý với bậc nghề nghiệp và tiền lương?",
-      options: [
+      "id": "V1A-086",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Sở KH&CN tỉnh X triển khai kết nối Hệ thống thông tin quản lý cán bộ, công chức, viên chức của tỉnh với Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức để đồng bộ hồ sơ điện tử của các viên chức mới tuyển dụng. Trong quá trình triển khai gặp sự cố gián đoạn đường truyền trên Mạng Truyền số liệu chuyên dùng và lỗi kết nối qua Nền tảng tích hợp, chia sẻ dữ liệu quốc gia. Theo Điều 12 và Điều 28 Nghị định số 27/2026/NĐ-CP, cơ quan nào giữ vai trò chủ trì vận hành hai hạ tầng kết nối này để Sở KH&CN phối hợp xử lý?",
+      "options": [
+        "Bộ Nội vụ chủ trì vận hành trực tiếp cả Mạng Truyền số liệu chuyên dùng lẫn hạ tầng Trung tâm dữ liệu quốc gia với tư cách cơ quan chủ quản dữ liệu.",
+        "Ban Cơ yếu Chính phủ chủ trì vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia còn Bộ Tài chính chịu trách nhiệm vận hành Mạng Truyền số liệu chuyên dùng.",
+        "Bộ Khoa học và Công nghệ chủ trì vận hành thông suốt Mạng Truyền số liệu chuyên dùng (phối hợp BCA, Ban Cơ yếu CP) và Nền tảng tích hợp, chia sẻ dữ liệu quốc gia.",
+        "Ủy ban nhân dân tỉnh X tự chịu trách nhiệm toàn bộ việc vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia trong phạm vi kết nối dữ liệu liên tỉnh."
+      ],
+      "answer": 2,
+      "citation": "Điều 12 và Điều 28 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Điều 28 giao đích danh Bộ Khoa học và Công nghệ: (1) chủ trì, phối hợp Bộ Công an, Ban Cơ yếu Chính phủ bảo đảm an toàn, an ninh và phát triển, vận hành thông suốt Mạng Truyền số liệu chuyên dùng trong các cơ quan Đảng và Nhà nước; (2) bảo đảm an toàn, vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia phục vụ kết nối, đồng bộ, chia sẻ dữ liệu.",
+      "distractorMap": {
+        "0": "Sai vì Bộ Nội vụ là cơ quan chủ quản CSDLQG (Điều 12), còn Mạng TSLCD và Nền tảng tích hợp, chia sẻ dữ liệu quốc gia do Bộ KH&CN vận hành (Điều 28).",
+        "1": "Sai vì Ban Cơ yếu Chính phủ phụ trách mã hóa/giải mã bảo vệ BMNN và phối hợp, không chủ trì vận hành Nền tảng tích hợp, chia sẻ dữ liệu quốc gia.",
+        "3": "Sai vì Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (NDXP) do Bộ KH&CN bảo đảm an toàn và vận hành thống nhất ở cấp quốc gia."
+      },
+      "memoryTip": "Sự cố Mạng TSLCD hoặc Nền tảng tích hợp, chia sẻ dữ liệu quốc gia (NDXP) -> Trách nhiệm Bộ KH&CN theo Điều 28 NĐ 27/2026!"
+    },
+    {
+      "id": "V1A-087",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với giai đoạn quản lý hồ sơ nhân sự rời rạc trước khi Nghị định số 27/2026/NĐ-CP có hiệu lực (01/07/2026), quy định tại Khoản 2 Điều 2 và Khoản 2 Điều 7 của Nghị định thể hiện bước chuyển dịch kiến trúc quan trọng nào?",
+      "options": [
+        "Tách hoàn toàn dữ liệu viên chức đơn vị sự nghiệp công lập ra khỏi Cơ sở dữ liệu quốc gia để giao từng đơn vị sự nghiệp tự quản lý trên máy chủ nội bộ.",
+        "Mở rộng đối tượng áp dụng trực tiếp sang cả Quân đội nhân dân, Công an nhân dân và tổ chức cơ yếu, đồng thời lưu trữ phân tán tại từng Bộ, ngành quản lý.",
+        "Chỉ áp dụng bắt buộc đối với cán bộ, công chức khối cơ quan hành chính từ cấp tỉnh trở lên, chưa áp dụng đối với chính quyền cấp xã và đơn vị sự nghiệp công lập.",
+        "Cập nhật đối tượng theo mô hình chính quyền 02 cấp (HĐND, UBND cấp tỉnh, cấp xã và ĐVSNCL) và lưu trữ, vận hành tập trung trên hạ tầng Trung tâm dữ liệu quốc gia."
+      ],
+      "answer": 3,
+      "citation": "Khoản 2, Khoản 3 Điều 2 và Khoản 2 Điều 7 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Nghị định 27/2026/NĐ-CP đồng bộ hoàn toàn với Luật 72/2025 và Luật Dữ liệu: Điểm đ và Điểm e Khoản 2 Điều 2 ghi nhận HĐND, UBND cấp tỉnh, cấp xã (mô hình 02 cấp) cùng các ĐVSNCL trực thuộc; Khoản 2 Điều 7 tập trung lưu trữ, vận hành trên cơ sở hạ tầng của Trung tâm dữ liệu quốc gia.",
+      "distractorMap": {
+        "0": "Sai vì Điểm b Khoản 1 và Điểm e Khoản 2 Điều 2 bao gồm đầy đủ viên chức và các ĐVSNCL thuộc các cơ quan từ trung ương đến cấp xã.",
+        "1": "Sai vì Khoản 3 Điều 2 quy định rõ Nghị định KHÔNG áp dụng đối với cơ quan, tổ chức, người làm việc trong QĐND, CAND và tổ chức cơ yếu.",
+        "2": "Sai vì Điều 2 bao phủ cả HĐND, UBND cấp xã và các ĐVSNCL thuộc cấp tỉnh, cấp xã."
+      },
+      "memoryTip": "NĐ 27/2026 đồng bộ 2026: 02 cấp CQĐP (tỉnh + xã) + bao phủ ĐVSNCL + loại trừ QĐND/CAND/Cơ yếu + vận hành tại Trung tâm dữ liệu quốc gia."
+    },
+    {
+      "id": "V1A-088",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Sở KH&CN tỉnh X phát triển phân hệ quản lý nhân sự nội bộ nằm trong Hệ thống thông tin quản lý cán bộ, công chức, viên chức của tỉnh và muốn bổ sung thêm một số trường thông tin đặc thù về số lượng công trình nghiên cứu khoa học, sáng chế quốc tế của viên chức bên cạnh bộ dữ liệu chuẩn quốc gia. Theo Khoản 2 Điều 3 Nghị định số 27/2026/NĐ-CP, cách thiết kế này có hợp lệ hay không?",
+      "options": [
+        "Chỉ hợp lệ nếu được Quốc hội ban hành nghị quyết cho phép áp dụng cơ chế thí điểm đặc thù cho riêng lĩnh vực khoa học và công nghệ của tỉnh X.",
+        "Hợp lệ vì Hệ thống thông tin quản lý CB, CC, VC gồm đủ thành phần thuộc Cơ sở dữ liệu quốc gia và các thành phần khác phục vụ yêu cầu quản lý riêng.",
+        "Không hợp lệ vì Hệ thống thông tin quản lý cán bộ, công chức, viên chức ở địa phương bị cấm mở rộng bất kỳ trường dữ liệu nào ngoài 10 nhóm quy định tại Điều 5.",
+        "Không hợp lệ vì toàn bộ dữ liệu về công trình nghiên cứu khoa học và sáng chế quốc tế phải lưu trữ thủ công bằng hồ sơ giấy, không được số hóa trên hệ thống."
+      ],
+      "answer": 1,
+      "citation": "Khoản 2 Điều 3 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Khoản 2 Điều 3 quy định rõ nguyên tắc thiết kế Hệ thống thông tin quản lý CB, CC, VC: dữ liệu trong hệ thống bao gồm đầy đủ các thành phần dữ liệu CB, CC, VC thuộc CSDLQG VÀ các thành phần khác phục vụ yêu cầu quản lý riêng của cơ quan quản lý.",
+      "distractorMap": {
+        "0": "Sai vì đây là quyền thiết kế đã được quy định chung tại Khoản 2 Điều 3 Nghị định 27/2026/NĐ-CP, không cần nghị quyết thí điểm của Quốc hội.",
+        "2": "Sai vì Khoản 2 Điều 3 cho phép bổ sung các thành phần dữ liệu khác phục vụ yêu cầu quản lý riêng trên nền đủ thành phần của CSDLQG.",
+        "3": "Sai vì Nghị định 27/2026 thúc đẩy quản lý hồ sơ và nghiệp vụ trên môi trường điện tử, không cấm lưu thông tin chuyên môn bổ sung trên HTTT quản lý."
+      },
+      "memoryTip": "Khoản 2 Điều 3: HTTT quản lý CBCCVC = Đủ trường CSDLQG + Trường mở rộng cho yêu cầu quản lý riêng!"
+    },
+    {
+      "id": "V1A-089",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 3 và Khoản 4 Điều 2 Nghị định số 27/2026/NĐ-CP, cách xử lý đối với hai nhóm đối tượng là 'lực lượng vũ trang, cơ yếu' và 'cơ quan của Đảng, Mặt trận Tổ quốc Việt Nam các cấp' khác nhau chính xác ở điểm nào?",
+      "options": [
+        "Cả hai nhóm đối tượng trên đều bị loại trừ hoàn toàn khỏi phạm vi quản lý dữ liệu điện tử và không được xây dựng cơ sở dữ liệu số về cán bộ, công chức, viên chức.",
+        "Không áp dụng với Quân đội nhân dân, Công an nhân dân, tổ chức cơ yếu; còn cơ quan Đảng và Mặt trận Tổ quốc các cấp thực hiện theo quy định của cấp có thẩm quyền.",
+        "Cả hai nhóm đối tượng trên đều thuộc đối tượng áp dụng bắt buộc trực tiếp giống như các bộ, ngành và Ủy ban nhân dân cấp tỉnh, cấp xã tại Khoản 2 Điều 2.",
+        "Áp dụng bắt buộc trực tiếp đối với cơ quan của Đảng và Mặt trận Tổ quốc các cấp, còn Quân đội nhân dân và Công an nhân dân thực hiện theo hướng dẫn riêng của Bộ Nội vụ."
+      ],
+      "answer": 1,
+      "citation": "Khoản 3 và Khoản 4 Điều 2 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Khoản 3 Điều 2: Nghị định này KHÔNG áp dụng đối với cơ quan, tổ chức, người làm việc trong QĐND, CAND và tổ chức cơ yếu. Khoản 4 Điều 2: CB, CC, VC trong các cơ quan của Đảng Cộng sản Việt Nam, cơ quan Ủy ban MTTQ Việt Nam các cấp thực hiện theo quy định của cấp có thẩm quyền.",
+      "distractorMap": {
+        "0": "Sai vì Khoản 4 không cấm xây dựng CSDL điện tử mà giao thực hiện theo quy định của cấp có thẩm quyền.",
+        "2": "Sai vì Khoản 3 loại trừ QĐND, CAND, cơ yếu và Khoản 4 tách riêng cơ chế 'thực hiện theo quy định của cấp có thẩm quyền' cho khối Đảng và MTTQ.",
+        "3": "Sai vì khối Đảng và MTTQ thực hiện theo quy định của cấp có thẩm quyền (không áp dụng trực tiếp cứng như K2), còn QĐND/CAND không thuộc phạm vi điều chỉnh của NĐ này."
+      },
+      "memoryTip": "Ranh giới K3 vs K4 Điều 2 NĐ 27/2026: QĐND, CAND, Cơ yếu = KHÔNG áp dụng; Cơ quan Đảng & Ủy ban MTTQ các cấp = Thực hiện theo quy định của cấp có thẩm quyền."
+    },
+    {
+      "id": "V1A-090",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về các nhóm dữ liệu tại Điều 5 Nghị định số 27/2026/NĐ-CP:\n(I) Điểm đ Khoản 1 Điều 5 bao gồm quá trình bồi dưỡng chuyên môn, nghiệp vụ gồm lý luận chính trị; quốc phòng, an ninh; quản lý nhà nước; kỹ năng chuyên môn, nghiệp vụ.\n(II) Điểm e Khoản 1 Điều 5 chỉ ghi nhận cơ quan, đơn vị làm việc và chức danh, chức vụ; còn kết quả đánh giá, xếp loại chất lượng và kỷ luật được tách ra không lưu trong Cơ sở dữ liệu quốc gia.\n(III) Dữ liệu phản ánh thông tin về tài sản, thu nhập và dữ liệu phản ánh thông tin về sức khỏe đều nằm trong 10 nhóm dữ liệu tại Khoản 1 Điều 5.\n(IV) Các dữ liệu tại Khoản 1 Điều 5 cùng dữ liệu chủ, dữ liệu tham chiếu của Cơ sở dữ liệu quốc gia được quy định cụ thể tại Phụ lục kèm theo Nghị định.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(II), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1 và Khoản 2 Điều 5 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "(I) đúng nguyên văn Điểm đ Khoản 1 Điều 5; (III) đúng theo Điểm i và Điểm k Khoản 1 Điều 5; (IV) đúng theo Khoản 2 Điều 5. (II) sai vì Điểm e Khoản 1 Điều 5 bao gồm đầy đủ: cơ quan, đơn vị làm việc; VTVL; chức danh, chức vụ; tiền lương cơ bản, phụ cấp lương; đánh giá, xếp loại chất lượng; thi đua, khen thưởng; kỷ luật.",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (I) về 04 nội dung bồi dưỡng tại Điểm đ Khoản 1 Điều 5 và chọn nhầm (II).",
+        "1": "Sai vì chọn nhầm nhận định sai (II) và bỏ sót nhận định đúng (III) về tài sản, thu nhập và sức khỏe.",
+        "3": "Sai vì nhận định (II) phủ nhận các dữ liệu đánh giá, xếp loại chất lượng và kỷ luật vốn nằm ngay tại Điểm e Khoản 1 Điều 5, đồng thời bỏ sót ý đúng (IV)."
+      },
+      "memoryTip": "Điểm đ K1 Điều 5 (bồi dưỡng gồm 4 mảng): Lý luận chính trị + QP-AN + QLNN + Kỹ năng CMNV; Điểm e có ĐỦ: Đơn vị, VTVL, Chức danh/chức vụ, Lương/phụ cấp, Đánh giá, Thi đua KT, Kỷ luật."
+    },
+    {
+      "id": "V1A-091",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về hạ tầng kỹ thuật và quản lý Cơ sở dữ liệu quốc gia theo Điều 7, Điều 12 và Điều 28 Nghị định số 27/2026/NĐ-CP:\n(I) Thiết bị mã hóa dữ liệu và thiết bị bảo đảm an ninh mạng là bộ phận cấu thành hạ tầng kỹ thuật Cơ sở dữ liệu quốc gia theo Khoản 1 Điều 7.\n(II) Dữ liệu trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức phải thường xuyên được kiểm tra, giám sát, đánh giá bảo đảm chất lượng, hiệu quả.\n(III) Bộ Nội vụ là cơ quan chủ quản, chủ trì xây dựng, phát triển, quản lý việc vận hành, khai thác, sử dụng Cơ sở dữ liệu quốc gia.\n(IV) Bộ Khoa học và Công nghệ một mình thực hiện việc bảo đảm an toàn, an ninh Mạng Truyền số liệu chuyên dùng mà không cần phối hợp với Bộ Công an và Ban Cơ yếu Chính phủ.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV)."
+      ],
+      "answer": 0,
+      "citation": "Khoản 1 Điều 7, Khoản 2 và Khoản 3 Điều 12, Khoản 1 Điều 28 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 1 Điều 7; (II) đúng theo Khoản 3 Điều 12; (III) đúng theo Khoản 2 Điều 12. (IV) sai vì Khoản 1 Điều 28 quy định Bộ Khoa học và Công nghệ 'Chủ trì, phối hợp với Bộ Công an, Ban Cơ yếu Chính phủ' bảo đảm an toàn, an ninh và phát triển, vận hành thông suốt Mạng Truyền số liệu chuyên dùng.",
+      "distractorMap": {
+        "1": "Sai vì bỏ sót nhận định đúng (II) về kiểm tra, giám sát, đánh giá thường xuyên tại Khoản 3 Điều 12 và chọn nhầm (IV).",
+        "2": "Sai vì nhận định (IV) bỏ qua cơ chế bắt buộc Bộ KH&CN phải phối hợp với Bộ Công an và Ban Cơ yếu Chính phủ tại Khoản 1 Điều 28.",
+        "3": "Sai vì bỏ sót nhận định đúng (I) tại Khoản 1 Điều 7 và chọn nhầm nhận định sai (IV)."
+      },
+      "memoryTip": "Khoản 1 Điều 28: Bộ KH&CN CHỦ TRÌ + PHỐI HỢP (Bộ Công an + Ban Cơ yếu Chính phủ) -> Mạng Truyền số liệu chuyên dùng."
+    },
+    {
+      "id": "V1A-092",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Một Trung tâm sự nghiệp công lập trực thuộc Sở KH&CN tỉnh X vừa hoàn tất số hóa 120 bộ hồ sơ giấy của viên chức cũ, đồng thời yêu cầu 15 viên chức mới tuyển dụng cung cấp thông tin cá nhân và kết nối nhận dữ liệu nhân thân từ Cơ sở dữ liệu quốc gia về dân cư để cập nhật hồ sơ điện tử. Theo Điều 8 Nghị định số 27/2026/NĐ-CP, chuỗi hoạt động này đã huy động những nguồn dữ liệu nào?",
+      "options": [
+        "Vi phạm Điều 8 vì Nghị định nghiêm cấm việc kết hợp dữ liệu số hóa từ hồ sơ giấy tờ cũ với dữ liệu được chia sẻ trực tiếp từ Cơ sở dữ liệu quốc gia về dân cư.",
+        "Chỉ hợp lệ đối với dữ liệu do viên chức tự kê khai cung cấp, còn dữ liệu chia sẻ từ các cơ sở dữ liệu quốc gia khác không nằm trong nguồn thu thập của Điều 8.",
+        "Huy động 03 nguồn tại Điều 8: dữ liệu viên chức cung cấp (K1), hoạt động số hóa hồ sơ giấy (K2) và dữ liệu chia sẻ từ cơ sở dữ liệu khác (K4).",
+        "Chỉ huy động duy nhất nguồn dữ liệu trực tiếp từ hoạt động nghiệp vụ quản lý, hồ sơ điện tử trên Hệ thống thông tin quản lý cán bộ, công chức, viên chức tại Khoản 3 Điều 8."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1, Khoản 2 và Khoản 4 Điều 8 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Tình huống tương ứng chuẩn xác với 03 trong 04 nguồn dữ liệu tại Điều 8: (1) viên chức mới tuyển cung cấp thông tin -> Khoản 1; (2) số hóa 120 bộ hồ sơ giấy -> Khoản 2; (3) chia sẻ dữ liệu từ CSDLQG về dân cư -> Khoản 4.",
+      "distractorMap": {
+        "0": "Sai vì Điều 8 quy định đồng thời cả 04 nguồn để bổ sung, đối chiếu và cập nhật đầy đủ vào CSDLQG về CB, CC, VC.",
+        "1": "Sai vì Khoản 4 Điều 8 ghi nhận trực tiếp nguồn dữ liệu được chia sẻ từ các cơ sở dữ liệu, hệ thống thông tin khác.",
+        "3": "Sai vì tình huống huy động tới 03 nguồn (Khoản 1, Khoản 2 và Khoản 4 Điều 8), không phải chỉ riêng Khoản 3."
+      },
+      "memoryTip": "Nhận diện nhanh 4 nguồn Điều 8: (1) Cá nhân cung cấp; (2) Số hóa/chuẩn hóa giấy tờ; (3) Trực tiếp từ HTTT quản lý CBCCVC; (4) Chia sẻ từ CSDL/HTTT khác."
+    },
+    {
+      "id": "V1A-093",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Tại Khoản 5 và Khoản 6 Điều 3 Nghị định số 27/2026/NĐ-CP, việc phân tách thành hai khái niệm độc lập là 'Khai thác dữ liệu' và 'Sử dụng dữ liệu' nhằm xác lập ranh giới nghiệp vụ nào trong quản trị dữ liệu nhân sự công?",
+      "options": [
+        "Khai thác dữ liệu là hành vi sao chép toàn bộ cơ sở dữ liệu về lưu trữ cục bộ; còn sử dụng dữ liệu là hành vi chỉnh sửa trực tiếp dữ liệu gốc của cán bộ, công chức, viên chức.",
+        "Khai thác dữ liệu chỉ áp dụng cho công dân bên ngoài cơ quan nhà nước tra cứu công khai; sử dụng dữ liệu chỉ áp dụng cho Bộ Nội vụ khi tổng hợp báo cáo Quốc hội.",
+        "Khai thác dữ liệu bắt buộc phải thực hiện bằng văn bản giấy gửi về Trung tâm dữ liệu quốc gia; còn sử dụng dữ liệu chỉ được thực hiện trực tiếp trên Cổng thông tin điện tử.",
+        "Khai thác là truy cập, tra cứu, phân tích, tổng hợp dữ liệu (trực tiếp/gián tiếp); sử dụng là vận dụng dữ liệu đã khai thác vào quản lý, điều hành, TTHC, dịch vụ công."
+      ],
+      "answer": 3,
+      "citation": "Khoản 5 và Khoản 6 Điều 3 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "Khoản 5 Điều 3 định nghĩa 'Khai thác dữ liệu' ở tầng tiếp cận thông tin (truy cập, tra cứu, phân tích, tổng hợp — trực tiếp hoặc gián tiếp qua HTTT khác); Khoản 6 Điều 3 định nghĩa 'Sử dụng dữ liệu' ở tầng đầu ra nghiệp vụ (vận dụng, áp dụng dữ liệu đã khai thác vào lãnh đạo, điều hành, giải quyết TTHC, cung cấp dịch vụ công, QLNN về CB, CC, VC và mục đích hợp pháp khác).",
+      "distractorMap": {
+        "0": "Sai vì khai thác dữ liệu không phải sao chép toàn bộ CSDL và sử dụng dữ liệu không phải hành vi chỉnh sửa dữ liệu gốc.",
+        "1": "Sai vì cả cơ quan quản lý lẫn tổ chức, cá nhân có thẩm quyền đều thực hiện khai thác và sử dụng dữ liệu theo phạm vi hợp pháp, không chia tách đối tượng như vậy.",
+        "2": "Sai vì Khoản 5 nêu rõ khai thác có thể thực hiện trực tiếp hoặc gián tiếp thông qua các hệ thống thông tin khác, không buộc bằng văn bản giấy."
+      },
+      "memoryTip": "Khai thác (K5 Đ3) = Truy cập, tra cứu, phân tích, tổng hợp (trực tiếp/gián tiếp); Sử dụng (K6 Đ3) = Vận dụng, áp dụng dữ liệu vào lãnh đạo, TTHC, dịch vụ công, QLNN."
+    },
+    {
+      "id": "V1A-094",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC03",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định tổng hợp về phạm vi đối tượng, hồ sơ điện tử và trách nhiệm vận hành theo Điều 2, Điều 3, Điều 7 và Điều 12 Nghị định số 27/2026/NĐ-CP:\n(I) Các đơn vị sự nghiệp công lập thuộc Văn phòng Chủ tịch nước, cơ quan của Quốc hội, Tòa án nhân dân tối cao, Bộ, Ủy ban nhân dân cấp tỉnh và cấp xã đều thuộc đối tượng áp dụng tại Khoản 2 Điều 2.\n(II) Hồ sơ điện tử của cán bộ, công chức, viên chức phản ánh thông tin trong quá trình công tác tính từ khi được bầu cử hoặc tuyển dụng đến khi thôi việc hoặc nghỉ hưu.\n(III) Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức do Bộ Khoa học và Công nghệ là cơ quan chủ quản và lưu trữ trên hạ tầng riêng của Bộ Nội vụ.\n(IV) Chính phủ là chủ sở hữu và thống nhất quản lý về Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV)."
+      ],
+      "answer": 0,
+      "citation": "Khoản 2 Điều 2, Khoản 3 Điều 3, Khoản 2 Điều 7 và Khoản 1, Khoản 2 Điều 12 Nghị định số 27/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Điểm a–e Khoản 2 Điều 2; (II) đúng theo Khoản 3 Điều 3; (IV) đúng theo Khoản 1 Điều 12. (III) sai ở cả hai vế: cơ quan chủ quản là Bộ Nội vụ (K2 Đ12) và lưu trữ, vận hành trên cơ sở hạ tầng của Trung tâm dữ liệu quốc gia (K2 Đ7).",
+      "distractorMap": {
+        "1": "Sai vì nhận định (III) gán sai cả cơ quan chủ quản lẫn nơi lưu trữ hạ tầng, đồng thời bỏ sót ý đúng (IV).",
+        "2": "Sai vì chọn nhầm nhận định sai (III) và bỏ sót nhận định đúng (II) về vòng đời hồ sơ điện tử tại Khoản 3 Điều 3.",
+        "3": "Sai vì bỏ sót nhận định đúng (I) về phạm vi các ĐVSNCL tại Điểm e Khoản 2 Điều 2 và chọn nhầm (III)."
+      },
+      "memoryTip": "Bộ 3 vai trò NĐ 27/2026: Chính phủ = Chủ sở hữu (Đ12); Bộ Nội vụ = Cơ quan chủ quản (Đ12); Trung tâm dữ liệu quốc gia = Hạ tầng lưu trữ, vận hành (Đ7); Bộ KH&CN = Mạng TSLCD + NDXP (Đ28)."
+    },
+    {
+      "id": "V1A-095",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 5 Điều 5 và Khoản 4 Điều 7 Nghị định số 232/2026/NĐ-CP, quy định nào sau đây phản ánh CHÍNH XÁC mối quan hệ giữa vị trí việc làm quản lý với bậc nghề nghiệp và tiền lương?",
+      "options": [
         "Vị trí việc làm quản lý được thiết kế hệ thống 05 bậc quản lý riêng tách rời hoàn toàn khỏi danh mục vị trí chuyên môn, nghiệp vụ và hưởng bảng lương quản lý độc lập không kèm phụ cấp chức vụ lãnh đạo.",
         "Vị trí việc làm quản lý gắn với một vị trí chuyên môn, nghiệp vụ hoặc hỗ trợ phù hợp lĩnh vực phụ trách; viên chức quản lý xếp lương theo bậc nghề nghiệp đang giữ và hưởng phụ cấp chức vụ lãnh đạo, quản lý.",
         "Trường hợp đơn vị có từ 02 cấp phó người đứng đầu trở lên thì mỗi cấp phó được phân công phụ trách một mảng nghiệp vụ phải tách thành một vị trí việc làm quản lý mới có tên gọi riêng trong đề án.",
         "Mọi viên chức khi được bổ nhiệm giữ chức vụ quản lý đều đương nhiên được chuyển xếp thẳng vào bậc 5 (Loại A3.1) kể từ ngày quyết định bổ nhiệm có hiệu lực mà không phụ thuộc bậc nghề nghiệp trước đó."
       ],
-      answer: 1,
-      citation: "Khoản 5 Điều 5 và Khoản 4 Điều 7 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Điểm b, Điểm c K5 Điều 5 quy định: từ 02 cấp phó trở lên thì việc phân công không phát sinh VTVL mới, không đổi tên gọi; VTVL quản lý gắn với một VTVL chuyên môn, nghiệp vụ hoặc hỗ trợ phù hợp lĩnh vực phụ trách. K4 Điều 7 quy định VC quản lý xếp lương theo bậc nghề nghiệp của VTVL chuyên môn/hỗ trợ đang giữ và hưởng phụ cấp chức vụ lãnh đạo, quản lý.",
-      distractorMap: {
-        0: "Sai vì VTVL quản lý không có bảng lương tách rời mà xếp lương theo bậc nghề nghiệp của vị trí chuyên môn/hỗ trợ đang giữ cộng phụ cấp chức vụ.",
-        2: "Sai vì Điểm b Khoản 5 Điều 5 quy định rõ việc phân công từ 02 cấp phó trở lên không làm phát sinh VTVL mới hay đổi tên gọi.",
-        3: "Sai vì không có quy định đương nhiên xếp thẳng bậc 5 khi bổ nhiệm chức vụ quản lý."
+      "answer": 1,
+      "citation": "Khoản 5 Điều 5 và Khoản 4 Điều 7 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Điểm b, Điểm c K5 Điều 5 quy định: từ 02 cấp phó trở lên thì việc phân công không phát sinh VTVL mới, không đổi tên gọi; VTVL quản lý gắn với một VTVL chuyên môn, nghiệp vụ hoặc hỗ trợ phù hợp lĩnh vực phụ trách. K4 Điều 7 quy định VC quản lý xếp lương theo bậc nghề nghiệp của VTVL chuyên môn/hỗ trợ đang giữ và hưởng phụ cấp chức vụ lãnh đạo, quản lý.",
+      "distractorMap": {
+        "0": "Sai vì VTVL quản lý không có bảng lương tách rời mà xếp lương theo bậc nghề nghiệp của vị trí chuyên môn/hỗ trợ đang giữ cộng phụ cấp chức vụ.",
+        "2": "Sai vì Điểm b Khoản 5 Điều 5 quy định rõ việc phân công từ 02 cấp phó trở lên không làm phát sinh VTVL mới hay đổi tên gọi.",
+        "3": "Sai vì không có quy định đương nhiên xếp thẳng bậc 5 khi bổ nhiệm chức vụ quản lý."
       },
-      memoryTip: "Điều 5 K5 & Điều 7 K4 NĐ 232: VTVL quản lý gắn 1 VTVL CMNV/hỗ trợ -> hưởng lương theo bậc nghề nghiệp đang giữ + phụ cấp chức vụ lãnh đạo!"
+      "memoryTip": "Điều 5 K5 & Điều 7 K4 NĐ 232: VTVL quản lý gắn 1 VTVL CMNV/hỗ trợ -> hưởng lương theo bậc nghề nghiệp đang giữ + phụ cấp chức vụ lãnh đạo!"
     },
     {
-      id: "V1A-102",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Khi xây dựng danh mục vị trí việc làm theo Nghị định số 232/2026/NĐ-CP, Trung tâm Công nghệ thông tin và Truyền thông thuộc Sở KH&CN tỉnh X nhận thấy vị trí 'Ứng dụng công nghệ thông tin và chuyển đổi số' xuất hiện ĐỒNG THỜI ở cả Phụ lục II (Danh mục chuyên môn, nghiệp vụ — Mục V ngành KH&CN) và Phụ lục III (Danh mục hỗ trợ). Căn cứ Khoản 4 Điều 6 Nghị định số 232/2026/NĐ-CP, đơn vị phải dựa vào căn cứ nào để quyết định xếp vị trí này vào nhóm chuyên môn, nghiệp vụ hay nhóm hỗ trợ?",
-      options: [
-        "Được phép giữ song song đồng thời cả hai vị trí ở hai Phụ lục trong cùng một phòng chuyên môn hoặc tự gộp chung tên hai vị trí lại thành một vị trí việc làm tổng hợp mới.",
-        "Chọn áp dụng một Danh mục khung phù hợp căn cứ 04 tiêu chí: gắn chức năng, nhiệm vụ chính; tính chất sản phẩm đầu ra; yêu cầu năng lực chuyên ngành; vai trò trong quy trình cốt lõi.",
-        "Bắt buộc xếp toàn bộ vào Phụ lục III (nhóm hỗ trợ) để đơn vị không bị khống chế trần tỷ lệ cơ cấu bậc nghề nghiệp ở nhóm chuyên môn, nghiệp vụ khi phê duyệt đề án.",
-        "Xếp vào nhóm chuyên môn hay nhóm hỗ trợ hoàn toàn do tập thể viên chức trong Trung tâm thảo luận và bỏ phiếu kín lựa chọn phương án có lợi nhất về hệ số lương, phụ cấp."
-      ],
-      answer: 1,
-      citation: "Khoản 3, Khoản 4 Điều 6, Phụ lục II (Mục V) và Phụ lục III (STT 46) Nghị định số 232/2026/NĐ-CP",
-      explanation: "Một tình huống thực tiễn cực đắt tại Sở KH&CN: vị trí 'Ứng dụng CNTT và chuyển đổi số' (Bậc 1–5) có mặt ở cả Phụ lục II (STT 56) và Phụ lục III (STT 46). Khoản 4 Điều 6 quy định cơ quan, đơn vị có thẩm quyền chọn áp dụng 01 danh mục khung phù hợp dựa trên 04 tiêu chí: gắn chức năng chính; sản phẩm đầu ra độc lập hay nội bộ; năng lực chuyên ngành sâu hay dùng chung; vai trò trực tiếp tạo DVC cốt lõi hay phục vụ hỗ trợ!",
-      distractorMap: {
-        0: "Sai vì Khoản 3 Điều 6 cấm đổi tên, chia tách hoặc gộp VTVL và Khoản 4 yêu cầu chọn áp dụng một Danh mục khung phù hợp.",
-        2: "Sai vì ở Trung tâm CNTT của Sở KH&CN, CNTT là chức năng chuyên môn cốt lõi trực tiếp tạo sản phẩm dịch vụ công nên phải đối chiếu 04 tiêu chí tại Khoản 4 Điều 6.",
-        3: "Sai vì việc phân định dựa trên 04 tiêu chí khách quan tại Khoản 4 Điều 6, không dựa vào bỏ phiếu chọn lợi ích."
-      },
-      memoryTip: "VTVL trùng ở Phụ lục II & III (như Ứng dụng CNTT & CĐS) -> dùng 4 tiêu chí K4 Điều 6: Chức năng chính + Sản phẩm đầu ra + Năng lực chuyên sâu + Vai trò quy trình cốt lõi!"
-    },
-    {
-      id: "V1A-103",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tieu-tiet",
-      question: "Đối chiếu trực tiếp Phụ lục II (Mục V — Ngành, lĩnh vực Khoa học và Công nghệ) ban hành kèm theo Nghị định số 232/2026/NĐ-CP, nhóm vị trí việc làm nào sau đây đều có khung bậc nghề nghiệp sử dụng từ BẬC 3 ĐẾN BẬC 5 (tức không có bậc 1 và bậc 2)?",
-      options: [
+      "id": "V1A-096",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tieu-tiet",
+      "question": "Đối chiếu trực tiếp Phụ lục II (Mục V — Ngành, lĩnh vực Khoa học và Công nghệ) ban hành kèm theo Nghị định số 232/2026/NĐ-CP, nhóm vị trí việc làm nào sau đây đều có khung bậc nghề nghiệp sử dụng từ BẬC 3 ĐẾN BẬC 5 (tức không có bậc 1 và bậc 2)?",
+      "options": [
         "Sở hữu trí tuệ; Đổi mới sáng tạo; An toàn thông tin; Kỹ sư; Ứng dụng công nghệ thông tin và chuyển đổi số; Nghiên cứu viên.",
         "Nghiên cứu viên; Kỹ sư; Ứng dụng công nghệ thông tin và chuyển đổi số; Đổi mới sáng tạo.",
         "An toàn thông tin; Quản lý giao dịch điện tử; Quản lý, thúc đẩy phát triển tài nguyên Internet; Quản lý khoa học, công nghệ.",
         "Ứng dụng công nghệ thông tin và chuyển đổi số; Nghiên cứu viên; Đánh giá hợp chuẩn và hợp quy; Sở hữu trí tuệ; Đổi mới sáng tạo."
       ],
-      answer: 2,
-      citation: "Phụ lục II (Mục V — Ngành, lĩnh vực Khoa học và Công nghệ) Nghị định số 232/2026/NĐ-CP",
-      explanation: "Mục V Phụ lục II gồm 12 VTVL ngành KH&CN chia rõ 2 khung bậc: (1) Bậc 1 đến bậc 5 gồm 05 vị trí: Nghiên cứu viên, Kỹ sư, Ứng dụng CNTT và chuyển đổi số, Đổi mới sáng tạo, Sở hữu trí tuệ; (2) Bậc 3 đến bậc 5 gồm 07 vị trí: An toàn thông tin, Đánh giá hợp chuẩn và hợp quy, Năng suất chất lượng, Kiểm soát viên chất lượng SPHH, Quản lý giao dịch điện tử, Quản lý thúc đẩy phát triển tài nguyên Internet, Quản lý khoa học công nghệ!",
-      distractorMap: {
-        0: "Sai vì Sở hữu trí tuệ, Đổi mới sáng tạo, Kỹ sư và Ứng dụng CNTT & CĐS đều thuộc khung Bậc 1 đến bậc 5, chỉ có An toàn thông tin là Bậc 3 đến bậc 5.",
-        1: "Sai vì cả 04 vị trí này (Nghiên cứu viên, Kỹ sư, Ứng dụng CNTT & CĐS, Đổi mới sáng tạo) đều có khung Bậc 1 đến bậc 5.",
-        3: "Sai vì Ứng dụng CNTT & CĐS, Nghiên cứu viên và Sở hữu trí tuệ đều có khung Bậc 1 đến bậc 5."
+      "answer": 2,
+      "citation": "Phụ lục II (Mục V — Ngành, lĩnh vực Khoa học và Công nghệ) Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Mục V Phụ lục II gồm 12 VTVL ngành KH&CN chia rõ 2 khung bậc: (1) Bậc 1 đến bậc 5 gồm 05 vị trí: Nghiên cứu viên, Kỹ sư, Ứng dụng CNTT và chuyển đổi số, Đổi mới sáng tạo, Sở hữu trí tuệ; (2) Bậc 3 đến bậc 5 gồm 07 vị trí: An toàn thông tin, Đánh giá hợp chuẩn và hợp quy, Năng suất chất lượng, Kiểm soát viên chất lượng SPHH, Quản lý giao dịch điện tử, Quản lý thúc đẩy phát triển tài nguyên Internet, Quản lý khoa học công nghệ!",
+      "distractorMap": {
+        "0": "Sai vì Sở hữu trí tuệ, Đổi mới sáng tạo, Kỹ sư và Ứng dụng CNTT & CĐS đều thuộc khung Bậc 1 đến bậc 5, chỉ có An toàn thông tin là Bậc 3 đến bậc 5.",
+        "1": "Sai vì cả 04 vị trí này (Nghiên cứu viên, Kỹ sư, Ứng dụng CNTT & CĐS, Đổi mới sáng tạo) đều có khung Bậc 1 đến bậc 5.",
+        "3": "Sai vì Ứng dụng CNTT & CĐS, Nghiên cứu viên và Sở hữu trí tuệ đều có khung Bậc 1 đến bậc 5."
       },
-      memoryTip: "Mục V KH&CN Phụ lục II NĐ 232 (5 vị trí Bậc 1–5): Nghiên cứu viên, Kỹ sư, Ứng dụng CNTT & CĐS, Đổi mới sáng tạo, Sở hữu trí tuệ. 7 vị trí còn lại (gồm An toàn thông tin, Quản lý GDĐT, Quản lý KH&CN...) = Bậc 3–5!"
+      "memoryTip": "Mục V KH&CN Phụ lục II NĐ 232 (5 vị trí Bậc 1–5): Nghiên cứu viên, Kỹ sư, Ứng dụng CNTT & CĐS, Đổi mới sáng tạo, Sở hữu trí tuệ. 7 vị trí còn lại (gồm An toàn thông tin, Quản lý GDĐT, Quản lý KH&CN...) = Bậc 3–5!"
     },
     {
-      id: "V1A-104",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 và Khoản 2 Điều 7 Nghị định số 232/2026/NĐ-CP, nhận định nào sau đây ĐÚNG về quyền lựa chọn số bậc nghề nghiệp của đơn vị sự nghiệp công lập và hệ quả khi viên chức thay đổi bậc nghề nghiệp?",
-      options: [
+      "id": "V1A-097",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 và Khoản 2 Điều 7 Nghị định số 232/2026/NĐ-CP, nhận định nào sau đây ĐÚNG về quyền lựa chọn số bậc nghề nghiệp của đơn vị sự nghiệp công lập và hệ quả khi viên chức thay đổi bậc nghề nghiệp?",
+      "options": [
         "Đơn vị được xác định số bậc áp dụng cho từng VTVL nhưng không vượt quá số bậc tại Phụ lục II, III; việc thay đổi bậc nghề nghiệp không làm thay đổi vị trí việc làm mà viên chức đang đảm nhiệm.",
-        "Đơn vị tự chủ tài chính nhóm 1 được quyền mở rộng bổ sung thêm bậc 6 nghề nghiệp cho chuyên gia đầu ngành và việc thay đổi bậc nghề nghiệp đồng thời làm phát sinh một vị trí việc làm mới.",
+        "Hệ thống 05 bậc nghề nghiệp mới quy định bậc 1 là bậc cao nhất và bậc 5 là bậc thấp nhất, giữ nguyên chiều sắp xếp tương ứng với thang hạng chức danh nghề nghiệp hạng I đến hạng IV trước đây.",
         "Đơn vị sự nghiệp công lập bắt buộc phải bố trí đủ cả 05 bậc nghề nghiệp cho mọi vị trí có khung từ bậc 1 đến bậc 5, và khi viên chức lên bậc phải ký lại hợp đồng cho vị trí việc làm mới.",
-        "Hệ thống 05 bậc nghề nghiệp mới quy định bậc 1 là bậc cao nhất và bậc 5 là bậc thấp nhất, giữ nguyên chiều sắp xếp tương ứng với thang hạng chức danh nghề nghiệp hạng I đến hạng IV trước đây."
+        "Đơn vị tự chủ tài chính nhóm 1 được quyền mở rộng bổ sung thêm bậc 6 nghề nghiệp cho chuyên gia đầu ngành và việc thay đổi bậc nghề nghiệp đồng thời làm phát sinh một vị trí việc làm mới."
       ],
-      answer: 0,
-      citation: "Khoản 1, Khoản 2 Điều 7 và Mục II.1c Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP",
-      explanation: "Khoản 1 Điều 7 quy định bậc 1 là thấp nhất, bậc 5 là cao nhất; ĐVSNCL xác định số bậc áp dụng cho từng VTVL nhưng không vượt quá số bậc tại Phụ lục II, III (Phụ lục IV nêu rõ không bắt buộc dùng đủ các bậc!). Khoản 2 Điều 7 khẳng định: 'Việc thay đổi bậc nghề nghiệp của viên chức KHÔNG làm thay đổi vị trí việc làm mà viên chức đang đảm nhiệm'.",
-      distractorMap: {
-        1: "Sai vì hệ thống chỉ có tối đa 05 bậc thống nhất toàn quốc và Khoản 4 Điều 5 cấm hình thành VTVL mới khi mở rộng độ phức tạp.",
-        2: "Sai vì đơn vị không bắt buộc phải dùng đủ 05 bậc và thay đổi bậc nghề nghiệp không làm thay đổi VTVL đang đảm nhiệm.",
-        3: "Sai vì đảo chiều hoàn toàn: theo Khoản 1 Điều 7, bậc 1 là bậc THẤP NHẤT và bậc 5 là bậc CAO NHẤT (ngược chiều với Hạng I > Hạng IV cũ!)."
+      "answer": 0,
+      "citation": "Khoản 1, Khoản 2 Điều 7 và Mục II.1c Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 7 quy định bậc 1 là thấp nhất, bậc 5 là cao nhất; ĐVSNCL xác định số bậc áp dụng cho từng VTVL nhưng không vượt quá số bậc tại Phụ lục II, III (Phụ lục IV nêu rõ không bắt buộc dùng đủ các bậc!). Khoản 2 Điều 7 khẳng định: 'Việc thay đổi bậc nghề nghiệp của viên chức KHÔNG làm thay đổi vị trí việc làm mà viên chức đang đảm nhiệm'.",
+      "distractorMap": {
+        "1": "Sai vì đảo chiều hoàn toàn: theo Khoản 1 Điều 7, bậc 1 là bậc THẤP NHẤT và bậc 5 là bậc CAO NHẤT (ngược chiều với Hạng I > Hạng IV cũ!).",
+        "2": "Sai vì đơn vị không bắt buộc phải dùng đủ 05 bậc và thay đổi bậc nghề nghiệp không làm thay đổi VTVL đang đảm nhiệm.",
+        "3": "Sai vì hệ thống chỉ có tối đa 05 bậc thống nhất toàn quốc và Khoản 4 Điều 5 cấm hình thành VTVL mới khi mở rộng độ phức tạp."
       },
-      memoryTip: "Chú ý đảo chiều so với luật cũ: Hạng cũ I > II > III > IV; Bậc mới NĐ 232 thì Bậc 1 (thấp nhất, Loại B) < ... < Bậc 5 (cao nhất, Loại A3.1)!"
+      "memoryTip": "Chú ý đảo chiều so với luật cũ: Hạng cũ I > II > III > IV; Bậc mới NĐ 232 thì Bậc 1 (thấp nhất, Loại B) < ... < Bậc 5 (cao nhất, Loại A3.1)!"
     },
     {
-      id: "V1A-105",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Một đơn vị sự nghiệp công lập do ngân sách nhà nước bảo đảm một phần chi thường xuyên (không phải tổ chức KH&CN công lập) được giao 20 biên chế cho vị trí việc làm X sử dụng các bậc từ bậc 2 đến bậc 5. Theo Khoản 2 và Khoản 5 Điều 10 Nghị định số 232/2026/NĐ-CP, số lượng viên chức tối đa ở bậc 5 là bao nhiêu; và nếu thực tế đơn vị chỉ mới có 02 người ở bậc 5 (thiếu so với trần) thì đơn vị có được cộng phần chỉ tiêu còn thiếu đó xuống bậc 4 không?",
-      options: [
-        "Bậc 5 tối đa 06 người (<= 30%), bậc 4 tối đa 08 người (<= 40%); phần chỉ tiêu còn thiếu ở bậc 5 được cộng dồn xuống bậc 4 để bậc 4 bố trí tối đa lên đến 12 người.",
-        "Bậc 5 tối đa 08 người (<= 40%), bậc 4 tối đa 10 người (<= 50%); phần chỉ tiêu còn thiếu ở bậc 5 chỉ được phép cộng xuống bậc 4 liền kề, không được cộng xuống bậc 3 hay bậc 2.",
-        "Bậc 5 tối đa 04 người (<= 20%), bậc 4 tối đa 06 người (<= 30%); toàn bộ phần chỉ tiêu chưa sử dụng hết ở bậc cao bắt buộc phải điều chuyển xuống bậc 2 để bảo đảm đủ 20 biên chế.",
-        "Bậc 5 tối đa 06 người (<= 30%), bậc 4 tối đa 08 người (<= 40%); nếu chưa đủ số lượng theo tỷ lệ ở bậc 5 thì số còn thiếu KHÔNG được cộng vào bậc thấp hơn (liền kề hoặc không liền kề)."
-      ],
-      answer: 3,
-      citation: "Điểm a Khoản 2 và Khoản 5 Điều 10 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Bẫy siêu hiểm tại Điều 10 NĐ 232/2026: (1) Bậc cao nhất là bậc 5 -> bậc 5 <= 30% (20 × 30% = 06 người), bậc thấp hơn gần nhất với bậc 5 là bậc 4 <= 40% (20 × 40% = 08 người) (Điểm a K2); (2) Khoản 5 Điều 10 quy định trái ngược hoàn toàn suy đoán thông thường: 'Trường hợp chưa đủ số lượng theo tỷ lệ viên chức bố trí theo bậc nghề nghiệp của VTVL ở mỗi bậc thì số còn thiếu KHÔNG ĐƯỢC CỘNG VÀO BẬC THẤP HƠN (liền kề hoặc không liền kề)'!",
-      distractorMap: {
-        0: "Sai vì Khoản 5 Điều 10 cấm cộng số còn thiếu ở bậc cao xuống bậc thấp hơn (dù liền kề hay không liền kề).",
-        1: "Sai cả hai mốc tỷ lệ (30% và 40%, không phải 40% và 50%) lẫn quy định cấm cộng dồn số thiếu.",
-        2: "Sai cả mốc tỷ lệ (20%/30% là bẫy nhầm sang tỷ lệ xếp loại HTXSNV) lẫn quy định chuyển xuống bậc 2."
-      },
-      memoryTip: "Trần bậc nghề nghiệp Điều 10: Max B5 -> B5<=30%, kế cận<=40%; Max B4 -> B4<=40%; Chỉ có 2 bậc -> bậc cao<=50%; Thiếu ở bậc cao TUYỆT ĐỐI KHÔNG CỘNG xuống bậc thấp!"
-    },
-    {
-      id: "V1A-106",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về tỷ lệ viên chức bố trí theo bậc nghề nghiệp tại Điều 10 Nghị định số 232/2026/NĐ-CP:\n(I) Tỷ lệ viên chức bố trí theo bậc nghề nghiệp của vị trí việc làm chỉ tính cho viên chức không giữ chức vụ quản lý, không tính viên chức quản lý.\n(II) Trường hợp vị trí việc làm chỉ xác định sử dụng 02 bậc nghề nghiệp thì tỷ lệ ở bậc cao hơn không vượt quá 50% tổng số biên chế viên chức được giao cho vị trí đó.\n(III) Đơn vị sự nghiệp công lập là tổ chức khoa học và công nghệ công lập hoặc tự bảo đảm chi thường xuyên trở lên được quyết định tỷ lệ khác với khung 30%–40%–50% phù hợp yêu cầu hoạt động và khả năng tài chính.\n(IV) Tỷ lệ viên chức bố trí theo bậc nghề nghiệp không áp dụng đối với những vị trí việc làm không xác định bậc hoặc chỉ có duy nhất một bậc.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng."
-      ],
-      answer: 2,
-      citation: "Khoản 1, Điểm c Khoản 2, Khoản 3 và Khoản 4 Điều 10 Nghị định số 232/2026/NĐ-CP",
-      explanation: "(I) Sai vì Khoản 1 Điều 10 quy định rõ 'Tỷ lệ viên chức bố trí theo bậc nghề nghiệp của vị trí việc làm BAO GỒM VIÊN CHỨC QUẢN LÝ và viên chức không giữ chức vụ quản lý'; (II) Đúng theo Điểm c K2; (III) Đúng theo K3 (đặc quyền cực lớn cho tổ chức KH&CN công lập và đơn vị tự chủ nhóm 1, nhóm 2!); (IV) Đúng theo K4.",
-      distractorMap: {
-        0: "Sai vì bỏ sót một trong ba nhận định đúng tại Khoản 2, 3, 4 Điều 10.",
-        1: "Sai vì nhận định (I) trái trực tiếp với Khoản 1 Điều 10 (tỷ lệ tính cả viên chức quản lý).",
-        3: "Sai vì có 03 nhận định hoàn toàn đúng là (II), (III) và (IV)."
-      },
-      memoryTip: "Điều 10 K1–K4: Tỷ lệ bậc tính CẢ viên chức quản lý; ĐV tự chủ nhóm 1–2 & tổ chức KH&CN công lập được tự quyết tỷ lệ khác khung!"
-    },
-    {
-      id: "V1A-107",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 3 Điều 11 Nghị định số 232/2026/NĐ-CP về trình tự phê duyệt vị trí việc làm đối với đơn vị sự nghiệp công lập thuộc Điểm b Khoản 1 Điều 11 (không tự phê duyệt), chuỗi 03 mốc thời gian: 'đề nghị hoàn thiện hồ sơ thiếu' — 'rà soát, tổng hợp báo cáo' — 'ban hành quyết định phê duyệt' lần lượt là bao lâu?",
-      options: [
+      "id": "V1A-098",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 3 Điều 11 Nghị định số 232/2026/NĐ-CP về trình tự phê duyệt vị trí việc làm đối với đơn vị sự nghiệp công lập thuộc Điểm b Khoản 1 Điều 11 (không tự phê duyệt), chuỗi 03 mốc thời gian: 'đề nghị hoàn thiện hồ sơ thiếu' — 'rà soát, tổng hợp báo cáo' — 'ban hành quyết định phê duyệt' lần lượt là bao lâu?",
+      "options": [
         "03 ngày làm việc — 30 ngày — 10 ngày làm việc.",
-        "05 ngày làm việc — 20 ngày làm việc — 15 ngày làm việc.",
         "03 ngày làm việc — 30 ngày làm việc — 10 ngày làm việc.",
-        "03 ngày — 30 ngày — 10 ngày."
+        "03 ngày — 30 ngày — 10 ngày.",
+        "05 ngày làm việc — 20 ngày làm việc — 15 ngày làm việc."
       ],
-      answer: 0,
-      citation: "Điểm b, Điểm c và Điểm d Khoản 3 Điều 11 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Bẫy kinh điển 'ngày' vs 'ngày làm việc' nằm ngay trong cùng 1 khoản (Khoản 3 Điều 11): (b) Hồ sơ thiếu -> trong 03 NGÀY LÀM VIỆC đề nghị hoàn thiện; (c) Rà soát, tổng hợp báo cáo -> trong 30 NGÀY (không có chữ 'làm việc'!) kể từ ngày nhận đủ hồ sơ; (d) Ban hành quyết định phê duyệt -> trong 10 NGÀY LÀM VIỆC kể từ ngày nhận văn bản báo cáo!",
-      distractorMap: {
-        1: "Sai toàn bộ các mốc số ngày so với Khoản 3 Điều 11 Nghị định 232/2026/NĐ-CP.",
-        2: "Sai vì Điểm c Khoản 3 Điều 11 quy định '30 ngày' (ngày thường), không phải '30 ngày làm việc'.",
-        3: "Sai vì Điểm b và Điểm d Khoản 3 Điều 11 đều có chữ 'ngày làm việc' (03 ngày làm việc và 10 ngày làm việc)."
+      "answer": 0,
+      "citation": "Điểm b, Điểm c và Điểm d Khoản 3 Điều 11 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Bẫy kinh điển 'ngày' vs 'ngày làm việc' nằm ngay trong cùng 1 khoản (Khoản 3 Điều 11): (b) Hồ sơ thiếu -> trong 03 NGÀY LÀM VIỆC đề nghị hoàn thiện; (c) Rà soát, tổng hợp báo cáo -> trong 30 NGÀY (không có chữ 'làm việc'!) kể từ ngày nhận đủ hồ sơ; (d) Ban hành quyết định phê duyệt -> trong 10 NGÀY LÀM VIỆC kể từ ngày nhận văn bản báo cáo!",
+      "distractorMap": {
+        "1": "Sai vì Điểm c Khoản 3 Điều 11 quy định '30 ngày' (ngày thường), không phải '30 ngày làm việc'.",
+        "2": "Sai vì Điểm b và Điểm d Khoản 3 Điều 11 đều có chữ 'ngày làm việc' (03 ngày làm việc và 10 ngày làm việc).",
+        "3": "Sai toàn bộ các mốc số ngày so với Khoản 3 Điều 11 Nghị định 232/2026/NĐ-CP."
       },
-      memoryTip: "Chuỗi 3 mốc Điều 11 K3 NĐ 232: Thiếu hồ sơ 03 NLV — Rà soát tổng hợp 30 NGÀY — Ra QĐ phê duyệt 10 NLV (bánh mì kẹp NLV–Ngày–NLV!)."
+      "memoryTip": "Chuỗi 3 mốc Điều 11 K3 NĐ 232: Thiếu hồ sơ 03 NLV — Rà soát tổng hợp 30 NGÀY — Ra QĐ phê duyệt 10 NLV (bánh mì kẹp NLV–Ngày–NLV!)."
     },
     {
-      id: "V1A-108",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 2 Điều 18 Nghị định số 232/2026/NĐ-CP về chuyển xếp lương từ chức danh nghề nghiệp cũ sang 05 bậc nghề nghiệp mới (trong thời gian chưa ban hành chế độ tiền lương mới), trường hợp viên chức ĐANG xếp lương loại A2 nhóm 2 (A2.2) và loại A3 nhóm 2 (A3.2) được chuyển đổi sang bậc và bảng lương nào?",
-      options: [
-        "Giữ nguyên hệ số và nhóm lương loại A2.2, A3.2 hiện hưởng để thiết lập thêm hai bậc chuyển tiếp phụ là bậc 3,5 và bậc 4,5 cho đến khi viên chức nghỉ hưu.",
-        "Viên chức A2.2 chuyển vào bậc 4 và chuyển xếp lương vào loại A2, nhóm 1 (A2.1); viên chức A3.2 chuyển vào bậc 5 và chuyển xếp lương vào loại A3, nhóm 1 (A3.1).",
-        "Viên chức đang hưởng lương loại A2.2 chuyển vào bậc 3 (áp dụng bảng lương loại A1); viên chức loại A3.2 chuyển vào bậc 4 (áp dụng bảng lương loại A2.1).",
-        "Viên chức đang hưởng A2.2 và A3.2 chỉ được chuyển vào bậc 4 và bậc 5 sau khi hoàn thành kỳ thi sát hạch nâng nhóm lương chuyên ngành do Bộ Nội vụ tổ chức."
-      ],
-      answer: 1,
-      citation: "Điểm d và Điểm đ Khoản 2 Điều 18 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Một lợi ích chuyển tiếp cực quan trọng tại Điều 18 K2 NĐ 232/2026: Điểm d quy định VC loại A2 gồm cả A2.1 và A2.2 đều chuyển vào BẬC 4 (ai đang hưởng A2.2 thì thực hiện chuyển xếp lương vào A2.1!); Điểm đ quy định VC loại A3 gồm cả A3.1 và A3.2 đều chuyển vào BẬC 5 (ai đang hưởng A3.2 thì chuyển xếp lương vào A3.1!).",
-      distractorMap: {
-        0: "Sai vì hệ thống chỉ có đúng 05 bậc nguyên (1–5) và chuyển thống nhất về nhóm 1 (A2.1, A3.1).",
-        2: "Sai vì không hạ bậc của A2.2 xuống bậc 3 hay A3.2 xuống bậc 4; cả hai đều được chuyển lên A2.1 (bậc 4) và A3.1 (bậc 5).",
-        3: "Sai vì việc chuyển xếp lương từ A2.2 sang A2.1 và A3.2 sang A3.1 thực hiện theo quy định chuyển tiếp khi bố trí VTVL, không yêu cầu thi sát hạch Bộ Nội vụ."
-      },
-      memoryTip: "Chuyển tiếp Điều 18 K2 NĐ 232: B->Bậc 1; A0->Bậc 2; A1->Bậc 3; A2.1 & A2.2->Bậc 4 (A2.1); A3.1 & A3.2->Bậc 5 (A3.1)!"
-    },
-    {
-      id: "V1A-109",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: ["DOC01"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Tháng 10/2026, một Trung tâm sự nghiệp công lập thuộc diện phải áp dụng trần tỷ lệ bậc nghề nghiệp hoàn tất bố trí viên chức hiện có vào vị trí việc làm 'Kỹ sư' (sử dụng bậc 1 đến bậc 5). Sau bố trí chuyển đổi, số lượng thực tế viên chức ở bậc 5 chiếm 40% biên chế vị trí đó (vượt trần 30%). Căn cứ đoạn cuối Khoản 2 Điều 18 Nghị định số 232/2026/NĐ-CP, Trung tâm phải xử lý tình trạng vượt tỷ lệ này như thế nào?",
-      options: [
-        "Vẫn được tiếp tục thực hiện tuyển dụng mới, tiếp nhận và xét nâng bậc nghề nghiệp lên bậc 5 bình thường cho đến hết năm 2027 rồi mới chốt số lượng điều chỉnh tỷ lệ.",
-        "Sắp xếp, bố trí bảo đảm sau ngày 01/7/2027 thực hiện đúng tỷ lệ; trong thời gian này, không thay đổi bậc nghề nghiệp hoặc tuyển dụng, tiếp nhận vào VTVL và bậc đã vượt tỷ lệ.",
-        "Chỉ cần lập tờ trình xin văn bản chấp thuận của Giám đốc Sở KH&CN là Trung tâm được giữ nguyên tỷ lệ 40% bậc 5 vĩnh viễn mà không cần xây dựng phương án sắp xếp lại.",
-        "Phải lập tức ban hành quyết định hạ bậc nghề nghiệp hoặc giải quyết buộc thôi việc số viên chức dôi dư ở bậc 5 ngay trong năm 2026 để bảo đảm trần 30%."
-      ],
-      answer: 1,
-      citation: "Đoạn cuối Khoản 2 Điều 18 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Đoạn cuối Khoản 2 Điều 18 giải quyết rất nhân văn và kỷ luật tình huống vượt trần sau chuyển đổi: cơ quan, đơn vị có thẩm quyền thực hiện sắp xếp, bố trí để bảo đảm sau ngày 01/7/2027 thực hiện đúng tỷ lệ; và 'Trong thời gian này, KHÔNG thực hiện việc thay đổi bậc nghề nghiệp hoặc thực hiện việc tuyển dụng, tiếp nhận vào làm viên chức đối với VTVL và bậc nghề nghiệp của VTVL đã vượt tỷ lệ theo quy định'.",
-      distractorMap: {
-        0: "Sai vì Nghị định cấm rõ việc thay đổi bậc nghề nghiệp, tuyển dụng, tiếp nhận vào bậc đã vượt tỷ lệ trong giai đoạn chuyển tiếp.",
-        2: "Sai vì chỉ tổ chức KH&CN công lập hoặc đơn vị tự chủ nhóm 1–2 mới được quyết định tỷ lệ khác tại Khoản 3 Điều 10, còn đơn vị chịu trần phải sắp xếp đúng tỷ lệ.",
-        3: "Sai vì không hạ bậc hay buộc thôi việc ngay mà cho lộ trình sắp xếp đến sau 01/7/2027 đi kèm khóa tuyển/nâng bậc ở bậc vượt trần."
-      },
-      memoryTip: "Đoạn cuối K2 Điều 18 NĐ 232: Vượt trần bậc khi chuyển đổi -> sắp xếp đúng tỷ lệ sau 01/7/2027 + TẠM DỪNG nâng bậc, tuyển dụng, tiếp nhận ở bậc đã vượt trần!"
-    },
-    {
-      id: "V1A-110",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1 Điều 12 Nghị định số 232/2026/NĐ-CP (so với Khoản 2 Điều 12), trường hợp nào sau đây là căn cứ để điều chỉnh TỶ LỆ VIÊN CHỨC BỐ TRÍ THEO BẬC NGHỀ NGHIỆP (Khoản 2) chứ KHÔNG thuộc 02 căn cứ điều chỉnh DANH MỤC VỊ TRÍ VIỆC LÀM (Khoản 1)?",
-      options: [
-        "Thay đổi yêu cầu về chất lượng, cơ cấu sản phẩm, dịch vụ sự nghiệp công hoặc theo yêu cầu của cơ quan có thẩm quyền tại Khoản 2 Điều 12.",
-        "Có yêu cầu cơ cấu lại, sắp xếp đội ngũ viên chức trong đơn vị sự nghiệp công lập theo Điểm b Khoản 1 Điều 12.",
-        "Có sự thay đổi về mức độ hiện đại hóa phương tiện, trang bị, thiết bị và ứng dụng khoa học, công nghệ, chuyển đổi số theo Khoản 1 Điều 23 Luật Viên chức.",
-        "Có sự thay đổi về chức năng, nhiệm vụ và cơ cấu tổ chức của đơn vị sự nghiệp công lập theo Khoản 1 Điều 23 Luật Viên chức."
-      ],
-      answer: 0,
-      citation: "Khoản 1 và Khoản 2 Điều 12 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Điều 12 tách hai danh sách căn cứ riêng: K1 (điều chỉnh DANH MỤC VTVL) chỉ có 02 căn cứ: (a) thay đổi một trong các căn cứ tại K1 Điều 23 Luật 129/2025; (b) yêu cầu cơ cấu lại, sắp xếp đội ngũ. Còn K2 (điều chỉnh TỶ LỆ bậc nghề nghiệp) có 04 căn cứ: thay đổi chức năng/nhiệm vụ/quy mô; thay đổi yêu cầu chất lượng, cơ cấu sản phẩm DVC; chiến lược phát triển nguồn nhân lực/cơ cấu lại; theo yêu cầu CQCTQ.",
-      distractorMap: {
-        1: "Thuộc Điểm b Khoản 1 Điều 12 — là căn cứ điều chỉnh danh mục VTVL.",
-        2: "Thuộc Điểm a Khoản 1 Điều 12 (dẫn chiếu Điểm d Khoản 1 Điều 23 Luật 129/2025) — là căn cứ điều chỉnh danh mục VTVL.",
-        3: "Thuộc Điểm a Khoản 1 Điều 12 (dẫn chiếu Điểm a Khoản 1 Điều 23 Luật 129/2025) — là căn cứ điều chỉnh danh mục VTVL."
-      },
-      memoryTip: "Điều 12 NĐ 232: Sửa Danh mục VTVL (K1) = 2 lý do (Đổi căn cứ Đ23 Luật VC / Cơ cấu lại đội ngũ); Sửa Tỷ lệ bậc (K2) = 4 lý do (+ chất lượng cơ cấu sản phẩm DVC, + yêu cầu CQCTQ)."
-    },
-    {
-      id: "V1A-111",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau căn cứ trực tiếp vào Phụ lục IV (Hướng dẫn xây dựng Bản mô tả công việc và Khung năng lực của VTVL) ban hành kèm theo Nghị định số 232/2026/NĐ-CP:\n(I) Công thức viết Mục tiêu vị trí việc làm là: Động từ + đối tượng + kết quả cuối cùng.\n(II) Công thức viết mô tả Công việc chuyên môn là: Động từ + nội dung công việc + mức độ xử lý + trách nhiệm thực hiện.\n(III) Khi quy định yêu cầu về kinh nghiệm chuyên môn, đơn vị phải quy định cứng tối thiểu số năm công tác (ví dụ 03 năm, 06 năm, 09 năm) cho mọi bậc nghề nghiệp bất kể pháp luật chuyên ngành có yêu cầu hay không.\n(IV) Trong Khung năng lực của vị trí việc làm quản lý, Năng lực quản lý cấp độ 1 áp dụng cho Bậc 1 và Bậc 2; Năng lực quản lý cấp độ 2 áp dụng cho Bậc 2 và Bậc 3.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 01 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 02 nhận định đúng."
-      ],
-      answer: 2,
-      citation: "Phần A (Mục II.2, II.3, II.7) và Phần B (Mục VI.3, IX) Phụ lục IV Nghị định số 232/2026/NĐ-CP",
-      explanation: "(I) Đúng theo Mục II.2a Phần A Phụ lục IV; (II) Đúng theo Mục II.3a Phần A Phụ lục IV; (III) Sai hoàn toàn vì Mục II.7 Phần A và Mục IX Phần B Phụ lục IV nhấn mạnh đổi mới: 'Không quy định cứng số năm kinh nghiệm, trừ trường hợp pháp luật chuyên ngành có quy định, mà thay bằng loại nhiệm vụ đã thực hiện, mức độ chủ trì' và không 'nâng chuẩn tùy tiện'!; (IV) Đúng theo Bảng Mục VI.3 Phần B Phụ lục IV!",
-      distractorMap: {
-        0: "Sai vì có tới 03 nhận định hoàn toàn đúng là (I), (II) và (IV).",
-        1: "Sai vì nhận định (III) đi ngược hoàn toàn tư duy mới bỏ quy định cứng số năm kinh nghiệm tại Mục II.7 Phụ lục IV.",
-        3: "Sai vì bỏ sót một trong ba quy định chi tiết tại Phụ lục IV Nghị định 232/2026."
-      },
-      memoryTip: "Phụ lục IV NĐ 232: KHÔNG quy định cứng số năm kinh nghiệm (trừ PL chuyên ngành), thay bằng loại nhiệm vụ/mức độ chủ trì; Mục tiêu = Động từ + đối tượng + kết quả cuối cùng!"
-    },
-    {
-      id: "V1A-112",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 Điều 8 và Mục I.8 Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP, quy định về số lượng Bản mô tả công việc và khung năng lực đối với một vị trí việc làm quản lý có từ 02 người trở lên cùng đảm nhiệm là gì?",
-      options: [
+      "id": "V1A-099",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 Điều 8 và Mục I.8 Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP, quy định về số lượng Bản mô tả công việc và khung năng lực đối với một vị trí việc làm quản lý có từ 02 người trở lên cùng đảm nhiệm là gì?",
+      "options": [
         "Mỗi bậc nghề nghiệp trong cùng một vị trí việc làm phải tách thành một bản mô tả công việc độc lập có mã số vị trí riêng.",
         "Mỗi cá nhân viên chức giữ chức vụ quản lý đều bắt buộc phải xây dựng 01 bản mô tả công việc và khung năng lực riêng gắn trực tiếp với từng mảng lĩnh vực được phân công trong năm.",
-        "Mỗi vị trí việc làm xây dựng 01 bản mô tả công việc và khung năng lực thống nhất, trừ trường hợp vị trí quản lý có sự khác biệt về chuyên môn đảm nhiệm.",
-        "Các vị trí việc làm thuộc nhóm hỗ trợ, phục vụ không cần lập bản mô tả công việc và khung năng lực riêng mà chỉ cần quy định nhiệm vụ chung trong Quy chế làm việc nội bộ của đơn vị."
+        "Các vị trí việc làm thuộc nhóm hỗ trợ, phục vụ không cần lập bản mô tả công việc và khung năng lực riêng mà chỉ cần quy định nhiệm vụ chung trong Quy chế làm việc nội bộ của đơn vị.",
+        "Mỗi vị trí việc làm xây dựng 01 bản mô tả công việc và khung năng lực thống nhất, trừ trường hợp vị trí quản lý có sự khác biệt về chuyên môn đảm nhiệm."
       ],
-      answer: 2,
-      citation: "Khoản 1 Điều 8 và Mục I.7, I.8 Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP",
-      explanation: "Khoản 1 Điều 8: 'Mỗi vị trí việc làm xây dựng 01 bản mô tả công việc và khung năng lực'. Mục I.7–I.8 Phần A Phụ lục IV làm rõ: một bản mô tả có nhiều bậc nghề nghiệp; đối với VTVL quản lý có từ 02 người trở lên đảm nhiệm chỉ xây dựng 01 bản mô tả thống nhất, TRỪ trường hợp có sự khác biệt về chuyên môn đảm nhiệm.",
-      distractorMap: {
-        0: "Sai vì Mục I.7 Phần A Phụ lục IV quy định một bản mô tả công việc bao gồm nhiều bậc nghề nghiệp của vị trí đó.",
-        1: "Sai vì Phụ lục IV nêu rõ việc phân công phụ trách lĩnh vực cụ thể cho từng cá nhân là căn cứ tổ chức thực hiện, không lập nhiều bản mô tả nếu không khác chuyên môn.",
-        3: "Sai vì mọi VTVL (kể cả quản lý, chuyên môn, hỗ trợ) đều xây dựng theo mẫu thống nhất tại Phần B Phụ lục IV."
+      "answer": 3,
+      "citation": "Khoản 1 Điều 8 và Mục I.7, I.8 Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 8: 'Mỗi vị trí việc làm xây dựng 01 bản mô tả công việc và khung năng lực'. Mục I.7–I.8 Phần A Phụ lục IV làm rõ: một bản mô tả có nhiều bậc nghề nghiệp; đối với VTVL quản lý có từ 02 người trở lên đảm nhiệm chỉ xây dựng 01 bản mô tả thống nhất, TRỪ trường hợp có sự khác biệt về chuyên môn đảm nhiệm.",
+      "distractorMap": {
+        "0": "Sai vì Mục I.7 Phần A Phụ lục IV quy định một bản mô tả công việc bao gồm nhiều bậc nghề nghiệp của vị trí đó.",
+        "1": "Sai vì Phụ lục IV nêu rõ việc phân công phụ trách lĩnh vực cụ thể cho từng cá nhân là căn cứ tổ chức thực hiện, không lập nhiều bản mô tả nếu không khác chuyên môn.",
+        "2": "Sai vì mọi VTVL (kể cả quản lý, chuyên môn, hỗ trợ) đều xây dựng theo mẫu thống nhất tại Phần B Phụ lục IV."
       },
-      memoryTip: "Phụ lục IV Mục I.7–8: 1 VTVL = 1 Bản mô tả (chứa nhiều bậc); Quản lý >=2 người vẫn chỉ 1 bản mô tả TRỪ khi khác biệt chuyên môn đảm nhiệm!"
+      "memoryTip": "Phụ lục IV Mục I.7–8: 1 VTVL = 1 Bản mô tả (chứa nhiều bậc); Quản lý >=2 người vẫn chỉ 1 bản mô tả TRỪ khi khác biệt chuyên môn đảm nhiệm!"
     },
     {
-      id: "V1A-113",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1 Điều 11 Nghị định số 232/2026/NĐ-CP, loại hình đơn vị sự nghiệp công lập nào sau đây KHÔNG thuộc nhóm được pháp luật trao thẳng thẩm quyền tự quyết định vị trí việc làm tại Điểm a Khoản 1 Điều 11?",
-      options: [
-        "Đơn vị sự nghiệp công lập tự bảo đảm một phần chi thường xuyên (không phải tổ chức KH&CN công lập và chưa được phân cấp, ủy quyền).",
-        "Đơn vị sự nghiệp công lập tự bảo đảm toàn bộ chi thường xuyên và chi đầu tư theo quy định phân loại cơ chế tự chủ tài chính (nhóm 1).",
+      "id": "V1A-100",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 1 Điều 11 Nghị định số 232/2026/NĐ-CP, loại hình đơn vị sự nghiệp công lập nào sau đây KHÔNG thuộc nhóm được pháp luật trao thẳng thẩm quyền tự quyết định vị trí việc làm tại Điểm a Khoản 1 Điều 11?",
+      "options": [
         "Đơn vị sự nghiệp công lập là tổ chức khoa học và công nghệ công lập thuộc phạm vi quản lý của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, địa phương.",
-        "Đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên theo quy định phân loại cơ chế tự chủ tài chính (nhóm 2)."
+        "Đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên theo quy định phân loại cơ chế tự chủ tài chính (nhóm 2).",
+        "Đơn vị sự nghiệp công lập tự bảo đảm một phần chi thường xuyên (không phải tổ chức KH&CN công lập và chưa được phân cấp, ủy quyền).",
+        "Đơn vị sự nghiệp công lập tự bảo đảm toàn bộ chi thường xuyên và chi đầu tư theo quy định phân loại cơ chế tự chủ tài chính (nhóm 1)."
       ],
-      answer: 0,
-      citation: "Khoản 1 Điều 11 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Điểm a Khoản 1 Điều 11 trao thẳng thẩm quyền tự quyết định VTVL cho: (1) ĐVSNCL tự bảo đảm chi thường xuyên và chi đầu tư; (2) ĐVSNCL tự bảo đảm chi thường xuyên; (3) ĐVSNCL là TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ CÔNG LẬP; (4) trường hợp khác theo PL chuyên ngành. Đơn vị tự bảo đảm một phần chi thường xuyên (nhóm 3) thuộc Điểm b (Bộ, UBND cấp tỉnh phê duyệt hoặc phân cấp, ủy quyền).",
-      distractorMap: {
-        1: "Thuộc Điểm a Khoản 1 Điều 11 — được tự quyết định vị trí việc làm đối với viên chức thuộc phạm vi quản lý.",
-        2: "Thuộc Điểm a Khoản 1 Điều 11 — tổ chức KH&CN công lập được trao đặc quyền tự quyết định VTVL kể cả khi không thuộc nhóm 1–2.",
-        3: "Thuộc Điểm a Khoản 1 Điều 11 — được tự quyết định vị trí việc làm đối với viên chức thuộc phạm vi quản lý."
+      "answer": 2,
+      "citation": "Khoản 1 Điều 11 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Điểm a Khoản 1 Điều 11 trao thẳng thẩm quyền tự quyết định VTVL cho: (1) ĐVSNCL tự bảo đảm chi thường xuyên và chi đầu tư; (2) ĐVSNCL tự bảo đảm chi thường xuyên; (3) ĐVSNCL là TỔ CHỨC KHOA HỌC VÀ CÔNG NGHỆ CÔNG LẬP; (4) trường hợp khác theo PL chuyên ngành. Đơn vị tự bảo đảm một phần chi thường xuyên (nhóm 3) thuộc Điểm b (Bộ, UBND cấp tỉnh phê duyệt hoặc phân cấp, ủy quyền).",
+      "distractorMap": {
+        "0": "Thuộc Điểm a Khoản 1 Điều 11 — tổ chức KH&CN công lập được trao đặc quyền tự quyết định VTVL kể cả khi không thuộc nhóm 1–2.",
+        "1": "Thuộc Điểm a Khoản 1 Điều 11 — được tự quyết định vị trí việc làm đối với viên chức thuộc phạm vi quản lý.",
+        "3": "Thuộc Điểm a Khoản 1 Điều 11 — được tự quyết định vị trí việc làm đối với viên chức thuộc phạm vi quản lý."
       },
-      memoryTip: "Điều 11 K1a (3 nhóm tự quyết VTVL + PL chuyên ngành): Tự chủ nhóm 1 + Tự chủ nhóm 2 + Tổ chức KH&CN công lập!"
+      "memoryTip": "Điều 11 K1a (3 nhóm tự quyết VTVL + PL chuyên ngành): Tự chủ nhóm 1 + Tự chủ nhóm 2 + Tổ chức KH&CN công lập!"
     },
     {
-      id: "V1A-114",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về các Phụ lục I, II, III của Nghị định số 232/2026/NĐ-CP gắn với thực tế địa phương 02 cấp:\n(I) Phụ lục I quy định danh mục khung gồm 10 vị trí việc làm viên chức quản lý (từ Người đứng đầu ĐVSNCL đến Phó trưởng bộ phận, Phó trưởng cơ sở và tương đương).\n(II) Phụ lục II Mục XIII quy định nhóm 'Dịch vụ tổng hợp ở cấp xã' gồm 12 vị trí việc làm (như Thông tin, truyền thông và chuyển đổi số; Văn hóa, du lịch; Quản lý dự án...) đều có khung từ Bậc 1 đến bậc 4.\n(III) Tại Phụ lục III (nhóm hỗ trợ), vị trí 'Kế toán trưởng (Phụ trách kế toán)' không ấn định khung bậc cố định mà ghi chú tiếp tục giữ bậc của vị trí chuyên môn, nghiệp vụ hoặc vị trí hỗ trợ đang giữ.\n(IV) Tại Phụ lục III, vị trí 'Văn thư' và vị trí 'Lưu trữ' đều được quy định sử dụng đủ từ Bậc 1 đến bậc 5.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 02 nhận định đúng.",
+      "id": "V1A-101",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về các Phụ lục I, II, III của Nghị định số 232/2026/NĐ-CP gắn với thực tế địa phương 02 cấp:\n(I) Phụ lục I quy định danh mục khung gồm 10 vị trí việc làm viên chức quản lý (từ Người đứng đầu ĐVSNCL đến Phó trưởng bộ phận, Phó trưởng cơ sở và tương đương).\n(II) Phụ lục II Mục XIII quy định nhóm 'Dịch vụ tổng hợp ở cấp xã' gồm 12 vị trí việc làm (như Thông tin, truyền thông và chuyển đổi số; Văn hóa, du lịch; Quản lý dự án...) đều có khung từ Bậc 1 đến bậc 4.\n(III) Tại Phụ lục III (nhóm hỗ trợ), vị trí 'Kế toán trưởng (Phụ trách kế toán)' không ấn định khung bậc cố định mà ghi chú tiếp tục giữ bậc của vị trí chuyên môn, nghiệp vụ hoặc vị trí hỗ trợ đang giữ.\n(IV) Tại Phụ lục III, vị trí 'Văn thư' và vị trí 'Lưu trữ' đều được quy định sử dụng đủ từ Bậc 1 đến bậc 5.\nCó bao nhiêu nhận định ĐÚNG?",
+      "options": [
+        "Có 01 nhận định đúng.",
         "Cả 04 nhận định đều đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng."
+        "Có 02 nhận định đúng.",
+        "Có 03 nhận định đúng."
       ],
-      answer: 2,
-      citation: "Phụ lục I, Phụ lục II (Mục XIII) và Phụ lục III (STT 55, 58, 59) Nghị định số 232/2026/NĐ-CP",
-      explanation: "(I) Đúng (Phụ lục I có đúng 10 dòng từ STT 1 đến 10); (II) Đúng (Phụ lục II Mục XIII STT 144–155 gồm 12 VTVL cấp xã đều là Bậc 1 đến bậc 4); (III) Đúng (Phụ lục III STT 55 Kế toán trưởng/Phụ trách kế toán: 'Tiếp tục giữ bậc của vị trí CMNV hoặc vị trí hỗ trợ đang giữ'); (IV) Sai vì tại Phụ lục III STT 58 (Văn thư) và STT 59 (Lưu trữ) chỉ là BẬC 1 ĐẾN BẬC 4 (trong khi Lưu trữ ở Phụ lục II Mục I ngành Nội vụ mới là Bậc 1 đến bậc 5!).",
-      distractorMap: {
-        0: "Sai vì bỏ sót một trong ba chi tiết đúng nguyên văn trong các Phụ lục I, II, III của NĐ 232/2026.",
-        1: "Sai vì nhận định (IV) nhầm khung bậc của Văn thư/Lưu trữ tại Phụ lục III (chỉ Bậc 1 đến bậc 4, không có bậc 5).",
-        3: "Sai vì có 03 nhận định hoàn toàn chính xác là (I), (II) và (III)."
+      "answer": 3,
+      "citation": "Phụ lục I, Phụ lục II (Mục XIII) và Phụ lục III (STT 55, 58, 59) Nghị định số 232/2026/NĐ-CP",
+      "explanation": "(I) Đúng (Phụ lục I có đúng 10 dòng từ STT 1 đến 10); (II) Đúng (Phụ lục II Mục XIII STT 144–155 gồm 12 VTVL cấp xã đều là Bậc 1 đến bậc 4); (III) Đúng (Phụ lục III STT 55 Kế toán trưởng/Phụ trách kế toán: 'Tiếp tục giữ bậc của vị trí CMNV hoặc vị trí hỗ trợ đang giữ'); (IV) Sai vì tại Phụ lục III STT 58 (Văn thư) và STT 59 (Lưu trữ) chỉ là BẬC 1 ĐẾN BẬC 4 (trong khi Lưu trữ ở Phụ lục II Mục I ngành Nội vụ mới là Bậc 1 đến bậc 5!).",
+      "distractorMap": {
+        "0": "Sai vì có 03 nhận định hoàn toàn chính xác là (I), (II) và (III).",
+        "1": "Sai vì nhận định (IV) nhầm khung bậc của Văn thư/Lưu trữ tại Phụ lục III (chỉ Bậc 1 đến bậc 4, không có bậc 5).",
+        "2": "Sai vì bỏ sót một trong ba chi tiết đúng nguyên văn trong các Phụ lục I, II, III của NĐ 232/2026."
       },
-      memoryTip: "Phụ lục NĐ 232: PL I = 10 VTVL quản lý; PL II Mục XIII = 12 VTVL cấp xã (B1–B4); PL III: Kế toán trưởng giữ bậc đang giữ; Văn thư/Lưu trữ hỗ trợ chỉ B1–B4!"
+      "memoryTip": "Phụ lục NĐ 232: PL I = 10 VTVL quản lý; PL II Mục XIII = 12 VTVL cấp xã (B1–B4); PL III: Kế toán trưởng giữ bậc đang giữ; Văn thư/Lưu trữ hỗ trợ chỉ B1–B4!"
     },
     {
-      id: "V1A-115",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 2 Điều 16 và Khoản 3 Điều 16 Nghị định số 232/2026/NĐ-CP, hiệu lực của Nghị định này đối với Nghị định số 106/2020/NĐ-CP và thứ tự ưu tiên áp dụng khi cấp có thẩm quyền ban hành quy định mới về công tác cán bộ là gì?",
-      options: [
-        "Nghị định số 232/2026/NĐ-CP lùi thời điểm có hiệu lực đến ngày 01/7/2027 sau khi toàn bộ các Bộ, địa phương hoàn tất việc chuyển đổi chức danh nghề nghiệp sang hệ thống 05 bậc nghề nghiệp.",
-        "Nghị định số 106/2020/NĐ-CP tiếp tục có hiệu lực thi hành song song đến hết năm 2028 để các đơn vị sự nghiệp công lập tùy điều kiện tự lựa chọn áp dụng một trong hai Nghị định cho phù hợp.",
-        "Bãi bỏ toàn bộ Nghị định số 106/2020/NĐ-CP kể cả phần quy định về số lượng người làm việc và cơ cấu chức danh nghề nghiệp; mọi văn bản khác có nội dung trái Nghị định 232 đều vô hiệu.",
-        "Các quy định về vị trí việc làm viên chức tại NĐ 106/2020 hết hiệu lực từ 01/7/2026; nếu cấp có thẩm quyền ban hành văn bản mới về công tác cán bộ có nội dung khác thì thực hiện theo quy định mới."
-      ],
-      answer: 3,
-      citation: "Khoản 1, Khoản 2 và Khoản 3 Điều 16 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Khoản 2 Điều 16 ghi rất chính xác (KHÔNG bãi bỏ toàn bộ NĐ 106/2020!): 'Kể từ ngày Nghị định này có hiệu lực thi hành (01/7/2026), CÁC QUY ĐỊNH LIÊN QUAN ĐẾN VỊ TRÍ VIỆC LÀM VIÊN CHỨC tại Nghị định số 106/2020/NĐ-CP hết hiệu lực thi hành' (phần số lượng người làm việc vẫn còn!). Khoản 3 Điều 16 quy định nếu cấp có thẩm quyền ban hành văn bản về công tác cán bộ có nội dung khác thì thực hiện theo quy định mới đó.",
-      distractorMap: {
-        0: "Sai vì ngày có hiệu lực là 01/7/2026, còn 01/7/2027 là hạn chót hoàn thành phê duyệt và bố trí VTVL mới.",
-        1: "Sai vì phần VTVL viên chức của NĐ 106/2020 hết hiệu lực ngay từ 01/7/2026 (chỉ tiếp tục dùng QĐ phê duyệt VTVL đã ban hành trước đó đến chậm nhất 01/7/2027 theo Điều 18).",
-        2: "Sai cực tinh vi vì Khoản 2 Điều 16 chỉ làm hết hiệu lực 'các quy định liên quan đến vị trí việc làm viên chức' tại NĐ 106/2020, không bãi bỏ toàn bộ phần số lượng người làm việc."
-      },
-      memoryTip: "Bẫy câu chữ Điều 16 K2 NĐ 232: Hết hiệu lực 'các quy định liên quan đến VTVL viên chức' tại NĐ 106/2020 (KHÔNG bãi bỏ cả phần số lượng người làm việc!)."
-    },
-    {
-      id: "V1A-116",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Chị Q đang giữ chức danh nghề nghiệp có tiêu chuẩn trình độ trước đây đã được Thông tư chuyên ngành nâng chuẩn từ trung cấp lên cao đẳng (tương ứng viên chức loại A0), nhưng hiện chị Q đang đi học để hoàn thiện chuẩn hóa trình độ nên chưa đạt trình độ cao đẳng. Khi đơn vị bố trí vị trí việc làm mới theo Điểm a Khoản 2 Điều 18 Nghị định số 232/2026/NĐ-CP, chị Q được xếp vào bậc nghề nghiệp nào và khi hoàn thành chuẩn hóa sẽ xử lý ra sao?",
-      options: [
-        "Bị chấm dứt hợp đồng làm việc hoặc buộc thôi việc ngay trong năm 2026 do chưa đáp ứng yêu cầu trình độ đào tạo chuẩn của bậc 2 theo nguyên tắc tuyển dụng mới.",
-        "Không được bố trí vào bất kỳ bậc nghề nghiệp viên chức nào mà phải chuyển tạm sang diện hợp đồng lao động hỗ trợ cho đến khi xuất trình được bằng tốt nghiệp cao đẳng.",
-        "Được đặc cách xếp tạm trước vào bậc 2 nghề nghiệp và áp dụng ngay bảng lương viên chức loại A0 trong toàn bộ thời gian đi học hoàn thiện chuẩn hóa trình độ.",
-        "Được xếp vào bậc 1 và tiếp tục hưởng lương viên chức loại B đang hưởng; sau khi đạt trình độ đào tạo theo tiêu chuẩn thì chuyển vào bậc 2 và áp dụng bảng lương loại A0."
-      ],
-      answer: 3,
-      citation: "Điểm a Khoản 2 Điều 18 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Đoạn 2 Điểm a Khoản 2 Điều 18 xử lý rất chi tiết nhóm đang chuẩn hóa từ trung cấp lên cao đẳng: được xếp vào BẬC 1 và tiếp tục hưởng lương loại B đang hưởng; sau khi đáp ứng yêu cầu về trình độ đào tạo theo tiêu chuẩn CDNN thì được chuyển vào BẬC 2 tương ứng và áp dụng bảng lương loại A0.",
-      distractorMap: {
-        0: "Sai vì Điểm a Khoản 2 Điều 18 bảo vệ lộ trình chuẩn hóa bằng cách xếp tạm vào bậc 1 hưởng lương loại B đang hưởng, không buộc thôi việc.",
-        1: "Sai vì vẫn giữ tư cách viên chức và được bố trí vào bậc 1 của vị trí việc làm.",
-        2: "Sai vì chỉ khi đáp ứng đủ yêu cầu trình độ đào tạo mới được chuyển vào bậc 2 và hưởng bảng lương loại A0."
-      },
-      memoryTip: "Điều 18 K2a NĐ 232: Đang chuẩn hóa trung cấp -> cao đẳng: tạm xếp Bậc 1 (hưởng lương B) -> đạt chuẩn thì chuyển lên Bậc 2 (lương A0)!"
-    },
-    {
-      id: "V1A-117",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 5 Điều 11 Nghị định số 232/2026/NĐ-CP, nội dung nào sau đây KHÔNG bắt buộc phải thể hiện trong 'Quyết định phê duyệt vị trí việc làm' của đơn vị sự nghiệp công lập?",
-      options: [
-        "Danh sách họ tên, hệ số lương hiện hưởng và mức phụ cấp thâm niên của từng cá nhân viên chức trong đơn vị.",
-        "Danh mục các vị trí việc làm được sử dụng trong cơ cấu tổ chức của đơn vị sự nghiệp công lập.",
+      "id": "V1A-102",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 5 Điều 11 Nghị định số 232/2026/NĐ-CP, nội dung nào sau đây KHÔNG bắt buộc phải thể hiện trong 'Quyết định phê duyệt vị trí việc làm' của đơn vị sự nghiệp công lập?",
+      "options": [
+        "Các bậc nghề nghiệp được sử dụng trong từng vị trí việc làm và tỷ lệ viên chức bố trí theo bậc nghề nghiệp.",
         "Bản mô tả công việc và khung năng lực chi tiết của từng vị trí việc làm trong đơn vị sự nghiệp công lập.",
-        "Các bậc nghề nghiệp được sử dụng trong từng vị trí việc làm và tỷ lệ viên chức bố trí theo bậc nghề nghiệp."
+        "Danh mục các vị trí việc làm được sử dụng trong cơ cấu tổ chức của đơn vị sự nghiệp công lập.",
+        "Danh sách họ tên, hệ số lương hiện hưởng và mức phụ cấp thâm niên của từng cá nhân viên chức trong đơn vị."
       ],
-      answer: 0,
-      citation: "Khoản 5 Điều 11 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Khoản 5 Điều 11 liệt kê đúng 04 nội dung của Quyết định phê duyệt VTVL: (a) Danh mục VTVL được sử dụng; (b) Các bậc nghề nghiệp được sử dụng trong từng VTVL; (c) Tỷ lệ VC bố trí theo bậc nghề nghiệp trong từng VTVL; (d) Bản mô tả công việc và khung năng lực của từng VTVL. Quyết định phê duyệt VTVL gắn với vị trí công việc chứ không ghi danh sách tên từng cá nhân viên chức hay hệ số lương cá nhân.",
-      distractorMap: {
-        1: "Là nội dung bắt buộc tại Điểm a Khoản 5 Điều 11 của Quyết định phê duyệt VTVL.",
-        2: "Là nội dung bắt buộc tại Điểm d Khoản 5 Điều 11 của Quyết định phê duyệt VTVL.",
-        3: "Là hai nội dung bắt buộc tại Điểm b và Điểm c Khoản 5 Điều 11 của Quyết định phê duyệt VTVL."
+      "answer": 3,
+      "citation": "Khoản 5 Điều 11 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Khoản 5 Điều 11 liệt kê đúng 04 nội dung của Quyết định phê duyệt VTVL: (a) Danh mục VTVL được sử dụng; (b) Các bậc nghề nghiệp được sử dụng trong từng VTVL; (c) Tỷ lệ VC bố trí theo bậc nghề nghiệp trong từng VTVL; (d) Bản mô tả công việc và khung năng lực của từng VTVL. Quyết định phê duyệt VTVL gắn với vị trí công việc chứ không ghi danh sách tên từng cá nhân viên chức hay hệ số lương cá nhân.",
+      "distractorMap": {
+        "0": "Là hai nội dung bắt buộc tại Điểm b và Điểm c Khoản 5 Điều 11 của Quyết định phê duyệt VTVL.",
+        "1": "Là nội dung bắt buộc tại Điểm d Khoản 5 Điều 11 của Quyết định phê duyệt VTVL.",
+        "2": "Là nội dung bắt buộc tại Điểm a Khoản 5 Điều 11 của Quyết định phê duyệt VTVL."
       },
-      memoryTip: "Quyết định phê duyệt VTVL (Điều 11 K5) có đúng 4 nội dung (tương ứng 4/5 thành phần hồ sơ ở K2, bỏ văn bản đề nghị): Danh mục + Bậc + Tỷ lệ bậc + Bản mô tả & khung năng lực!"
+      "memoryTip": "Quyết định phê duyệt VTVL (Điều 11 K5) có đúng 4 nội dung (tương ứng 4/5 thành phần hồ sơ ở K2, bỏ văn bản đề nghị): Danh mục + Bậc + Tỷ lệ bậc + Bản mô tả & khung năng lực!"
     },
     {
-      id: "V1A-118",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về thẩm quyền, trách nhiệm của Bộ Nội vụ, UBND cấp tỉnh và ĐVSNCL theo Chương III (Điều 13–15) và Điều 17 Nghị định số 232/2026/NĐ-CP:\n(I) Bộ Nội vụ chủ trì, phối hợp với bộ quản lý ngành, lĩnh vực đề xuất thay đổi danh mục vị trí việc làm khung khi có thay đổi chức năng, nhiệm vụ, tính chất hoạt động của ngành, lĩnh vực.\n(II) UBND cấp tỉnh có trách nhiệm cập nhật thông tin, dữ liệu về vị trí việc làm viên chức của các ĐVSNCL thuộc phạm vi quản lý vào CSDLQG về CBCCVC.\n(III) Cơ quan có thẩm quyền của Đảng quyết định việc áp dụng Nghị định 232/2026 và quy định danh mục VTVL viên chức trong ĐVSNCL của Đảng, Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội.\n(IV) Mọi đơn vị sự nghiệp công lập thuộc Bộ Quốc phòng, Bộ Công an đều bắt buộc áp dụng cứng danh mục VTVL tại Nghị định 232/2026 mà Bộ trưởng hai Bộ không có quyền quyết định áp dụng.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Cả 04 nhận định đều đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Có 01 nhận định đúng."
-      ],
-      answer: 1,
-      citation: "Khoản 4 Điều 13, Khoản 5 Điều 14 và Khoản 1, Khoản 3 Điều 17 Nghị định số 232/2026/NĐ-CP",
-      explanation: "(I) Đúng theo K4 Điều 13; (II) Đúng theo K5 Điều 14; (III) Đúng theo K1 Điều 17; (IV) Sai vì K3 Điều 17 quy định 'Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định việc áp dụng quy định tại Nghị định này trong đơn vị sự nghiệp thuộc phạm vi quản lý'.",
-      distractorMap: {
-        0: "Sai vì nhận định (IV) trái trực tiếp với Khoản 3 Điều 17 về thẩm quyền quyết định áp dụng của Bộ trưởng Bộ Quốc phòng và Bộ trưởng Bộ Công an.",
-        2: "Sai vì bỏ sót một trong ba quy định chính xác tại Điều 13, Điều 14 và Điều 17.",
-        3: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III)."
-      },
-      memoryTip: "Điều 17 NĐ 232 (giống Điều 20 NĐ 233 & Điều 24 NĐ 234): Cơ quan Đảng / Bộ trưởng QP, CA / VPQH, VPCTN, TANDTC, VKSNDTC, KTNN -> tự quyết định việc áp dụng cho ĐVSN thuộc phạm vi quản lý!"
-    },
-    {
-      id: "V1A-119",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Logic phân biệt 05 bậc nghề nghiệp khi mô tả công việc chuyên môn tại Mục II.3c Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP, mô tả nào sau đây tương ứng CHÍNH XÁC với Bậc 4 nghề nghiệp?",
-      options: [
-        "Thực hiện công việc có mức độ phức tạp cao; chủ động tổ chức thực hiện công việc; tham gia xây dựng, hoàn thiện phương pháp, quy trình chuyên môn, nghiệp vụ.",
-        "Thực hiện công việc có mức độ phức tạp trung bình; phân tích, tổng hợp thông tin, xử lý các tình huống thông thường.",
-        "Thực hiện công việc có trình độ chuyên môn sâu, dẫn dắt, phát triển; chủ trì thực hiện công việc chuyên môn quan trọng và định hướng chiến lược trung, dài hạn.",
-        "Thực hiện công việc theo quy trình có sẵn; làm việc độc lập trong phạm vi được giao và tạo hồ sơ chuyên môn hoàn chỉnh."
-      ],
-      answer: 0,
-      citation: "Mục II.3c Phần A và Mục III Phần B Phụ lục IV Nghị định số 232/2026/NĐ-CP",
-      explanation: "Thang 5 bậc chuyên môn tại Phụ lục IV phân tầng rất rõ: Bậc 1 = đơn giản theo hướng dẫn; Bậc 2 = theo quy trình, làm độc lập phạm vi giao; Bậc 3 = phức tạp trung bình, phân tích tổng hợp, xử lý tình huống thông thường; Bậc 4 = PHỨC TẠP CAO, chủ động tổ chức thực hiện, THAM GIA xây dựng hoàn thiện phương pháp/quy trình; Bậc 5 = chuyên môn sâu, DẪN DẮT, CHỦ TRÌ việc quan trọng và định hướng trung/dài hạn!",
-      distractorMap: {
-        1: "Sai vì đây là mô tả của Bậc 3 (phức tạp trung bình, xử lý tình huống thông thường).",
-        2: "Sai vì đây là mô tả của Bậc 5 (chuyên môn sâu, dẫn dắt, chủ trì định hướng trung và dài hạn).",
-        3: "Sai vì đây là mô tả của Bậc 2 (theo quy trình, làm độc lập trong phạm vi được giao)."
-      },
-      memoryTip: "Từ khóa 5 bậc CMNV (Phụ lục IV NĐ 232): B1 Đơn giản — B2 Quy trình/độc lập — B3 Phức tạp trung bình — B4 Phức tạp cao/tham gia xây quy trình — B5 Dẫn dắt/chủ trì dài hạn!"
-    },
-    {
-      id: "V1A-120",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Đơn vị sự nghiệp công lập M là một Viện nghiên cứu khoa học công lập trực thuộc tỉnh đang triển khai vị trí 'Nghiên cứu viên' (Bậc 5) và muốn phân hóa sâu hơn trong nội bộ Bậc 5 giữa nhà nghiên cứu chủ trì đề tài cấp quốc gia với nhà nghiên cứu chủ trì đề tài cấp tỉnh. Theo Mục II.3c Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP, Viện M có được thực hiện phân loại nội bộ này không và giới hạn bắt buộc là gì?",
-      options: [
-        "Không được phép phân hóa sâu thêm trong nội bộ từng bậc nghề nghiệp vì mọi viên chức cùng Bậc 5 phải có sản phẩm đầu ra và định mức giống hệt nhau.",
-        "Được dùng tiêu chí phạm vi ảnh hưởng, mức độ chủ trì và giá trị sản phẩm để phân loại nội bộ trong từng bậc, nhưng không hình thành thêm bậc nghề nghiệp mới.",
-        "Được phép tách riêng thành Bậc 5A và Bậc 5B ngay trong Quyết định phê duyệt vị trí việc làm để áp dụng hai mức hệ số lương và phụ cấp khác nhau.",
-        "Chỉ được phép phân hóa nội bộ trong Bậc 5 sau khi Bộ Khoa học và Công nghệ ban hành thông tư sửa đổi Phụ lục II bổ sung thêm bậc 6 cho Nghiên cứu viên."
-      ],
-      answer: 1,
-      citation: "Mục II.3c Phần A Phụ lục IV Nghị định số 232/2026/NĐ-CP",
-      explanation: "Đoạn in nghiêng cực kỳ tinh tế tại Mục II.3c Phần A Phụ lục IV quy định: 'Trong trường hợp cần phân hóa sâu hơn trong nội bộ từng bậc, đơn vị được sử dụng tiêu chí về phạm vi ảnh hưởng, mức độ chủ trì và giá trị sản phẩm để phân loại nội bộ, nhưng KHÔNG hình thành thêm bậc nghề nghiệp mới'.",
-      distractorMap: {
-        0: "Sai vì Phụ lục IV cho phép phân loại nội bộ trong từng bậc dựa trên 03 tiêu chí định lượng.",
-        2: "Sai vì nguyên tắc nghiêm ngặt là 'không hình thành thêm bậc nghề nghiệp mới' (không lập Bậc 5A, 5B).",
-        3: "Sai vì đơn vị sự nghiệp công lập được chủ động phân loại nội bộ mà không cần chờ sửa Phụ lục II hay bổ sung bậc 6."
-      },
-      memoryTip: "Phụ lục IV Mục II.3c: Được phân loại nội bộ trong 1 bậc (phạm vi ảnh hưởng + mức độ chủ trì + giá trị sản phẩm) NHƯNG KHÔNG đẻ thêm bậc nghề nghiệp mới!"
-    },
-    {
-      id: "V1A-121",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: ["DOC03"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về triển khai vị trí việc làm và quản lý đồng bộ dữ liệu theo Điều 11, Điều 14, Điều 18 Nghị định số 232/2026/NĐ-CP kết hợp Nghị định số 27/2026/NĐ-CP:\n(I) Trong thời gian cơ quan có thẩm quyền chưa ban hành QĐ phê duyệt VTVL mới theo NĐ 232/2026 (chậm nhất 01/7/2027), các QĐ phê duyệt VTVL đã ban hành trước đó được tiếp tục áp dụng trong tuyển dụng, sử dụng và quản lý viên chức.\n(II) Nếu đơn vị tuyển dụng viên chức từ ngày 01/7/2026 trở đi nhưng chưa có QĐ phê duyệt VTVL theo NĐ 232/2026 thì phải đình chỉ tuyển dụng vô thời hạn cho đến khi có QĐ mới.\n(III) Sau khi được phê duyệt, thông tin, dữ liệu về vị trí việc làm viên chức của ĐVSNCL phải được cập nhật vào CSDLQG về CBCCVC.\n(IV) Quyết định phê duyệt VTVL là căn cứ để ĐVSNCL thực hiện tuyển dụng, bố trí, sử dụng, đào tạo, bồi dưỡng và quản lý viên chức theo đúng danh mục, bậc nghề nghiệp và tỷ lệ đã phê duyệt.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I), (III) và (IV).",
-        "(II), (III) và (IV).",
-        "(I) và (II).",
-        "(I), (II), (III) và (IV)."
-      ],
-      answer: 0,
-      citation: "Khoản 6 Điều 11, Khoản 5 Điều 14 và Khoản 1 Điều 18 Nghị định số 232/2026/NĐ-CP",
-      explanation: "(I) Đúng theo đoạn 2 Điểm a K1 Điều 18; (II) Sai vì đoạn 2 Điểm b K1 Điều 18 cho phép vẫn tuyển dụng bình thường từ 01/7/2026 khi chưa có QĐ VTVL mới, sau đó chậm nhất 01/7/2027 phải hoàn thành phê duyệt và bố trí VC đó vào VTVL mới!; (III) Đúng theo K5 Điều 14; (IV) Đúng theo K6 Điều 11.",
-      distractorMap: {
-        1: "Sai vì chứa nhận định (II) sai và bỏ sót nhận định (I).",
-        2: "Sai vì nhận định (II) trái với đoạn 2 Điểm b Khoản 1 Điều 18 (không đình chỉ tuyển dụng mà hoàn thành bố trí chậm nhất 01/7/2027).",
-        3: "Sai vì nhận định (II) không đúng quy định chuyển tiếp tại Khoản 1 Điều 18."
-      },
-      memoryTip: "Chuyển tiếp Điều 18 K1 NĐ 232: Chưa có QĐ VTVL mới -> Vẫn dùng QĐ cũ & vẫn tuyển dụng từ 01/7/2026, chậm nhất 01/7/2027 phải phê duyệt và bố trí xong!"
-    },
-    {
-      id: "V1A-122",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Điểm b Khoản 1 Điều 2 Nghị định số 232/2026/NĐ-CP (phù hợp mô hình chính quyền 02 cấp của Luật số 72/2025/QH15), nhóm đối tượng đơn vị sự nghiệp công lập thuộc phạm vi quản lý của UBND cấp tỉnh bao gồm bao nhiêu tuyến cơ quan chủ quản trực tiếp (kể cả cấp xã)?",
-      options: [
-        "Chỉ gồm các ĐVSNCL trực thuộc UBND cấp tỉnh và trực thuộc Sở chuyên môn, không bao gồm ĐVSNCL trực thuộc Chi cục thuộc Sở hay các đơn vị sự nghiệp trực thuộc UBND xã, phường, đặc khu.",
+      "id": "V1A-103",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Điểm b Khoản 1 Điều 2 Nghị định số 232/2026/NĐ-CP (phù hợp mô hình chính quyền 02 cấp của Luật số 72/2025/QH15), nhóm đối tượng đơn vị sự nghiệp công lập thuộc phạm vi quản lý của UBND cấp tỉnh bao gồm bao nhiêu tuyến cơ quan chủ quản trực tiếp (kể cả cấp xã)?",
+      "options": [
         "Chỉ áp dụng đối với các đơn vị sự nghiệp công lập tự bảo đảm chi thường xuyên trở lên, không bao gồm các ĐVSNCL do ngân sách nhà nước bảo đảm toàn bộ chi thường xuyên tại địa phương.",
         "Gồm ĐVSNCL thuộc UBND tỉnh; thuộc Sở (CQ chuyên môn thuộc UBND tỉnh); thuộc Chi cục và tương đương thuộc Sở; thuộc tổ chức hành chính khác thuộc UBND tỉnh; thuộc UBND xã, phường, đặc khu.",
-        "Gồm ĐVSNCL thuộc UBND cấp tỉnh, ĐVSNCL thuộc UBND cấp huyện (quận, thị xã, thành phố thuộc tỉnh) và ĐVSNCL thuộc UBND cấp xã nhằm bảo đảm bao quát đầy đủ cả ba cấp hành chính."
+        "Gồm ĐVSNCL thuộc UBND cấp tỉnh, ĐVSNCL thuộc UBND cấp huyện (quận, thị xã, thành phố thuộc tỉnh) và ĐVSNCL thuộc UBND cấp xã nhằm bảo đảm bao quát đầy đủ cả ba cấp hành chính.",
+        "Chỉ gồm các ĐVSNCL trực thuộc UBND cấp tỉnh và trực thuộc Sở chuyên môn, không bao gồm ĐVSNCL trực thuộc Chi cục thuộc Sở hay các đơn vị sự nghiệp trực thuộc UBND xã, phường, đặc khu."
       ],
-      answer: 2,
-      citation: "Điểm b Khoản 1 Điều 2 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Điểm b Khoản 1 Điều 2 NĐ 232/2026 (đồng bộ hoàn toàn với Luật CQĐP 72/2025 02 cấp) liệt kê 05 tuyến ở địa phương: (1) thuộc UBND cấp tỉnh; (2) thuộc Sở; (3) thuộc Chi cục và tương đương thuộc Sở; (4) thuộc tổ chức hành chính khác thuộc UBND cấp tỉnh; (5) thuộc UBND xã, phường, đặc khu.",
-      distractorMap: {
-        0: "Sai vì bỏ sót các ĐVSNCL thuộc Chi cục thuộc Sở, thuộc tổ chức hành chính khác và thuộc UBND xã, phường, đặc khu.",
-        1: "Sai vì NĐ 232/2026 áp dụng cho mọi ĐVSNCL không phân biệt mức độ tự chủ tài chính.",
-        3: "Sai vì mô hình cấp huyện đã kết thúc từ 01/7/2025 theo Luật 72/2025/QH15 nên không tồn tại trong NĐ 232/2026."
+      "answer": 1,
+      "citation": "Điểm b Khoản 1 Điều 2 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Điểm b Khoản 1 Điều 2 NĐ 232/2026 (đồng bộ hoàn toàn với Luật CQĐP 72/2025 02 cấp) liệt kê 05 tuyến ở địa phương: (1) thuộc UBND cấp tỉnh; (2) thuộc Sở; (3) thuộc Chi cục và tương đương thuộc Sở; (4) thuộc tổ chức hành chính khác thuộc UBND cấp tỉnh; (5) thuộc UBND xã, phường, đặc khu.",
+      "distractorMap": {
+        "0": "Sai vì NĐ 232/2026 áp dụng cho mọi ĐVSNCL không phân biệt mức độ tự chủ tài chính.",
+        "2": "Sai vì mô hình cấp huyện đã kết thúc từ 01/7/2025 theo Luật 72/2025/QH15 nên không tồn tại trong NĐ 232/2026.",
+        "3": "Sai vì bỏ sót các ĐVSNCL thuộc Chi cục thuộc Sở, thuộc tổ chức hành chính khác và thuộc UBND xã, phường, đặc khu."
       },
-      memoryTip: "5 tuyến ĐVSNCL địa phương trong cả NĐ 232 và NĐ 233: Thuộc UBND tỉnh + Sở + Chi cục thuộc Sở + Tổ chức HC khác + UBND xã/phường/đặc khu (không có cấp huyện!)."
+      "memoryTip": "5 tuyến ĐVSNCL địa phương trong cả NĐ 232 và NĐ 233: Thuộc UBND tỉnh + Sở + Chi cục thuộc Sở + Tổ chức HC khác + UBND xã/phường/đặc khu (không có cấp huyện!)."
     },
     {
-      id: "V1A-123",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 3 Điều 3 và Khoản 1 Điều 8 Nghị định số 232/2026/NĐ-CP, thành phần nào sau đây KHÔNG thuộc 07 nội dung cơ bản của một Bản mô tả công việc và khung năng lực vị trí việc làm?",
-      options: [
+      "id": "V1A-104",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 3 Điều 3 và Khoản 1 Điều 8 Nghị định số 232/2026/NĐ-CP, thành phần nào sau đây KHÔNG thuộc 07 nội dung cơ bản của một Bản mô tả công việc và khung năng lực vị trí việc làm?",
+      "options": [
         "Công việc, kết quả, sản phẩm đầu ra có thể đo lường được và Khung năng lực (tương ứng từng bậc nghề nghiệp).",
         "Mối quan hệ công tác, Phạm vi quyền hạn và Yêu cầu về trình độ, kinh nghiệm, phẩm chất.",
         "Thông tin chung và Mục tiêu của vị trí việc làm.",
         "Định mức chi trả thu nhập tăng thêm hằng quý và thang điểm trừ kỷ luật lao động nội bộ."
       ],
-      answer: 3,
-      citation: "Khoản 1 Điều 8 Nghị định số 232/2026/NĐ-CP",
-      explanation: "Khoản 1 Điều 8 liệt kê 07 nhóm nội dung cơ bản (Điểm a đến Điểm g): (a) Thông tin chung; (b) Mục tiêu vị trí; (c) Công việc, kết quả, sản phẩm đầu ra đo lường được; (d) Khung năng lực; (đ) Mối quan hệ công tác; (e) Phạm vi, quyền hạn; (g) Yêu cầu trình độ, kinh nghiệm, phẩm chất. Định mức thu nhập tăng thêm và điểm trừ kỷ luật thuộc Quy chế chi tiêu nội bộ và Quy chế đánh giá đơn vị, không nằm trong Bản mô tả công việc.",
-      distractorMap: {
-        0: "Thuộc Điểm c và Điểm d Khoản 1 Điều 8 của Bản mô tả công việc và khung năng lực.",
-        1: "Thuộc Điểm đ, Điểm e và Điểm g Khoản 1 Điều 8 của Bản mô tả công việc và khung năng lực.",
-        2: "Thuộc Điểm a và Điểm b Khoản 1 Điều 8 của Bản mô tả công việc và khung năng lực."
+      "answer": 3,
+      "citation": "Khoản 1 Điều 8 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 8 liệt kê 07 nhóm nội dung cơ bản (Điểm a đến Điểm g): (a) Thông tin chung; (b) Mục tiêu vị trí; (c) Công việc, kết quả, sản phẩm đầu ra đo lường được; (d) Khung năng lực; (đ) Mối quan hệ công tác; (e) Phạm vi, quyền hạn; (g) Yêu cầu trình độ, kinh nghiệm, phẩm chất. Định mức thu nhập tăng thêm và điểm trừ kỷ luật thuộc Quy chế chi tiêu nội bộ và Quy chế đánh giá đơn vị, không nằm trong Bản mô tả công việc.",
+      "distractorMap": {
+        "0": "Thuộc Điểm c và Điểm d Khoản 1 Điều 8 của Bản mô tả công việc và khung năng lực.",
+        "1": "Thuộc Điểm đ, Điểm e và Điểm g Khoản 1 Điều 8 của Bản mô tả công việc và khung năng lực.",
+        "2": "Thuộc Điểm a và Điểm b Khoản 1 Điều 8 của Bản mô tả công việc và khung năng lực."
       },
-      memoryTip: "7 mục Bản mô tả công việc (Điều 8 K1): Thông tin chung + Mục tiêu + Công việc/sản phẩm đo lường được + Khung năng lực + Quan hệ công tác + Quyền hạn + Trình độ/kinh nghiệm/phẩm chất."
+      "memoryTip": "7 mục Bản mô tả công việc (Điều 8 K1): Thông tin chung + Mục tiêu + Công việc/sản phẩm đo lường được + Khung năng lực + Quan hệ công tác + Quyền hạn + Trình độ/kinh nghiệm/phẩm chất."
     },
     {
-      id: "V1A-124",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 4 Điều 18 Nghị định số 232/2026/NĐ-CP, đối với các vị trí việc làm thuộc ngành, lĩnh vực quy định tại Phụ lục III (nhóm hỗ trợ) mà KHÔNG áp dụng bậc nghề nghiệp (như Thuyền trưởng, Máy trưởng, Thủy thủ thuộc ngành xây dựng — trừ vị trí Kế toán trưởng/Phụ trách kế toán) thì cơ quan nào có trách nhiệm hướng dẫn cụ thể việc xếp lương?",
-      options: [
-        "Người đứng đầu đơn vị sự nghiệp công lập tự thỏa thuận mức lương khoán theo hợp đồng dịch vụ với người lao động mà không cần văn bản hướng dẫn của Bộ.",
-        "Bộ quản lý ngành, lĩnh vực có trách nhiệm chủ trì, phối hợp với các cơ quan liên quan hướng dẫn cụ thể việc xếp lương đối với các vị trí việc làm này.",
-        "Bộ Nội vụ chủ trì ban hành một thông tư hướng dẫn chung áp dụng đồng loạt bảng lương viên chức loại B cho toàn bộ các vị trí không áp dụng bậc nghề nghiệp.",
-        "Ủy ban nhân dân cấp tỉnh căn cứ khả năng cân đối ngân sách địa phương ban hành quyết định quy định bảng lương riêng áp dụng thống nhất trên toàn địa bàn."
+      "id": "V1A-105",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [
+        "DOC01",
+        "DOC05"
       ],
-      answer: 1,
-      citation: "Khoản 4 Điều 18 và Phụ lục III (STT 8–25) Nghị định số 232/2026/NĐ-CP",
-      explanation: "Khoản 4 Điều 18 quy định rất rõ cho các vị trí đặc thù không áp dụng bậc nghề nghiệp tại Phụ lục III (trừ Kế toán trưởng/Phụ trách kế toán): 'thì BỘ QUẢN LÝ NGÀNH, LĨNH VỰC có trách nhiệm chủ trì, phối hợp với các cơ quan liên quan hướng dẫn cụ thể việc xếp lương đối với các vị trí việc làm này'.",
-      distractorMap: {
-        0: "Sai vì các vị trí này vẫn là viên chức tại Phụ lục III nên việc xếp lương phải theo hướng dẫn của Bộ quản lý ngành, lĩnh vực.",
-        2: "Sai vì không áp dụng đồng loạt bảng lương loại B và chủ thể chủ trì là Bộ quản lý ngành, lĩnh vực, không phải Bộ Nội vụ.",
-        3: "Sai vì UBND cấp tỉnh không có thẩm quyền tự ban hành bảng lương viên chức."
-      },
-      memoryTip: "Điều 18 K4 NĐ 232: VTVL hỗ trợ không áp dụng bậc ở PL III (trừ Kế toán trưởng) -> Bộ quản lý ngành, lĩnh vực chủ trì hướng dẫn xếp lương!"
-    },
-    {
-      id: "V1A-125",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC04",
-      relatedDocIds: ["DOC01","DOC05"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định liên văn bản về vị trí việc làm và bậc nghề nghiệp giữa Luật Viên chức số 129/2025/QH15, Nghị định số 232/2026/NĐ-CP và Nghị định số 233/2026/NĐ-CP:\n(I) Cấp độ năng lực chuyên môn trong Khung năng lực của vị trí việc làm được thiết kế gồm 05 cấp độ (từ 1 đến 5) và phải bảo đảm không thấp hơn yêu cầu của bậc nghề nghiệp được bố trí.\n(II) Kết quả theo dõi, đánh giá viên chức 06 tháng và kết quả xếp loại chất lượng hằng năm theo NĐ 233/2026 đều được sử dụng làm căn cứ xem xét bố trí, thay đổi bậc nghề nghiệp, vị trí việc làm phù hợp.\n(III) Chứng chỉ bồi dưỡng theo yêu cầu của vị trí việc làm (theo Mục IX Phần B Phụ lục IV NĐ 232/2026) là điều kiện tiên quyết bắt buộc thí sinh phải nộp ngay khi thi tuyển vào viên chức.\n(IV) Khi đơn vị sự nghiệp công lập ban hành Quyết định phê duyệt VTVL thuộc diện tự quyết định tại Điểm a Khoản 1 Điều 11 thì phải tổ chức thẩm định nội bộ (nếu có) và tự ban hành quyết định phê duyệt.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Có 03 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
-      ],
-      answer: 2,
-      citation: "Khoản 4 Điều 11, Mục II.6a & Mục IX Phần B Phụ lục IV NĐ 232/2026/NĐ-CP; Điểm c Khoản 2 & Điểm d Khoản 3 Điều 16 NĐ 233/2026/NĐ-CP",
-      explanation: "(I) Đúng theo Mục II.6a Phần A & Mục VI.2 Phần B Phụ lục IV NĐ 232/2026; (II) Đúng theo Điểm c K2 & Điểm d K3 Điều 16 NĐ 233/2026; (III) Sai vì Mục IX Phần B Phụ lục IV NĐ 232/2026 ghi rõ trong ngoặc: 'viên chức SAU KHI ĐƯỢC BỐ TRÍ vào bậc nghề nghiệp của vị trí việc làm tham gia lớp bồi dưỡng' — không bắt buộc có chứng chỉ bồi dưỡng trước khi thi tuyển!; (IV) Đúng theo K4 Điều 11 NĐ 232/2026.",
-      distractorMap: {
-        0: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (IV).",
-        1: "Sai vì bỏ sót một trong ba nhận định đúng liên kết giữa NĐ 232 và NĐ 233.",
-        3: "Sai vì nhận định (III) gài bẫy yêu cầu chứng chỉ bồi dưỡng trước tuyển dụng, trái với ghi chú tại Mục IX Phụ lục IV NĐ 232/2026."
-      },
-      memoryTip: "Chi tiết đắt Mục IX Phụ lục IV NĐ 232: Bồi dưỡng theo yêu cầu VTVL -> học SAU KHI được bố trí vào bậc nghề nghiệp! Và kết quả đánh giá 6 tháng đã có thể xem xét đổi bậc nghề nghiệp (Điều 16 K2c NĐ 233)!"
-    },
-    {
-      id: "V1A-126",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 4, Khoản 5 và Khoản 6 Điều 3 Nghị định số 233/2026/NĐ-CP, chu kỳ thực hiện giữa 'Đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập', 'Theo dõi, đánh giá viên chức' và 'Xếp loại chất lượng viên chức' được phân định chính xác như thế nào?",
-      options: [
-        "Đánh giá xếp loại ĐVSNCL làm hằng năm; Theo dõi, đánh giá viên chức làm thường xuyên, liên tục theo tháng hoặc quý; Xếp loại chất lượng viên chức làm hằng năm dựa trên kết quả theo dõi tháng/quý.",
-        "Cả đánh giá xếp loại chất lượng ĐVSNCL lẫn hoạt động theo dõi, đánh giá và xếp loại chất lượng viên chức đều chỉ thực hiện tập trung duy nhất 01 lần vào dịp tổng kết tháng 12 hằng năm.",
-        "Hoạt động theo dõi, đánh giá định kỳ theo quý chỉ áp dụng riêng cho nhóm viên chức giữ chức vụ quản lý, còn viên chức chuyên môn nghiệp vụ chỉ thực hiện xếp loại một lần vào cuối năm công tác.",
-        "Đánh giá xếp loại chất lượng ĐVSNCL thực hiện định kỳ 02 năm một lần; Theo dõi, đánh giá viên chức thực hiện hằng tuần; Xếp loại chất lượng viên chức thực hiện định kỳ 06 tháng một lần."
-      ],
-      answer: 0,
-      citation: "Khoản 4, Khoản 5 và Khoản 6 Điều 3 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Điều 3 tách bạch rất rõ 3 khái niệm: K4 Đánh giá, xếp loại chất lượng ĐVSNCL = hằng năm; K5 Theo dõi, đánh giá viên chức = thường xuyên, liên tục theo tháng hoặc theo quý; K6 Xếp loại chất lượng viên chức = hằng năm trên cơ sở kết quả theo dõi, đánh giá hằng tháng hoặc hằng quý.",
-      distractorMap: {
-        1: "Sai vì theo dõi, đánh giá viên chức theo NĐ 233/2026 tiến hành thường xuyên, liên tục theo tháng hoặc theo quý, không chỉ làm cuối năm.",
-        2: "Sai vì việc theo dõi, đánh giá tháng/quý áp dụng chung cho mọi viên chức, không chỉ viên chức quản lý.",
-        3: "Sai cả ba chu kỳ (ĐVSNCL hằng năm, theo dõi tháng/quý, xếp loại VC hằng năm)."
-      },
-      memoryTip: "Điều 3 NĐ 233: ĐVSNCL = hằng năm; Theo dõi VC = thường xuyên theo THÁNG hoặc QUÝ; Xếp loại VC = hằng năm (tổng hợp từ tháng/quý)."
-    },
-    {
-      id: "V1A-127",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Theo Khoản 1, Khoản 2, Khoản 3 và Khoản 4 Điều 7 Nghị định số 233/2026/NĐ-CP về điều kiện định lượng xếp loại chất lượng ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP (ngoài khung điểm 90 / 70 / 50), tổ hợp tỷ lệ hoàn thành nhiệm vụ nào sau đây CHÍNH XÁC tuyệt đối?",
-      options: [
-        "HTXSNV: 100% nhiệm vụ (ít nhất 25% vượt mức) và khắc phục xong hạn chế kỳ trước; HTNV: hoàn thành tối thiểu 80% nhiệm vụ theo kế hoạch; KHTNV: dưới 50 điểm hoặc hoàn thành dưới 80% nhiệm vụ.",
-        "HTXSNV: 100% nhiệm vụ (ít nhất 30% vượt mức) và không có đơn vị cấu thành KHTNV; HTNV: 100% nhiệm vụ (chậm tiến độ <= 20%); KHTNV: dưới 50 điểm hoặc hoàn thành dưới 70% nhiệm vụ.",
-        "HTXSNV: 100% nhiệm vụ (ít nhất 20% vượt mức) và không có đơn vị cấu thành KHTNV; HTNV: 100% nhiệm vụ (chậm tiến độ <= 30%); KHTNV: dưới 50 điểm hoặc hoàn thành dưới 60% nhiệm vụ.",
-        "HTXSNV: 100% nhiệm vụ (ít nhất 50% vượt mức) và không có đơn vị cấu thành KHTNV; HTTNV: hoàn thành tối thiểu 90% nhiệm vụ đúng hạn; KHTNV: dưới 50 điểm hoặc hoàn thành dưới 50% nhiệm vụ."
-      ],
-      answer: 1,
-      citation: "Khoản 1, Khoản 2, Khoản 3 và Khoản 4 Điều 7 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Bộ số định lượng siêu nâng cao tại Điều 7 NĐ 233/2026 cho ĐVSNCL: (1) HTXSNV: >=90đ + 100% nhiệm vụ đúng hạn chất lượng + ÍT NHẤT 30% VƯỢT MỨC + không có đơn vị cấu thành KHTNV + khắc phục toàn bộ hạn chế kỳ trước/thanh tra; (2) HTTNV: 70–<90đ + 100% đúng hạn; (3) HTNV: 50–<70đ + 100% nhiệm vụ, CHƯA BẢO ĐẢM TIẾN ĐỘ <= 20%; (4) KHTNV: <50đ HOẶC sai phạm công tác cán bộ/mất đoàn kết/chạy chức chạy quyền HOẶC HOÀN THÀNH DƯỚI 70% nhiệm vụ!",
-      distractorMap: {
-        0: "Sai vì HTNV vẫn phải hoàn thành 100% nhiệm vụ (chậm tiến độ <=20%), không phải 80%.",
-        2: "Sai cả ba ngưỡng phần trăm (vượt mức phải ít nhất 30%, chậm tiến độ <= 20%, KHTNV là dưới 70%).",
-        3: "Sai vì HTTNV vẫn đòi hỏi 100% nhiệm vụ đúng hạn (không phải 90%), vượt mức là 30% và KHTNV là dưới 70%."
-      },
-      memoryTip: "4 số % vàng của ĐVSNCL (Điều 7 NĐ 233): Vượt mức >= 30% (HTXSNV) | Chậm tiến độ <= 20% (HTNV, nhưng vẫn xong 100%!) | Dưới 70% nhiệm vụ = KHTNV!"
-    },
-    {
-      id: "V1A-128",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Sở KH&CN tỉnh X có 04 đơn vị sự nghiệp công lập trực thuộc, trong đó năm 2026 cả 04 đơn vị đều đạt trên 90 điểm và đủ điều kiện xếp loại 'Hoàn thành xuất sắc nhiệm vụ'. Căn cứ Khoản 7 Điều 7 và Khoản 5 Điều 8 Nghị định số 233/2026/NĐ-CP, ai có thẩm quyền công nhận kết quả xếp loại đối với 04 đơn vị này và tối đa bao nhiêu đơn vị được xếp loại 'Hoàn thành xuất sắc nhiệm vụ'?",
-      options: [
-        "Giám đốc Sở KH&CN công nhận kết quả; nếu 04 đơn vị đều có thành tích nổi trội thì được áp dụng trần 25% nhân với 04 và cộng thêm 01 thành tối đa 02 đơn vị.",
-        "Giám đốc Sở KH&CN công nhận kết quả; do có dưới 05 đơn vị sự nghiệp công lập trực thuộc nên có tối đa 01 đơn vị được xếp loại 'Hoàn thành xuất sắc nhiệm vụ'.",
-        "Chủ tịch UBND tỉnh công nhận kết quả; do Sở KH&CN thuộc khối khoa học công nghệ nên cả 04 đơn vị đều được công nhận 'Hoàn thành xuất sắc nhiệm vụ' không khống chế tỷ lệ.",
-        "Chủ tịch UBND tỉnh công nhận kết quả; do 20% của 04 đơn vị bằng 0,8 nên không có đơn vị nào được xếp loại 'Hoàn thành xuất sắc nhiệm vụ'."
-      ],
-      answer: 1,
-      citation: "Điểm c Khoản 7 Điều 7 và Khoản 5 Điều 8 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Kết hợp hai quy định sắc nét: (1) Khoản 5 Điều 8: 'Người đứng đầu cơ quan chuyên môn và tổ chức hành chính khác thuộc UBND cấp tỉnh (tức Giám đốc Sở KH&CN!) công nhận kết quả đánh giá, xếp loại chất lượng đối với ĐVSNCL thuộc Sở'; (2) Điểm c Khoản 7 Điều 7: 'Trường hợp đơn vị có DƯỚI 05 ĐVSNCL trực thuộc thì có TỐI ĐA 01 ĐƠN VỊ được xếp loại Hoàn thành xuất sắc nhiệm vụ'!",
-      distractorMap: {
-        0: "Sai vì Điểm c Khoản 7 Điều 7 ấn định cứng tối đa 01 đơn vị khi có dưới 05 ĐVSNCL trực thuộc, không có công thức cộng thêm thành 02 đơn vị.",
-        2: "Sai vì Chủ tịch UBND tỉnh chỉ công nhận cho ĐVSNCL thuộc UBND tỉnh (K2 Điều 8) và không có ngoại lệ miễn trần tỷ lệ cho khối KH&CN.",
-        3: "Sai cả thẩm quyền (Giám đốc Sở, không phải Chủ tịch UBND tỉnh) lẫn cách tính trần (có ngoại lệ <05 đơn vị -> tối đa 01 đơn vị)."
-      },
-      memoryTip: "Điều 7 K7c + Điều 8 K5 NĐ 233: Giám đốc Sở công nhận xếp loại ĐVSNCL thuộc Sở; dưới 05 đơn vị trực thuộc -> TỐI ĐA 01 ĐƠN VỊ đạt HTXSNV!"
-    },
-    {
-      id: "V1A-129",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Trung tâm Chuyển đổi số thuộc Sở KH&CN tỉnh X có 40 viên chức. Năm 2026, Trung tâm được Giám đốc Sở công nhận mức 'Hoàn thành xuất sắc nhiệm vụ'. Trong số 40 viên chức của Trung tâm, có 24 viên chức đạt mức 'Hoàn thành tốt nhiệm vụ' (bao gồm những người đủ 90 điểm trở lên để xét chọn xuất sắc), 14 viên chức đạt 'Hoàn thành nhiệm vụ' và 02 viên chức 'Không hoàn thành nhiệm vụ'. Căn cứ Khoản 6 Điều 12 Nghị định số 233/2026/NĐ-CP, Trung tâm được xếp loại 'Hoàn thành xuất sắc nhiệm vụ' cho TỐI ĐA bao nhiêu viên chức?",
-      options: [
-        "Tối đa 10 viên chức (tính không vượt quá 25% trên tổng số 40 biên chế viên chức hiện có của toàn Trung tâm).",
-        "Tối đa 08 viên chức (tính không vượt quá 20% trên tổng số 40 biên chế viên chức hiện có của toàn Trung tâm).",
-        "Tối đa 06 viên chức (tính không vượt quá 25% trên tổng số 24 viên chức được xếp loại 'Hoàn thành tốt nhiệm vụ').",
-        "Tối đa 04 viên chức (tính không vượt quá 20% trên tổng số 24 viên chức được xếp loại 'Hoàn thành tốt nhiệm vụ')."
-      ],
-      answer: 2,
-      citation: "Điểm a và Điểm b Khoản 6 Điều 12 Nghị định số 233/2026/NĐ-CP",
-      explanation: "CÚ LỪA MẪU SỐ KINH ĐIỂN tại Khoản 6 Điều 12 NĐ 233/2026: (1) Tỷ lệ HTXSNV KHÔNG tính trên tổng số toàn bộ viên chức (40 người), mà tính trên 'TỔNG SỐ VIÊN CHỨC ĐƯỢC XẾP LOẠI HOÀN THÀNH TỐT NHIỆM VỤ' (24 người)!; (2) Do Trung tâm được công nhận đơn vị 'Hoàn thành xuất sắc nhiệm vụ', theo Điểm b Khoản 6 Điều 12 đơn vị được áp dụng mức trần cao hơn là KHÔNG VƯỢT QUÁ 25% -> 25% × 24 = 06 viên chức!",
-      distractorMap: {
-        0: "Sai mẫu số: lấy 25% nhân tổng biên chế 40 người thay vì nhân số viên chức xếp loại 'Hoàn thành tốt nhiệm vụ' (24 người).",
-        1: "Sai cả mẫu số (40 người) lẫn tỷ lệ (đơn vị đạt HTXSNV được hưởng trần 25%, không phải 20%).",
-        3: "Sai vì quên áp dụng Điểm b Khoản 6 Điều 12 nâng trần lên 25% khi đơn vị sự nghiệp công lập được công nhận 'Hoàn thành xuất sắc nhiệm vụ'."
-      },
-      memoryTip: "Cẩn thận mẫu số K6 Điều 12 NĐ 233: 20% (hoặc 25% nếu đơn vị đạt HTXSNV) tính trên TỔNG SỐ VIÊN CHỨC XẾP LOẠI HTTNV — KHÔNG phải tổng số toàn đơn vị!"
-    },
-    {
-      id: "V1A-130",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Năm 2026, Trung tâm A (thuộc Sở KH&CN) bị xếp loại chất lượng đơn vị ở mức 'Hoàn thành nhiệm vụ' do có 15% nhiệm vụ chậm tiến độ. Tuy nhiên, cá nhân ông K (Giám đốc Trung tâm A) có tổng điểm tự theo dõi, đánh giá đạt 92 điểm và hoàn thành 100% nhiệm vụ cá nhân. Song song đó, Trưởng phòng X (đơn vị cấu thành của Trung tâm A) vừa tự đánh giá viên chức phòng mình vừa ban hành luôn quyết định xếp loại chất lượng cuối năm cho các viên chức trong phòng. Căn cứ Khoản 7 Điều 12 và Khoản 2, Khoản 3 Điều 13 Nghị định số 233/2026/NĐ-CP, nhận định nào ĐÚNG về cả hai tình huống?",
-      options: [
-        "Ông K bị hạ xuống mức 'Không hoàn thành nhiệm vụ' do đơn vị để xảy ra chậm tiến độ 15%; Trưởng phòng X chỉ cần xin xác nhận đồng thuận của cấp ủy chi bộ là quyết định xếp loại viên chức có hiệu lực.",
-        "Ông K được xếp loại 'Hoàn thành xuất sắc nhiệm vụ' vì tổng điểm cá nhân đạt 92 điểm; Trưởng phòng X có đầy đủ thẩm quyền ban hành quyết định xếp loại chất lượng cho viên chức thuộc phòng mình.",
-        "Ông K bị khống chế mức xếp loại không cao hơn mức 'Hoàn thành nhiệm vụ' của Trung tâm A; Trưởng phòng X vượt thẩm quyền vì người đứng đầu đơn vị cấu thành chỉ theo dõi, đánh giá còn xếp loại thuộc Giám đốc.",
-        "Ông K được xem xét xếp loại 'Hoàn thành tốt nhiệm vụ' (cao hơn mức của đơn vị tối đa 01 bậc); Trưởng phòng X chỉ được phép ra quyết định xếp loại đối với viên chức không giữ chức vụ quản lý trong phòng."
-      ],
-      answer: 2,
-      citation: "Khoản 7 Điều 12 và Khoản 2, Khoản 3 Điều 13 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Hai bẫy siêu sắc bén liên tiếp: (1) K7 Điều 12: 'Mức xếp loại chất lượng của người đứng đầu KHÔNG CAO HƠN mức xếp loại chất lượng của đơn vị' -> đơn vị HTNV thì Giám đốc tối đa chỉ được HTNV dù điểm cá nhân 92!; (2) K2c vs K3b Điều 13: Người đứng đầu đơn vị cấu thành (Trưởng phòng) CHỈ có thẩm quyền THEO DÕI, ĐÁNH GIÁ cấp phó và viên chức thuộc phạm vi sử dụng; còn thẩm quyền XẾP LOẠI CHẤT LƯỢNG thuộc NGƯỜI ĐỨNG ĐẦU ĐVSNCL (Giám đốc Trung tâm)!",
-      distractorMap: {
-        0: "Sai vì đơn vị đạt 'Hoàn thành nhiệm vụ' không kéo người đứng đầu xuống 'Không hoàn thành nhiệm vụ', và Trưởng phòng vẫn không có thẩm quyền xếp loại.",
-        1: "Sai cả hai vế: vi phạm trần xếp loại người đứng đầu tại Khoản 7 Điều 12 và nhầm thẩm quyền theo dõi, đánh giá với thẩm quyền xếp loại tại Điều 13.",
-        3: "Sai vì không có quy định người đứng đầu được cao hơn đơn vị 01 mức và Trưởng phòng không có thẩm quyền xếp loại viên chức."
-      },
-      memoryTip: "Bộ đôi chốt chặn Điều 12–13 NĐ 233: (1) Sếp không cao hơn đơn vị (K7 Đ12); (2) Trưởng đơn vị cấu thành CHỈ theo dõi/đánh giá, Giám đốc ĐVSNCL mới có quyền XẾP LOẠI (K2–K3 Đ13)!"
-    },
-    {
-      id: "V1A-131",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Chị D (viên chức tại đơn vị sự nghiệp thuộc Sở KH&CN) nghỉ chế độ thai sản đủ 06 tháng theo Luật Bảo hiểm xã hội (từ tháng 02 đến hết tháng 07/2026) và nghỉ phép năm thêm 15 ngày, nên thời gian làm việc thực tế trong năm 2026 chỉ còn 05 tháng 15 ngày (chưa đủ 06 tháng). Cùng năm đó, anh C xin nghỉ việc riêng không hưởng lương 07 tháng (làm việc thực tế 05 tháng). Chiếu theo Khoản 1 và Khoản 2 Điều 14 Nghị định số 233/2026/NĐ-CP, việc xếp loại chất lượng năm 2026 đối với chị D và anh C được thực hiện thế nào?",
-      options: [
-        "Chị D VẪN được xếp loại chất lượng theo kết quả thời gian làm việc thực tế năm 2026 (ngoại lệ nghỉ thai sản); anh C KHÔNG xếp loại vì nghỉ việc riêng không lương khiến thời gian làm việc dưới 06 tháng.",
-        "Cả chị D và anh C đều không thuộc diện được xếp loại chất lượng năm 2026 vì cả hai đều có tổng thời gian làm việc thực tế trong năm công tác chưa đủ tối thiểu 06 tháng.",
-        "Cả chị D và anh C đều được đơn vị tiến hành đánh giá, xếp loại chất lượng cuối năm căn cứ trực tiếp trên kết quả 05 tháng làm việc thực tế nhằm bảo đảm nguyên tắc bình đẳng, công bằng trong cơ quan.",
-        "Chị D đương nhiên được xếp loại tối thiểu ở mức 'Hoàn thành nhiệm vụ' theo chính sách ưu tiên bảo vệ lao động nữ nghỉ chế độ thai sản, còn anh C bị xếp loại 'Không hoàn thành nhiệm vụ' do nghỉ việc riêng kéo dài."
-      ],
-      answer: 0,
-      citation: "Khoản 1 và Khoản 2 Điều 14 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Đọc kỹ từng dấu chấm phẩy của K1–K2 Điều 14 NĐ 233/2026: K1 nêu chưa đủ 06 tháng không xếp loại, 'TRỪ TRƯỜNG HỢP quy định tại khoản 2 Điều này'. K2 tách hai vế bằng dấu chấm phẩy (;): Vế 1 — nghỉ việc riêng không hưởng lương NHƯNG BẢO ĐẢM thời gian làm việc từ 06 tháng trở lên; Vế 2 — nghỉ ốm hoặc nghỉ thai sản theo pháp luật BHXH (KHÔNG đòi hỏi đủ 06 tháng làm việc!) -> kết quả xếp loại là kết quả của thời gian làm việc thực tế năm đó! Vậy chị D VẪN xếp loại, anh C KHÔNG xếp loại!",
-      distractorMap: {
-        1: "Sai vì bỏ sót dấu chấm phẩy phân tách ngoại lệ nghỉ ốm, nghỉ thai sản tại Khoản 2 Điều 14 (dẫn chiếu loại trừ ở Khoản 1).",
-        2: "Sai vì anh C nghỉ việc riêng không hưởng lương chỉ còn 05 tháng làm việc (< 06 tháng) nên không đủ điều kiện xếp loại tại Khoản 2.",
-        3: "Sai vì chị D được xếp loại đúng theo kết quả thực tế (có thể HTTNV/HTXSNV) chứ không gán cứng mức tối thiểu, và anh C thuộc diện không xếp loại chứ không bị KHTNV."
-      },
-      memoryTip: "Bẫy dấu chấm phẩy Điều 14 K1–K2 NĐ 233: Nghỉ không lương phải làm >= 06 tháng mới xếp loại; Nghỉ ốm/Nghỉ thai sản theo BHXH dù làm < 06 tháng VẪN XẾP LOẠI theo thời gian thực tế!"
-    },
-    {
-      id: "V1A-132",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: ["DOC06"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về xử lý đánh giá, xếp loại chất lượng khi viên chức bị xử lý kỷ luật theo Khoản 3 Điều 14 Nghị định số 233/2026/NĐ-CP và Khoản 10 Điều 2 Nghị định số 234/2026/NĐ-CP:\n(I) Viên chức bị xử lý kỷ luật đảng và kỷ luật hành chính về cùng một hành vi vi phạm nhưng hai quyết định kỷ luật không có hiệu lực trong cùng một năm đánh giá thì chỉ tính làm căn cứ xếp loại chất lượng ở một năm đánh giá.\n(II) Nếu hành vi vi phạm chưa có quyết định kỷ luật nhưng đã được dùng làm căn cứ xếp loại 'Không hoàn thành nhiệm vụ' trong năm đánh giá thì quyết định kỷ luật ban hành vào năm sau cho hành vi đó không tính làm căn cứ xếp loại ở năm có quyết định kỷ luật.\n(III) Trường hợp viên chức có khuyết điểm, vi phạm xảy ra ở tổ chức cũ nhưng bị xử lý kỷ luật và thi hành kỷ luật ở tổ chức mới chuyển đến thì kết quả đó tính vào kết quả đánh giá, xếp loại của tổ chức mới.\n(IV) Viên chức quản lý có đơn vị thuộc thẩm quyền phụ trách trực tiếp liên quan tham ô, tham nhũng bị xử lý nhưng cá nhân đã chủ động phát hiện, báo cáo, chỉ đạo xử lý kịp thời và khắc phục xong hậu quả thì cấp có thẩm quyền xem xét đánh giá toàn diện, không mặc nhiên xếp loại KHTNV.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I), (II) và (IV).",
-        "(I), (II), (III) và (IV).",
-        "(I) và (III).",
-        "(II), (III) và (IV)."
-      ],
-      answer: 0,
-      citation: "Điểm d Khoản 4 Điều 12, Khoản 3 Điều 14 Nghị định số 233/2026/NĐ-CP và Khoản 10 Điều 2 Nghị định số 234/2026/NĐ-CP",
-      explanation: "(I) Đúng theo Điểm a K3 Điều 14 NĐ 233; (II) Đúng theo Điểm b K3 Điều 14 NĐ 233 (chống 'một lỗi phạt xếp loại hai năm'); (III) Sai vì cả Điểm c K3 Điều 14 NĐ 233 lẫn K10 Điều 2 NĐ 234 đều thống nhất: vi phạm ở tổ chức cũ, xử lý và thi hành ở tổ chức mới thì TÍNH VÀO KẾT QUẢ ĐÁNH GIÁ, XẾP LOẠI CỦA TỔ CHỨC CŨ!; (IV) Đúng theo đoạn 2 Điểm d K4 Điều 12 NĐ 233.",
-      distractorMap: {
-        1: "Sai vì nhận định (III) đảo nhầm 'tổ chức cũ' thành 'tổ chức mới'.",
-        2: "Sai vì nhận định (III) trái trực tiếp với Điểm c Khoản 3 Điều 14 NĐ 233 và Khoản 10 Điều 2 NĐ 234.",
-        3: "Sai vì chứa nhận định (III) sai về nơi tính kết quả xếp loại và bỏ sót (I)."
-      },
-      memoryTip: "3 nguyên tắc vàng chống oan & tránh đùn đẩy (Điều 14 K3 NĐ 233): (1) KL Đảng + HC lệch năm -> chỉ tính 1 năm; (2) Đã tính KHTNV năm trước -> năm sau ra QĐKL không tính lại; (3) Lỗi ở đơn vị cũ, phạt ở đơn vị mới -> tính về ĐƠN VỊ CŨ!"
-    },
-    {
-      id: "V1A-133",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 và Khoản 3 Điều 15 Nghị định số 233/2026/NĐ-CP, bước thủ tục bắt buộc nào sau đây có trong trình tự xếp loại chất lượng đối với 'viên chức quản lý là người đứng đầu và cấp phó' nhưng KHÔNG có trong trình tự xếp loại đối với 'viên chức không giữ chức vụ quản lý'?",
-      options: [
-        "Cấp có thẩm quyền thông báo bằng văn bản cho viên chức và công khai kết quả trong đơn vị (ưu tiên môi trường điện tử).",
-        "Viên chức tự đánh giá, xếp loại chất lượng theo mẫu phiếu tại Phụ lục II ban hành kèm theo Nghị định.",
-        "Lấy ý kiến nhận xét, đánh giá của cấp ủy đảng đơn vị nơi viên chức công tác.",
-        "Tổ chức cuộc họp tại đơn vị nơi viên chức công tác để nhận xét, đánh giá và lập biên bản thông qua tại cuộc họp."
-      ],
-      answer: 2,
-      citation: "Điểm c Khoản 2 và Khoản 3 Điều 15 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Đối chiếu K2 (VC quản lý: người đứng đầu & cấp phó — 5 bước a, b, c, d, đ) với K3 (VC không giữ chức vụ quản lý — 4 bước a, b, c, d): K2 có riêng bước Điểm c 'Lấy ý kiến nhận xét, đánh giá của cấp ủy đảng đơn vị nơi viên chức công tác' và có cơ quan tham mưu tổ chức cán bộ tổng hợp đề xuất, trong khi K3 không có bước lấy ý kiến cấp ủy đảng.",
-      distractorMap: {
-        0: "Có ở cả Điểm đ Khoản 2 và Điểm d Khoản 3 Điều 15 (đều ưu tiên công khai trên môi trường điện tử).",
-        1: "Có ở cả Điểm a Khoản 2 và Điểm a Khoản 3 Điều 15 (đều dùng mẫu Phụ lục II).",
-        3: "Có ở cả Điểm b Khoản 2 và Điểm b Khoản 3 Điều 15 (chỉ khác thành phần dự họp khi đơn vị có đơn vị cấu thành)."
-      },
-      memoryTip: "So sánh Điều 15 K2 vs K3 NĐ 233: Xếp loại người đứng đầu & cấp phó có thêm bước 'Lấy ý kiến cấp ủy đảng đơn vị' (K2c), VC không quản lý không có bước này!"
-    },
-    {
-      id: "V1A-134",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 Điều 9 và Khoản 1 Điều 15 Nghị định số 233/2026/NĐ-CP, trình tự thời điểm đánh giá, xếp loại giữa 'đơn vị cấu thành', 'đơn vị sự nghiệp công lập', 'viên chức' và 'đảng viên / bình xét thi đua khen thưởng' phải thực hiện theo thứ tự chuẩn nào sau đây?",
-      options: [
-        "Đánh giá đảng viên và tổng kết thi đua khen thưởng trước -> đánh giá đơn vị sự nghiệp công lập -> đánh giá đơn vị cấu thành -> xếp loại viên chức.",
-        "Đánh giá đơn vị sự nghiệp công lập -> xếp loại viên chức -> đánh giá đơn vị cấu thành -> bình xét thi đua khen thưởng (chậm nhất ngày 31/12 hằng năm).",
-        "Đánh giá đơn vị cấu thành -> đánh giá ĐVSNCL -> xếp loại viên chức -> đánh giá đảng viên và tổng kết thi đua, khen thưởng (trước ngày 15/12 hằng năm).",
-        "Đánh giá, xếp loại viên chức trước -> đánh giá đơn vị cấu thành -> đánh giá đơn vị sự nghiệp công lập -> đánh giá đảng viên và thi đua khen thưởng."
-      ],
-      answer: 2,
-      citation: "Điểm a Khoản 1 Điều 9 và Điểm a, Điểm b Khoản 1 Điều 15 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Chuỗi trình tự cực kỳ logic và liên kết chặt chẽ trong NĐ 233/2026: (1) Đánh giá, xếp loại đơn vị cấu thành TRƯỚC khi đánh giá ĐVSNCL (Điểm a K1 Điều 9); (2) Đánh giá ĐVSNCL xong mới xếp loại chất lượng viên chức (Điểm a K1 Điều 15 — để làm căn cứ tính trần 25% và trần xếp loại người đứng đầu!); (3) Xếp loại viên chức tiến hành trước 15/12 hằng năm, TRƯỚC KHI đánh giá xếp loại đảng viên và tổng kết bình xét thi đua khen thưởng (Điểm b K1 Điều 15)!",
-      distractorMap: {
-        0: "Sai vì Điểm b Khoản 1 Điều 15 quy định xếp loại viên chức phải thực hiện TRƯỚC đánh giá đảng viên và bình xét thi đua, khen thưởng.",
-        1: "Sai cả thứ tự (đơn vị cấu thành làm trước ĐVSNCL) lẫn mốc ngày (trước 15/12, không phải 31/12).",
-        3: "Sai vì phải xếp loại đơn vị trước rồi mới xếp loại viên chức (vì mức của đơn vị quyết định trần xếp loại người đứng đầu và tỷ lệ 20%/25% của VC)."
-      },
-      memoryTip: "Thác đổ 4 tầng trước 15/12 (NĐ 233): (1) Đơn vị cấu thành -> (2) ĐVSNCL -> (3) Viên chức -> (4) Đảng viên & Thi đua khen thưởng!"
-    },
-    {
-      id: "V1A-135",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 3 Điều 18 và Khoản 1 Điều 20 Nghị định số 233/2026/NĐ-CP, thời hạn các đơn vị sự nghiệp công lập phải ban hành 'Quy chế đánh giá của đơn vị' theo Nghị định mới là ngày nào, và nếu đến kỳ đánh giá cuối năm 2026 đơn vị chưa kịp ban hành Quy chế mới thì xử lý ra sao?",
-      options: [
-        "Ban hành chậm nhất ngày 31/12/2026; nếu chưa kịp ban hành thì đơn vị báo cáo cấp trên tạm dừng việc xếp loại chất lượng viên chức năm 2026 để dời sang quý I/2027.",
-        "Ban hành chậm nhất ngày 01/7/2027 đồng bộ với đề án vị trí việc làm; trong thời gian chưa ban hành thì tự áp dụng thang 100 điểm của NĐ 233/2026 mà không cần Quy chế.",
-        "Ban hành chậm nhất ngày 30/9/2026; trường hợp chậm ban hành quá hạn thì cơ quan quản lý cấp trên trực tiếp thu hồi quyền tự chủ và xếp loại đơn vị mức 'Không hoàn thành nhiệm vụ'.",
-        "Ban hành chậm nhất ngày 30/11/2026; nếu đến kỳ đánh giá cuối năm 2026 chưa kịp ban hành thì căn cứ Quy chế đánh giá theo NĐ 90/2020 (sửa đổi tại NĐ 48/2023) để xếp loại."
-      ],
-      answer: 3,
-      citation: "Điểm a Khoản 3 Điều 18 và Khoản 1 Điều 20 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Mốc ngày và điều khoản chuyển tiếp siêu dễ dính bẫy: Điểm a K3 Điều 18 quy định ĐVSNCL phải ban hành Quy chế đánh giá của đơn vị CHẬM NHẤT ĐẾN NGÀY 30 THÁNG 11 NĂM 2026; và Khoản 1 Điều 20 mở van chuyển tiếp: nếu đến kỳ đánh giá cuối năm 2026 mà chưa ban hành Quy chế đánh giá theo NĐ 233 thì căn cứ vào Quy chế đánh giá theo Nghị định 90/2020/NĐ-CP (đã sửa đổi, bổ sung tại NĐ 48/2023/NĐ-CP) để đánh giá, xếp loại!",
-      distractorMap: {
-        0: "Sai mốc ngày (30/11/2026, không phải 31/12/2026) và không tạm dừng xếp loại sang quý I/2027.",
-        1: "Sai vì 01/7/2027 là mốc chuyển tiếp của VTVL (NĐ 232), không phải hạn ban hành Quy chế đánh giá của NĐ 233.",
-        2: "Sai mốc ngày (30/11/2026) và không có chế tài tự động thu hồi quyền tự chủ hay xếp KHTNV."
-      },
-      memoryTip: "Mốc đặc biệt NĐ 233: Chậm nhất 30/11/2026 ban hành Quy chế đánh giá; cuối năm 2026 chưa kịp -> dùng chuyển tiếp Quy chế theo NĐ 90/2020 + NĐ 48/2023!"
-    },
-    {
-      id: "V1A-136",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1, Khoản 2 và Khoản 3 Điều 16 Nghị định số 233/2026/NĐ-CP, việc sử dụng kết quả theo dõi, đánh giá viên chức 'hằng quý' (Khoản 1) KHÔNG bao gồm mục đích nào sau đây (mục đích đó chỉ bắt đầu xuất hiện từ mức '06 tháng' trở lên)?",
-      options: [
-        "Xem xét bố trí, thay đổi bậc nghề nghiệp, vị trí việc làm phù hợp cho viên chức.",
-        "Xử lý theo thẩm quyền hoặc báo cáo cấp có thẩm quyền xem xét, xử lý những vướng mắc, bất cập trong tổ chức, hoạt động của cơ quan, đơn vị.",
-        "Phát hiện, khắc phục kịp thời những tồn tại, hạn chế trong quá trình thực hiện nhiệm vụ của viên chức và đề xuất biện pháp nâng cao chất lượng.",
-        "Xác định tiền thu nhập tăng thêm, tiền thưởng từ quỹ tiền thưởng hằng năm của đơn vị (nếu có)."
-      ],
-      answer: 0,
-      citation: "Khoản 1 và Điểm c Khoản 2 Điều 16 Nghị định số 233/2026/NĐ-CP",
-      explanation: "So sánh siêu sắc giữa K1 (hằng quý) và K2 (06 tháng) Điều 16: Cả hằng quý và 06 tháng đều có 'Xác định tiền thu nhập tăng thêm, tiền thưởng'; NHƯNG 'Xem xét bố trí, thay đổi bậc nghề nghiệp, vị trí việc làm phù hợp' CHỈ có từ mức 06 THÁNG (Điểm c K2) và HẰNG NĂM (Điểm d K3) — KHÔNG có ở Khoản 1 (hằng quý)!",
-      distractorMap: {
-        1: "Thuộc Điểm a Khoản 1 Điều 16 — là căn cứ sử dụng kết quả theo dõi, đánh giá hằng quý.",
-        2: "Thuộc Điểm b và Điểm c Khoản 1 Điều 16 — là căn cứ sử dụng kết quả theo dõi, đánh giá hằng quý.",
-        3: "Thuộc Điểm d Khoản 1 Điều 16 — kết quả hằng quý ĐÃ ĐƯỢC dùng xác định thu nhập tăng thêm và tiền thưởng."
-      },
-      memoryTip: "So sánh Điều 16 NĐ 233: Hằng quý -> Gỡ vướng, khắc phục, thu nhập tăng thêm/thưởng; Từ 06 tháng -> thêm 'xem xét đổi bậc nghề nghiệp, VTVL'; Hằng năm -> thêm 'đánh giá đảng viên, quy hoạch/bổ nhiệm/kỷ luật'!"
-    },
-    {
-      id: "V1A-137",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về đơn vị sự nghiệp công lập mới thành lập, tổ chức lại và trường hợp phát hiện sai sót sau khi đã xếp loại theo Khoản 5 Điều 4, Điểm b Khoản 1 Điều 9 và Khoản 4 Điều 15 Nghị định số 233/2026/NĐ-CP:\n(I) Đơn vị sự nghiệp công lập mới thành lập trong năm thì không đánh giá, xếp loại chất lượng năm đó mà chuyển sang năm công tác tiếp theo.\n(II) Đơn vị sự nghiệp công lập tổ chức lại tính đến thời điểm đánh giá thì đơn vị mới thực hiện đánh giá, xếp loại theo kết quả thực hiện chức năng, nhiệm vụ cả trước và sau thời điểm tổ chức lại.\n(III) Trường hợp viên chức đã được xếp loại chất lượng nhưng sau đó phát hiện có khuyết điểm, không bảo đảm quy định về mức xếp loại hoặc thiếu trung thực thì cấp có thẩm quyền tại Điều 13 ban hành quyết định xếp loại chất lượng mới thay thế quyết định trước đó.\n(IV) Khi có đơn thư khiếu nại, tố cáo, phản ánh tiêu cực hoặc dấu hiệu mất đoàn kết nội bộ tại ĐVSNCL, người có thẩm quyền công nhận xếp loại phải chỉ đạo kiểm tra, xác minh trước khi quyết định xếp loại.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I), (III) và (IV).",
-        "(I), (II), (III) và (IV).",
-        "(I) và (II).",
-        "(II), (III) và (IV)."
-      ],
-      answer: 3,
-      citation: "Khoản 5 Điều 4, Điểm b Khoản 1 & Điểm c Khoản 2 Điều 9 và Khoản 4 Điều 15 Nghị định số 233/2026/NĐ-CP",
-      explanation: "(I) Sai vì Điểm b K1 Điều 9 quy định rõ ĐVSNCL mới thành lập VẪN đánh giá, xếp loại trên cơ sở kết quả thực hiện chức năng, nhiệm vụ từ thời điểm thành lập đến thời điểm đánh giá (khác với viên chức chưa đủ 06 tháng!); (II) Đúng theo Điểm b K1 Điều 9; (III) Đúng theo K4 Điều 15 & K5 Điều 4; (IV) Đúng theo Điểm c K2 Điều 9.",
-      distractorMap: {
-        0: "Sai vì bao gồm nhận định (I) sai và bỏ sót nhận định (II).",
-        1: "Sai vì nhận định (I) trái trực tiếp với Điểm b Khoản 1 Điều 9.",
-        2: "Sai vì nhận định (I) đánh đồng điều kiện 06 tháng của cá nhân viên chức với đơn vị sự nghiệp công lập mới thành lập."
-      },
-      memoryTip: "Bẫy phân biệt Cá nhân vs Đơn vị (NĐ 233): Cá nhân VC < 6 tháng không xếp loại (trừ ốm/thai sản); ĐVSNCL mới thành lập VẪN đánh giá từ lúc thành lập; ĐV tổ chức lại đánh giá kết quả TRƯỚC & SAU tổ chức lại!"
-    },
-    {
-      id: "V1A-138",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 2 Điều 17 Nghị định số 233/2026/NĐ-CP, loại tài liệu nào sau đây KHÔNG thuộc danh mục 05 nhóm tài liệu xếp loại chất lượng viên chức được lưu giữ theo quy định?",
-      options: [
-        "Hồ sơ giải quyết kiến nghị về kết quả theo dõi, đánh giá, xếp loại chất lượng hằng năm của viên chức (nếu có).",
-        "Toàn bộ bảng chấm công vân tay hằng ngày và chứng từ thanh toán công tác phí trong năm của viên chức.",
-        "Nhận xét của cấp ủy nơi công tác (nếu có) và các văn bản khác liên quan (nếu có).",
-        "Biên bản cuộc họp nhận xét, xếp loại chất lượng cuối năm và Phiếu xếp loại chất lượng viên chức hằng năm."
-      ],
-      answer: 1,
-      citation: "Khoản 2 Điều 17 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Khoản 2 Điều 17 liệt kê đúng 05 nhóm tài liệu xếp loại chất lượng viên chức: (a) Biên bản cuộc họp xếp loại cuối năm; (b) Phiếu xếp loại chất lượng hằng năm; (c) Nhận xét của cấp ủy nơi công tác (nếu có); (d) Hồ sơ giải quyết kiến nghị (nếu có); (đ) Các văn bản khác liên quan (nếu có). Không gồm bảng chấm công vân tay hay chứng từ thanh toán công tác phí.",
-      distractorMap: {
-        0: "Thuộc Điểm d Khoản 2 Điều 17 (liên kết trực tiếp với quyền kiến nghị tại Điều 27 Luật Viên chức 129/2025).",
-        2: "Thuộc Điểm c và Điểm đ Khoản 2 Điều 17 về tài liệu xếp loại chất lượng viên chức.",
-        3: "Thuộc Điểm a và Điểm b Khoản 2 Điều 17 về tài liệu xếp loại chất lượng viên chức."
-      },
-      memoryTip: "5 tài liệu xếp loại lưu giữ (Điều 17 K2 NĐ 233): Biên bản họp cuối năm + Phiếu xếp loại năm + Nhận xét cấp ủy + Hồ sơ giải quyết kiến nghị + Văn bản liên quan."
-    },
-    {
-      id: "V1A-139",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 Điều 8 và Khoản 2 Điều 20 Nghị định số 233/2026/NĐ-CP, ai có thẩm quyền quyết định áp dụng Nghị định số 233/2026/NĐ-CP đối với việc theo dõi, đánh giá, xếp loại chất lượng 'người làm việc theo chế độ hợp đồng lao động' thuộc phạm vi quản lý của đơn vị sự nghiệp công lập?",
-      options: [
-        "Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành quyết định áp dụng thống nhất cho toàn bộ lao động hợp đồng của các đơn vị sự nghiệp công lập trên địa bàn.",
-        "Bộ trưởng Bộ Nội vụ quyết định danh sách các vị trí hợp đồng lao động được áp dụng Nghị định 233/2026 theo đề nghị của Sở Nội vụ.",
-        "Nghị định số 233/2026/NĐ-CP mặc nhiên bắt buộc áp dụng đầy đủ cho mọi người lao động ký hợp đồng dịch vụ, hợp đồng lao động không cần quyết định riêng.",
-        "Người đứng đầu đơn vị sự nghiệp công lập quyết định việc áp dụng Nghị định này đối với người làm việc theo chế độ hợp đồng lao động thuộc phạm vi quản lý."
-      ],
-      answer: 3,
-      citation: "Khoản 2 Điều 20 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Khoản 2 Điều 20 trao thẩm quyền tự chủ rất rõ: 'Người đứng đầu đơn vị sự nghiệp công lập quyết định việc áp dụng Nghị định này đối với việc theo dõi, đánh giá, xếp loại chất lượng đối với người làm việc theo chế độ hợp đồng lao động thuộc phạm vi quản lý'.",
-      distractorMap: {
-        0: "Sai vì thẩm quyền thuộc trực tiếp Người đứng đầu đơn vị sự nghiệp công lập, không thuộc Chủ tịch UBND cấp tỉnh.",
-        1: "Sai vì Bộ Nội vụ không quyết định danh sách áp dụng cho người lao động hợp đồng của từng ĐVSNCL.",
-        2: "Sai vì Điều 2 chỉ áp dụng bắt buộc cho ĐVSNCL và viên chức; còn người ký hợp đồng lao động phụ thuộc quyết định áp dụng của người đứng đầu ĐVSNCL tại K2 Điều 20."
-      },
-      memoryTip: "Điều 20 K2 NĐ 233: Áp dụng đánh giá NĐ 233 cho người ký HỢP ĐỒNG LAO ĐỘNG trong đơn vị -> Người đứng đầu ĐVSNCL tự quyết!"
-    },
-    {
-      id: "V1A-140",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau căn cứ Phụ lục I (Khung tiêu chí chung đánh giá đối với viên chức — tối đa 30 điểm) và Điều 11 Nghị định số 233/2026/NĐ-CP:\n(I) Phụ lục I chia Khung tiêu chí chung 30 điểm đối với viên chức thành 03 nhóm lớn: (1) Phẩm chất chính trị, đạo đức, ý thức kỷ luật; (2) Năng lực chuyên môn, tinh thần trách nhiệm, thái độ phục vụ, phối hợp; (3) Năng lực đổi mới, sáng tạo, dám nghĩ, dám làm, dám chịu trách nhiệm vì lợi ích chung.\n(II) Nghĩa vụ thực hiện việc kê khai và công khai tài sản, thu nhập theo quy định là một tiêu chí thuộc nhóm 1 Phụ lục I.\n(III) Khung tiêu chí kết quả thực hiện nhiệm vụ (tối đa 70 điểm) đối với viên chức KHÔNG giữ chức vụ quản lý gồm 03 tiêu chí: số lượng, chất lượng và tiến độ.\n(IV) Khung tiêu chí kết quả thực hiện nhiệm vụ (tối đa 70 điểm) đối với viên chức quản lý bổ sung thêm 02 tiêu chí riêng về kết quả hoạt động đơn vị và năng lực tập hợp, đoàn kết (không có tiêu chí khả năng tổ chức triển khai).\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định liên văn bản về vị trí việc làm và bậc nghề nghiệp giữa Luật Viên chức số 129/2025/QH15, Nghị định số 232/2026/NĐ-CP và Nghị định số 233/2026/NĐ-CP:\n(I) Cấp độ năng lực chuyên môn trong Khung năng lực của vị trí việc làm được thiết kế gồm 05 cấp độ (từ 1 đến 5) và phải bảo đảm không thấp hơn yêu cầu của bậc nghề nghiệp được bố trí.\n(II) Kết quả theo dõi, đánh giá viên chức 06 tháng và kết quả xếp loại chất lượng hằng năm theo NĐ 233/2026 đều được sử dụng làm căn cứ xem xét bố trí, thay đổi bậc nghề nghiệp, vị trí việc làm phù hợp.\n(III) Chứng chỉ bồi dưỡng theo yêu cầu của vị trí việc làm (theo Mục IX Phần B Phụ lục IV NĐ 232/2026) là điều kiện tiên quyết bắt buộc thí sinh phải nộp ngay khi thi tuyển vào viên chức.\n(IV) Khi đơn vị sự nghiệp công lập ban hành Quyết định phê duyệt VTVL thuộc diện tự quyết định tại Điểm a Khoản 1 Điều 11 thì phải tổ chức thẩm định nội bộ (nếu có) và tự ban hành quyết định phê duyệt.\nCó bao nhiêu nhận định ĐÚNG?",
+      "options": [
         "Cả 04 nhận định đều đúng.",
         "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Có 03 nhận định đúng."
-      ],
-      answer: 3,
-      citation: "Điều 10, Khoản 2 & Khoản 3 Điều 11 và Phụ lục I Nghị định số 233/2026/NĐ-CP",
-      explanation: "(I) Đúng (Phụ lục I gồm đúng 3 nhóm lớn); (II) Đúng (Điểm i Mục 1 Phụ lục I ghi rõ 'Thực hiện việc kê khai và công khai tài sản, thu nhập theo quy định'); (III) Đúng theo K2 Điều 11; (IV) Sai vì K3 Điều 11 bổ sung thêm ĐỦ 03 tiêu chí riêng cho VC quản lý (b: kết quả hoạt động đơn vị/lĩnh vực; c: khả năng tổ chức triển khai thực hiện nhiệm vụ; d: năng lực tập hợp, đoàn kết).",
-      distractorMap: {
-        0: "Sai vì nhận định (IV) cắt thiếu tiêu chí 'khả năng tổ chức triển khai thực hiện nhiệm vụ' tại Điểm c Khoản 3 Điều 11.",
-        1: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
-        2: "Sai vì bỏ sót một trong ba nhận định đúng tại Điều 11 và Phụ lục I."
-      },
-      memoryTip: "NĐ 233: 30 điểm chung (Phụ lục I) = 3 nhóm (Phẩm chất/kỷ luật + Chuyên môn/phục vụ + Đổi mới sáng tạo); 70 điểm nhiệm vụ (Đ11) = VC thường 3 tiêu chí, VC quản lý +3 tiêu chí!"
-    },
-    {
-      id: "V1A-141",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Trung tâm Khoa học và Công nghệ tỉnh X có quy mô lớn với 06 phòng, trạm cấu thành phân tán nhiều địa bàn. Khi tổ chức cuộc họp nhận xét, đánh giá cuối năm đối với Phó Giám đốc Trung tâm theo Điểm b Khoản 2 Điều 15 Nghị định số 233/2026/NĐ-CP, thành phần dự họp và hình thức tham gia ý kiến của các Trưởng phòng/Trạm cấu thành được quy định như thế nào?",
-      options: [
-        "Chỉ cần tổ chức cuộc họp toàn thể viên chức thuộc duy nhất một phòng chuyên môn mà Phó Giám đốc Trung tâm đó được phân công trực tiếp phụ trách, không bắt buộc tập thể lãnh đạo Trung tâm và các phòng khác phải tham dự.",
-        "Bắt buộc triệu tập đủ 100% toàn thể viên chức của cả 06 phòng, trạm trực tiếp đến hội trường dự họp nhận xét, tuyệt đối không được họp thành phần mở rộng hay lấy ý kiến bằng văn bản.",
-        "Thành phần gồm tập thể lãnh đạo đơn vị, đại diện cấp ủy, các tổ chức chính trị - xã hội cùng cấp và người đứng đầu đơn vị cấu thành; với đơn vị quy mô lớn thì trưởng đơn vị cấu thành có thể góp ý bằng văn bản.",
-        "Chỉ cần tổ chức cuộc họp nhận xét kín giữa Giám đốc Trung tâm và đại diện cấp ủy đảng để đánh giá, bỏ phiếu kín, không cần sự tham dự hay tham gia ý kiến của đại diện các tổ chức chính trị - xã hội và Trưởng đơn vị cấu thành."
-      ],
-      answer: 2,
-      citation: "Điểm b Khoản 2 Điều 15 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Điểm b Khoản 2 Điều 15 xử lý cực kỳ linh hoạt cho đơn vị có đơn vị cấu thành và quy mô lớn: thành phần gồm tập thể lãnh đạo đơn vị, đại diện cấp ủy đảng, các tổ chức chính trị - xã hội cùng cấp và người đứng đầu các đơn vị cấu thành; 'đối với đơn vị có quy mô lớn thì người đứng đầu các đơn vị cấu thành có thể tham gia ý kiến bằng văn bản'!",
-      distractorMap: {
-        0: "Sai vì đối với cấp phó người đứng đầu ĐVSNCL phải họp theo thành phần cấp đơn vị tại Điểm b Khoản 2 Điều 15.",
-        1: "Sai vì chỉ đơn vị KHÔNG có đơn vị cấu thành mới họp toàn thể viên chức đơn vị; đơn vị có đơn vị cấu thành họp thành phần mở rộng và quy mô lớn được góp ý bằng văn bản.",
-        3: "Sai vì bỏ sót thành phần bắt buộc là đại diện các tổ chức chính trị - xã hội cùng cấp và người đứng đầu các đơn vị cấu thành."
-      },
-      memoryTip: "Điểm b K2 Điều 15 NĐ 233: Đơn vị có cấu thành khi họp đánh giá lãnh đạo ĐVSNCL -> Lãnh đạo + Cấp ủy + TCCT-XH + Trưởng đơn vị cấu thành (quy mô lớn -> Trưởng ĐV cấu thành được góp ý BẰNG VĂN BẢN!)."
-    },
-    {
-      id: "V1A-142",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "So với Nghị định số 90/2020/NĐ-CP (sửa đổi tại NĐ 48/2023/NĐ-CP), điểm đổi mới nền tảng nhất về phương pháp đo lường trong đánh giá, xếp loại chất lượng tại Nghị định số 233/2026/NĐ-CP là gì?",
-      options: [
-        "Giữ nguyên phương pháp đánh giá định tính theo 04 nhóm tiêu chí hành vi vào cuối năm công tác, không áp dụng quy đổi sang khung thang điểm 100 định lượng thống nhất trên toàn quốc.",
-        "Thu hẹp khung phân loại chỉ còn 03 mức xếp loại chất lượng (Hoàn thành tốt, Hoàn thành, Không hoàn thành) và bãi bỏ hoàn toàn mức xếp loại Hoàn thành xuất sắc nhiệm vụ nhằm chống bệnh thành tích.",
-        "Áp dụng thang điểm 100 định lượng (tối đa 30 điểm tiêu chí chung + tối đa 70 điểm kết quả nhiệm vụ) gắn sản phẩm cụ thể theo VTVL, theo dõi thường xuyên tháng/quý và đồng bộ dữ liệu lên CSDLQG.",
-        "Xóa bỏ hoàn toàn nhóm tiêu chí về phẩm chất chính trị, đạo đức, lối sống và kỷ luật công vụ để chuyển sang chấm 100% điểm số dựa trên doanh thu cung ứng dịch vụ sự nghiệp công của đơn vị."
-      ],
-      answer: 2,
-      citation: "Điều 3, Điều 5, Điều 6, Điều 10, Điều 11, Điều 12 và Điều 18 Nghị định số 233/2026/NĐ-CP",
-      explanation: "NĐ 90/2020 đánh giá chủ yếu định tính vào cuối năm không có khung thang điểm 100 thống nhất toàn quốc. NĐ 233/2026 chuyển triệt để sang chấm điểm định lượng thang 100 (30 tiêu chí chung + 70 kết quả nhiệm vụ gắn sản phẩm cụ thể theo VTVL), theo dõi liên tục tháng/quý và đồng bộ CSDLQG trong 05 ngày!",
-      distractorMap: {
-        0: "Sai vì NĐ 233/2026 đã áp dụng khung thang điểm 100 định lượng thống nhất cho cả ĐVSNCL và viên chức.",
-        1: "Sai vì Điều 7 và Điều 12 vẫn duy trì đủ 04 mức xếp loại (HTXSNV, HTTNV, HTNV, KHTNV).",
-        3: "Sai vì tiêu chí phẩm chất chính trị, đạo đức, kỷ luật vẫn là nội dung trọng yếu trong 30 điểm chung (Phụ lục I)."
-      },
-      memoryTip: "Bước ngoặt NĐ 233/2026 vs NĐ 90/2020: Định tính cuối năm -> Định lượng thang 100 (30 chung + 70 sản phẩm VTVL) + Theo dõi tháng/quý + Đồng bộ CSDLQG 05 ngày!"
-    },
-    {
-      id: "V1A-143",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 4 Điều 12 Nghị định số 233/2026/NĐ-CP, trường hợp nào sau đây KHÔNG phải là căn cứ trực tiếp xếp loại viên chức ở mức 'Không hoàn thành nhiệm vụ'?",
-      options: [
-        "Vi phạm luật giao thông ngoài giờ làm việc chỉ bị xử phạt hành chính bằng tiền (không liên quan thực hiện nhiệm vụ và không bị kỷ luật viên chức).",
-        "Có hành vi vi phạm liên quan trực tiếp đến thực hiện nhiệm vụ bị xử lý kỷ luật từ hình thức khiển trách trở lên trong năm đánh giá.",
-        "Có tổng điểm kết quả theo dõi, đánh giá của năm công tác đạt dưới 50 điểm theo thang điểm quy chế đánh giá của đơn vị.",
-        "Bị cấp có thẩm quyền kết luận có biểu hiện suy thoái tư tưởng chính trị, đạo đức, lối sống, 'tự diễn biến', 'tự chuyển hóa', vi phạm điều đảng viên không được làm."
-      ],
-      answer: 0,
-      citation: "Khoản 4 Điều 12 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Khoản 4 Điều 12 quy định 04 căn cứ KHTNV: (a) dưới 50 điểm; (b) suy thoái/tự diễn biến/vi phạm điều đảng viên không được làm/trách nhiệm nêu gương ảnh hưởng xấu uy tín; (c) vi phạm LIÊN QUAN ĐẾN THỰC HIỆN NHIỆM VỤ bị kỷ luật từ khiển trách trở lên trong năm đánh giá; (d) đơn vị trực tiếp phụ trách liên quan tham ô, tham nhũng, lãng phí bị xử lý (VC quản lý). Xử phạt vi phạm giao thông hành chính ngoài giờ không bị kỷ luật viên chức không nằm trong 04 trường hợp này.",
-      distractorMap: {
-        1: "Thuộc Điểm c Khoản 4 Điều 12 — bị kỷ luật từ khiển trách trở lên do vi phạm liên quan thực hiện nhiệm vụ.",
-        2: "Thuộc Điểm a Khoản 4 Điều 12 — căn cứ trực tiếp xếp loại KHTNV.",
-        3: "Thuộc Điểm b Khoản 4 Điều 12 — căn cứ trực tiếp xếp loại KHTNV."
-      },
-      memoryTip: "4 chốt KHTNV viên chức (Điều 12 K4 NĐ 233): <50 điểm + Suy thoái/nêu gương + Kỷ luật >= khiển trách (liên quan nhiệm vụ) + Đơn vị quản lý dính tham ô/tham nhũng/lãng phí!"
-    },
-    {
-      id: "V1A-144",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 Điều 8 Nghị định số 233/2026/NĐ-CP, thẩm quyền công nhận kết quả đánh giá, xếp loại chất lượng đối với 'đơn vị sự nghiệp công lập thuộc chi cục và tương đương thuộc sở' và 'đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp xã' thuộc về hai chủ thể nào tương ứng?",
-      options: [
-        "Người đứng đầu ĐVSNCL tự công nhận kết quả cho chính đơn vị mình sau khi thông qua hội nghị toàn thể viên chức cuối năm.",
-        "Giám đốc Sở chuyên môn công nhận kết quả đối với ĐVSNCL thuộc chi cục thuộc sở; còn Chủ tịch UBND cấp tỉnh công nhận kết quả đối với mọi ĐVSNCL trực thuộc UBND cấp xã trên địa bàn.",
-        "Người đứng đầu chi cục và tương đương thuộc sở công nhận đối với ĐVSNCL thuộc chi cục; Chủ tịch UBND cấp xã công nhận đối với ĐVSNCL thuộc UBND cấp xã.",
-        "Chủ tịch UBND cấp tỉnh thống nhất công nhận kết quả đánh giá, xếp loại chất lượng cho tất cả ĐVSNCL trực thuộc chi cục thuộc sở và trực thuộc UBND cấp xã trên phạm vi toàn tỉnh."
-      ],
-      answer: 2,
-      citation: "Khoản 6 và Khoản 7 Điều 8 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Điều 8 phân cấp triệt để theo đúng nguyên tắc cấp quản lý trực tiếp: Khoản 6 giao 'Người đứng đầu chi cục và tương đương thuộc sở' công nhận đối với ĐVSNCL thuộc chi cục thuộc sở; Khoản 7 giao 'Chủ tịch UBND cấp xã' công nhận đối với ĐVSNCL thuộc UBND cấp xã (và Khoản 8 giao người đứng đầu ĐVSNCL công nhận đối với các đơn vị cấu thành!).",
-      distractorMap: {
-        0: "Sai vì người đứng đầu ĐVSNCL chỉ công nhận cho các ĐƠN VỊ CẤU THÀNH (Khoản 8 Điều 8), không tự công nhận cho chính ĐVSNCL.",
-        1: "Sai vì đẩy vượt cấp lên Giám đốc Sở và Chủ tịch UBND tỉnh; Điều 8 K6–K7 đã phân cấp xuống Chi cục trưởng và Chủ tịch UBND cấp xã.",
-        3: "Sai vì Chủ tịch UBND cấp tỉnh chỉ công nhận cho ĐVSNCL thuộc UBND cấp tỉnh (Khoản 2 Điều 8)."
-      },
-      memoryTip: "Điều 8 NĐ 233 (nguyên tắc 'ai quản trực tiếp người đó công nhận'): Thuộc UBND tỉnh -> CT UBND tỉnh; Thuộc Sở -> GĐ Sở; Thuộc Chi cục -> Chi cục trưởng; Thuộc UBND xã -> CT UBND xã; Đơn vị cấu thành -> GĐ ĐVSNCL!"
-    },
-    {
-      id: "V1A-145",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về Quy chế đánh giá đơn vị, công nhận kết quả ĐVSNCL và đánh giá viên chức chuyển công tác theo Điều 7, Điều 15 và Điều 18 Nghị định số 233/2026/NĐ-CP:\n(I) Trường hợp ĐVSNCL đạt số điểm trong khung điểm của mức xếp loại (ví dụ 92 điểm) nhưng không đạt đồng thời các điều kiện khác của mức xếp loại đó thì cấp có thẩm quyền đánh giá xem xét tình hình thực hiện nhiệm vụ cụ thể để quyết định mức xếp loại phù hợp.\n(II) Đối với viên chức chuyển công tác trong năm, tổ chức, đơn vị cũ có trách nhiệm thực hiện xếp loại cuối năm nếu viên chức đã công tác ở đơn vị cũ trên 06 tháng.\n(III) Nội dung cơ bản của Quy chế đánh giá do ĐVSNCL ban hành gồm: Phạm vi, đối tượng; nguyên tắc; tiêu chí đánh giá; thang điểm; theo dõi, đánh giá thường xuyên; trình tự, thủ tục; sử dụng kết quả.\n(IV) Đối với ĐVSNCL lĩnh vực giáo dục, thời điểm đánh giá, xếp loại đơn vị và viên chức được thực hiện theo quy định của Bộ Giáo dục và Đào tạo.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Cả 04 nhận định đều đúng.",
-        "Có 02 nhận định đúng.",
         "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng."
+        "Có 02 nhận định đúng."
       ],
-      answer: 2,
-      citation: "Khoản 5 Điều 7, Điểm a Khoản 1 Điều 9, Điểm a & b Khoản 1 Điều 15 và Điểm a Khoản 3 Điều 18 Nghị định số 233/2026/NĐ-CP",
-      explanation: "(I) Đúng theo K5 Điều 7; (II) Sai bẫy kinh điển luật cũ! Theo Điểm a K1 Điều 15 NĐ 233/2026: 'Đối với viên chức chuyển công tác thì tổ chức, đơn vị MỚI nơi công tác tại thời điểm xếp loại chất lượng viên chức có trách nhiệm thực hiện. Tổ chức, đơn vị cũ có trách nhiệm gửi kết quả theo dõi, đánh giá hằng tháng hoặc hằng quý của viên chức tới tổ chức, đơn vị mới để làm căn cứ tính điểm trung bình, xếp loại chất lượng cuối năm' (không còn quy định cũ 'nếu làm >= 6 tháng ở đơn vị cũ thì xin ý kiến/do đơn vị cũ' mà đơn vị MỚI luôn thực hiện trên điểm trung bình ghép!); (III) Đúng theo Điểm a K3 Điều 18; (IV) Đúng theo Điểm a K1 Điều 9 & Điểm b K1 Điều 15.",
-      distractorMap: {
-        0: "Sai vì nhận định (II) gài bẫy luật cũ; theo NĐ 233/2026 đơn vị MỚI tại thời điểm xếp loại chịu trách nhiệm thực hiện dựa trên điểm tháng/quý đơn vị cũ chuyển sang.",
-        1: "Sai vì bỏ sót một trong ba quy định chính xác tại Điều 7, Điều 9, Điều 15, Điều 18.",
-        3: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (III) và (IV)."
+      "answer": 2,
+      "citation": "Khoản 4 Điều 11, Mục II.6a & Mục IX Phần B Phụ lục IV NĐ 232/2026/NĐ-CP; Điểm c Khoản 2 & Điểm d Khoản 3 Điều 16 NĐ 233/2026/NĐ-CP",
+      "explanation": "(I) Đúng theo Mục II.6a Phần A & Mục VI.2 Phần B Phụ lục IV NĐ 232/2026; (II) Đúng theo Điểm c K2 & Điểm d K3 Điều 16 NĐ 233/2026; (III) Sai vì Mục IX Phần B Phụ lục IV NĐ 232/2026 ghi rõ trong ngoặc: 'viên chức SAU KHI ĐƯỢC BỐ TRÍ vào bậc nghề nghiệp của vị trí việc làm tham gia lớp bồi dưỡng' — không bắt buộc có chứng chỉ bồi dưỡng trước khi thi tuyển!; (IV) Đúng theo K4 Điều 11 NĐ 232/2026.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (III) gài bẫy yêu cầu chứng chỉ bồi dưỡng trước tuyển dụng, trái với ghi chú tại Mục IX Phụ lục IV NĐ 232/2026.",
+        "1": "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (IV).",
+        "3": "Sai vì bỏ sót một trong ba nhận định đúng liên kết giữa NĐ 232 và NĐ 233."
       },
-      memoryTip: "Điểm a K1 Điều 15 NĐ 233: Viên chức chuyển công tác -> ĐƠN VỊ MỚI xếp loại cuối năm (đơn vị cũ gửi điểm theo dõi tháng/quý sang tính điểm trung bình)!"
+      "memoryTip": "Chi tiết đắt Mục IX Phụ lục IV NĐ 232: Bồi dưỡng theo yêu cầu VTVL -> học SAU KHI được bố trí vào bậc nghề nghiệp! Và kết quả đánh giá 6 tháng đã có thể xem xét đổi bậc nghề nghiệp (Điều 16 K2c NĐ 233)!"
     },
     {
-      id: "V1A-146",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Tháng 09/2026, anh M (viên chức CNTT) chuyển công tác từ Trung tâm A sang Trung tâm B (cả hai thuộc Sở KH&CN tỉnh X). Từ tháng 01 đến tháng 08/2026 anh M được Trung tâm A chấm điểm theo dõi hằng tháng đạt trung bình 88 điểm; từ tháng 09 đến tháng 12/2026 tại Trung tâm B anh đạt trung bình 94 điểm. Đến kỳ xếp loại chất lượng tháng 12/2026, đơn vị nào chịu trách nhiệm xếp loại cho anh M và căn cứ điểm được tính như thế nào theo Điểm a Khoản 1 Điều 15 Nghị định số 233/2026/NĐ-CP?",
-      options: [
-        "Trung tâm A chịu trách nhiệm xếp loại do anh M công tác tại Trung tâm A 08 tháng (nhiều hơn 04 tháng tại Trung tâm B), sau đó gửi văn bản thông báo kết quả sang Trung tâm B lưu hồ sơ.",
-        "Trung tâm B (đơn vị mới tại thời điểm xếp loại) chịu trách nhiệm xếp loại; Trung tâm A gửi kết quả theo dõi, đánh giá tháng/quý của anh M sang Trung tâm B để tính điểm trung bình, xếp loại cuối năm.",
-        "Trung tâm B chỉ căn cứ kết quả chấm điểm của 04 tháng công tác tại Trung tâm B (94 điểm) để xếp loại, bỏ qua điểm 08 tháng tại Trung tâm A nhằm tránh sự chênh lệch giữa hai quy chế chấm điểm.",
-        "Anh M không thuộc diện được xếp loại chất lượng năm 2026 tại Trung tâm B vì tổng thời gian công tác thực tế của anh tại đơn vị mới mới chỉ đạt 04 tháng (chưa đủ điều kiện tối thiểu 06 tháng)."
+      "id": "V1A-106",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 2 và Khoản 4 Điều 3 Nghị định số 232/2026/NĐ-CP, 'Bậc nghề nghiệp của vị trí việc làm' và 'Khung năng lực của vị trí việc làm' được định nghĩa chính xác như thế nào?",
+      "options": [
+        "Bậc nghề nghiệp chỉ áp dụng đối với vị trí việc làm quản lý từ bậc 1 đến bậc 5; khung năng lực chỉ xây dựng chung cho toàn đơn vị chứ không tách theo từng bậc nghề nghiệp.",
+        "Bậc nghề nghiệp là chức vụ lãnh đạo quản lý gắn với từng phòng ban chuyên môn; khung năng lực là tỷ lệ phần trăm biên chế tối đa được bố trí ở mỗi bậc nghề nghiệp.",
+        "Bậc nghề nghiệp là số năm thâm niên công tác tối thiểu của viên chức trong cùng đơn vị; khung năng lực là danh sách bằng cấp đại học và chứng chỉ ngoại ngữ bắt buộc.",
+        "Bậc nghề nghiệp thể hiện khả năng thực hiện nhiệm vụ trong cùng vị trí (theo độ phức tạp, sản phẩm, trách nhiệm); khung năng lực là yêu cầu kiến thức, kỹ năng, thái độ theo từng bậc."
       ],
-      answer: 1,
-      citation: "Điểm a Khoản 1 Điều 15 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Điểm a Khoản 1 Điều 15 NĐ 233/2026 quy định rõ ràng, xóa sạch lúng túng của cơ chế cũ: Đơn vị MỚI nơi công tác tại thời điểm xếp loại (Trung tâm B) chịu trách nhiệm thực hiện xếp loại, còn đơn vị cũ (Trung tâm A) gửi kết quả theo dõi, đánh giá hằng tháng/quý sang để Trung tâm B tính điểm trung bình cả năm (8 tháng × 88 + 4 tháng × 94 -> trung bình 90 điểm) làm căn cứ xếp loại cuối năm!",
-      distractorMap: {
-        0: "Sai vì bất kể làm ở đơn vị cũ bao nhiêu tháng, đơn vị MỚI tại thời điểm xếp loại luôn là đơn vị thực hiện xếp loại.",
-        2: "Sai vì không được bỏ qua điểm theo dõi của 08 tháng tại Trung tâm A; bắt buộc phải tổng hợp tính điểm trung bình cả năm.",
-        3: "Sai vì điều kiện 'chưa đủ 06 tháng' tính tổng thời gian làm việc trong năm (anh M làm đủ 12 tháng), không tính riêng tại đơn vị mới."
+      "answer": 3,
+      "citation": "Khoản 2 và Khoản 4 Điều 3 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Khoản 2 Điều 3 định nghĩa bậc nghề nghiệp là mức thể hiện khả năng thực hiện nhiệm vụ của VC trong cùng một VTVL, xác định căn cứ vào độ phức tạp của công việc, yêu cầu về kết quả, sản phẩm đầu ra và phạm vi trách nhiệm, mức độ ảnh hưởng chuyên môn. Khoản 4 Điều 3 định nghĩa khung năng lực là tập hợp các yêu cầu về kiến thức, kỹ năng, thái độ và các năng lực khác cần thiết để thực hiện công việc của VTVL theo từng bậc nghề nghiệp.",
+      "distractorMap": {
+        "0": "Sai vì VTVL quản lý không có thang 5 bậc nghề nghiệp riêng (xếp bậc theo VTVL CMNV/hỗ trợ gắn kèm) và khung năng lực phải gắn theo từng bậc nghề nghiệp.",
+        "1": "Sai vì bậc nghề nghiệp không phải chức vụ quản lý và khung năng lực không phải tỷ lệ phần trăm biên chế bố trí theo bậc.",
+        "2": "Sai vì bậc nghề nghiệp không đo bằng số năm thâm niên công tác và khung năng lực không chỉ là danh sách bằng cấp, chứng chỉ ngoại ngữ."
       },
-      memoryTip: "Chuyển công tác trong năm (Điều 15 K1a NĐ 233): Đơn vị CŨ gửi điểm tháng/quý -> Đơn vị MỚI tính điểm trung bình và ra kết quả xếp loại!"
+      "memoryTip": "Điều 3 NĐ 232/2026: Bậc nghề nghiệp (K2) = Độ phức tạp + Sản phẩm đầu ra + Phạm vi TN + Ảnh hưởng chuyên môn; Khung năng lực (K4) = Kiến thức + Kỹ năng + Thái độ + Năng lực khác theo từng bậc."
     },
     {
-      id: "V1A-147",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: ["DOC01"],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1, Khoản 2 và Khoản 3 Điều 6 Nghị định số 233/2026/NĐ-CP về 'Khung tiêu chí kết quả thực hiện nhiệm vụ đối với đơn vị sự nghiệp công lập' (tối đa 70 điểm), nội dung nào sau đây KHÔNG nằm trong Điều 6 mà thuộc 'Khung tiêu chí chung' (tối đa 30 điểm) tại Điều 5?",
-      options: [
-        "Việc chấp hành đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước và hiệu quả xây dựng đoàn kết nội bộ, chấp hành kỷ luật, kỷ cương.",
-        "Hiệu quả công tác quản lý, sử dụng ngân sách nhà nước, các nguồn lực hợp pháp khác, cơ sở vật chất, trang thiết bị kỹ thuật và nguồn nhân lực của đơn vị.",
-        "Mức độ hoàn thành các mục tiêu, chỉ tiêu, nhiệm vụ theo chương trình, kế hoạch công tác hằng năm được giao và mức độ hoàn thành các nhiệm vụ đột xuất phát sinh.",
-        "Mức độ đáp ứng yêu cầu về chất lượng sản phẩm, dịch vụ và mức độ hài lòng của cơ quan, tổ chức, cá nhân thụ hưởng."
-      ],
-      answer: 0,
-      citation: "Điều 5 và Điều 6 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Phân rạch ròi 2 khung điểm của ĐVSNCL: Điều 5 (30 điểm chung) = Chấp hành Đảng/PL, dự báo thích ứng + Hiệu quả quản lý bộ máy/VTVL/đoàn kết nội bộ/kỷ luật kỷ cương + Giải pháp CCHC, CĐS nội bộ & khắc phục tồn tại sau thanh tra/kiểm toán. Còn Điều 6 (70 điểm kết quả nhiệm vụ) = 4 nhóm: (1) Kết quả chức năng, nhiệm vụ; (2) Chất lượng sản phẩm, dịch vụ & mức độ hài lòng; (3) Hiệu quả sử dụng nguồn lực; (4) Đổi mới và phát triển.",
-      distractorMap: {
-        1: "Thuộc Khoản 3 Điều 6 (70 điểm kết quả thực hiện nhiệm vụ của ĐVSNCL).",
-        2: "Thuộc Khoản 1 Điều 6 (70 điểm kết quả thực hiện nhiệm vụ của ĐVSNCL).",
-        3: "Thuộc Khoản 2 Điều 6 (70 điểm kết quả thực hiện nhiệm vụ của ĐVSNCL)."
-      },
-      memoryTip: "ĐVSNCL trong NĐ 233: Điều 5 (30đ chung) = Chấp hành Đảng/PL + Quản trị bộ máy/đoàn kết/kỷ luật + CCHC/khắc phục thanh tra; Điều 6 (70đ) = Nhiệm vụ + Chất lượng/Hài lòng + Nguồn lực + Đổi mới!"
-    },
-    {
-      id: "V1A-148",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 và Khoản 3 Điều 17 Nghị định số 233/2026/NĐ-CP, hình thức lưu giữ tài liệu kết quả đánh giá, xếp loại chất lượng viên chức và cơ chế chuyển đổi sang tài liệu giấy được quy định như thế nào?",
-      options: [
-        "Chỉ được phép lưu giữ duy nhất bằng hồ sơ giấy có chữ ký tươi và đóng dấu đỏ tại phòng tổ chức cán bộ của đơn vị trong thời hạn bảo quản tối thiểu là 05 năm.",
-        "Lưu giữ tập trung hoàn toàn trên phần mềm đánh giá nội bộ của đơn vị trong thời hạn 12 tháng rồi thực hiện tự động xóa dữ liệu cũ để tối ưu dung lượng máy chủ lưu trữ.",
-        "Nghiêm cấm tuyệt đối việc chuyển đổi phiếu đánh giá, xếp loại chất lượng điện tử sang tài liệu giấy dưới mọi hình thức nhằm bảo đảm triệt để môi trường làm việc không giấy tờ.",
-        "Lưu giữ dưới dạng tài liệu điện tử và tài liệu trên vật mang tin theo pháp luật lưu trữ; được chuyển đổi từ văn bản điện tử sang tài liệu giấy theo pháp luật giao dịch điện tử."
-      ],
-      answer: 3,
-      citation: "Khoản 1 và Khoản 3 Điều 17 Nghị định số 233/2026/NĐ-CP",
-      explanation: "Khoản 1 Điều 17 quy định tài liệu kết quả đánh giá, xếp loại được lưu giữ dưới dạng tài liệu điện tử và các tài liệu trên vật mang tin theo pháp luật lưu trữ; Khoản 3 Điều 17 khẳng định các tài liệu tại Khoản 2 ĐƯỢC chuyển đổi từ văn bản điện tử sang tài liệu giấy theo pháp luật về giao dịch điện tử.",
-      distractorMap: {
-        0: "Sai vì Khoản 1 Điều 17 đặt tài liệu điện tử là hình thức lưu giữ song hành cùng tài liệu trên vật mang tin, không chỉ lưu bản giấy.",
-        1: "Sai vì tài liệu xếp loại phải lưu giữ theo quy định của pháp luật về lưu trữ, không được tự ý xóa sau 12 tháng.",
-        2: "Sai vì Khoản 3 Điều 17 quy định rõ ĐƯỢC chuyển đổi từ văn bản điện tử sang tài liệu giấy theo pháp luật về giao dịch điện tử."
-      },
-      memoryTip: "Điều 17 NĐ 233: Lưu giữ = Tài liệu điện tử + Vật mang tin (theo PL lưu trữ); ĐƯỢC chuyển đổi điện tử -> giấy (theo PL giao dịch điện tử)."
-    },
-    {
-      id: "V1A-149",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về trách nhiệm tổ chức thực hiện và phần mềm đánh giá viên chức tại Điều 18 và Phụ lục II Nghị định số 233/2026/NĐ-CP:\n(I) Các bộ, cơ quan ngang bộ, UBND cấp tỉnh triển khai phần mềm theo dõi, đánh giá viên chức (hoặc phân cấp, ủy quyền cho ĐVSNCL đủ năng lực thực hiện) bảo đảm đồng bộ, thống nhất với phần mềm theo dõi, đánh giá công chức thuộc phạm vi quản lý.\n(II) Các cơ quan quản lý ĐVSNCL hằng năm giao chỉ tiêu, nhiệm vụ đối với các ĐVSNCL thuộc phạm vi quản lý để làm cơ sở đánh giá, xếp loại chất lượng của năm.\n(III) Trong mẫu 'Phiếu xếp loại chất lượng viên chức' tại Phụ lục II, Mục IV (Ý kiến nhận xét của cấp có thẩm quyền và đề xuất phương án xử lý) ghi chú việc đề xuất phương án xử lý căn cứ trực tiếp theo Điều 16 Nghị định 233/2026.\n(IV) Bộ Nội vụ chỉ có trách nhiệm hướng dẫn ban đầu, không có trách nhiệm định kỳ báo cáo Chính phủ, Thủ tướng Chính phủ kết quả xếp loại chất lượng hằng năm.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
-      ],
-      answer: 0,
-      citation: "Điểm b Khoản 1, Điểm a Khoản 2, Điểm a Khoản 4 Điều 18 và Phụ lục II Nghị định số 233/2026/NĐ-CP",
-      explanation: "(I) Đúng theo Điểm b K1 Điều 18; (II) Đúng theo Điểm a K2 Điều 18; (III) Đúng theo chú thích số 1 trang cuối Phụ lục II ('Việc đề xuất phương án xử lý căn cứ quy định tại Điều 16 Nghị định này'); (IV) Sai vì Điểm a K4 Điều 18 quy định Bộ Nội vụ có trách nhiệm 'định kỳ báo cáo Chính phủ, Thủ tướng Chính phủ kết quả xếp loại chất lượng hằng năm đối với đơn vị, viên chức của các bộ, ngành, địa phương'.",
-      distractorMap: {
-        1: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
-        2: "Sai vì bỏ sót một trong ba quy định chi tiết tại Điều 18 và Phụ lục II.",
-        3: "Sai vì nhận định (IV) phủ nhận sai trách nhiệm báo cáo định kỳ Chính phủ, Thủ tướng của Bộ Nội vụ tại Điểm a Khoản 4 Điều 18."
-      },
-      memoryTip: "Điều 18 NĐ 233: Phần mềm đánh giá VC phải ĐỒNG BỘ, THỐNG NHẤT với phần mềm đánh giá công chức; Bộ Nội vụ định kỳ báo cáo Chính phủ, Thủ tướng!"
-    },
-    {
-      id: "V1A-150",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC05",
-      relatedDocIds: ["DOC01","DOC03"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định tổng hợp liên văn bản giữa Điều 25–27 Luật Viên chức số 129/2025/QH15, Nghị định số 233/2026/NĐ-CP và Nghị định số 27/2026/NĐ-CP:\n(I) Nếu đơn vị sự nghiệp công lập bị xếp loại 'Không hoàn thành nhiệm vụ' do không đạt >= 70% nhiệm vụ nhưng vì lý do bất khả kháng thì cấp có thẩm quyền vẫn căn cứ điều kiện, hoàn cảnh, tính chất nhiệm vụ, hậu quả, nguyên nhân để xem xét đánh giá khách quan, toàn diện.\n(II) Việc xác định số điểm cụ thể cho từng tiêu chí trong thang 30 + 70 điểm đối với viên chức được thực hiện theo Quy chế đánh giá của đơn vị do người đứng đầu ĐVSNCL ban hành.\n(III) Trong Phụ lục Nghị định 27/2026/NĐ-CP, nhóm dữ liệu 'Đánh giá, xếp loại chất lượng' là Dữ liệu tham chiếu thuộc nguồn của Ủy ban nhân dân cấp tỉnh.\n(IV) Sau khi có kết quả theo dõi, đánh giá và xếp loại chất lượng viên chức, phải thực hiện cập nhật, đồng bộ vào CSDLQG về CBCCVC chậm nhất 05 ngày sau khi có kết quả.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
+      "id": "V1A-107",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về giải thích từ ngữ đối với 03 nhóm vị trí việc làm tại Khoản 5, Khoản 6, Khoản 7 và Khoản 8 Điều 3 Nghị định số 232/2026/NĐ-CP:\n(I) Nhóm vị trí việc làm được phân loại theo một trong ba nhóm: quản lý; chuyên môn, nghiệp vụ; hỗ trợ.\n(II) Vị trí việc làm quản lý có sản phẩm đầu ra là kết quả quản lý, điều hành và mức độ hoàn thành nhiệm vụ của đơn vị hoặc bộ phận được phân công phụ trách.\n(III) Vị trí việc làm chuyên môn, nghiệp vụ trực tiếp thực hiện hoạt động chuyên môn cốt lõi gắn với chức năng, nhiệm vụ chính của đơn vị và tạo ra sản phẩm chuyên môn của ngành, lĩnh vực.\n(IV) Vị trí việc làm hỗ trợ cũng trực tiếp tạo ra sản phẩm chuyên môn cốt lõi của đơn vị tương tự vị trí việc làm chuyên môn, nghiệp vụ.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
         "(II), (III) và (IV).",
         "(I), (II) và (IV).",
-        "(I) và (III).",
-        "(I), (II), (III) và (IV)."
+        "(I), (II) và (III).",
+        "(I), (III) và (IV)."
       ],
-      answer: 1,
-      citation: "Điểm b Khoản 4 Điều 7, Khoản 5 Điều 12, Điểm b Khoản 1 Điều 18 NĐ 233/2026/NĐ-CP và Phụ lục (Mục VI.3) NĐ 27/2026/NĐ-CP",
-      explanation: "(I) Đúng theo đoạn 2 Điểm b K4 Điều 7 NĐ 233; (II) Đúng theo đoạn 2 K5 Điều 12 NĐ 233; (III) Sai vì theo Phụ lục Mục VI.3 NĐ 27/2026/NĐ-CP, 'Đánh giá, xếp loại chất lượng' là DỮ LIỆU CHỦ có nguồn dữ liệu từ BỘ NỘI VỤ (không phải dữ liệu tham chiếu của UBND tỉnh!); (IV) Đúng theo Điểm b K1 Điều 18 NĐ 233.",
-      distractorMap: {
-        0: "Sai vì chứa nhận định (III) sai và bỏ sót nhận định (I).",
-        2: "Sai vì nhận định (III) sai cả vai trò dữ liệu (Dữ liệu chủ) lẫn nguồn dữ liệu (Bộ Nội vụ) trong Phụ lục NĐ 27/2026.",
-        3: "Sai vì nhận định (III) đánh tráo vai trò Dữ liệu chủ thành Dữ liệu tham chiếu."
+      "answer": 2,
+      "citation": "Khoản 5, Khoản 6, Khoản 7 và Khoản 8 Điều 3 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 5 Điều 3; (II) đúng theo Khoản 6 Điều 3; (III) đúng theo Khoản 7 Điều 3. (IV) sai vì Khoản 8 Điều 3 nêu rõ bản chất của VTVL hỗ trợ: thực hiện hoạt động phục vụ, bảo đảm điều kiện hoạt động; sản phẩm đầu ra là dịch vụ nội bộ hoặc điều kiện vận hành; KHÔNG trực tiếp tạo ra sản phẩm chuyên môn cốt lõi của đơn vị.",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (I) về 03 nhóm VTVL tại Khoản 5 Điều 3 và chọn nhầm (IV).",
+        "1": "Sai vì nhận định (IV) trái Khoản 8 Điều 3: VTVL hỗ trợ tạo ra dịch vụ nội bộ/điều kiện vận hành và KHÔNG trực tiếp tạo ra sản phẩm chuyên môn cốt lõi.",
+        "3": "Sai vì bỏ sót nhận định đúng (II) về sản phẩm đầu ra của VTVL quản lý tại Khoản 6 Điều 3 và chọn nhầm (IV)."
       },
-      memoryTip: "Liên kết 3 văn bản: Điểm cụ thể từng tiêu chí -> Quy chế đơn vị (NĐ 233 Đ12 K5); Đồng bộ CSDLQG <= 05 ngày (NĐ 233 Đ18 K1b); Đánh giá xếp loại = Dữ liệu chủ nguồn Bộ Nội vụ (NĐ 27 Phụ lục VI.3)!"
+      "memoryTip": "Ranh giới sản phẩm đầu ra Điều 3: Quản lý (K6) = Kết quả quản lý điều hành; CMNV (K7) = Sản phẩm chuyên môn cốt lõi; Hỗ trợ (K8) = Dịch vụ nội bộ/điều kiện vận hành (KHÔNG tạo sản phẩm cốt lõi)."
     },
     {
-      id: "V1A-151",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "So với Nghị định số 112/2020/NĐ-CP cũ, nguyên tắc xử lý kỷ luật khi cùng một thời điểm xem xét kỷ luật viên chức có từ 02 hành vi vi phạm trở lên tại Khoản 2 Điều 2 Nghị định số 234/2026/NĐ-CP thay đổi căn bản như thế nào?",
-      options: [
-        "Phải tách riêng từng hành vi vi phạm thành các hồ sơ độc lập để ban hành nhiều quyết định kỷ luật nối tiếp nhau cho đến khi thi hành hết thời hiệu xử lý kỷ luật của từng hành vi riêng lẻ.",
-        "Xem xét, kết luận từng hành vi vi phạm và quyết định chung bằng MỘT hình thức kỷ luật cao nhất; không tách riêng từng hành vi để thi hành nhiều hình thức kỷ luật (không còn cộng dồn nâng 01 mức).",
+      "id": "V1A-108",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "Theo Khoản 3 Điều 7 Nghị định số 232/2026/NĐ-CP, trong thời gian chưa thực hiện chế độ tiền lương mới, việc quy đổi 05 bậc nghề nghiệp của vị trí việc làm sang Bảng lương chuyên môn, nghiệp vụ (Bảng 3 ban hành kèm Nghị định 204/2004/NĐ-CP) được áp dụng chính xác như thế nào?",
+      "options": [
+        "Bậc 1 loại B; Bậc 2 loại A0; Bậc 3 loại A1; Bậc 4 loại A2 nhóm 2 (A2.2); Bậc 5 loại A3 nhóm 2 (A3.2).",
+        "Bậc 1 loại C; Bậc 2 loại B; Bậc 3 loại A0; Bậc 4 loại A1; Bậc 5 loại A2 nhóm 1 (A2.1).",
+        "Bậc 1 loại A0; Bậc 2 loại A1; Bậc 3 loại A2.2; Bậc 4 loại A2.1; Bậc 5 loại A3.2.",
+        "Bậc 1 loại B; Bậc 2 loại A0; Bậc 3 loại A1; Bậc 4 loại A2 nhóm 1 (A2.1); Bậc 5 loại A3 nhóm 1 (A3.1)."
+      ],
+      "answer": 3,
+      "citation": "Khoản 3 Điều 7 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Khoản 3 Điều 7 quy định bảng quy đổi cực kỳ dễ bị gài bẫy nhóm 1/nhóm 2: Bậc 1 -> loại B; Bậc 2 -> loại A0; Bậc 3 -> loại A1; Bậc 4 -> loại A2, nhóm 1 (A2.1); Bậc 5 -> loại A3, nhóm 1 (A3.1).",
+      "distractorMap": {
+        "0": "Sai tinh vi ở Bậc 4 và Bậc 5: Nghị định quy định nhóm 1 (A2.1 và A3.1), không phải nhóm 2 (A2.2 và A3.2).",
+        "1": "Sai vì Bậc 1 khởi đầu từ loại B (không có loại C) và Bậc 5 lên tới A3.1 chứ không dừng ở A2.1.",
+        "2": "Sai vì bỏ qua loại B ở Bậc 1 và gán sai nhóm A2.2, A3.2."
+      },
+      "memoryTip": "Thần chú quy đổi Khoản 3 Điều 7 NĐ 232/2026: Bậc 1=B | Bậc 2=A0 | Bậc 3=A1 | Bậc 4=A2.1 | Bậc 5=A3.1 (đều là NHÓM 1!)."
+    },
+    {
+      "id": "V1A-109",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Đối chiếu Phụ lục II (Mục V — Ngành, lĩnh vực Khoa học và Công nghệ gồm 12 vị trí việc làm) ban hành kèm theo Nghị định số 232/2026/NĐ-CP, vị trí việc làm nào sau đây KHÔNG thuộc 05 vị trí có thang bậc nghề nghiệp từ 'Bậc 1 đến bậc 5' mà bắt đầu từ 'Bậc 3 đến bậc 5'?",
+      "options": [
+        "Nghiên cứu viên và Kỹ sư thuộc nhóm nghiên cứu.",
+        "Đổi mới sáng tạo và Sở hữu trí tuệ.",
+        "An toàn thông tin và Quản lý khoa học, công nghệ.",
+        "Ứng dụng công nghệ thông tin và chuyển đổi số."
+      ],
+      "answer": 2,
+      "citation": "Phụ lục II (Mục V — Ngành, lĩnh vực Khoa học và Công nghệ) Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Trong 12 VTVL tại Mục V Phụ lục II (ngành KH&CN): có 05 vị trí từ Bậc 1 đến bậc 5 (Nghiên cứu viên; Kỹ sư; Ứng dụng CNTT và CĐS; Đổi mới sáng tạo; Sở hữu trí tuệ) và 07 vị trí từ Bậc 3 đến bậc 5 (An toàn thông tin; Đánh giá hợp chuẩn và hợp quy; Năng suất, chất lượng; Kiểm soát viên CLSPHH; Quản lý giao dịch điện tử; Quản lý, thúc đẩy phát triển tài nguyên Internet; Quản lý khoa học, công nghệ).",
+      "distractorMap": {
+        "0": "Cả Nghiên cứu viên (TT 54/1) và Kỹ sư (TT 55/2) đều có thang từ Bậc 1 đến bậc 5.",
+        "1": "Cả Đổi mới sáng tạo (TT 63/10) và Sở hữu trí tuệ (TT 64/11) đều có thang từ Bậc 1 đến bậc 5.",
+        "3": "Ứng dụng công nghệ thông tin và chuyển đổi số (TT 56/3) có thang từ Bậc 1 đến bậc 5."
+      },
+      "memoryTip": "Mục V PL II (12 VTVL KHCN): 5 vị trí Bậc 1–5 (NCV, Kỹ sư, Ứng dụng CNTT & CĐS, ĐMST, SHTT) | 7 vị trí Bậc 3–5 (ATTT, ĐGHC-HQ, NSCL, KSV CLSPHH, QL GDĐT, QL TN Internet, QL KHCN)."
+    },
+    {
+      "id": "V1A-110",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Phụ lục II (Mục V — Ngành, lĩnh vực Khoa học và Công nghệ) ban hành kèm theo Nghị định số 232/2026/NĐ-CP, tổ hợp đầy đủ các vị trí việc làm thuộc lĩnh vực công nghệ thông tin, chuyển đổi số, giao dịch điện tử và Internet được đặt tên và phân bậc như thế nào?",
+      "options": [
+        "Ứng dụng công nghệ thông tin và chuyển đổi số (Bậc 2 đến bậc 5); An toàn thông tin (Bậc 3 đến bậc 5); Giao dịch điện tử (Bậc 2 đến bậc 4); Phát triển tài nguyên Internet (Bậc 1–5).",
+        "Công nghệ thông tin và chuyển đổi số (Bậc 3 đến bậc 5); An toàn thông tin mạng (Bậc 2 đến bậc 5); Thương mại điện tử (Bậc 3 đến bậc 5); Quản trị mạng (Bậc 1 đến bậc 4).",
+        "Ứng dụng công nghệ thông tin và chuyển đổi số (Bậc 1–5); An toàn thông tin (Bậc 1–5); Quản lý giao dịch điện tử (Bậc 1–5); Quản lý tài nguyên Internet (Bậc 1–5).",
+        "Ứng dụng CNTT và chuyển đổi số (Bậc 1–5); An toàn thông tin (Bậc 3–5); Quản lý giao dịch điện tử (Bậc 3–5); Quản lý, thúc đẩy phát triển tài nguyên Internet (Bậc 3–5)."
+      ],
+      "answer": 3,
+      "citation": "Phụ lục II (Mục V — STT 56, 57, 61, 62) Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Đối chiếu chính xác Phụ lục II Mục V NĐ 232/2026: (3/56) Ứng dụng công nghệ thông tin và chuyển đổi số -> Bậc 1 đến bậc 5; (4/57) An toàn thông tin -> Bậc 3 đến bậc 5; (8/61) Quản lý giao dịch điện tử -> Bậc 3 đến bậc 5; (9/62) Quản lý, thúc đẩy phát triển tài nguyên Internet -> Bậc 3 đến bậc 5.",
+      "distractorMap": {
+        "0": "Sai bậc của 'Ứng dụng CNTT và chuyển đổi số' (Bậc 1–5 chứ không phải Bậc 2–5) và sai tên gọi hai vị trí còn lại.",
+        "1": "Sai cả tên gọi chuẩn trong danh mục khung lẫn khoảng bậc nghề nghiệp quy định tại Mục V Phụ lục II.",
+        "2": "Sai về bậc nghề nghiệp: chỉ 'Ứng dụng CNTT và chuyển đổi số' bắt đầu từ Bậc 1, còn 3 vị trí ATTT, QL giao dịch điện tử và QL tài nguyên Internet đều từ Bậc 3 đến bậc 5."
+      },
+      "memoryTip": "Bộ 4 vị trí số trong Mục V PL II: Chỉ 'Ứng dụng CNTT và CĐS' là Bậc 1–5; còn ATTT, QL giao dịch điện tử, QL thúc đẩy phát triển tài nguyên Internet đều là Bậc 3–5!"
+    },
+    {
+      "id": "V1A-111",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về Phụ lục III (Danh mục vị trí việc làm viên chức hỗ trợ — STT 43 đến 61) ban hành kèm theo Nghị định số 232/2026/NĐ-CP:\n(I) Trong nhóm STT 43–61, vị trí việc làm hỗ trợ duy nhất có thang bậc nghề nghiệp từ Bậc 1 đến bậc 5 là 'Ứng dụng công nghệ thông tin và chuyển đổi số' (STT 46).\n(II) Các vị trí Hành chính - Tổng hợp (STT 49), Quản trị công sở (STT 50) và Truyền thông (STT 51) đều có thang bậc từ Bậc 2 đến bậc 4.\n(III) Vị trí Kế toán trưởng (Phụ trách kế toán) (STT 55) không quy định thang bậc riêng mà ghi chú tiếp tục giữ bậc của vị trí chuyên môn, nghiệp vụ hoặc vị trí hỗ trợ đang giữ.\n(IV) Các vị trí Kế toán (STT 56), Văn thư (STT 58) và Lưu trữ (STT 59) trong Phụ lục III đều có thang bậc từ Bậc 1 đến bậc 5.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(II), (III) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (II) và (IV).",
+        "(I), (III) và (IV)."
+      ],
+      "answer": 1,
+      "citation": "Phụ lục III (STT 46, 49–51, 55, 56, 58, 59) Nghị định số 232/2026/NĐ-CP",
+      "explanation": "(I) đúng (STT 46 là vị trí duy nhất Bậc 1–5 trong nhóm 43–61); (II) đúng (STT 49, 50, 51 đều Bậc 2 đến bậc 4); (III) đúng nguyên văn ghi chú STT 55. (IV) sai vì tại Phụ lục III (nhóm hỗ trợ), Kế toán (STT 56), Văn thư (STT 58) và Lưu trữ (STT 59) đều có thang từ Bậc 1 đến BẬC 4 (không phải bậc 5; Bậc 1–5 chỉ là Kế toán/Lưu trữ khi thuộc Phụ lục II chuyên môn!).",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (I) về STT 46 và chọn nhầm nhận định sai (IV).",
+        "2": "Sai vì nhận định (IV) nhầm trần bậc của nhóm hỗ trợ: Kế toán (56), Văn thư (58), Lưu trữ (59) ở Phụ lục III chỉ từ Bậc 1 đến bậc 4.",
+        "3": "Sai vì bỏ sót nhận định đúng (II) về bộ 3 vị trí Bậc 2–4 (STT 49–51) và chọn nhầm (IV)."
+      },
+      "memoryTip": "PL III (STT 43–61): 1 vị trí B1–5 (STT 46 CNTT&CĐS); 8 vị trí B3–5 (43-45, 47-48, 52-54); 3 vị trí B2–4 (49-51); 3 vị trí B1–4 (56 Kế toán, 58 Văn thư, 59 Lưu trữ); 3 vị trí B1–3 (57 Thủ quỹ, 60 Quản trang, 61 Kỹ thuật); 55 Kế toán trưởng giữ bậc đang giữ!"
+    },
+    {
+      "id": "V1A-112",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại ĐVSNCL M trực thuộc Sở KH&CN tỉnh X (chức năng chính là chuyển đổi số và cung cấp dịch vụ hạ tầng số cho cơ quan nhà nước), đơn vị dự kiến tuyển 01 viên chức vào vị trí 'Ứng dụng công nghệ thông tin và chuyển đổi số' (trực tiếp xây dựng, vận hành nền tảng số cung cấp dịch vụ công của Trung tâm) và 01 viên chức vào vị trí 'Thủ quỹ' cùng 01 viên chức vào vị trí 'Kỹ thuật' (bảo trì điện nước, cơ sở vật chất nội bộ). Căn cứ Khoản 7, Khoản 8 Điều 3, Phụ lục II (Mục V) và Phụ lục III (STT 43–61) Nghị định số 232/2026/NĐ-CP, việc xếp nhóm và trần bậc nghề nghiệp tối đa nào ĐÚNG?",
+      "options": [
+        "Thủ quỹ thuộc nhóm hỗ trợ từ Bậc 1 đến bậc 4; còn Kỹ thuật thuộc nhóm chuyên môn, nghiệp vụ (Mục V Phụ lục II) từ Bậc 1 đến bậc 5 tương đương với vị trí Kỹ sư.",
+        "Ứng dụng CNTT và CĐS thuộc nhóm chuyên môn (PL II, Bậc 1–5); Thủ quỹ và Kỹ thuật thuộc nhóm hỗ trợ (PL III STT 57, 61) với trần tối đa Bậc 3 (Bậc 1–3).",
+        "Cả ba vị trí việc làm nêu trên đều thuộc nhóm vị trí việc làm hỗ trợ (Phụ lục III) và đều có trần tối đa là Bậc 4 để thống nhất cơ cấu trả lương trong Trung tâm.",
+        "Ứng dụng công nghệ thông tin và chuyển đổi số chỉ có khung từ Bậc 3 đến bậc 5; Thủ quỹ và Kỹ thuật thuộc nhóm hỗ trợ có trần tối đa là Bậc 4 (từ Bậc 1 đến bậc 4)."
+      ],
+      "answer": 1,
+      "citation": "Khoản 7, Khoản 8 Điều 3; Phụ lục II (Mục V TT 56) và Phụ lục III (STT 57, 61) Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Vị trí 'Ứng dụng CNTT và chuyển đổi số' trực tiếp tạo ra sản phẩm chuyên môn cốt lõi của Trung tâm Chuyển đổi số -> thuộc nhóm chuyên môn, nghiệp vụ tại Mục V Phụ lục II (Bậc 1 đến bậc 5). Thủ quỹ (STT 57) và Kỹ thuật (STT 61) thuộc Phụ lục III (hỗ trợ) với khung bậc từ Bậc 1 đến bậc 3.",
+      "distractorMap": {
+        "0": "Sai vì Kỹ thuật (STT 61 PL III, Bậc 1–3) khác hoàn toàn với Kỹ sư (TT 55 PL II, Bậc 1–5) và Thủ quỹ chỉ từ Bậc 1 đến bậc 3.",
+        "2": "Sai vì tại Trung tâm Chuyển đổi số, vị trí 'Ứng dụng CNTT và CĐS' thực hiện hoạt động chuyên môn cốt lõi (K7 Đ3), không phải hỗ trợ; đồng thời Thủ quỹ và Kỹ thuật chỉ tối đa Bậc 3.",
+        "3": "Sai cả hai khung bậc: 'Ứng dụng CNTT và CĐS' là Bậc 1–5 (không phải 3–5), còn Thủ quỹ và Kỹ thuật là Bậc 1–3 (không phải 1–4)."
+      },
+      "memoryTip": "Bộ 3 vị trí Bậc 1–3 ở cuối Phụ lục III: 57 (Thủ quỹ), 60 (Quản trang), 61 (Kỹ thuật) — phân biệt Kỹ thuật (PL III, B1–3) với Kỹ sư (PL II Mục V, B1–5)!"
+    },
+    {
+      "id": "V1A-113",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Đối chiếu Phụ lục III (STT 43–61 — Danh mục vị trí việc làm viên chức hỗ trợ) ban hành kèm theo Nghị định số 232/2026/NĐ-CP, vị trí nào sau đây KHÔNG thuộc nhóm có thang bậc 'Bậc 3 đến bậc 5'?",
+      "options": [
+        "Hành chính - Tổng hợp (STT 49) và Truyền thông (STT 51).",
+        "Tiếp công dân, giải quyết khiếu nại, tố cáo (STT 47) và Phòng, chống tham nhũng, tiêu cực, lãng phí (STT 48).",
+        "Hợp tác, hội nhập quốc tế (STT 43) và Pháp chế (STT 44).",
+        "Tổ chức cán bộ, thi đua khen thưởng (STT 45) và Kế hoạch, đầu tư (STT 52)."
+      ],
+      "answer": 0,
+      "citation": "Phụ lục III (STT 43–45, 47–49, 51, 52) Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Trong Phụ lục III STT 43–61, 08 vị trí có thang Bậc 3 đến bậc 5 gồm: 43 (Hợp tác, hội nhập quốc tế), 44 (Pháp chế), 45 (TCCB, TĐKT), 47 (Tiếp công dân, giải quyết KN, TC), 48 (PCTN, tiêu cực, lãng phí), 52 (Kế hoạch, đầu tư), 53 (Thống kê), 54 (Tài chính). Riêng Hành chính - Tổng hợp (49), Quản trị công sở (50) và Truyền thông (51) chỉ có thang Bậc 2 đến bậc 4.",
+      "distractorMap": {
+        "1": "Cả STT 47 và STT 48 đều có thang bậc nghề nghiệp từ Bậc 3 đến bậc 5 trong Phụ lục III.",
+        "2": "Cả STT 43 và STT 44 đều có thang bậc nghề nghiệp từ Bậc 3 đến bậc 5 trong Phụ lục III.",
+        "3": "Cả STT 45 và STT 52 đều có thang bậc nghề nghiệp từ Bậc 3 đến bậc 5 trong Phụ lục III."
+      },
+      "memoryTip": "Bộ 3 vị trí Bậc 2–4 giữa Phụ lục III (STT 49–50–51): Hành chính - Tổng hợp | Quản trị công sở | Truyền thông!"
+    },
+    {
+      "id": "V1A-114",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại ĐVSNCL M thuộc Sở KH&CN tỉnh X, Phòng Quản lý hạ tầng số có 02 Phó Trưởng phòng: một người phụ trách hạ tầng mạng và an toàn thông tin, người kia phụ trách nền tảng dữ liệu dùng chung. Khi xây dựng đề án vị trí việc làm, đơn vị đề xuất tách thành 02 tên gọi vị trí việc làm quản lý khác nhau và đồng thời đề xuất thêm 01 vị trí việc làm mới 'Kỹ sư trí tuệ nhân tạo' tách ra từ vị trí 'Ứng dụng công nghệ thông tin và chuyển đổi số' do công việc có độ phức tạp cao hơn. Theo Điều 5 Nghị định số 232/2026/NĐ-CP, đánh giá nào ĐÚNG?",
+      "options": [
+        "Đề xuất tách 02 vị trí Phó Trưởng phòng theo mảng phụ trách là sai, nhưng đề xuất lập thêm vị trí việc làm mới Kỹ sư trí tuệ nhân tạo là đúng vì thuộc lĩnh vực công nghệ cao.",
+        "Đề xuất lập vị trí việc làm mới Kỹ sư trí tuệ nhân tạo là sai, nhưng việc tách 02 tên gọi vị trí Phó Trưởng phòng theo từng mảng là bắt buộc để tính phụ cấp chức vụ.",
+        "Cả hai đề xuất đều hợp lệ vì đơn vị sự nghiệp công lập được toàn quyền đặt tên vị trí việc làm mới theo đặc thù công nghệ phát sinh và nhu cầu phân công nội bộ.",
+        "Cả hai đều trái Điều 5: phân công giữa 02 cấp phó không sinh vị trí mới hay đổi tên; cụ thể hóa chuyên môn và tăng độ phức tạp thể hiện qua bản mô tả và bậc nghề nghiệp."
+      ],
+      "answer": 3,
+      "citation": "Khoản 3, Khoản 4 và Điểm b Khoản 5 Điều 5 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Điều 5 quy định cực kỳ chặt chẽ: (1) Khoản 3: cụ thể hóa nội dung công việc theo lĩnh vực chuyên môn thực hiện trong Bản mô tả công việc & khung năng lực, KHÔNG làm thay đổi tên gọi và KHÔNG làm phát sinh VTVL mới; (2) Khoản 4: phát triển, mở rộng phạm vi, mức độ phức tạp của công việc thể hiện qua CÁC BẬC NGHỀ NGHIỆP, không dùng để hình thành VTVL mới; (3) Điểm b Khoản 5: có từ 02 người trở lên giữ chức danh cấp phó thì phân công phụ trách lĩnh vực cụ thể KHÔNG làm phát sinh VTVL mới, không thay đổi tên gọi.",
+      "distractorMap": {
+        "0": "Sai vì lĩnh vực công nghệ mới/phức tạp hơn phải cụ thể hóa trong Bản mô tả công việc và thể hiện qua bậc nghề nghiệp (K3, K4 Đ5), không tạo tên VTVL mới ngoài khung.",
+        "1": "Sai vì Điểm b Khoản 5 Điều 5 cấm tách chức danh cấp phó có từ 02 người trở lên thành nhiều VTVL quản lý khác nhau.",
+        "2": "Sai vì cả hai đề xuất đều vi phạm trực tiếp nguyên tắc không làm phát sinh VTVL mới và không đổi tên gọi khung tại Khoản 3, 4, 5 Điều 5."
+      },
+      "memoryTip": "Nguyên tắc 'KHÔNG sinh VTVL mới' Điều 5: Cụ thể hóa chuyên môn -> vào Bản mô tả; Tăng độ phức tạp -> lên Bậc nghề nghiệp; Nhiều cấp phó -> giữ nguyên 1 tên VTVL!"
+    },
+    {
+      "id": "V1A-115",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về Bản mô tả công việc, khung năng lực và bậc nghề nghiệp theo Điều 7 và Điều 8 Nghị định số 232/2026/NĐ-CP:\n(I) Việc thay đổi bậc nghề nghiệp của viên chức không làm thay đổi vị trí việc làm mà viên chức đang đảm nhiệm.\n(II) Mỗi vị trí việc làm xây dựng 01 bản mô tả công việc và khung năng lực bao gồm 07 nội dung cơ bản từ Điểm a đến Điểm g Khoản 1 Điều 8.\n(III) Đối với vị trí việc làm quản lý, bản mô tả công việc và khung năng lực phải xác định nội dung công việc quản lý, sản phẩm đầu ra của công việc quản lý và năng lực quản lý.\n(IV) Trường hợp pháp luật chuyên ngành có quy định về chuẩn nghề nghiệp, tiêu chuẩn chức danh, điều kiện hành nghề thì đơn vị tách thành văn bản riêng biệt, không tích hợp vào bản mô tả công việc.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV)."
+      ],
+      "answer": 1,
+      "citation": "Khoản 2 Điều 7 và Khoản 1, Khoản 2, Khoản 3 Điều 8 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 2 Điều 7; (II) đúng theo Khoản 1 Điều 8 (7 điểm a–g); (III) đúng theo Khoản 2 Điều 8. (IV) sai vì Khoản 3 Điều 8 bắt buộc: trường hợp pháp luật chuyên ngành có quy định về chuẩn nghề nghiệp, tiêu chuẩn chức danh, điều kiện hành nghề thì PHẢI TÍCH HỢP các nội dung này vào bản mô tả công việc và khung năng lực của VTVL.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) trái Khoản 3 Điều 8 (bắt buộc tích hợp chuẩn nghề nghiệp, tiêu chuẩn chức danh, điều kiện hành nghề vào bản mô tả công việc).",
+        "2": "Sai vì bỏ sót nhận định đúng (II) tại Khoản 1 Điều 8 và chọn nhầm nhận định sai (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (I) tại Khoản 2 Điều 7 và chọn nhầm nhận định sai (IV)."
+      },
+      "memoryTip": "Khoản 2 Điều 7: Đổi bậc nghề nghiệp KHÔNG đổi VTVL; Khoản 3 Điều 8: Chuẩn nghề nghiệp/chức danh/hành nghề chuyên ngành -> PHẢI TÍCH HỢP vào Bản mô tả & Khung năng lực."
+    },
+    {
+      "id": "V1A-116",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về thẩm quyền, hồ sơ và giá trị pháp lý của Quyết định phê duyệt vị trí việc làm theo Điều 11 Nghị định số 232/2026/NĐ-CP:\n(I) Đơn vị sự nghiệp công lập là tổ chức khoa học và công nghệ công lập thuộc nhóm tự quyết định vị trí việc làm đối với viên chức thuộc phạm vi quản lý (Điểm a Khoản 1 Điều 11).\n(II) Hồ sơ đề nghị phê duyệt vị trí việc làm áp dụng chung gồm 05 thành phần: văn bản đề nghị; danh mục VTVL sử dụng; bản mô tả công việc và khung năng lực; các bậc nghề nghiệp sử dụng; tỷ lệ viên chức bố trí theo bậc nghề nghiệp.\n(III) Đối với đơn vị thuộc Điểm b Khoản 1 (không được phân cấp, ủy quyền), thời hạn cơ quan tham mưu rà soát là 30 ngày kể từ ngày nhận đủ hồ sơ và thời hạn cấp có thẩm quyền ban hành quyết định là 10 ngày làm việc kể từ ngày nhận báo cáo.\n(IV) Quyết định phê duyệt vị trí việc làm chỉ dùng để tuyển dụng lần đầu, không phải là căn cứ để bố trí, sử dụng, đào tạo, bồi dưỡng và quản lý viên chức.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV)."
+      ],
+      "answer": 1,
+      "citation": "Khoản 1, Khoản 2, Khoản 3 và Khoản 6 Điều 11 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Điểm a Khoản 1 Điều 11; (II) đúng theo Khoản 2 Điều 11 (5 thành phần a–đ); (III) đúng theo Điểm c, d Khoản 3 Điều 11 (30 ngày rà soát + 10 ngày làm việc ban hành QĐ). (IV) sai vì Khoản 6 Điều 11 quy định Quyết định phê duyệt VTVL là căn cứ để ĐVSNCL thực hiện tuyển dụng, bố trí, sử dụng, đào tạo, bồi dưỡng và quản lý viên chức.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) trái Khoản 6 Điều 11 (Quyết định phê duyệt VTVL là căn cứ cho toàn bộ chu trình tuyển dụng, bố trí, sử dụng, đào tạo, bồi dưỡng, quản lý) và bỏ sót ý đúng (III).",
+        "2": "Sai vì bỏ sót nhận định đúng (II) về 05 thành phần hồ sơ tại Khoản 2 Điều 11 và chọn nhầm (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (I) về đặc quyền tự quyết VTVL của tổ chức KH&CN công lập và chọn nhầm (IV)."
+      },
+      "memoryTip": "Điều 11 NĐ 232/2026: Tổ chức KH&CN công lập được TỰ QUYẾT VTVL (K1a); Hồ sơ 5 thành phần (K2); Thời hạn nhóm b: 03 ngày làm việc yêu cầu bổ sung -> 30 ngày rà soát -> 10 ngày làm việc ra QĐ!"
+    },
+    {
+      "id": "V1A-117",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với cơ chế phân hạng chức danh nghề nghiệp viên chức trước đây, mô hình 'Bậc nghề nghiệp của vị trí việc làm' tại Điều 3, Điều 7 và Phụ lục II, III Nghị định số 232/2026/NĐ-CP đổi mới cốt lõi theo hướng nào?",
+      "options": [
+        "Chỉ giữ lại hệ thống bậc nghề nghiệp đối với các vị trí thuộc nhóm hỗ trợ tại Phụ lục III, còn nhóm vị trí việc làm chuyên môn, nghiệp vụ tại Phụ lục II không phân bậc.",
+        "Thay thế bằng cơ chế chia hạng chức danh nghề nghiệp I, II, III, IV theo thâm niên giữ ngạch và bắt buộc mọi đơn vị sự nghiệp phải sử dụng đủ cả 05 bậc nghề nghiệp.",
+        "Bãi bỏ hoàn toàn thang bậc chuyên môn ở các đơn vị sự nghiệp công lập và chuyển toàn bộ sang cơ chế trả lương khoán phẳng theo đầu người không phân biệt độ phức tạp.",
+        "Thiết lập tối đa 05 bậc (bậc 1 thấp nhất đến bậc 5 cao nhất) gắn độ phức tạp, sản phẩm đầu ra; đơn vị chọn không vượt khung Phụ lục II, III; đổi bậc không đổi vị trí."
+      ],
+      "answer": 3,
+      "citation": "Khoản 2 Điều 3 và Khoản 1, Khoản 2 Điều 7 Nghị định số 232/2026/NĐ-CP",
+      "explanation": "Nghị định 232/2026 đổi mới căn bản từ 'chức danh nghề nghiệp theo hạng' sang 'bậc nghề nghiệp của VTVL' (tối đa 05 bậc, bậc 1 thấp nhất -> bậc 5 cao nhất) gắn với độ phức tạp công việc và sản phẩm đầu ra; ĐVSNCL được chủ động chọn số bậc áp dụng phù hợp quy mô nhưng không vượt quá khung bậc tại Phụ lục II, III và đổi bậc không làm đổi VTVL.",
+      "distractorMap": {
+        "0": "Sai vì cả Phụ lục II (CMNV) và Phụ lục III (hỗ trợ) đều quy định bậc nghề nghiệp thống nhất toàn quốc.",
+        "1": "Sai vì ĐVSNCL không bắt buộc dùng đủ cả 05 bậc (được chọn trong số bậc quy định tại PL II, III, không vượt quá) và không còn chia hạng theo thâm niên ngạch cũ.",
+        "2": "Sai vì NĐ 232/2026 thiết lập hệ thống 05 bậc nghề nghiệp rõ ràng và quy đổi bảng lương tương ứng tại Khoản 3 Điều 7."
+      },
+      "memoryTip": "Đổi mới NĐ 232/2026: Từ Hạng CDNN (I-II-III-IV) -> 05 Bậc nghề nghiệp (B1 thấp nhất -> B5 cao nhất), áp dụng thống nhất toàn quốc, ĐVSNCL chọn không vượt khung PL II/III."
+    },
+    {
+      "id": "V1A-118",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC04",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau khi đối chiếu Phụ lục II (Mục V — ngành KH&CN) và Phụ lục III (STT 43–61 — hỗ trợ) của Nghị định số 232/2026/NĐ-CP:\n(I) Trong 12 vị trí việc làm ngành KH&CN (Mục V Phụ lục II), các vị trí Đánh giá hợp chuẩn và hợp quy, Năng suất chất lượng và Kiểm soát viên chất lượng sản phẩm hàng hóa đều có thang bậc từ Bậc 3 đến bậc 5.\n(II) Trong nhóm hỗ trợ (Phụ lục III STT 43–61), vị trí Thống kê (STT 53) và vị trí Tài chính (STT 54) đều có thang bậc từ Bậc 3 đến bậc 5.\n(III) Vị trí việc làm 'Ứng dụng công nghệ thông tin và chuyển đổi số' xuất hiện ở cả Phụ lục II (Mục V) lẫn Phụ lục III (STT 46) với cùng thang bậc từ Bậc 1 đến bậc 5.\n(IV) Vị trí 'Quản lý khoa học, công nghệ' (Mục V Phụ lục II) có thang bậc từ Bậc 1 đến bậc 5 giống như 'Nghiên cứu viên' và 'Đổi mới sáng tạo'.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (IV)."
+      ],
+      "answer": 0,
+      "citation": "Phụ lục II (Mục V TT 54, 56, 58–60, 63, 65) và Phụ lục III (STT 46, 53, 54) Nghị định số 232/2026/NĐ-CP",
+      "explanation": "(I) đúng (TT 58, 59, 60 Mục V PL II đều Bậc 3 đến bậc 5); (II) đúng (STT 53, 54 PL III đều Bậc 3 đến bậc 5); (III) đúng (TT 56 PL II và STT 46 PL III đều tên 'Ứng dụng CNTT và chuyển đổi số' và đều Bậc 1 đến bậc 5). (IV) sai vì 'Quản lý khoa học, công nghệ' (TT 65/12 Mục V PL II) có thang từ Bậc 3 đến bậc 5, không phải từ Bậc 1.",
+      "distractorMap": {
+        "1": "Sai vì bỏ sót nhận định đúng (II) về Thống kê (STT 53) và Tài chính (STT 54) đều Bậc 3–5, đồng thời chọn nhầm (IV).",
+        "2": "Sai vì bỏ sót nhận định đúng (I) về 03 vị trí tiêu chuẩn đo lường chất lượng đều Bậc 3–5 và chọn nhầm (IV).",
+        "3": "Sai vì nhận định (IV) nhầm bậc của 'Quản lý khoa học, công nghệ': vị trí này tại TT 65/12 Mục V PL II là Bậc 3 đến bậc 5."
+      },
+      "memoryTip": "Mục V PL II: 'Quản lý KH&CN' là Bậc 3–5 (nhớ mẹo: chữ 'Quản lý' ở đầu 3 vị trí 61-62-65 đều là Bậc 3–5!); còn 'Ứng dụng CNTT và CĐS' ở cả PL II và PL III đều là Bậc 1–5!"
+    },
+    {
+      "id": "V1A-119",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 4, Khoản 5 và Khoản 6 Điều 3 Nghị định số 233/2026/NĐ-CP, chu kỳ thực hiện giữa 'Đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập', 'Theo dõi, đánh giá viên chức' và 'Xếp loại chất lượng viên chức' được phân định chính xác như thế nào?",
+      "options": [
+        "Đánh giá xếp loại ĐVSNCL làm hằng năm; Theo dõi, đánh giá viên chức làm thường xuyên, liên tục theo tháng hoặc quý; Xếp loại chất lượng viên chức làm hằng năm dựa trên kết quả theo dõi tháng/quý.",
+        "Đánh giá xếp loại chất lượng ĐVSNCL thực hiện định kỳ 02 năm một lần; Theo dõi, đánh giá viên chức thực hiện hằng tuần; Xếp loại chất lượng viên chức thực hiện định kỳ 06 tháng một lần.",
+        "Hoạt động theo dõi, đánh giá định kỳ theo quý chỉ áp dụng riêng cho nhóm viên chức giữ chức vụ quản lý, còn viên chức chuyên môn nghiệp vụ chỉ thực hiện xếp loại một lần vào cuối năm công tác.",
+        "Cả đánh giá xếp loại chất lượng ĐVSNCL lẫn hoạt động theo dõi, đánh giá và xếp loại chất lượng viên chức đều chỉ thực hiện tập trung duy nhất 01 lần vào dịp tổng kết tháng 12 hằng năm."
+      ],
+      "answer": 0,
+      "citation": "Khoản 4, Khoản 5 và Khoản 6 Điều 3 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Điều 3 tách bạch rất rõ 3 khái niệm: K4 Đánh giá, xếp loại chất lượng ĐVSNCL = hằng năm; K5 Theo dõi, đánh giá viên chức = thường xuyên, liên tục theo tháng hoặc theo quý; K6 Xếp loại chất lượng viên chức = hằng năm trên cơ sở kết quả theo dõi, đánh giá hằng tháng hoặc hằng quý.",
+      "distractorMap": {
+        "1": "Sai cả ba chu kỳ (ĐVSNCL hằng năm, theo dõi tháng/quý, xếp loại VC hằng năm).",
+        "2": "Sai vì việc theo dõi, đánh giá tháng/quý áp dụng chung cho mọi viên chức, không chỉ viên chức quản lý.",
+        "3": "Sai vì theo dõi, đánh giá viên chức theo NĐ 233/2026 tiến hành thường xuyên, liên tục theo tháng hoặc theo quý, không chỉ làm cuối năm."
+      },
+      "memoryTip": "Điều 3 NĐ 233: ĐVSNCL = hằng năm; Theo dõi VC = thường xuyên theo THÁNG hoặc QUÝ; Xếp loại VC = hằng năm (tổng hợp từ tháng/quý)."
+    },
+    {
+      "id": "V1A-120",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Trung tâm Chuyển đổi số thuộc Sở KH&CN tỉnh X có 40 viên chức. Năm 2026, Trung tâm được Giám đốc Sở công nhận mức 'Hoàn thành xuất sắc nhiệm vụ'. Trong số 40 viên chức của Trung tâm, có 24 viên chức đạt mức 'Hoàn thành tốt nhiệm vụ' (bao gồm những người đủ 90 điểm trở lên để xét chọn xuất sắc), 14 viên chức đạt 'Hoàn thành nhiệm vụ' và 02 viên chức 'Không hoàn thành nhiệm vụ'. Căn cứ Khoản 6 Điều 12 Nghị định số 233/2026/NĐ-CP, Trung tâm được xếp loại 'Hoàn thành xuất sắc nhiệm vụ' cho TỐI ĐA bao nhiêu viên chức?",
+      "options": [
+        "Tối đa 04 viên chức (tính không vượt quá 20% trên tổng số 24 viên chức được xếp loại 'Hoàn thành tốt nhiệm vụ').",
+        "Tối đa 06 viên chức (tính không vượt quá 25% trên tổng số 24 viên chức được xếp loại 'Hoàn thành tốt nhiệm vụ').",
+        "Tối đa 08 viên chức (tính không vượt quá 20% trên tổng số 40 biên chế viên chức hiện có của toàn Trung tâm).",
+        "Tối đa 10 viên chức (tính không vượt quá 25% trên tổng số 40 biên chế viên chức hiện có của toàn Trung tâm)."
+      ],
+      "answer": 1,
+      "citation": "Điểm a và Điểm b Khoản 6 Điều 12 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "CÚ LỪA MẪU SỐ KINH ĐIỂN tại Khoản 6 Điều 12 NĐ 233/2026: (1) Tỷ lệ HTXSNV KHÔNG tính trên tổng số toàn bộ viên chức (40 người), mà tính trên 'TỔNG SỐ VIÊN CHỨC ĐƯỢC XẾP LOẠI HOÀN THÀNH TỐT NHIỆM VỤ' (24 người)!; (2) Do Trung tâm được công nhận đơn vị 'Hoàn thành xuất sắc nhiệm vụ', theo Điểm b Khoản 6 Điều 12 đơn vị được áp dụng mức trần cao hơn là KHÔNG VƯỢT QUÁ 25% -> 25% × 24 = 06 viên chức!",
+      "distractorMap": {
+        "0": "Sai vì quên áp dụng Điểm b Khoản 6 Điều 12 nâng trần lên 25% khi đơn vị sự nghiệp công lập được công nhận 'Hoàn thành xuất sắc nhiệm vụ'.",
+        "2": "Sai cả mẫu số (40 người) lẫn tỷ lệ (đơn vị đạt HTXSNV được hưởng trần 25%, không phải 20%).",
+        "3": "Sai mẫu số: lấy 25% nhân tổng biên chế 40 người thay vì nhân số viên chức xếp loại 'Hoàn thành tốt nhiệm vụ' (24 người)."
+      },
+      "memoryTip": "Cẩn thận mẫu số K6 Điều 12 NĐ 233: 20% (hoặc 25% nếu đơn vị đạt HTXSNV) tính trên TỔNG SỐ VIÊN CHỨC XẾP LOẠI HTTNV — KHÔNG phải tổng số toàn đơn vị!"
+    },
+    {
+      "id": "V1A-121",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [
+        "DOC06"
+      ],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Chị D (viên chức tại đơn vị sự nghiệp thuộc Sở KH&CN) nghỉ chế độ thai sản đủ 06 tháng theo Luật Bảo hiểm xã hội (từ tháng 02 đến hết tháng 07/2026) và nghỉ phép năm thêm 15 ngày, nên thời gian làm việc thực tế trong năm 2026 chỉ còn 05 tháng 15 ngày (chưa đủ 06 tháng). Cùng năm đó, anh C xin nghỉ việc riêng không hưởng lương 07 tháng (làm việc thực tế 05 tháng). Chiếu theo Khoản 1 và Khoản 2 Điều 14 Nghị định số 233/2026/NĐ-CP, việc xếp loại chất lượng năm 2026 đối với chị D và anh C được thực hiện thế nào?",
+      "options": [
+        "Cả chị D và anh C đều không thuộc diện được xếp loại chất lượng năm 2026 vì cả hai đều có tổng thời gian làm việc thực tế trong năm công tác chưa đủ tối thiểu 06 tháng.",
+        "Chị D VẪN được xếp loại chất lượng theo kết quả thời gian làm việc thực tế năm 2026 (ngoại lệ nghỉ thai sản); anh C KHÔNG xếp loại vì nghỉ việc riêng không lương khiến thời gian làm việc dưới 06 tháng.",
+        "Chị D đương nhiên được xếp loại tối thiểu ở mức 'Hoàn thành nhiệm vụ' theo chính sách ưu tiên bảo vệ lao động nữ nghỉ chế độ thai sản, còn anh C bị xếp loại 'Không hoàn thành nhiệm vụ' do nghỉ việc riêng kéo dài.",
+        "Cả chị D và anh C đều được đơn vị tiến hành đánh giá, xếp loại chất lượng cuối năm căn cứ trực tiếp trên kết quả 05 tháng làm việc thực tế nhằm bảo đảm nguyên tắc bình đẳng, công bằng trong cơ quan."
+      ],
+      "answer": 1,
+      "citation": "Khoản 1 và Khoản 2 Điều 14 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Đọc kỹ từng dấu chấm phẩy của K1–K2 Điều 14 NĐ 233/2026: K1 nêu chưa đủ 06 tháng không xếp loại, 'TRỪ TRƯỜNG HỢP quy định tại khoản 2 Điều này'. K2 tách hai vế bằng dấu chấm phẩy (;): Vế 1 — nghỉ việc riêng không hưởng lương NHƯNG BẢO ĐẢM thời gian làm việc từ 06 tháng trở lên; Vế 2 — nghỉ ốm hoặc nghỉ thai sản theo pháp luật BHXH (KHÔNG đòi hỏi đủ 06 tháng làm việc!) -> kết quả xếp loại là kết quả của thời gian làm việc thực tế năm đó! Vậy chị D VẪN xếp loại, anh C KHÔNG xếp loại!",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót dấu chấm phẩy phân tách ngoại lệ nghỉ ốm, nghỉ thai sản tại Khoản 2 Điều 14 (dẫn chiếu loại trừ ở Khoản 1).",
+        "2": "Sai vì chị D được xếp loại đúng theo kết quả thực tế (có thể HTTNV/HTXSNV) chứ không gán cứng mức tối thiểu, và anh C thuộc diện không xếp loại chứ không bị KHTNV.",
+        "3": "Sai vì anh C nghỉ việc riêng không hưởng lương chỉ còn 05 tháng làm việc (< 06 tháng) nên không đủ điều kiện xếp loại tại Khoản 2."
+      },
+      "memoryTip": "Bẫy dấu chấm phẩy Điều 14 K1–K2 NĐ 233: Nghỉ không lương phải làm >= 06 tháng mới xếp loại; Nghỉ ốm/Nghỉ thai sản theo BHXH dù làm < 06 tháng VẪN XẾP LOẠI theo thời gian thực tế!"
+    },
+    {
+      "id": "V1A-122",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [
+        "DOC06"
+      ],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về xử lý đánh giá, xếp loại chất lượng khi viên chức bị xử lý kỷ luật theo Khoản 3 Điều 14 Nghị định số 233/2026/NĐ-CP và Khoản 10 Điều 2 Nghị định số 234/2026/NĐ-CP:\n(I) Viên chức bị xử lý kỷ luật đảng và kỷ luật hành chính về cùng một hành vi vi phạm nhưng hai quyết định kỷ luật không có hiệu lực trong cùng một năm đánh giá thì chỉ tính làm căn cứ xếp loại chất lượng ở một năm đánh giá.\n(II) Nếu hành vi vi phạm chưa có quyết định kỷ luật nhưng đã được dùng làm căn cứ xếp loại 'Không hoàn thành nhiệm vụ' trong năm đánh giá thì quyết định kỷ luật ban hành vào năm sau cho hành vi đó không tính làm căn cứ xếp loại ở năm có quyết định kỷ luật.\n(III) Trường hợp viên chức có khuyết điểm, vi phạm xảy ra ở tổ chức cũ nhưng bị xử lý kỷ luật và thi hành kỷ luật ở tổ chức mới chuyển đến thì kết quả đó tính vào kết quả đánh giá, xếp loại của tổ chức mới.\n(IV) Viên chức quản lý có đơn vị thuộc thẩm quyền phụ trách trực tiếp liên quan tham ô, tham nhũng bị xử lý nhưng cá nhân đã chủ động phát hiện, báo cáo, chỉ đạo xử lý kịp thời và khắc phục xong hậu quả thì cấp có thẩm quyền xem xét đánh giá toàn diện, không mặc nhiên xếp loại KHTNV.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(I), (II), (III) và (IV).",
+        "(II), (III) và (IV).",
+        "(I) và (III)."
+      ],
+      "answer": 0,
+      "citation": "Điểm d Khoản 4 Điều 12, Khoản 3 Điều 14 Nghị định số 233/2026/NĐ-CP và Khoản 10 Điều 2 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "(I) Đúng theo Điểm a K3 Điều 14 NĐ 233; (II) Đúng theo Điểm b K3 Điều 14 NĐ 233 (chống 'một lỗi phạt xếp loại hai năm'); (III) Sai vì cả Điểm c K3 Điều 14 NĐ 233 lẫn K10 Điều 2 NĐ 234 đều thống nhất: vi phạm ở tổ chức cũ, xử lý và thi hành ở tổ chức mới thì TÍNH VÀO KẾT QUẢ ĐÁNH GIÁ, XẾP LOẠI CỦA TỔ CHỨC CŨ!; (IV) Đúng theo đoạn 2 Điểm d K4 Điều 12 NĐ 233.",
+      "distractorMap": {
+        "1": "Sai vì nhận định (III) đảo nhầm 'tổ chức cũ' thành 'tổ chức mới'.",
+        "2": "Sai vì chứa nhận định (III) sai về nơi tính kết quả xếp loại và bỏ sót (I).",
+        "3": "Sai vì nhận định (III) trái trực tiếp với Điểm c Khoản 3 Điều 14 NĐ 233 và Khoản 10 Điều 2 NĐ 234."
+      },
+      "memoryTip": "3 nguyên tắc vàng chống oan & tránh đùn đẩy (Điều 14 K3 NĐ 233): (1) KL Đảng + HC lệch năm -> chỉ tính 1 năm; (2) Đã tính KHTNV năm trước -> năm sau ra QĐKL không tính lại; (3) Lỗi ở đơn vị cũ, phạt ở đơn vị mới -> tính về ĐƠN VỊ CŨ!"
+    },
+    {
+      "id": "V1A-123",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 4 Điều 12 Nghị định số 233/2026/NĐ-CP, trường hợp nào sau đây KHÔNG phải là căn cứ trực tiếp xếp loại viên chức ở mức 'Không hoàn thành nhiệm vụ'?",
+      "options": [
+        "Có hành vi vi phạm liên quan trực tiếp đến thực hiện nhiệm vụ bị xử lý kỷ luật từ hình thức khiển trách trở lên trong năm đánh giá.",
+        "Bị cấp có thẩm quyền kết luận có biểu hiện suy thoái tư tưởng chính trị, đạo đức, lối sống, 'tự diễn biến', 'tự chuyển hóa', vi phạm điều đảng viên không được làm.",
+        "Có tổng điểm kết quả theo dõi, đánh giá của năm công tác đạt dưới 50 điểm theo thang điểm quy chế đánh giá của đơn vị.",
+        "Vi phạm luật giao thông ngoài giờ làm việc chỉ bị xử phạt hành chính bằng tiền (không liên quan thực hiện nhiệm vụ và không bị kỷ luật viên chức)."
+      ],
+      "answer": 3,
+      "citation": "Khoản 4 Điều 12 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Khoản 4 Điều 12 quy định 04 căn cứ KHTNV: (a) dưới 50 điểm; (b) suy thoái/tự diễn biến/vi phạm điều đảng viên không được làm/trách nhiệm nêu gương ảnh hưởng xấu uy tín; (c) vi phạm LIÊN QUAN ĐẾN THỰC HIỆN NHIỆM VỤ bị kỷ luật từ khiển trách trở lên trong năm đánh giá; (d) đơn vị trực tiếp phụ trách liên quan tham ô, tham nhũng, lãng phí bị xử lý (VC quản lý). Xử phạt vi phạm giao thông hành chính ngoài giờ không bị kỷ luật viên chức không nằm trong 04 trường hợp này.",
+      "distractorMap": {
+        "0": "Thuộc Điểm c Khoản 4 Điều 12 — bị kỷ luật từ khiển trách trở lên do vi phạm liên quan thực hiện nhiệm vụ.",
+        "1": "Thuộc Điểm b Khoản 4 Điều 12 — căn cứ trực tiếp xếp loại KHTNV.",
+        "2": "Thuộc Điểm a Khoản 4 Điều 12 — căn cứ trực tiếp xếp loại KHTNV."
+      },
+      "memoryTip": "4 chốt KHTNV viên chức (Điều 12 K4 NĐ 233): <50 điểm + Suy thoái/nêu gương + Kỷ luật >= khiển trách (liên quan nhiệm vụ) + Đơn vị quản lý dính tham ô/tham nhũng/lãng phí!"
+    },
+    {
+      "id": "V1A-124",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 Điều 2 Nghị định số 233/2026/NĐ-CP về đối tượng áp dụng đối với đơn vị sự nghiệp công lập thuộc phạm vi quản lý của Ủy ban nhân dân cấp tỉnh và cấp xã, danh sách nào sau đây phản ánh ĐÚNG VÀ ĐỦ cấu trúc mô hình chính quyền 02 cấp?",
+      "options": [
+        "Gồm đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp tỉnh, thuộc Ủy ban nhân dân cấp huyện, quận, thị xã và các đơn vị sự nghiệp ngoài công lập có sử dụng ngân sách hỗ trợ.",
+        "Chỉ áp dụng đối với đơn vị sự nghiệp công lập thuộc Ủy ban nhân dân cấp tỉnh và thuộc sở, chưa áp dụng đối với đơn vị sự nghiệp công lập thuộc cấp xã và đơn vị cấu thành.",
+        "Gồm ĐVSNCL thuộc UBND tỉnh, sở, chi cục thuộc sở, tổ chức hành chính khác thuộc tỉnh; thuộc UBND xã, phường, đặc khu; và các đơn vị cấu thành.",
+        "Chỉ áp dụng đối với đơn vị sự nghiệp công lập thuộc sở và thuộc chi cục thuộc sở; các đơn vị cấu thành thuộc cơ cấu tổ chức bên trong không thuộc đối tượng của Nghị định này."
+      ],
+      "answer": 2,
+      "citation": "Điểm b, Điểm c và Điểm d Khoản 1 Điều 2 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 2 NĐ 233/2026 cập nhật chuẩn xác theo Luật 72/2025 (mô hình 02 cấp): Điểm b gồm ĐVSNCL thuộc UBND cấp tỉnh, thuộc sở, thuộc chi cục và tương đương thuộc sở, thuộc tổ chức HC khác thuộc UBND cấp tỉnh; Điểm c gồm ĐVSNCL thuộc UBND xã, phường, đặc khu (gọi chung cấp xã); Điểm d gồm đơn vị cấu thành của các ĐVSNCL tại a, b, c.",
+      "distractorMap": {
+        "0": "Sai vì mô hình 02 cấp không còn UBND cấp huyện, quận, thị xã và Nghị định này áp dụng cho ĐVSNCL, không phải đơn vị ngoài công lập.",
+        "1": "Sai vì Điểm c và Điểm d Khoản 1 Điều 2 quy định áp dụng cho cả ĐVSNCL thuộc UBND xã, phường, đặc khu và các đơn vị cấu thành.",
+        "3": "Sai vì Điểm d Khoản 1 Điều 2 ghi nhận trực tiếp 'Đơn vị cấu thành của các đơn vị sự nghiệp công lập' là đối tượng áp dụng."
+      },
+      "memoryTip": "Khoản 1 Điều 2 NĐ 233/2026: Bộ (a) + Cấp tỉnh (b: UBND tỉnh, sở, chi cục thuộc sở, TCHC khác) + Cấp xã (c: xã, phường, đặc khu) + Đơn vị cấu thành (d)."
+    },
+    {
+      "id": "V1A-125",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 2 Điều 11 Nghị định số 233/2026/NĐ-CP, khung tiêu chí đánh giá kết quả thực hiện nhiệm vụ đối với viên chức KHÔNG giữ chức vụ quản lý gồm 03 tiêu chí cốt lõi nào và được định nghĩa ra sao?",
+      "options": [
+        "Năng lực lãnh đạo (mức độ điều hành bộ phận), số lượng bằng cấp đào tạo (số chứng chỉ bồi dưỡng) và thâm niên công tác liên tục tại đơn vị sự nghiệp công lập.",
+        "Số lượng (mức hoàn thành sản phẩm, công việc), chất lượng (mức đáp ứng tiêu chuẩn, mục đích, hiệu quả) và tiến độ (mức bảo đảm thời gian thực hiện).",
+        "Số lượng (tổng số giờ có mặt trực tiếp tại trụ sở), chất lượng (điểm kiểm tra sát hạch hằng năm) và sáng kiến (số lượng đề tài khoa học công bố quốc tế).",
+        "Kỷ luật giờ giấc hành chính, tổng doanh thu dịch vụ sự nghiệp mang lại cho đơn vị hằng năm và mức độ hài lòng nội bộ giữa các phòng ban chuyên môn."
+      ],
+      "answer": 1,
+      "citation": "Khoản 2 Điều 11 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Khoản 2 Điều 11 quy định khung tiêu chí đánh giá kết quả thực hiện nhiệm vụ đối với VC không giữ chức vụ quản lý gồm 03 tiêu chí được xác định trên cơ sở cụ thể hóa mục tiêu, nhiệm vụ của đơn vị trực tiếp sử dụng VC: (a) Số lượng — mức độ hoàn thành sản phẩm, công việc thuộc nhiệm vụ được phân công; (b) Chất lượng — mức độ đáp ứng tiêu chuẩn, mục đích, yêu cầu, hiệu quả của sản phẩm, dịch vụ; (c) Tiến độ — mức độ bảo đảm về thời gian trong quá trình thực hiện nhiệm vụ.",
+      "distractorMap": {
+        "0": "Sai vì năng lực lãnh đạo là tiêu chí riêng của VC quản lý, còn bằng cấp hay thâm niên không phải 03 tiêu chí kết quả thực hiện nhiệm vụ tại Khoản 2 Điều 11.",
+        "2": "Sai vì Nghị định định nghĩa Số lượng theo mức độ hoàn thành sản phẩm/công việc chứ không phải số giờ có mặt tại trụ sở, và Tiến độ là bảo đảm thời gian thực hiện.",
+        "3": "Sai vì kỷ luật giờ giấc hay doanh thu không thay thế 03 tiêu chí luật định là Số lượng, Chất lượng và Tiến độ của sản phẩm, công việc."
+      },
+      "memoryTip": "Khoản 2 Điều 11 (VC không quản lý = 3 chữ vàng): SỐ LƯỢNG (hoàn thành sản phẩm) + CHẤT LƯỢNG (tiêu chuẩn, mục đích, yêu cầu, hiệu quả) + TIẾN ĐỘ (bảo đảm thời gian)."
+    },
+    {
+      "id": "V1A-126",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về giải thích từ ngữ tại Điều 3 Nghị định số 233/2026/NĐ-CP:\n(I) Khung tiêu chí đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập và viên chức là hệ thống các tiêu chí chung và tiêu chí kết quả thực hiện nhiệm vụ, làm cơ sở để đơn vị xây dựng quy chế đánh giá của đơn vị.\n(II) Đơn vị cấu thành của đơn vị sự nghiệp công lập là các đơn vị thuộc cơ cấu tổ chức của đơn vị sự nghiệp công lập.\n(III) Đơn vị trực tiếp sử dụng viên chức là đơn vị trực tiếp thực hiện phân công, bố trí, theo dõi, đánh giá việc thực hiện nhiệm vụ, quyền hạn của viên chức thuộc phạm vi sử dụng.\n(IV) Theo dõi, đánh giá viên chức chỉ được tiến hành một lần duy nhất vào cuối năm công tác trùng với thời điểm xếp loại chất lượng hằng năm.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1, Khoản 2, Khoản 3 và Khoản 5 Điều 3 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 1 Điều 3; (II) đúng theo Khoản 2 Điều 3; (III) đúng theo Khoản 3 Điều 3. (IV) sai vì Khoản 5 Điều 3 quy định theo dõi, đánh giá viên chức được tiến hành 'thường xuyên, liên tục theo tháng hoặc theo quý' (còn xếp loại chất lượng mới là hằng năm trên cơ sở kết quả theo dõi, đánh giá hằng tháng hoặc hằng quý tại K6).",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (II) về 'Đơn vị cấu thành' tại Khoản 2 Điều 3 và chọn nhầm (IV).",
+        "1": "Sai vì bỏ sót nhận định đúng (I) về 'Khung tiêu chí' tại Khoản 1 Điều 3 và chọn nhầm (IV).",
+        "2": "Sai vì nhận định (IV) nhầm lẫn giữa 'theo dõi, đánh giá' (thường xuyên, liên tục theo tháng/quý tại K5) với 'xếp loại chất lượng' (hằng năm tại K6)."
+      },
+      "memoryTip": "Điều 3 NĐ 233/2026: Theo dõi, đánh giá VC (K5) = thường xuyên, liên tục theo THÁNG hoặc QUÝ; Xếp loại chất lượng VC (K6) = HẰNG NĂM dựa trên kết quả tháng/quý!"
+    },
+    {
+      "id": "V1A-127",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về nguyên tắc đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập và viên chức theo Điều 4 Nghị định số 233/2026/NĐ-CP:\n(I) Việc đánh giá, xếp loại thực hiện theo hướng xuyên suốt, liên tục, đa chiều, có tiêu chí và thông qua sản phẩm, công việc cụ thể; ứng dụng khoa học, công nghệ, chuyển đổi số.\n(II) Việc đánh giá, xếp loại kết hợp giữa tiêu chí định tính và tiêu chí định lượng, trong đó tập trung vào kết quả thực hiện nhiệm vụ.\n(III) Tiêu chí đánh giá đối với viên chức phải phù hợp với quy định của bộ quản lý ngành, lĩnh vực liên quan đến chuẩn nghề nghiệp (nếu có) và chế độ làm việc của ngành, lĩnh vực, địa phương.\n(IV) Một khi kết quả đánh giá, xếp loại đã được công khai cuối năm thì tuyệt đối không được xem xét hủy bỏ để đánh giá, xếp loại lại dù sau đó phát hiện thiếu trung thực.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (II) và (IV)."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1, Khoản 3, Khoản 4 và Khoản 5 Điều 4 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 1 Điều 4; (II) đúng theo Khoản 3 Điều 4; (III) đúng theo Khoản 4 Điều 4. (IV) sai vì Khoản 5 Điều 4 quy định rõ: thực hiện xem xét hủy bỏ kết quả đánh giá, xếp loại và thực hiện đánh giá, xếp loại lại chất lượng trong trường hợp phát hiện có sai sót, vi phạm, không bảo đảm quy định về mức xếp loại hoặc thiếu trung thực làm cho kết quả không chính xác.",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (I) tại Khoản 1 Điều 4 và chọn nhầm nhận định sai (IV).",
+        "1": "Sai vì bỏ sót nhận định đúng (II) về kết hợp định tính và định lượng tại Khoản 3 Điều 4 và chọn nhầm (IV).",
+        "3": "Sai vì nhận định (IV) trái trực tiếp Khoản 5 Điều 4 (cho phép xem xét hủy bỏ và đánh giá, xếp loại lại khi phát hiện sai sót, vi phạm hoặc thiếu trung thực)."
+      },
+      "memoryTip": "Điều 4 (6 nguyên tắc): K1 Xuyên suốt-liên tục-đa chiều-sản phẩm cụ thể-KHCN/CĐS; K3 Định tính + định lượng (tập trung KQ); K5 Gắn lương/thưởng + Hủy bỏ, đánh giá lại khi sai sót/thiếu trung thực!"
+    },
+    {
+      "id": "V1A-128",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 4 Nghị định số 233/2026/NĐ-CP về 06 nguyên tắc đánh giá, xếp loại chất lượng đơn vị sự nghiệp công lập và viên chức, nội dung nào sau đây KHÔNG phù hợp với quy định tại Điều này?",
+      "options": [
+        "Bảo đảm liên thông, thống nhất trong công tác cán bộ và căn cứ vào khung tiêu chí tại Nghị định cùng các tiêu chí cụ thể do cơ quan, tổ chức, đơn vị có thẩm quyền ban hành.",
+        "Kết quả đánh giá phải gắn với việc thực hiện chế độ tiền lương, tiền thưởng và chế độ, chính sách khác theo quy định của pháp luật và quy chế chi tiêu nội bộ của đơn vị.",
+        "Loại bỏ hoàn toàn tiêu chí định tính trong đánh giá viên chức và chỉ sử dụng duy nhất tiêu chí định lượng đo bằng số văn bản phát hành hằng tháng.",
+        "Đẩy mạnh phân cấp, đề cao trách nhiệm của người đứng đầu trong việc xây dựng kế hoạch công tác, xác định mục tiêu, nhiệm vụ, kết quả sản phẩm đối với viên chức."
+      ],
+      "answer": 2,
+      "citation": "Khoản 2, Khoản 3, Khoản 5 và Khoản 6 Điều 4 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Khoản 3 Điều 4 quy định việc đánh giá, xếp loại phải 'kết hợp giữa tiêu chí định tính và tiêu chí định lượng, trong đó tập trung vào kết quả thực hiện nhiệm vụ', không loại bỏ hoàn toàn tiêu chí định tính và không đo đơn thuần bằng số văn bản phát hành.",
+      "distractorMap": {
+        "0": "Là các nguyên tắc đúng được quy định tại Khoản 2 và Khoản 6 Điều 4 Nghị định 233/2026/NĐ-CP.",
+        "1": "Là nguyên tắc đúng được quy định tại Khoản 5 Điều 4 Nghị định 233/2026/NĐ-CP.",
+        "3": "Là nguyên tắc đúng được quy định tại Khoản 6 Điều 4 Nghị định 233/2026/NĐ-CP."
+      },
+      "memoryTip": "Khoản 3 Điều 4: KẾT HỢP tiêu chí ĐỊNH TÍNH và ĐỊNH LƯỢNG, trong đó TẬP TRUNG vào kết quả thực hiện nhiệm vụ."
+    },
+    {
+      "id": "V1A-129",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với Nghị định số 90/2020/NĐ-CP (sửa đổi tại Nghị định số 48/2023/NĐ-CP) trước đây, Khoản 1, Khoản 2, Khoản 3 và Khoản 4 Điều 12 Nghị định số 233/2026/NĐ-CP đổi mới căn bản phương pháp xác định 04 mức xếp loại chất lượng viên chức như thế nào?",
+      "options": [
+        "Gộp hai mức Hoàn thành tốt nhiệm vụ và Hoàn thành nhiệm vụ thành một mức chung duy nhất để rút gọn chỉ còn 03 mức xếp loại chất lượng viên chức hằng năm.",
+        "Giữ nguyên phương pháp xếp loại hoàn toàn định tính theo 04 mức mô tả chung chung, không sử dụng thang điểm 100 để phân ngưỡng giữa các mức xếp loại chất lượng.",
+        "Hạ ngưỡng điểm xếp loại Hoàn thành xuất sắc xuống từ 85 điểm trở lên và nâng ngưỡng Không hoàn thành nhiệm vụ lên dưới 60 điểm áp dụng chung cho mọi viên chức.",
+        "Lượng hóa trên thang 100 điểm: Xuất sắc ≥ 90; Tốt từ 70 đến dưới 90; Hoàn thành từ 50 đến dưới 70; Không hoàn thành dưới 50 (hoặc vi phạm tại Điểm b, c, d Khoản 4)."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1, Khoản 2, Khoản 3 và Khoản 4 Điều 12 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Nghị định 233/2026 thay đổi mạnh mẽ bằng cách định lượng hóa 04 mức xếp loại viên chức trên thang 100 điểm tại Điều 12: HTXS (>= 90 điểm), HTT (70 đến dưới 90 điểm), HT (50 đến dưới 70 điểm), KHT (dưới 50 điểm hoặc thuộc các điểm b, c, d Khoản 4).",
+      "distractorMap": {
+        "0": "Sai vì Điều 12 vẫn giữ nguyên 04 mức xếp loại chất lượng viên chức (HTXS, HTT, HT, KHT).",
+        "1": "Sai vì cách đánh giá hoàn toàn định tính không gắn thang điểm 100 là mô hình cũ của Nghị định 90/2020/NĐ-CP.",
+        "2": "Sai cả hai ngưỡng điểm: HTXS là từ 90 điểm trở lên (không phải 85) và KHT là dưới 50 điểm (không phải dưới 60)."
+      },
+      "memoryTip": "Thang điểm 100 Điều 12 NĐ 233/2026: HTXS ≥ 90 | HTT: 70 – <90 | HT: 50 – <70 | KHT: < 50 (hoặc vi phạm b, c, d K4)."
+    },
+    {
+      "id": "V1A-130",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại ĐVSNCL M thuộc Sở KH&CN tỉnh X, viên chức chuyên môn A có điểm theo dõi, đánh giá cả năm 2026 đạt 88 điểm, nhưng trong tháng 07/2026 bị xử lý kỷ luật bằng hình thức Khiển trách do vi phạm quy trình kỹ thuật trong thực hiện nhiệm vụ. Đồng thời, ông B (Giám đốc một Trung tâm trực thuộc khác) có một phòng thuộc quyền quản lý trực tiếp xảy ra lãng phí bị xử lý theo pháp luật, nhưng ông B đã chủ động phát hiện, báo cáo, chỉ đạo xử lý kịp thời và khắc phục xong hậu quả. Theo Khoản 4 Điều 12 Nghị định số 233/2026/NĐ-CP, việc xếp loại đối với A và ông B được xử lý như thế nào?",
+      "options": [
+        "Viên chức A xếp loại Không hoàn thành (bị kỷ luật từ khiển trách trở lên liên quan nhiệm vụ); ông B được cấp có thẩm quyền xem xét khách quan, thận trọng do chủ động phát hiện, khắc phục.",
+        "Cả viên chức A và ông B đều chỉ bị hạ xuống một mức xếp loại liền kề xuống mức Hoàn thành nhiệm vụ thay vì áp dụng mức xếp loại Không hoàn thành nhiệm vụ.",
+        "Cả viên chức A và ông B đều đương nhiên bị xếp loại Không hoàn thành nhiệm vụ mà không được xem xét bất kỳ hoàn cảnh khách quan hay mức độ khắc phục hậu quả nào.",
+        "Viên chức A vẫn được xếp loại Hoàn thành tốt nhiệm vụ vì đạt 88 điểm vượt ngưỡng 70 điểm; còn ông B bắt buộc phải bị xếp loại Không hoàn thành nhiệm vụ theo Điểm d."
+      ],
+      "answer": 0,
+      "citation": "Điểm c và Điểm d Khoản 4 Điều 12 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Điểm c Khoản 4 Điều 12 quy định VC có hành vi vi phạm liên quan đến thực hiện nhiệm vụ bị kỷ luật bằng hình thức từ khiển trách trở lên trong năm đánh giá -> xếp loại KHT nhiệm vụ (dù điểm chuyên môn cao). Riêng Điểm d Khoản 4 Điều 12 có quy định khoan hồng nhân văn cho VC quản lý: nếu cá nhân VC quản lý đã chủ động phát hiện, báo cáo, chỉ đạo xử lý kịp thời và khắc phục xong hậu quả thì cấp có thẩm quyền căn cứ hoàn cảnh, tính chất, hành vi, mức độ vi phạm, hậu quả, nguyên nhân... xem xét đánh giá, xếp loại khách quan, thận trọng, toàn diện.",
+      "distractorMap": {
+        "1": "Sai vì Khoản 4 Điều 12 không có cơ chế tự động 'hạ một bậc xếp loại' cho hành vi bị kỷ luật liên quan thực hiện nhiệm vụ.",
+        "2": "Sai vì đoạn 2 Điểm d Khoản 4 Điều 12 cho phép xem xét khách quan, thận trọng, toàn diện đối với viên chức quản lý đã chủ động phát hiện, xử lý và khắc phục xong hậu quả.",
+        "3": "Sai vì Điểm c Khoản 4 Điều 12 buộc xếp loại KHT nhiệm vụ khi bị kỷ luật từ khiển trách trở lên liên quan thực hiện nhiệm vụ trong năm đánh giá, bất kể điểm chấm là 88."
+      },
+      "memoryTip": "Điểm c vs Điểm d K4 Điều 12: Kỷ luật từ khiển trách trở lên liên quan nhiệm vụ -> KHT; Quản lý để đơn vị xảy ra tham ô/tham nhũng/lãng phí NHƯNG chủ động phát hiện-báo cáo-xử lý-khắc phục xong -> Cấp có thẩm quyền xem xét khách quan, thận trọng!"
+    },
+    {
+      "id": "V1A-131",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "ĐVSNCL M có 01 nhóm gồm 30 viên chức chuyên môn có nhiệm vụ tương đồng. Cuối năm 2026, kết quả chấm điểm cho thấy trong nhóm có 20 viên chức đạt từ 70 điểm trở lên (trong đó có 07 người đạt từ 90 điểm trở lên) và 10 viên chức đạt từ 50 đến dưới 70 điểm. Đơn vị M năm 2026 chỉ được công nhận mức 'Hoàn thành tốt nhiệm vụ' (không đạt mức 'Hoàn thành xuất sắc nhiệm vụ'). Theo Khoản 6 Điều 12 Nghị định số 233/2026/NĐ-CP, số lượng viên chức tối đa trong nhóm này được xếp loại 'Hoàn thành xuất sắc nhiệm vụ' là bao nhiêu?",
+      "options": [
+        "Tối đa 06 người (tính theo tỷ lệ 20% trên tổng số 30 viên chức toàn nhóm có nhiệm vụ tương đồng).",
+        "Tối đa 05 người (tính theo tỷ lệ 25% trên tổng số 20 viên chức xếp loại Hoàn thành tốt nhiệm vụ).",
+        "Tối đa 04 người (không vượt quá 20% trên tổng số 20 viên chức xếp loại Hoàn thành tốt nhiệm vụ).",
+        "Cả 07 người đều được xếp loại Hoàn thành xuất sắc nhiệm vụ vì đều đã đạt từ 90 điểm trở lên."
+      ],
+      "answer": 2,
+      "citation": "Điểm a và Điểm b Khoản 6 Điều 12 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Điểm a Khoản 6 Điều 12 quy định mẫu số tính tỷ lệ là 'tổng số viên chức được xếp loại Hoàn thành tốt nhiệm vụ trong phạm vi cùng một cơ quan, đơn vị và trong từng nhóm viên chức có nhiệm vụ tương đồng' (không phải tổng quân số 30 người!) với trần 20% (20% × 20 = 4 người). Do ĐVSNCL M chỉ đạt HTT (không đạt HTXS) nên không được nâng trần lên 25% theo Điểm b.",
+      "distractorMap": {
+        "0": "Sai mẫu số: Khoản 6 Điều 12 tính 20% trên số viên chức được xếp loại 'Hoàn thành tốt nhiệm vụ' (20 người), không phải trên tổng số viên chức của nhóm (30 người).",
+        "1": "Sai vì tỷ lệ nâng lên 25% tại Điểm b Khoản 6 chỉ áp dụng khi ĐVSNCL có thành tích xuất sắc, nổi trội và được công nhận đơn vị 'Hoàn thành xuất sắc nhiệm vụ'.",
+        "3": "Sai vì bên cạnh điều kiện từ 90 điểm trở lên tại K1, việc xếp loại HTXS còn bị khống chế tỷ lệ tối đa 20% (hoặc 25%) theo Khoản 6 Điều 12."
+      },
+      "memoryTip": "Cạm bẫy tính toán Khoản 6 Điều 12: Mẫu số là tổng số VC xếp loại 'HOÀN THÀNH TỐT NHIỆM VỤ' (không phải tổng biên chế)! Trần thường = 20%; Đơn vị được công nhận HTXS = tối đa 25%."
+    },
+    {
+      "id": "V1A-132",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 và Khoản 2 Điều 14 Nghị định số 233/2026/NĐ-CP, sự khác biệt pháp lý giữa trường hợp viên chức 'nghỉ việc riêng không hưởng lương' và trường hợp viên chức 'nghỉ ốm hoặc nghỉ thai sản theo pháp luật bảo hiểm xã hội' khi xét xếp loại chất lượng hằng năm là gì?",
+      "options": [
+        "Viên chức nghỉ thai sản đủ 06 tháng theo Luật Bảo hiểm xã hội sẽ không xếp loại chất lượng trong năm đó, còn viên chức nghỉ việc riêng không lương 07 tháng vẫn xếp loại bình thường.",
+        "Viên chức nghỉ ốm hoặc nghỉ thai sản theo Luật Bảo hiểm xã hội được bảo lưu nguyên kết quả xếp loại của năm liền trước thay vì căn cứ thời gian làm việc thực tế của năm đánh giá.",
+        "Cả hai trường hợp nghỉ việc riêng không hưởng lương và nghỉ ốm, nghỉ thai sản đều bắt buộc phải làm việc thực tế đủ từ 06 tháng trở lên mới được xếp loại hằng năm.",
+        "Nghỉ việc riêng không lương phải bảo đảm làm việc từ 06 tháng trở lên; còn nghỉ ốm, thai sản theo pháp luật BHXH vẫn được xếp loại theo thời gian làm việc thực tế."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1 và Khoản 2 Điều 14 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 14 nêu nguyên tắc: VC có thời gian làm việc trong năm chưa đủ 06 tháng không xếp loại chất lượng, TRỪ trường hợp quy định tại Khoản 2. Khoản 2 Điều 14 tách 02 nhóm: (1) nghỉ việc riêng không hưởng lương NHƯNG bảo đảm thời gian làm việc từ 06 tháng trở lên; (2) nghỉ ốm hoặc nghỉ thai sản theo quy định của pháp luật về bảo hiểm xã hội -> kết quả xếp loại chất lượng trong năm là kết quả xếp loại chất lượng của thời gian làm việc thực tế của năm đó.",
+      "distractorMap": {
+        "0": "Sai vì đã đảo ngược hoàn toàn hai nhóm trường hợp tại Khoản 2 Điều 14.",
+        "1": "Sai vì Khoản 2 Điều 14 căn cứ vào kết quả xếp loại chất lượng của THỜI GIAN LÀM VIỆC THỰC TẾ của năm đó, không bảo lưu kết quả năm liền trước.",
+        "2": "Sai vì cụm 'trừ trường hợp quy định tại khoản 2' tại K1 kết hợp dấu chấm phẩy trong K2 tạo ngoại lệ cho nghỉ ốm/nghỉ thai sản theo PL BHXH (không đòi hỏi đủ 06 tháng làm việc như nghỉ việc riêng không lương)."
+      },
+      "memoryTip": "Khoản 1-2 Điều 14: < 06 tháng = Không xếp loại, TRỪ K2: (a) Nghỉ việc riêng không lương phải đủ ≥ 06 tháng làm việc; (b) Nghỉ ốm/thai sản theo PL BHXH -> xếp loại theo thời gian làm việc thực tế năm đó!"
+    },
+    {
+      "id": "V1A-133",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Năm 2026, tại một Trung tâm trực thuộc Sở KH&CN tỉnh X có 03 viên chức: Anh E mới được tuyển dụng và làm việc từ ngày 01/08/2026 (được 05 tháng); Chị F xin nghỉ việc riêng không hưởng lương 07 tháng (làm việc thực tế 05 tháng); Chị G nghỉ chế độ ốm đau dài ngày theo Luật Bảo hiểm xã hội 07 tháng (làm việc thực tế 05 tháng). Theo Khoản 1 và Khoản 2 Điều 14 Nghị định số 233/2026/NĐ-CP, ai được xếp loại chất lượng năm 2026?",
+      "options": [
+        "Chỉ chị G được xếp loại theo thời gian làm việc thực tế 05 tháng (nghỉ ốm theo luật BHXH); anh E và chị F không xếp loại do không đủ 06 tháng làm việc.",
+        "Cả anh E và chị G đều được xếp loại chất lượng năm 2026; chỉ chị F không được xếp loại vì tự ý xin nghỉ việc riêng không hưởng lương dài ngày.",
+        "Cả chị F và chị G đều được xếp loại chất lượng căn cứ theo thời gian làm việc thực tế 05 tháng; chỉ anh E không được xếp loại do mới tuyển dụng trong năm.",
+        "Cả ba viên chức nêu trên đều không được xếp loại chất lượng năm 2026 vì đều có thời gian làm việc thực tế trong năm dưới 06 tháng theo Khoản 1 Điều 14."
+      ],
+      "answer": 0,
+      "citation": "Khoản 1 và Khoản 2 Điều 14 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Áp dụng chuẩn xác Khoản 1 và Khoản 2 Điều 14: Anh E mới tuyển làm 05 tháng (< 06 tháng, không thuộc ngoại lệ K2) -> không xếp loại; Chị F nghỉ việc riêng không hưởng lương chỉ làm 05 tháng (không đạt yêu cầu 'bảo đảm thời gian làm việc từ 06 tháng trở lên' tại K2) -> không xếp loại; Chị G nghỉ ốm theo quy định PL BHXH -> thuộc ngoại lệ K2 nên được xếp loại căn cứ kết quả thời gian làm việc thực tế 05 tháng năm 2026.",
+      "distractorMap": {
+        "1": "Sai vì anh E mới làm việc 05 tháng (< 06 tháng) không thuộc diện nghỉ ốm/thai sản nên không xếp loại chất lượng theo Khoản 1 Điều 14.",
+        "2": "Sai vì chị F nghỉ việc riêng không hưởng lương chỉ làm 05 tháng, không đáp ứng điều kiện 'bảo đảm thời gian làm việc từ 06 tháng trở lên' của Khoản 2.",
+        "3": "Sai vì chị G nghỉ ốm theo quy định PL về BHXH thuộc diện ngoại lệ tại Khoản 2 Điều 14 nên vẫn được xếp loại theo thời gian làm việc thực tế."
+      },
+      "memoryTip": "Mẹo giải bài tập Điều 14: Mới tuyển < 6 tháng = Không xếp loại; Nghỉ riêng không lương làm < 6 tháng = Không xếp loại; Nghỉ ốm/thai sản theo Luật BHXH (dù làm < 6 tháng) = VẪN XẾP LOẠI theo thời gian thực tế!"
+    },
+    {
+      "id": "V1A-134",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 3 Điều 15 Nghị định số 233/2026/NĐ-CP về trình tự, thủ tục xếp loại chất lượng đối với viên chức KHÔNG giữ chức vụ quản lý, bước nào sau đây KHÔNG thuộc trình tự bắt buộc tại Khoản này?",
+      "options": [
+        "Viên chức làm báo cáo tự đánh giá kết quả công tác theo nhiệm vụ được giao theo mẫu phiếu tại Phụ lục II ban hành kèm theo Nghị định.",
+        "Tổ chức cuộc họp tại đơn vị (hoặc đơn vị cấu thành nơi viên chức công tác nếu đơn vị có đơn vị cấu thành) để nhận xét, đánh giá, ghi biên bản và thông qua tại cuộc họp.",
+        "Bắt buộc lấy ý kiến nhận xét, đánh giá bằng văn bản của cấp ủy đảng đơn vị nơi viên chức công tác trước khi cấp có thẩm quyền quyết định.",
+        "Cấp có thẩm quyền thông báo bằng văn bản cho viên chức và thông báo công khai trong cơ quan, tổ chức, đơn vị, trong đó ưu tiên công khai trên môi trường điện tử."
+      ],
+      "answer": 2,
+      "citation": "Khoản 3 Điều 15 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Khoản 3 Điều 15 quy định trình tự xếp loại VC KHÔNG giữ chức vụ quản lý gồm 04 bước (a–d): (a) VC tự đánh giá theo mẫu Phụ lục II; (b) Tổ chức cuộc họp nhận xét, đánh giá (toàn thể VC đơn vị hoặc toàn thể VC đơn vị cấu thành); (c) Cấp có thẩm quyền căn cứ ý kiến tại cuộc họp quyết định; (d) Thông báo văn bản cho VC và công khai (ưu tiên môi trường điện tử). Bước lấy ý kiến nhận xét, đánh giá của cấp ủy đảng chỉ có trong trình tự đối với VC quản lý, KHÔNG có tại Khoản 3 Điều 15!",
+      "distractorMap": {
+        "0": "Là bước đầu tiên bắt buộc được quy định tại Điểm a Khoản 3 Điều 15 Nghị định 233/2026/NĐ-CP.",
+        "1": "Là bước thứ hai bắt buộc được quy định tại Điểm b Khoản 3 Điều 15 Nghị định 233/2026/NĐ-CP.",
+        "3": "Là bước thứ tư bắt buộc được quy định tại Điểm d Khoản 3 Điều 15 Nghị định 233/2026/NĐ-CP."
+      },
+      "memoryTip": "Khoản 3 Điều 15 (VC không quản lý = 4 bước a-b-c-d): Tự đánh giá -> Họp toàn thể đơn vị/đơn vị cấu thành -> Cấp có thẩm quyền quyết định -> Thông báo VB + Công khai (ưu tiên điện tử). KHÔNG có bước lấy ý kiến cấp ủy!"
+    },
+    {
+      "id": "V1A-135",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về trình tự xếp loại viên chức không giữ chức vụ quản lý và xử lý kết quả xếp loại không chính xác theo Khoản 3 và Khoản 4 Điều 15 Nghị định số 233/2026/NĐ-CP:\n(I) Trường hợp đơn vị sự nghiệp công lập có đơn vị cấu thành thì thành phần tham dự cuộc họp nhận xét, đánh giá viên chức không giữ chức vụ quản lý là toàn thể viên chức của đơn vị cấu thành nơi viên chức công tác.\n(II) Các ý kiến đóng góp tại cuộc họp nhận xét, đánh giá viên chức phải được ghi vào biên bản và thông qua tại cuộc họp.\n(III) Khi công khai kết quả xếp loại chất lượng viên chức trong cơ quan, tổ chức, đơn vị, ưu tiên áp dụng hình thức công khai trên môi trường điện tử.\n(IV) Nếu sau khi đã xếp loại chất lượng mới phát hiện viên chức có khuyết điểm hoặc thiếu trung thực làm kết quả không chính xác thì cấp có thẩm quyền không được ban hành quyết định thay thế mà chỉ ghi chú rút kinh nghiệm sang năm sau.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(I), (II) và (IV).",
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV)."
+      ],
+      "answer": 0,
+      "citation": "Khoản 3 và Khoản 4 Điều 15 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Điểm b Khoản 3 Điều 15; (II) đúng theo Điểm b Khoản 3 Điều 15; (III) đúng theo Điểm d Khoản 3 Điều 15. (IV) sai vì Khoản 4 Điều 15 quy định rõ: khi phát hiện có khuyết điểm, không bảo đảm quy định về mức xếp loại hoặc thiếu trung thực làm kết quả không chính xác thì cấp có thẩm quyền xếp loại chất lượng tại Điều 13 BAN HÀNH QUYẾT ĐỊNH XẾP LOẠI CHẤT LƯỢNG MỚI THAY THẾ quyết định đã ban hành trước đó.",
+      "distractorMap": {
+        "1": "Sai vì nhận định (IV) trái trực tiếp Khoản 4 Điều 15 (bắt buộc ban hành quyết định xếp loại chất lượng mới thay thế quyết định cũ).",
+        "2": "Sai vì bỏ sót nhận định đúng (II) về ghi biên bản và thông qua tại cuộc họp (Điểm b K3 Đ15) và chọn nhầm (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (I) về thành phần họp tại đơn vị cấu thành và chọn nhầm (IV)."
+      },
+      "memoryTip": "Khoản 4 Điều 15: Phát hiện khuyết điểm / sai quy định mức xếp loại / thiếu trung thực -> Ban hành QUYẾT ĐỊNH XẾP LOẠI MỚI THAY THẾ quyết định cũ!"
+    },
+    {
+      "id": "V1A-136",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với quy định cũ về công khai kết quả đánh giá viên chức, Điểm d Khoản 3 Điều 15 và Khoản 1 Điều 4 Nghị định số 233/2026/NĐ-CP nhấn mạnh định hướng chuyển đổi số nào trong đánh giá, xếp loại chất lượng?",
+      "options": [
+        "Cấm thông báo bằng văn bản giấy cho cá nhân viên chức và buộc công khai toàn bộ bảng điểm chi tiết lên cổng thông tin điện tử công cộng cho mọi công dân tra cứu.",
+        "Chỉ áp dụng hình thức công khai kết quả trên môi trường điện tử đối với viên chức làm việc tại Sở Khoa học và Công nghệ và các trung tâm công nghệ thông tin.",
+        "Thay thế hoàn toàn cuộc họp nhận xét, đánh giá trực tiếp của tập thể đơn vị bằng hệ thống phần mềm chấm điểm tự động không cần lập và thông qua biên bản cuộc họp.",
+        "Ứng dụng khoa học, công nghệ, chuyển đổi số trong đánh giá, xếp loại viên chức và ưu tiên công khai kết quả xếp loại trong đơn vị trên môi trường điện tử."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1 Điều 4 và Điểm d Khoản 3 Điều 15 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 4 đặt nguyên tắc ứng dụng KH, CN, CĐS trong đánh giá, xếp loại chất lượng VC; Điểm d Khoản 3 Điều 15 cụ thể hóa: cấp có thẩm quyền thông báo bằng văn bản cho VC và thông báo công khai trong CQ, TC, ĐV nơi VC công tác, trong đó ưu tiên áp dụng hình thức công khai trên môi trường điện tử.",
+      "distractorMap": {
+        "0": "Sai vì Điểm d Khoản 3 Điều 15 vẫn yêu cầu thông báo bằng văn bản cho VC và phạm vi công khai là 'trong cơ quan, tổ chức, đơn vị nơi viên chức công tác', không phải công khai rộng rãi ra ngoài xã hội.",
+        "1": "Sai vì định hướng ưu tiên công khai trên môi trường điện tử áp dụng chung cho mọi ĐVSNCL thuộc phạm vi Nghị định 233/2026.",
+        "2": "Sai vì Điểm b Khoản 3 Điều 15 vẫn bắt buộc tổ chức cuộc họp nhận xét, đánh giá và ghi biên bản thông qua tại cuộc họp."
+      },
+      "memoryTip": "Chuyển đổi số trong NĐ 233/2026: K1 Đ4 (ứng dụng KH, CN, CĐS) + Điểm d K3 Đ15 (công khai trong đơn vị, ƯU TIÊN trên môi trường điện tử)."
+    },
+    {
+      "id": "V1A-137",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định liên kết giữa nguyên tắc, tiêu chí và mức xếp loại chất lượng viên chức theo Điều 4, Khoản 2 Điều 11, Điều 12 và Khoản 4 Điều 15 Nghị định số 233/2026/NĐ-CP:\n(I) Tiêu chí về chất lượng của viên chức không giữ chức vụ quản lý thể hiện mức độ đáp ứng tiêu chuẩn, mục đích, yêu cầu, hiệu quả của sản phẩm, dịch vụ.\n(II) Viên chức đạt đúng 70 điểm và không thuộc các trường hợp vi phạm tại Khoản 4 Điều 12 thì đủ ngưỡng điểm xếp loại Hoàn thành tốt nhiệm vụ.\n(III) Viên chức đạt đúng 50 điểm và không thuộc các trường hợp vi phạm tại Khoản 4 Điều 12 thì bị xếp loại Không hoàn thành nhiệm vụ.\n(IV) Khi phát hiện kết quả xếp loại đã ban hành trước đó không chính xác do thiếu trung thực, cấp có thẩm quyền ban hành quyết định xếp loại chất lượng mới thay thế.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(II), (III) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV)."
+      ],
+      "answer": 3,
+      "citation": "Khoản 2 Điều 11; Khoản 2, Khoản 3, Khoản 4 Điều 12 và Khoản 4 Điều 15 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Điểm b Khoản 2 Điều 11; (II) đúng theo Khoản 2 Điều 12 ('từ 70 điểm đến dưới 90 điểm'); (IV) đúng theo Khoản 4 Điều 15. (III) sai vì Khoản 3 Điều 12 quy định 'Hoàn thành nhiệm vụ: Đạt TỪ 50 điểm đến dưới 70 điểm' và Khoản 4a là 'dưới 50 điểm' — do đó đạt đúng 50 điểm là mức Hoàn thành nhiệm vụ, không phải Không hoàn thành nhiệm vụ!",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (I) về định nghĩa tiêu chí chất lượng tại Điểm b Khoản 2 Điều 11 và chọn nhầm (III).",
+        "1": "Sai vì nhận định (III) nhầm biên mốc 50 điểm: đạt TỪ 50 điểm đến dưới 70 điểm là 'Hoàn thành nhiệm vụ', chỉ DƯỚI 50 điểm mới là KHT, đồng thời bỏ sót ý đúng (IV).",
+        "2": "Sai vì chọn nhầm nhận định sai (III) và bỏ sót nhận định đúng (II) về biên dưới 70 điểm của mức Hoàn thành tốt nhiệm vụ."
+      },
+      "memoryTip": "Bẫy biên điểm Điều 12: Đúng 90 -> HTXS; Đúng 70 -> HTT; Đúng 50 -> HT; Chỉ < 50 (ví dụ 49,5) mới là KHT!"
+    },
+    {
+      "id": "V1A-138",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC05",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 1 Điều 2 Nghị định số 233/2026/NĐ-CP, loại hình đơn vị sự nghiệp công lập nào sau đây KHÔNG được liệt kê tại Điểm a (khối bộ, cơ quan ngang bộ) Khoản 1 Điều này?",
+      "options": [
+        "Đơn vị sự nghiệp công lập thuộc cơ cấu tổ chức của bộ, trực thuộc bộ và đơn vị sự nghiệp công lập ở nước ngoài thuộc bộ.",
+        "Đơn vị thuộc tập đoàn kinh tế tư nhân có ký hợp đồng hợp tác với bộ quản lý ngành.",
+        "Đơn vị sự nghiệp công lập thuộc cục và đơn vị sự nghiệp công lập thuộc chi cục thuộc cục thuộc bộ.",
+        "Đơn vị sự nghiệp công lập thuộc Văn phòng thuộc bộ theo cơ cấu tổ chức đã được phê duyệt."
+      ],
+      "answer": 1,
+      "citation": "Điểm a Khoản 1 Điều 2 Nghị định số 233/2026/NĐ-CP",
+      "explanation": "Điểm a Khoản 1 Điều 2 liệt kê đầy đủ 03 nhóm ĐVSNCL thuộc phạm vi quản lý của bộ, cơ quan ngang bộ: (1) ĐVSNCL thuộc bộ (bao gồm thuộc cơ cấu tổ chức của bộ, trực thuộc bộ và ĐVSNCL ở nước ngoài); (2) ĐVSNCL thuộc cục, thuộc chi cục thuộc cục thuộc bộ; (3) ĐVSNCL thuộc Văn phòng thuộc bộ. Đơn vị thuộc tập đoàn kinh tế tư nhân không phải ĐVSNCL thuộc bộ.",
+      "distractorMap": {
+        "0": "Thuộc nhóm thứ nhất được liệt kê nguyên văn tại Điểm a Khoản 1 Điều 2 Nghị định 233/2026/NĐ-CP.",
+        "2": "Thuộc nhóm thứ hai được liệt kê nguyên văn tại Điểm a Khoản 1 Điều 2 Nghị định 233/2026/NĐ-CP.",
+        "3": "Thuộc nhóm thứ ba được liệt kê nguyên văn tại Điểm a Khoản 1 Điều 2 Nghị định 233/2026/NĐ-CP."
+      },
+      "memoryTip": "Điểm a K1 Điều 2 NĐ 233/2026: ĐVSNCL thuộc bộ (cơ cấu tổ chức, trực thuộc, ở nước ngoài) + thuộc cục/chi cục thuộc cục + thuộc Văn phòng thuộc bộ."
+    },
+    {
+      "id": "V1A-139",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với Nghị định số 112/2020/NĐ-CP cũ, nguyên tắc xử lý kỷ luật khi cùng một thời điểm xem xét kỷ luật viên chức có từ 02 hành vi vi phạm trở lên tại Khoản 2 Điều 2 Nghị định số 234/2026/NĐ-CP thay đổi căn bản như thế nào?",
+      "options": [
+        "Chỉ tiến hành xem xét, kết luận đối với hành vi vi phạm có tính chất nặng nhất trong đợt kiểm điểm và tự động miễn xem xét kết luận đối với các hành vi vi phạm nhẹ hơn đã xảy ra trước đó.",
         "Nếu trong cùng một thời điểm có từ 02 hành vi vi phạm trở lên bị xem xét ở cùng mức khiển trách thì bắt buộc phải cộng dồn nâng lên một mức kỷ luật cao hơn so với mức của hành vi nặng nhất.",
-        "Chỉ tiến hành xem xét, kết luận đối với hành vi vi phạm có tính chất nặng nhất trong đợt kiểm điểm và tự động miễn xem xét kết luận đối với các hành vi vi phạm nhẹ hơn đã xảy ra trước đó."
+        "Xem xét, kết luận từng hành vi vi phạm và quyết định chung bằng MỘT hình thức kỷ luật cao nhất; không tách riêng từng hành vi để thi hành nhiều hình thức kỷ luật (không còn cộng dồn nâng 01 mức).",
+        "Phải tách riêng từng hành vi vi phạm thành các hồ sơ độc lập để ban hành nhiều quyết định kỷ luật nối tiếp nhau cho đến khi thi hành hết thời hiệu xử lý kỷ luật của từng hành vi riêng lẻ."
       ],
-      answer: 1,
-      citation: "Khoản 2 và Khoản 3 Điều 2 Nghị định số 234/2026/NĐ-CP",
-      explanation: "THAY ĐỔI ĐẶC BIỆT QUAN TRỌNG giữa NĐ 112/2020 và NĐ 234/2026: NĐ 112/2020 cũ từng có quy định nâng lên 01 mức khi có >=2 hành vi bị xử lý cùng hình thức. Nay Khoản 2 Điều 2 NĐ 234/2026 quy định rõ: cùng một thời điểm có >=2 hành vi thì 'xem xét, kết luận từng hành vi vi phạm và quyết định chung bằng MỘT hình thức kỷ luật CAO NHẤT; không tách riêng từng hành vi'. Cơ chế tăng nặng hơn 01 mức nay CHỈ áp dụng tại Khoản 3 khi đang thi hành QĐ kỷ luật mà tiếp tục vi phạm!",
-      distractorMap: {
-        0: "Sai vì Khoản 2 Điều 2 cấm rõ việc tách riêng từng hành vi để thi hành các hình thức kỷ luật khác nhau và kỷ luật nhiều lần.",
-        2: "Sai vì đây là bẫy quy định cũ của Nghị định 112/2020/NĐ-CP; NĐ 234/2026 đã bỏ quy tắc tăng 01 mức khi xử lý đồng thời nhiều hành vi.",
-        3: "Sai vì vẫn bắt buộc xem xét, kết luận từng hành vi vi phạm rồi mới quyết định chung bằng một hình thức kỷ luật cao nhất."
+      "answer": 2,
+      "citation": "Khoản 2 và Khoản 3 Điều 2 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "THAY ĐỔI ĐẶC BIỆT QUAN TRỌNG giữa NĐ 112/2020 và NĐ 234/2026: NĐ 112/2020 cũ từng có quy định nâng lên 01 mức khi có >=2 hành vi bị xử lý cùng hình thức. Nay Khoản 2 Điều 2 NĐ 234/2026 quy định rõ: cùng một thời điểm có >=2 hành vi thì 'xem xét, kết luận từng hành vi vi phạm và quyết định chung bằng MỘT hình thức kỷ luật CAO NHẤT; không tách riêng từng hành vi'. Cơ chế tăng nặng hơn 01 mức nay CHỈ áp dụng tại Khoản 3 khi đang thi hành QĐ kỷ luật mà tiếp tục vi phạm!",
+      "distractorMap": {
+        "0": "Sai vì vẫn bắt buộc xem xét, kết luận từng hành vi vi phạm rồi mới quyết định chung bằng một hình thức kỷ luật cao nhất.",
+        "1": "Sai vì đây là bẫy quy định cũ của Nghị định 112/2020/NĐ-CP; NĐ 234/2026 đã bỏ quy tắc tăng 01 mức khi xử lý đồng thời nhiều hành vi.",
+        "3": "Sai vì Khoản 2 Điều 2 cấm rõ việc tách riêng từng hành vi để thi hành các hình thức kỷ luật khác nhau và kỷ luật nhiều lần."
       },
-      memoryTip: "Phân biệt K2 vs K3 Điều 2 NĐ 234/2026: Cùng 1 thời điểm >=2 lỗi -> chọn 01 mức CAO NHẤT (KHÔNG nâng mức!); ĐANG thi hành kỷ luật mà vi phạm tiếp -> mới NÂNG 01 MỨC!"
+      "memoryTip": "Phân biệt K2 vs K3 Điều 2 NĐ 234/2026: Cùng 1 thời điểm >=2 lỗi -> chọn 01 mức CAO NHẤT (KHÔNG nâng mức!); ĐANG thi hành kỷ luật mà vi phạm tiếp -> mới NÂNG 01 MỨC!"
     },
     {
-      id: "V1A-152",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Anh T là viên chức KHÔNG giữ chức vụ quản lý tại một Trung tâm thuộc Sở KH&CN, nhưng giữ chức vụ Phó Bí thư chi bộ tại đơn vị. Tháng 08/2026, cấp ủy có thẩm quyền công bố quyết định kỷ luật đảng đối với anh T bằng hình thức CÁCH CHỨC Phó Bí thư chi bộ. Căn cứ Khoản 6 và Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP, việc xử lý kỷ luật hành chính đối với anh T được thực hiện trong thời hạn nào, áp dụng hình thức gì và hiệu lực quyết định kỷ luật hành chính tính từ thời điểm nào?",
-      options: [
-        "Trong thời hạn 30 ngày làm việc phải kỷ luật hành chính bằng hình thức KHIỂN TRÁCH; hiệu lực 12 tháng tính từ ngày ký QĐ kỷ luật hành chính.",
-        "Trong thời hạn 15 ngày làm việc kể từ ngày công bố quyết định kỷ luật đảng phải kỷ luật hành chính bằng hình thức BUỘC THÔI VIỆC (vì anh T không có chức vụ quản lý để cách chức); hiệu lực tính từ ngày ký QĐ hành chính.",
+      "id": "V1A-140",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Anh T là viên chức KHÔNG giữ chức vụ quản lý tại một Trung tâm thuộc Sở KH&CN, nhưng giữ chức vụ Phó Bí thư chi bộ tại đơn vị. Tháng 08/2026, cấp ủy có thẩm quyền công bố quyết định kỷ luật đảng đối với anh T bằng hình thức CÁCH CHỨC Phó Bí thư chi bộ. Căn cứ Khoản 6 và Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP, việc xử lý kỷ luật hành chính đối với anh T được thực hiện trong thời hạn nào, áp dụng hình thức gì và hiệu lực quyết định kỷ luật hành chính tính từ thời điểm nào?",
+      "options": [
+        "Không phải xử lý kỷ luật hành chính vì chức vụ bị cách chức là chức vụ trong Đảng, không thuộc chức vụ quản lý của đơn vị sự nghiệp công lập.",
         "Trong thời hạn 30 ngày kể từ ngày công bố QĐ kỷ luật đảng phải kỷ luật hành chính bằng hình thức CẢNH CÁO; hiệu lực QĐ kỷ luật hành chính tính từ ngày QĐ kỷ luật đảng có hiệu lực.",
-        "Không phải xử lý kỷ luật hành chính vì chức vụ bị cách chức là chức vụ trong Đảng, không thuộc chức vụ quản lý của đơn vị sự nghiệp công lập."
+        "Trong thời hạn 15 ngày làm việc kể từ ngày công bố quyết định kỷ luật đảng phải kỷ luật hành chính bằng hình thức BUỘC THÔI VIỆC (vì anh T không có chức vụ quản lý để cách chức); hiệu lực tính từ ngày ký QĐ hành chính.",
+        "Trong thời hạn 30 ngày làm việc phải kỷ luật hành chính bằng hình thức KHIỂN TRÁCH; hiệu lực 12 tháng tính từ ngày ký QĐ kỷ luật hành chính."
       ],
-      answer: 2,
-      citation: "Khoản 6 và Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Tình huống kiểm tra đồng thời 03 bẫy sát thủ tại Điều 2 NĐ 234/2026: (1) Thời hạn xử lý kỷ luật hành chính sau khi công bố QĐ kỷ luật đảng là '30 NGÀY' (không có chữ làm việc); (2) Đoạn 3 K6 Điều 2: 'Trường hợp bị kỷ luật đảng bằng hình thức CÁCH CHỨC mà viên chức KHÔNG giữ chức vụ quản lý thì... quyết định xử lý kỷ luật hành chính bằng hình thức CẢNH CÁO'!; (3) Đoạn 2 K9 Điều 2: 'đã có QĐ kỷ luật đảng thì hiệu lực của QĐ xử lý kỷ luật hành chính tính từ ngày QĐ kỷ luật đảng có hiệu lực, trừ trường hợp buộc thôi việc tính từ ngày ký QĐ kỷ luật hành chính'!",
-      distractorMap: {
-        0: "Sai vì thời hạn là '30 ngày' (không phải 30 ngày làm việc), hình thức là 'Cảnh cáo' (không phải Khiển trách) và mốc hiệu lực tính từ ngày QĐ kỷ luật đảng có hiệu lực.",
-        1: "Sai cả thời hạn (30 ngày), hình thức kỷ luật (Cảnh cáo chứ không đẩy lên Buộc thôi việc) lẫn mốc hiệu lực.",
-        3: "Sai vì Khoản 6 Điều 2 bắt buộc kỷ luật hành chính tương xứng với kỷ luật đảng trong 30 ngày."
+      "answer": 1,
+      "citation": "Khoản 6 và Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Tình huống kiểm tra đồng thời 03 bẫy sát thủ tại Điều 2 NĐ 234/2026: (1) Thời hạn xử lý kỷ luật hành chính sau khi công bố QĐ kỷ luật đảng là '30 NGÀY' (không có chữ làm việc); (2) Đoạn 3 K6 Điều 2: 'Trường hợp bị kỷ luật đảng bằng hình thức CÁCH CHỨC mà viên chức KHÔNG giữ chức vụ quản lý thì... quyết định xử lý kỷ luật hành chính bằng hình thức CẢNH CÁO'!; (3) Đoạn 2 K9 Điều 2: 'đã có QĐ kỷ luật đảng thì hiệu lực của QĐ xử lý kỷ luật hành chính tính từ ngày QĐ kỷ luật đảng có hiệu lực, trừ trường hợp buộc thôi việc tính từ ngày ký QĐ kỷ luật hành chính'!",
+      "distractorMap": {
+        "0": "Sai vì Khoản 6 Điều 2 bắt buộc kỷ luật hành chính tương xứng với kỷ luật đảng trong 30 ngày.",
+        "2": "Sai cả thời hạn (30 ngày), hình thức kỷ luật (Cảnh cáo chứ không đẩy lên Buộc thôi việc) lẫn mốc hiệu lực.",
+        "3": "Sai vì thời hạn là '30 ngày' (không phải 30 ngày làm việc), hình thức là 'Cảnh cáo' (không phải Khiển trách) và mốc hiệu lực tính từ ngày QĐ kỷ luật đảng có hiệu lực."
       },
-      memoryTip: "3 chốt vàng Điều 2 K6 & K9 NĐ 234: 30 NGÀY từ ngày công bố KL Đảng -> KL Đảng 'Cách chức' mà VC không giữ chức quản lý = CẢNH CÁO -> Hiệu lực tính từ ngày KL Đảng có hiệu lực (trừ Buộc thôi việc tính từ ngày ký QĐ hành chính)!"
+      "memoryTip": "3 chốt vàng Điều 2 K6 & K9 NĐ 234: 30 NGÀY từ ngày công bố KL Đảng -> KL Đảng 'Cách chức' mà VC không giữ chức quản lý = CẢNH CÁO -> Hiệu lực tính từ ngày KL Đảng có hiệu lực (trừ Buộc thôi việc tính từ ngày ký QĐ hành chính)!"
     },
     {
-      id: "V1A-153",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Tháng 09/2026, chị H (viên chức chuyên môn đang trong thời gian thi hành quyết định kỷ luật Khiển trách có hiệu lực từ 01/8/2026) tiếp tục thực hiện một hành vi vi phạm mới độc lập mà hành vi mới này có mức kỷ luật là Cảnh cáo. Theo Khoản 3 và Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP, hình thức kỷ luật áp dụng cho chị H là gì và hiệu lực của quyết định kỷ luật Khiển trách cũ thay đổi ra sao?",
-      options: [
-        "Áp dụng hình thức Buộc thôi việc (nặng hơn một mức so với hình thức Cảnh cáo của hành vi mới); quyết định Khiển trách đang thi hành chấm dứt hiệu lực từ thời điểm quyết định mới có hiệu lực.",
+      "id": "V1A-141",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tháng 09/2026, chị H (viên chức chuyên môn đang trong thời gian thi hành quyết định kỷ luật Khiển trách có hiệu lực từ 01/8/2026) tiếp tục thực hiện một hành vi vi phạm mới độc lập mà hành vi mới này có mức kỷ luật là Cảnh cáo. Theo Khoản 3 và Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP, hình thức kỷ luật áp dụng cho chị H là gì và hiệu lực của quyết định kỷ luật Khiển trách cũ thay đổi ra sao?",
+      "options": [
         "Phải tạm dừng xử lý chờ hết đủ 12 tháng thời hạn hiệu lực của quyết định kỷ luật Khiển trách cũ rồi cơ quan có thẩm quyền mới được ban hành quyết định Cảnh cáo cho hành vi vi phạm mới.",
+        "Áp dụng hình thức Buộc thôi việc (nặng hơn một mức so với hình thức Cảnh cáo của hành vi mới); quyết định Khiển trách đang thi hành chấm dứt hiệu lực từ thời điểm quyết định mới có hiệu lực.",
         "Áp dụng hình thức Cảnh cáo theo nguyên tắc quyết định chung bằng một hình thức kỷ luật cao nhất tại Khoản 2 Điều 2, đồng thời cộng dồn thời hạn hiệu lực thi hành lên thành 24 tháng.",
         "Áp dụng hình thức Cảnh cáo (nặng hơn một mức so với hình thức Khiển trách đang thi hành); hai quyết định kỷ luật cùng tồn tại và song song có hiệu lực trong suốt 12 tháng."
       ],
-      answer: 0,
-      citation: "Điểm b Khoản 3 và Đoạn 3 Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP",
-      explanation: "So sánh cực chuẩn Điểm a vs Điểm b Khoản 3 Điều 2 NĐ 234/2026: Chị H đang thi hành Khiển trách, phạm lỗi mới mức Cảnh cáo (NẶNG HƠN mức đang thi hành!) -> áp dụng Điểm b K3: 'áp dụng hình thức kỷ luật nặng hơn một mức SO VỚI HÌNH THỨC ÁP DỤNG ĐỐI VỚI HÀNH VI VI PHẠM MỚI' (Cảnh cáo + 1 mức đối với VC không giữ chức vụ quản lý = BUỘC THÔI VIỆC!). Đồng thời đoạn 3 K9 Điều 2 quy định QĐ kỷ luật đang thi hành chấm dứt hiệu lực kể từ thời điểm QĐ kỷ luật mới có hiệu lực!",
-      distractorMap: {
-        1: "Sai vì không chờ hết 12 tháng của quyết định cũ; phải xử lý ngay và quyết định cũ chấm dứt hiệu lực khi quyết định mới có hiệu lực.",
-        2: "Sai vì Khoản 2 chỉ áp dụng khi cùng thời điểm xem xét nhiều lỗi chưa xử lý, còn đang thi hành QĐ kỷ luật phải áp dụng Khoản 3.",
-        3: "Sai vì áp nhầm Điểm a Khoản 3 (dùng khi lỗi mới nhẹ hơn hoặc bằng mức đang thi hành) và sai quy tắc hiệu lực song song."
+      "answer": 1,
+      "citation": "Điểm b Khoản 3 và Đoạn 3 Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "So sánh cực chuẩn Điểm a vs Điểm b Khoản 3 Điều 2 NĐ 234/2026: Chị H đang thi hành Khiển trách, phạm lỗi mới mức Cảnh cáo (NẶNG HƠN mức đang thi hành!) -> áp dụng Điểm b K3: 'áp dụng hình thức kỷ luật nặng hơn một mức SO VỚI HÌNH THỨC ÁP DỤNG ĐỐI VỚI HÀNH VI VI PHẠM MỚI' (Cảnh cáo + 1 mức đối với VC không giữ chức vụ quản lý = BUỘC THÔI VIỆC!). Đồng thời đoạn 3 K9 Điều 2 quy định QĐ kỷ luật đang thi hành chấm dứt hiệu lực kể từ thời điểm QĐ kỷ luật mới có hiệu lực!",
+      "distractorMap": {
+        "0": "Sai vì không chờ hết 12 tháng của quyết định cũ; phải xử lý ngay và quyết định cũ chấm dứt hiệu lực khi quyết định mới có hiệu lực.",
+        "2": "Sai vì Khoản 2 chỉ áp dụng khi cùng thời điểm xem xét nhiều lỗi chưa xử lý, còn đang thi hành QĐ kỷ luật phải áp dụng Khoản 3.",
+        "3": "Sai vì áp nhầm Điểm a Khoản 3 (dùng khi lỗi mới nhẹ hơn hoặc bằng mức đang thi hành) và sai quy tắc hiệu lực song song."
       },
-      memoryTip: "Điều 2 K3 NĐ 234: Đang thi hành KL mà lỗi mới <= cũ -> tăng 1 mức so với CŨ; Lỗi mới > cũ -> tăng 1 mức so với MỚI! Quyết định cũ hết hiệu lực khi QĐ mới có hiệu lực!"
+      "memoryTip": "Điều 2 K3 NĐ 234: Đang thi hành KL mà lỗi mới <= cũ -> tăng 1 mức so với CŨ; Lỗi mới > cũ -> tăng 1 mức so với MỚI! Quyết định cũ hết hiệu lực khi QĐ mới có hiệu lực!"
     },
     {
-      id: "V1A-154",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1 và Khoản 2 Điều 4 Nghị định số 234/2026/NĐ-CP, cặp phân loại nào sau đây tách biệt ĐÚNG giữa các trường hợp 'được LOẠI TRỪ trách nhiệm kỷ luật' (Khoản 1) và các trường hợp 'được MIỄN trách nhiệm kỷ luật' (Khoản 2)?",
-      options: [
-        "Loại trừ TNKL: mất năng lực hành vi dân sự, tình thế cấp thiết, bất khả kháng, trở ngại khách quan; Miễn TNKL: thực hiện đề xuất NCKH/ĐMST có phép vì lợi ích chung, làm đúng quy định không vụ lợi gây thiệt hại khách quan, hoặc đã qua đời.",
-        "Loại trừ TNKL chỉ áp dụng cho trường hợp viên chức nữ đang mang thai hoặc nuôi con dưới 12 tháng tuổi; còn Miễn TNKL áp dụng mặc nhiên cho mọi viên chức có từ 02 tình tiết giảm nhẹ trở lên tại Khoản 4 Điều 4.",
-        "Nghị định số 234/2026/NĐ-CP đã hợp nhất toàn bộ các trường hợp không bị xem xét xử lý kỷ luật thành một chế định pháp lý duy nhất là 'Miễn trách nhiệm kỷ luật', không còn tách riêng chế định 'Loại trừ trách nhiệm kỷ luật' như quy định khác.",
-        "Loại trừ TNKL gồm thực hiện đề xuất đổi mới sáng tạo có phép vì lợi ích chung, làm đúng quy định không vụ lợi và viên chức đã qua đời; Miễn TNKL gồm mất năng lực hành vi dân sự, tình thế cấp thiết, bất khả kháng và trở ngại khách quan."
-      ],
-      answer: 0,
-      citation: "Khoản 1 và Khoản 2 Điều 4 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Điều 4 tách rành mạch hai chế định pháp lý: (1) LOẠI TRỪ trách nhiệm kỷ luật (K1): mất năng lực hành vi dân sự tại thời điểm vi phạm; vi phạm trong tình thế cấp thiết, bất khả kháng hoặc trở ngại khách quan theo BLDS và PL tình trạng khẩn cấp; (2) MIỄN trách nhiệm kỷ luật (K2): thực hiện đề xuất NCKH, PTCN và ĐMST được cho phép, đúng chủ trương, động cơ trong sáng vì lợi ích chung nhưng có thiệt hại; thực hiện đúng thẩm quyền/trình tự/thủ tục, không vụ lợi nhưng thiệt hại do nguyên nhân khách quan; đã qua đời; NQ đất đai!",
-      distractorMap: {
-        1: "Sai vì nuôi con dưới 12 tháng tuổi là 'chưa xem xét XLKL' (Điều 3), còn tình tiết giảm nhẹ chỉ giúp giảm nhẹ mức kỷ luật (Khoản 4 Điều 4).",
-        2: "Sai vì Điều 4 NĐ 234/2026 phân tách rất rõ Khoản 1 (loại trừ) và Khoản 2 (miễn) trách nhiệm kỷ luật.",
-        3: "Sai vì đảo ngược hoàn toàn danh sách Khoản 1 (Loại trừ) và Khoản 2 (Miễn) của Điều 4."
-      },
-      memoryTip: "Tách nhanh Điều 4 NĐ 234: LOẠI TRỪ (K1) = không có lỗi chủ quan (mất NLHVDS / cấp thiết / bất khả kháng / trở ngại khách quan); MIỄN (K2) = ĐMST có phép / đúng quy trình nhưng thiệt hại khách quan / đã qua đời!"
-    },
-    {
-      id: "V1A-155",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về xác định thời hiệu, thời hạn xử lý kỷ luật theo Điều 5 Nghị định số 234/2026/NĐ-CP:\n(I) Trường hợp có hành vi vi phạm mới trong thời hạn để tính thời hiệu xử lý kỷ luật thì thời hiệu xử lý kỷ luật đối với hành vi vi phạm cũ được tính lại kể từ thời điểm xảy ra hành vi vi phạm mới.\n(II) Đối với hành vi vi phạm không xác định được thời điểm chấm dứt thì thời điểm có hành vi vi phạm được tính từ thời điểm có kết luận của cấp có thẩm quyền.\n(III) Thời gian thực hiện khiếu nại hoặc khởi kiện vụ án hành chính tại Tòa án về quyết định xử lý kỷ luật cho đến khi ra quyết định xử lý kỷ luật thay thế KHÔNG tính vào thời hiệu, thời hạn xử lý kỷ luật.\n(IV) Nếu hết thời hạn xử lý kỷ luật (90 hoặc 150 ngày) mà cấp có thẩm quyền chưa ban hành quyết định thì đương nhiên đình chỉ, không được phép ban hành quyết định kỷ luật nữa dù vẫn còn thời hiệu.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Cả 04 nhận định đều đúng.",
+      "id": "V1A-142",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về xác định thời hiệu, thời hạn xử lý kỷ luật theo Điều 5 Nghị định số 234/2026/NĐ-CP:\n(I) Trường hợp có hành vi vi phạm mới trong thời hạn để tính thời hiệu xử lý kỷ luật thì thời hiệu xử lý kỷ luật đối với hành vi vi phạm cũ được tính lại kể từ thời điểm xảy ra hành vi vi phạm mới.\n(II) Đối với hành vi vi phạm không xác định được thời điểm chấm dứt thì thời điểm có hành vi vi phạm được tính từ thời điểm có kết luận của cấp có thẩm quyền.\n(III) Thời gian thực hiện khiếu nại hoặc khởi kiện vụ án hành chính tại Tòa án về quyết định xử lý kỷ luật cho đến khi ra quyết định xử lý kỷ luật thay thế KHÔNG tính vào thời hiệu, thời hạn xử lý kỷ luật.\n(IV) Nếu hết thời hạn xử lý kỷ luật (90 hoặc 150 ngày) mà cấp có thẩm quyền chưa ban hành quyết định thì đương nhiên đình chỉ, không được phép ban hành quyết định kỷ luật nữa dù vẫn còn thời hiệu.\nCó bao nhiêu nhận định ĐÚNG?",
+      "options": [
         "Có 02 nhận định đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng."
+        "Có 01 nhận định đúng.",
+        "Cả 04 nhận định đều đúng.",
+        "Có 03 nhận định đúng."
       ],
-      answer: 2,
-      citation: "Khoản 1, Khoản 2, Khoản 5 và Khoản 6 Điều 5 Nghị định số 234/2026/NĐ-CP",
-      explanation: "(I) Đúng theo K1 Điều 5; (II) Đúng theo Điểm b K2 Điều 5; (III) Đúng theo Điểm c K6 Điều 5; (IV) Sai cực hiểm! Đoạn 3 K5 Điều 5 quy định: 'Nếu hết thời hạn xử lý kỷ luật mà chưa ban hành quyết định xử lý kỷ luật thì chịu trách nhiệm về việc chậm ban hành theo quy định của Đảng và pháp luật có liên quan VÀ PHẢI BAN HÀNH QUYẾT ĐỊNH XỬ LÝ KỶ LUẬT nếu hành vi vi phạm còn trong thời hiệu'!",
-      distractorMap: {
-        0: "Sai vì nhận định (IV) trái trực tiếp với đoạn 3 Khoản 5 Điều 5 (hết thời hạn mà còn thời hiệu thì VẪN PHẢI ra quyết định kỷ luật và chịu trách nhiệm vì chậm trễ!).",
-        1: "Sai vì bỏ sót một trong ba quy tắc tính thời hiệu cực kỳ tinh vi tại Điều 5.",
-        3: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III)."
+      "answer": 3,
+      "citation": "Khoản 1, Khoản 2, Khoản 5 và Khoản 6 Điều 5 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "(I) Đúng theo K1 Điều 5; (II) Đúng theo Điểm b K2 Điều 5; (III) Đúng theo Điểm c K6 Điều 5; (IV) Sai cực hiểm! Đoạn 3 K5 Điều 5 quy định: 'Nếu hết thời hạn xử lý kỷ luật mà chưa ban hành quyết định xử lý kỷ luật thì chịu trách nhiệm về việc chậm ban hành theo quy định của Đảng và pháp luật có liên quan VÀ PHẢI BAN HÀNH QUYẾT ĐỊNH XỬ LÝ KỶ LUẬT nếu hành vi vi phạm còn trong thời hiệu'!",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót một trong ba quy tắc tính thời hiệu cực kỳ tinh vi tại Điều 5.",
+        "1": "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
+        "2": "Sai vì nhận định (IV) trái trực tiếp với đoạn 3 Khoản 5 Điều 5 (hết thời hạn mà còn thời hiệu thì VẪN PHẢI ra quyết định kỷ luật và chịu trách nhiệm vì chậm trễ!)."
       },
-      memoryTip: "Bẫy siêu hiểm Điều 5 K5 NĐ 234: Quá thời hạn 90/150 ngày nhưng CÒN THỜI HIỆU -> KHÔNG được bỏ qua, VẪN PHẢI ra QĐ kỷ luật + cấp có thẩm quyền chịu trách nhiệm vì chậm!"
+      "memoryTip": "Bẫy siêu hiểm Điều 5 K5 NĐ 234: Quá thời hạn 90/150 ngày nhưng CÒN THỜI HIỆU -> KHÔNG được bỏ qua, VẪN PHẢI ra QĐ kỷ luật + cấp có thẩm quyền chịu trách nhiệm vì chậm!"
     },
     {
-      id: "V1A-156",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 3 Điều 10 và Khoản 3 Điều 11 Nghị định số 234/2026/NĐ-CP, cùng là hành vi 'sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp', điểm khác nhau quyết định giữa áp dụng hình thức CÁCH CHỨC (Điều 10) và BUỘC THÔI VIỆC (Điều 11) là gì?",
-      options: [
+      "id": "V1A-143",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 3 Điều 10 và Khoản 3 Điều 11 Nghị định số 234/2026/NĐ-CP, cùng là hành vi 'sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp', điểm khác nhau quyết định giữa áp dụng hình thức CÁCH CHỨC (Điều 10) và BUỘC THÔI VIỆC (Điều 11) là gì?",
+      "options": [
         "Sử dụng văn bằng đào tạo đại học hoặc sau đại học giả thì áp dụng Buộc thôi việc; còn sử dụng chứng chỉ ngoại ngữ, tin học hoặc xác nhận giả chỉ áp dụng Cách chức hoặc Cảnh cáo.",
         "Sử dụng văn bằng, chứng chỉ giả bị phát hiện lần đầu thì áp dụng hình thức Cách chức đối với mọi nhóm viên chức; chỉ khi tái phạm lần hai mới xem xét áp dụng hình thức Buộc thôi việc.",
-        "Nếu người vi phạm là viên chức giữ chức vụ quản lý thì luôn chỉ áp dụng hình thức Cách chức (không bị Buộc thôi việc); còn nếu là viên chức không giữ chức vụ quản lý thì áp dụng Buộc thôi việc.",
-        "Sử dụng để được BỔ NHIỆM CHỨC VỤ thì áp dụng hình thức Cách chức (Điều 10); sử dụng để được TUYỂN DỤNG vào cơ quan, tổ chức, đơn vị thì áp dụng hình thức Buộc thôi việc (Điều 11)."
+        "Sử dụng để được BỔ NHIỆM CHỨC VỤ thì áp dụng hình thức Cách chức (Điều 10); sử dụng để được TUYỂN DỤNG vào cơ quan, tổ chức, đơn vị thì áp dụng hình thức Buộc thôi việc (Điều 11).",
+        "Nếu người vi phạm là viên chức giữ chức vụ quản lý thì luôn chỉ áp dụng hình thức Cách chức (không bị Buộc thôi việc); còn nếu là viên chức không giữ chức vụ quản lý thì áp dụng Buộc thôi việc."
       ],
-      answer: 3,
-      citation: "Khoản 3 Điều 10 và Khoản 3 Điều 11 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Đối chiếu nguyên văn cực nét: Khoản 3 Điều 10 (Cách chức): 'Sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp ĐỂ ĐƯỢC BỔ NHIỆM CHỨC VỤ'; Khoản 3 Điều 11 (Buộc thôi việc): 'Sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp ĐỂ ĐƯỢC TUYỂN DỤNG vào cơ quan, tổ chức, đơn vị'!",
-      distractorMap: {
-        0: "Sai vì tiêu chí phân biệt của Nghị định là MỤC ĐÍCH sử dụng (để bổ nhiệm chức vụ vs để tuyển dụng), không phân biệt loại văn bằng hay chứng chỉ.",
-        1: "Sai vì cả hai hành vi dùng bằng giả đều xử lý ngay từ lần đầu, không có khái niệm chờ tái phạm mới buộc thôi việc.",
-        2: "Sai vì nếu viên chức quản lý dùng bằng giả ngay từ khâu ĐỂ ĐƯỢC TUYỂN DỤNG thì vẫn bị Buộc thôi việc theo Khoản 3 Điều 11."
+      "answer": 2,
+      "citation": "Khoản 3 Điều 10 và Khoản 3 Điều 11 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Đối chiếu nguyên văn cực nét: Khoản 3 Điều 10 (Cách chức): 'Sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp ĐỂ ĐƯỢC BỔ NHIỆM CHỨC VỤ'; Khoản 3 Điều 11 (Buộc thôi việc): 'Sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp ĐỂ ĐƯỢC TUYỂN DỤNG vào cơ quan, tổ chức, đơn vị'!",
+      "distractorMap": {
+        "0": "Sai vì tiêu chí phân biệt của Nghị định là MỤC ĐÍCH sử dụng (để bổ nhiệm chức vụ vs để tuyển dụng), không phân biệt loại văn bằng hay chứng chỉ.",
+        "1": "Sai vì cả hai hành vi dùng bằng giả đều xử lý ngay từ lần đầu, không có khái niệm chờ tái phạm mới buộc thôi việc.",
+        "3": "Sai vì nếu viên chức quản lý dùng bằng giả ngay từ khâu ĐỂ ĐƯỢC TUYỂN DỤNG thì vẫn bị Buộc thôi việc theo Khoản 3 Điều 11."
       },
-      memoryTip: "Cặp đối xứng bằng giả NĐ 234: Bằng giả để BỔ NHIỆM -> Cách chức (Điều 10 K3); Bằng giả để TUYỂN DỤNG -> Buộc thôi việc (Điều 11 K3)!"
+      "memoryTip": "Cặp đối xứng bằng giả NĐ 234: Bằng giả để BỔ NHIỆM -> Cách chức (Điều 10 K3); Bằng giả để TUYỂN DỤNG -> Buộc thôi việc (Điều 11 K3)!"
     },
     {
-      id: "V1A-157",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Điều 8 Nghị định số 234/2026/NĐ-CP về áp dụng hình thức kỷ luật Khiển trách (hành vi lần đầu, hậu quả ít nghiêm trọng), hành vi nào sau đây KHÔNG yêu cầu điều kiện tiền đề 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản' trước khi xử lý kỷ luật khiển trách?",
-      options: [
+      "id": "V1A-144",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 8 Nghị định số 234/2026/NĐ-CP về áp dụng hình thức kỷ luật Khiển trách (hành vi lần đầu, hậu quả ít nghiêm trọng), hành vi nào sau đây KHÔNG yêu cầu điều kiện tiền đề 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản' trước khi xử lý kỷ luật khiển trách?",
+      "options": [
         "Vi phạm quy định của pháp luật về bảo vệ bí mật nhà nước hoặc lợi dụng vị trí công tác nhằm mục đích vụ lợi, có thái độ hách dịch, cửa quyền với Nhân dân.",
         "Không tuân thủ quy trình, quy định chuyên môn, nghiệp vụ, đạo đức nghề nghiệp và quy tắc ứng xử trong khi thực hiện nhiệm vụ theo vị trí việc làm.",
         "Vi phạm quy định của pháp luật về thực hiện chức trách, nhiệm vụ của viên chức; kỷ luật lao động; quy định, nội quy, quy chế làm việc của đơn vị sự nghiệp công lập.",
         "Cả hành vi không tuân thủ quy trình chuyên môn lẫn vi phạm nội quy, quy chế làm việc đều yêu cầu đã được nhắc nhở bằng văn bản."
       ],
-      answer: 0,
-      citation: "Điều 8 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Đọc kỹ 10 khoản của Điều 8 NĐ 234/2026: CHỈ CÓ Khoản 1 (không tuân thủ quy trình CMNV, đạo đức nghề nghiệp, QTXU) và Khoản 2 (vi phạm chức trách nhiệm vụ, kỷ luật lao động, nội quy quy chế) mới có điều kiện 'ĐÃ ĐƯỢC CẤP CÓ THẨM QUYỀN NHẮC NHỞ BẰNG VĂN BẢN'! Từ Khoản 3 đến Khoản 10 (vụ lợi, hách dịch, đùn đẩy, bảo vệ BMNN, phòng chống tham nhũng, khiếu nại tố cáo...) đều kỷ luật Khiển trách ngay lần đầu mà KHÔNG cần nhắc nhở bằng văn bản trước!",
-      distractorMap: {
-        1: "Thuộc Khoản 1 Điều 8 — BẮT BUỘC có điều kiện 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản'.",
-        2: "Thuộc Khoản 2 Điều 8 — BẮT BUỘC có điều kiện 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản'.",
-        3: "Là nhận định đúng với Khoản 1 và Khoản 2 Điều 8 chứ không phải hành vi miễn điều kiện nhắc nhở bằng văn bản."
+      "answer": 0,
+      "citation": "Điều 8 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Đọc kỹ 10 khoản của Điều 8 NĐ 234/2026: CHỈ CÓ Khoản 1 (không tuân thủ quy trình CMNV, đạo đức nghề nghiệp, QTXU) và Khoản 2 (vi phạm chức trách nhiệm vụ, kỷ luật lao động, nội quy quy chế) mới có điều kiện 'ĐÃ ĐƯỢC CẤP CÓ THẨM QUYỀN NHẮC NHỞ BẰNG VĂN BẢN'! Từ Khoản 3 đến Khoản 10 (vụ lợi, hách dịch, đùn đẩy, bảo vệ BMNN, phòng chống tham nhũng, khiếu nại tố cáo...) đều kỷ luật Khiển trách ngay lần đầu mà KHÔNG cần nhắc nhở bằng văn bản trước!",
+      "distractorMap": {
+        "1": "Thuộc Khoản 1 Điều 8 — BẮT BUỘC có điều kiện 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản'.",
+        "2": "Thuộc Khoản 2 Điều 8 — BẮT BUỘC có điều kiện 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản'.",
+        "3": "Là nhận định đúng với Khoản 1 và Khoản 2 Điều 8 chứ không phải hành vi miễn điều kiện nhắc nhở bằng văn bản."
       },
-      memoryTip: "Điều 8 NĐ 234: Chỉ K1 (quy trình CMNV/ĐĐNN/QTXU) và K2 (chức trách/KLLĐ/nội quy) mới cần 'đã nhắc nhở bằng văn bản'; K3–K10 (hách dịch, vụ lợi, BMNN, đùn đẩy...) kỷ luật thẳng không cần nhắc trước!"
+      "memoryTip": "Điều 8 NĐ 234: Chỉ K1 (quy trình CMNV/ĐĐNN/QTXU) và K2 (chức trách/KLLĐ/nội quy) mới cần 'đã nhắc nhở bằng văn bản'; K3–K10 (hách dịch, vụ lợi, BMNN, đùn đẩy...) kỷ luật thẳng không cần nhắc trước!"
     },
     {
-      id: "V1A-158",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Anh K là viên chức thuộc Trung tâm A (Sở KH&CN tỉnh X) đang được cử biệt phái sang làm việc có thời hạn tại UBND đặc khu B. Trong thời gian biệt phái, anh K vi phạm kỷ luật đặc biệt nghiêm trọng đến mức Hội đồng kỷ luật đề xuất áp dụng hình thức BUỘC THÔI VIỆC. Căn cứ Khoản 3 Điều 12 và Điểm c Khoản 2 Điều 14 Nghị định số 234/2026/NĐ-CP, thẩm quyền tiến hành xử lý kỷ luật, thành phần dự họp kiểm điểm và chủ thể ra quyết định buộc thôi việc đối với anh K được phân định ra sao?",
-      options: [
-        "UBND đặc khu B (cơ quan nơi nhận biệt phái) toàn quyền tiến hành quy trình xử lý kỷ luật và tự ban hành luôn quyết định buộc thôi việc sau khi gửi công văn thông báo kết quả cho Trung tâm A biết.",
-        "Trung tâm A (cơ quan cử biệt phái) phải trực tiếp triệu tập họp kiểm điểm, lập Hội đồng kỷ luật và xử lý toàn bộ vụ việc từ đầu đến cuối; UBND đặc khu B chỉ gửi văn bản phản ánh hành vi vi phạm.",
-        "Cả UBND đặc khu B và Trung tâm A đều không có thẩm quyền giải quyết hình thức buộc thôi việc mà bắt buộc phải hoàn thiện hồ sơ trình lên Chủ tịch UBND tỉnh ban hành quyết định buộc thôi việc đối với anh K.",
-        "UBND đặc khu B tiến hành xử lý kỷ luật (họp kiểm điểm phải có đại diện lãnh đạo Trung tâm A) và thống nhất hình thức với Trung tâm A; riêng quyết định BUỘC THÔI VIỆC do Trung tâm A ban hành theo đề xuất của HĐKL."
-      ],
-      answer: 3,
-      citation: "Khoản 3 Điều 12 và Điểm c Khoản 2 Điều 14 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Quy trình cực kỳ chặt chẽ cho viên chức biệt phái: (1) Khoản 3 Điều 12: Người đứng đầu cơ quan nơi nhận biệt phái tiến hành xử lý kỷ luật, thống nhất hình thức kỷ luật với cơ quan cử biệt phái trước khi quyết định; RIÊNG trường hợp BUỘC THÔI VIỆC thì căn cứ đề xuất của HĐKL, CƠ QUAN CỬ BIỆT PHÁI ra quyết định buộc thôi việc!; (2) Điểm c K2 Điều 14: Cuộc họp kiểm điểm ngoài thành phần đơn vị còn PHẢI CÓ ĐẠI DIỆN LÃNH ĐẠO CỦA CƠ QUAN CỬ BIỆT PHÁI!",
-      distractorMap: {
-        0: "Sai vì nơi nhận biệt phái KHÔNG có thẩm quyền ký quyết định buộc thôi việc; quyền ký quyết định buộc thôi việc thuộc cơ quan cử biệt phái.",
-        1: "Sai vì nơi nhận biệt phái mới là chủ thể tiến hành quy trình xử lý kỷ luật (thống nhất với cơ quan cử biệt phái), không chuyển hết về cơ quan cử từ đầu.",
-        2: "Sai vì không chuyển vượt cấp lên Chủ tịch UBND tỉnh đối với viên chức không giữ chức vụ quản lý của Trung tâm."
-      },
-      memoryTip: "Biệt phái bị kỷ luật (Điều 12 K3 & Điều 14 K2c NĐ 234): Nơi nhận biệt phái xử lý (họp kiểm điểm phải có lãnh đạo bên cử) + thống nhất bên cử; Riêng BUỘC THÔI VIỆC -> BÊN CỬ BIỆT PHÁI ký QĐ!"
-    },
-    {
-      id: "V1A-159",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về các trường hợp rút gọn bước trong trình tự xử lý kỷ luật tại Điều 13 Nghị định số 234/2026/NĐ-CP:\n(I) Trình tự đầy đủ xử lý kỷ luật gồm 03 bước: (a) Tổ chức họp kiểm điểm; (b) Thành lập Hội đồng kỷ luật; (c) Ra quyết định xử lý kỷ luật.\n(II) Khi viên chức vi phạm ở đơn vị cũ, chuyển sang đơn vị mới mới phát hiện (Khoản 10 Điều 2) thì KHÔNG tổ chức họp kiểm điểm tại đơn vị mới.\n(III) Khi đã có kết luận của cơ quan, tổ chức có thẩm quyền về hành vi vi phạm trong đó có đề xuất cụ thể hình thức kỷ luật thì KHÔNG tổ chức họp kiểm điểm và KHÔNG thành lập Hội đồng kỷ luật.\n(IV) Khi đã có quyết định xử lý kỷ luật đảng thì trong mọi trường hợp đều tuyệt đối cấm thành lập Hội đồng kỷ luật hành chính.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 02 nhận định đúng."
-      ],
-      answer: 0,
-      citation: "Khoản 1, Khoản 2 và Khoản 3 Điều 13 Nghị định số 234/2026/NĐ-CP",
-      explanation: "(I) Đúng theo K1 Điều 13; (II) Đúng theo Điểm a K2 Điều 13 (chỉ bỏ bước họp kiểm điểm, vẫn lập HĐKL!); (III) Đúng theo Điểm a K3 Điều 13 (bỏ cả 2 bước họp kiểm điểm và lập HĐKL); (IV) Sai cực tinh vi vì Điểm c K3 Điều 13 có đuôi ngoại lệ: 'Đã có quyết định xử lý kỷ luật đảng, TRỪ TRƯỜNG HỢP cấp có thẩm quyền quyết định thành lập Hội đồng kỷ luật theo quy định tại khoản 6 Điều 2 Nghị định này'!",
-      distractorMap: {
-        1: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
-        2: "Sai vì nhận định (IV) bỏ qua ngoại lệ 'trừ trường hợp cấp có thẩm quyền quyết định thành lập HĐKL' tại Điểm c Khoản 3 Điều 13.",
-        3: "Sai vì bỏ sót một trong ba quy định chính xác về rút gọn trình tự tại Điều 13."
-      },
-      memoryTip: "Điều 13 NĐ 234: Bỏ bước (a) họp kiểm điểm -> K10 Đ2 / K3,K4 Đ3 / đã kiểm điểm nhận TN; Bỏ cả (a)+(b) -> kết luận có đề xuất mức KL / án tù không treo-tham nhũng / đã có KL Đảng (trừ khi cấp thẩm quyền quyết lập HĐKL)!"
-    },
-    {
-      id: "V1A-160",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Theo Điều 14, Điều 15, Điều 17 và Điều 18 Nghị định số 234/2026/NĐ-CP, chuỗi 05 mốc thời hạn xử lý thủ tục (tính bằng ngày làm việc): 'Gửi biên bản họp kiểm điểm' — 'Lập Hội đồng kỷ luật' — 'Gửi giấy triệu tập họp HĐKL' — 'HĐKL gửi kiến nghị' — 'Ra QĐ buộc thôi việc khi có bản án tù không treo/tham nhũng' lần lượt là bao nhiêu?",
-      options: [
-        "03 ngày — 05 ngày — 05 ngày — 05 ngày — 15 ngày (tính theo ngày dương lịch, không phải ngày làm việc).",
-        "05 ngày làm việc — 05 ngày làm việc — 03 ngày làm việc — 05 ngày làm việc — 10 ngày làm việc.",
-        "03 ngày làm việc — 07 ngày làm việc — 05 ngày làm việc — 07 ngày làm việc — 15 ngày làm việc.",
-        "03 ngày làm việc — 05 ngày làm việc — 05 ngày làm việc — 05 ngày làm việc — 15 ngày làm việc."
-      ],
-      answer: 3,
-      citation: "Khoản 4 Điều 14, Khoản 1 Điều 15, Điểm a Khoản 1 Điều 17 và Khoản 1, Khoản 2 Điều 18 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Chuỗi vàng ngày làm việc siêu gọn dễ nhớ trong NĐ 234/2026 (TẤT CẢ đều là NGÀY LÀM VIỆC!): (1) Gửi báo cáo + biên bản họp kiểm điểm: 03 NLV (K4 Đ14); (2) Lập HĐKL: chậm nhất 05 NLV (K1 Đ15); (3) Gửi giấy triệu tập họp HĐKL: chậm nhất 05 NLV trước họp (K1a Đ17); (4) HĐKL gửi kiến nghị: 05 NLV (K1a Đ18); (5) Ra QĐ kỷ luật thông thường: 05 NLV (K1b Đ18); (6) Ra QĐ buộc thôi việc theo bản án tù không treo/tham nhũng: 15 NLV kể từ ngày nhận bản án có hiệu lực (K2 Đ18)!",
-      distractorMap: {
-        0: "Sai đơn vị thời gian: cả 05 mốc thủ tục này trong Điều 14, 15, 17, 18 đều ghi chính xác là 'ngày làm việc'.",
-        1: "Sai mốc gửi biên bản kiểm điểm (03 NLV), triệu tập họp HĐKL (05 NLV) và ra QĐ buộc thôi việc theo bản án (15 NLV).",
-        2: "Sai mốc lập HĐKL và gửi kiến nghị HĐKL (đều là 05 ngày làm việc, không có mốc 07 ngày làm việc)."
-      },
-      memoryTip: "Dãy số kim cương NĐ 234 (toàn NGÀY LÀM VIỆC!): 03 (gửi BB kiểm điểm) — 05 (lập HĐKL) — 05 (triệu tập họp) — 05 (HĐKL kiến nghị) — 05 (ra QĐKL) — 15 (QĐ buộc thôi việc theo án) — 10 (công bố oan sai)!"
-    },
-    {
-      id: "V1A-161",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Khoản 1, Khoản 2 Điều 16 và Khoản 2 Điều 15 Nghị định số 234/2026/NĐ-CP, điểm cải cách tinh gọn mạnh mẽ về số lượng thành viên Hội đồng kỷ luật viên chức so với Nghị định số 112/2020/NĐ-CP cũ là gì?",
-      options: [
-        "Tinh gọn thành phần bằng cách xóa bỏ hoàn toàn đại diện Ban chấp hành công đoàn ra khỏi cơ cấu Hội đồng kỷ luật đối với viên chức không giữ chức vụ quản lý tại các đơn vị sự nghiệp công lập.",
-        "Giữ nguyên cơ cấu 05 thành viên Hội đồng kỷ luật đối với cả viên chức quản lý lẫn viên chức không giữ chức vụ quản lý và chỉ họp hợp lệ khi có đủ 05/05 thành viên tham dự.",
-        "Hội đồng kỷ luật viên chức (cả quản lý và không quản lý) tinh gọn gồm 03 thành viên (thư ký ghi biên bản cử riêng ngoài 03 thành viên), họp hợp lệ khi có đủ 03 thành viên gồm Chủ tịch Hội đồng.",
-        "Phân tách cơ cấu theo vị trí: Hội đồng kỷ luật đối với viên chức giữ chức vụ quản lý vẫn duy trì 05 thành viên, còn đối với viên chức không giữ chức vụ quản lý rút gọn còn 03 thành viên."
-      ],
-      answer: 2,
-      citation: "Điểm a Khoản 2 Điều 15 và Khoản 1, Khoản 2 Điều 16 Nghị định số 234/2026/NĐ-CP",
-      explanation: "NĐ 112/2020 cũ quy định HĐKL gồm 05 thành viên (hoặc 03 nếu không có ĐV cấu thành). NĐ 234/2026 tinh gọn thống nhất CẢ viên chức không quản lý (K1 Điều 16) VÀ viên chức quản lý (K2 Điều 16) đều gồm 03 THÀNH VIÊN (viên chức ghi biên bản do Chủ tịch HĐKL cử riêng); điểm a K2 Điều 15 quy định HĐKL họp khi có đủ 03 thành viên trở lên tham dự trong đó phải có Chủ tịch Hội đồng!",
-      distractorMap: {
-        0: "Sai vì Điểm b Khoản 1 Điều 16 vẫn giữ 01 Ủy viên HĐKL là đại diện Ban chấp hành công đoàn (nếu có) đối với VC không giữ chức vụ quản lý.",
-        1: "Sai vì NĐ 234/2026 đã giảm từ 05 thành viên (của NĐ 112/2020) xuống còn 03 thành viên cho cả hai nhóm.",
-        3: "Sai vì Khoản 2 Điều 16 quy định HĐKL đối với viên chức quản lý cũng chỉ có 03 thành viên, không phải 05."
-      },
-      memoryTip: "NĐ 234/2026 Điều 16: Cả VC quản lý lẫn VC thường -> HĐKL ĐỀU CÓ 03 THÀNH VIÊN! (Người ghi biên bản là viên chức được Chủ tịch HĐKL cử riêng, không tính vào 3 thành viên)."
-    },
-    {
-      id: "V1A-162",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Tại Trung tâm X thuộc Sở KH&CN, khi xem xét xử lý kỷ luật một viên chức không giữ chức vụ quản lý, Giám đốc Trung tâm là anh ruột của viên chức vi phạm, còn tất cả các Phó Giám đốc Trung tâm đều có liên quan trong cùng vụ việc bị xem xét kỷ luật. Căn cứ Khoản 11 Điều 2, Điểm b Khoản 1 Điều 14 và Khoản 4 Điều 16 Nghị định số 234/2026/NĐ-CP, ai sẽ là người tổ chức, chủ trì cuộc họp kiểm điểm và ai làm Chủ tịch Hội đồng kỷ luật trong trường hợp này?",
-      options: [
-        "Vẫn để Giám đốc Trung tâm X trực tiếp chủ trì cuộc họp kiểm điểm và làm Chủ tịch Hội đồng kỷ luật nhưng yêu cầu thư ký ghi chú công khai mối quan hệ gia đình vào biên bản họp.",
-        "Trưởng phòng Hành chính - Tổ chức của Trung tâm X đứng ra thay mặt tập thể lãnh đạo chủ trì cuộc họp kiểm điểm, đồng thời kiêm nhiệm chức danh Chủ tịch Hội đồng kỷ luật đơn vị.",
-        "Lãnh đạo cơ quan cấp trên trực tiếp của Trung tâm X (Sở KH&CN) tổ chức và chủ trì cuộc họp kiểm điểm; Người đứng đầu cơ quan cấp trên trực tiếp (Giám đốc Sở KH&CN) làm Chủ tịch HĐKL.",
-        "Tạm dừng toàn bộ quy trình xem xét xử lý kỷ luật tại Trung tâm X và gửi văn bản báo cáo Sở Nội vụ đề nghị thành lập Hội đồng kỷ luật liên ngành cấp tỉnh để xử lý thay."
-      ],
-      answer: 2,
-      citation: "Khoản 11 Điều 2, Điểm b Khoản 1 Điều 14 và Khoản 4 Điều 16 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Tình huống xung đột lợi ích cực chuẩn tại NĐ 234/2026: K11 Điều 2 cấm cử anh ruột và người liên quan vụ việc làm người chủ trì kiểm điểm hay thành viên HĐKL. Khi người đứng đầu và tất cả cấp phó ĐVSNCL rơi vào K11 Điều 2 hoặc cùng vụ việc: (1) Điểm b K1 Điều 14: 'Lãnh đạo cơ quan cấp trên trực tiếp của ĐVSNCL sử dụng viên chức tổ chức họp kiểm điểm và chủ trì cuộc họp'; (2) K4 Điều 16: 'Người đứng đầu cơ quan cấp trên trực tiếp của cơ quan, tổ chức, đơn vị đó là Chủ tịch Hội đồng kỷ luật'!",
-      distractorMap: {
-        0: "Sai vì vi phạm trực tiếp điều cấm tuyệt đối tại Khoản 11 Điều 2 về quan hệ nhân thân và cùng vụ việc.",
-        1: "Sai vì Trưởng phòng Hành chính là cấp dưới trong cùng đơn vị, không được thay thế thẩm quyền khi cả người đứng đầu và mọi cấp phó bị loại trừ.",
-        3: "Sai vì Nghị định có cơ chế chuyển thẳng lên lãnh đạo/người đứng đầu cơ quan cấp trên trực tiếp, không dừng quy trình hay lập hội đồng liên ngành."
-      },
-      memoryTip: "Đụng xung đột nhân thân/cùng vụ việc của cả sếp trưởng + mọi sếp phó (Điều 14 K1b & Điều 16 K4 NĐ 234) -> Đẩy ngay lên cấp trên trực tiếp chủ trì kiểm điểm & làm Chủ tịch HĐKL!"
-    },
-    {
-      id: "V1A-163",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "Theo Điểm b Khoản 3 Điều 14 và Điểm a Khoản 1, Điểm c Khoản 2 Điều 17 Nghị định số 234/2026/NĐ-CP, nếu viên chức có hành vi vi phạm vắng mặt tại cuộc họp kiểm điểm hoặc cuộc họp Hội đồng kỷ luật thì khi nào cuộc họp VẪN được tiến hành hợp lệ?",
-      options: [
-        "Cuộc họp kiểm điểm vắng mặt ngay từ lần triệu tập thứ 1 đã được tiến hành bình thường, còn cuộc họp Hội đồng kỷ luật bắt buộc chờ vắng mặt đến lần thứ 3.",
-        "Tuyệt đối không được phép tiến hành họp kiểm điểm hay họp Hội đồng kỷ luật khi vắng mặt viên chức vi phạm nhằm bảo đảm đầy đủ quyền giải trình, tự bào chữa.",
-        "Chỉ được tiến hành họp vắng mặt khi viên chức vi phạm tiếp tục vắng mặt ở cuộc họp theo thông báo hoặc giấy triệu tập LẦN THỨ 3 mà không có lý do chính đáng.",
-        "Tiến hành ngay nếu viên chức vắng mặt nhưng có văn bản/giấy đề nghị tổ chức họp, HOẶC vắng mặt ở cuộc họp theo thông báo/giấy triệu tập LẦN THỨ 2."
-      ],
-      answer: 3,
-      citation: "Điểm b Khoản 3 Điều 14 và Điểm a Khoản 1 Điều 17 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Một điểm siết chặt tiến độ cực kỳ đáng chú ý so với NĐ 112/2020 (vốn hay nhầm lẫn chờ lần 3!): Cả Điểm b K3 Điều 14 (họp kiểm điểm) lẫn Điểm a K1 Điều 17 (họp HĐKL) đều quy định thống nhất: vắng mặt nhưng có văn bản/giấy đề nghị tổ chức cuộc họp -> VẪN TIẾN HÀNH; vắng mặt ở cuộc họp theo thông báo/giấy triệu tập LẦN THỨ 2 -> VẪN TIẾN HÀNH HỌP!",
-      distractorMap: {
-        0: "Sai vì cả họp kiểm điểm và họp HĐKL đều áp dụng chung mốc vắng mặt ở lần triệu tập thứ 2.",
-        1: "Sai vì pháp luật cho phép họp vắng mặt để tránh tình trạng viên chức cố tình né tránh, kéo dài quá thời hạn xử lý kỷ luật.",
-        2: "Sai vì NĐ 234/2026 quy định vắng mặt theo triệu tập LẦN THỨ 2 đã tiến hành họp (không chờ đến lần thứ 3!)."
-      },
-      memoryTip: "Mốc triệu tập NĐ 234/2026 (cả họp kiểm điểm lẫn HĐKL): Có đơn xin vắng -> họp ngay; Vắng mặt LẦN THỨ 2 -> VẪN TIẾN HÀNH HỌP!"
-    },
-    {
-      id: "V1A-164",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1 và Khoản 2 Điều 17 Nghị định số 234/2026/NĐ-CP về tổ chức họp Hội đồng kỷ luật viên chức, nhận định nào sau đây KHÔNG ĐÚNG?",
-      options: [
-        "Người được mời dự họp (đại diện tổ chức chính trị - xã hội, đơn vị liên quan) có quyền phát biểu ý kiến và đề xuất hình thức kỷ luật nhưng không được bỏ phiếu về hình thức kỷ luật.",
-        "Nếu nhiều viên chức trong cùng cơ quan, đơn vị có hành vi vi phạm thì Hội đồng kỷ luật họp bỏ phiếu chung một lần cho cả tập thể để bảo đảm tính đồng bộ.",
-        "Hội đồng kỷ luật bỏ phiếu về việc có kỷ luật hay không kỷ luật; nếu đa số phiếu kiến nghị kỷ luật thì bỏ phiếu về việc áp dụng hình thức kỷ luật bằng hình thức bỏ phiếu kín theo phương pháp tích phiếu.",
-        "Nếu viên chức có hành vi vi phạm vắng mặt nhưng có gửi bản kiểm điểm thì viên chức được cử ghi biên bản cuộc họp của Hội đồng kỷ luật đọc thay."
-      ],
-      answer: 1,
-      citation: "Điểm b Khoản 1, Điểm c & Điểm g Khoản 2 và Khoản 3 Điều 17 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Khoản 3 Điều 17 quy định rõ: 'Trường hợp nhiều viên chức trong cùng cơ quan, tổ chức, đơn vị có hành vi vi phạm thì Hội đồng kỷ luật họp để tiến hành xem xét xử lý kỷ luật ĐỐI VỚI TỪNG VIÊN CHỨC', không được gộp bỏ phiếu chung một lần cho cả tập thể! Ba phương án còn lại đều chính xác nguyên văn Điều 17.",
-      distractorMap: {
-        0: "Là quy định đúng nguyên văn tại Điểm b Khoản 1 Điều 17 về quyền của người được mời dự họp HĐKL.",
-        2: "Là quy định đúng nguyên văn tại Điểm g Khoản 2 Điều 17 về quy trình bỏ phiếu kín 02 bước theo phương pháp tích phiếu.",
-        3: "Là quy định đúng nguyên văn tại Điểm c Khoản 2 Điều 17 khi viên chức vắng mặt nhưng có bản kiểm điểm."
-      },
-      memoryTip: "Điều 17 NĐ 234: Khách mời được phát biểu & đề xuất mức nhưng KHÔNG bỏ phiếu; Bỏ phiếu kín 2 vòng (có/không -> mức gì) theo phương pháp TÍCH PHIẾU; Nhiều người vi phạm -> xét TỪNG VIÊN CHỨC!"
-    },
-    {
-      id: "V1A-165",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Chị M bị xử lý kỷ luật BUỘC THÔI VIỆC vào tháng 08/2026 vì hành vi vi phạm đạo đức nghề nghiệp nghiêm trọng (không phải tội phạm hình sự). Đến tháng 10/2027 (sau 14 tháng kể từ ngày quyết định buộc thôi việc có hiệu lực), chị M nộp hồ sơ đăng ký dự tuyển lại vào đúng vị trí việc làm chuyên môn cũ gắn với nhiệm vụ mà chị từng đảm nhiệm trước đây. Căn cứ Điểm c Khoản 1 Điều 22 Nghị định số 234/2026/NĐ-CP, hồ sơ của chị M có hợp lệ không?",
-      options: [
-        "Không hợp lệ vì bị buộc thôi việc do tham nhũng, tham ô hoặc VI PHẠM ĐẠO ĐỨC NGHỀ NGHIỆP thì không được dự tuyển vào vị trí liên quan đến nhiệm vụ đã đảm nhiệm (kể cả sau 12 tháng).",
+      "id": "V1A-145",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Chị M bị xử lý kỷ luật BUỘC THÔI VIỆC vào tháng 08/2026 vì hành vi vi phạm đạo đức nghề nghiệp nghiêm trọng (không phải tội phạm hình sự). Đến tháng 10/2027 (sau 14 tháng kể từ ngày quyết định buộc thôi việc có hiệu lực), chị M nộp hồ sơ đăng ký dự tuyển lại vào đúng vị trí việc làm chuyên môn cũ gắn với nhiệm vụ mà chị từng đảm nhiệm trước đây. Căn cứ Điểm c Khoản 1 Điều 22 Nghị định số 234/2026/NĐ-CP, hồ sơ của chị M có hợp lệ không?",
+      "options": [
         "Hợp lệ với điều kiện chị M phải nộp kèm theo bản cam kết bằng văn bản không tái phạm đạo đức nghề nghiệp và có giấy xác nhận chấp hành tốt pháp luật của UBND cấp xã nơi cư trú.",
+        "Không hợp lệ vì bị buộc thôi việc do tham nhũng, tham ô hoặc VI PHẠM ĐẠO ĐỨC NGHỀ NGHIỆP thì không được dự tuyển vào vị trí liên quan đến nhiệm vụ đã đảm nhiệm (kể cả sau 12 tháng).",
         "Hợp lệ hoàn toàn vì đã quá thời hạn 12 tháng kể từ ngày quyết định buộc thôi việc có hiệu lực nên chị M được quyền đăng ký dự tuyển vào mọi vị trí trong cơ quan, đơn vị của Nhà nước.",
         "Không hợp lệ vì theo quy định mới mọi viên chức đã từng bị kỷ luật buộc thôi việc do bất kỳ lý do nào đều bị cấm vĩnh viễn không được dự tuyển lại vào bất kỳ đơn vị nào của Nhà nước."
       ],
-      answer: 0,
-      citation: "Điểm c Khoản 1 Điều 22 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Điểm c Khoản 1 Điều 22 có 02 vế siêu hay nâng cao: Vế 1 — Sau 12 tháng kể từ ngày QĐ buộc thôi việc có hiệu lực, viên chức bị buộc thôi việc được quyền đăng ký dự tuyển vào các cơ quan, tổ chức, đơn vị của Nhà nước; Vế 2 — 'Trường hợp bị xử lý kỷ luật buộc thôi việc do THAM NHŨNG, THAM Ô hoặc VI PHẠM ĐẠO ĐỨC NGHỀ NGHIỆP thì KHÔNG ĐƯỢC đăng ký dự tuyển vào vị trí công tác có liên quan đến nhiệm vụ đã đảm nhiệm'!",
-      distractorMap: {
-        1: "Sai vì pháp luật không có cơ chế nộp cam kết để vượt qua lệnh cấm tại Điểm c Khoản 1 Điều 22.",
-        2: "Sai vì quên vế ngoại lệ cấm dự tuyển vào vị trí liên quan nhiệm vụ cũ khi bị buộc thôi việc do tham nhũng, tham ô hoặc vi phạm đạo đức nghề nghiệp.",
-        3: "Sai vì sau 12 tháng người bị buộc thôi việc vì lý do khác vẫn được dự tuyển lại (và kể cả 3 nhóm kia chỉ cấm dự tuyển vị trí liên quan nhiệm vụ đã đảm nhiệm)."
+      "answer": 1,
+      "citation": "Điểm c Khoản 1 Điều 22 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Điểm c Khoản 1 Điều 22 có 02 vế siêu hay nâng cao: Vế 1 — Sau 12 tháng kể từ ngày QĐ buộc thôi việc có hiệu lực, viên chức bị buộc thôi việc được quyền đăng ký dự tuyển vào các cơ quan, tổ chức, đơn vị của Nhà nước; Vế 2 — 'Trường hợp bị xử lý kỷ luật buộc thôi việc do THAM NHŨNG, THAM Ô hoặc VI PHẠM ĐẠO ĐỨC NGHỀ NGHIỆP thì KHÔNG ĐƯỢC đăng ký dự tuyển vào vị trí công tác có liên quan đến nhiệm vụ đã đảm nhiệm'!",
+      "distractorMap": {
+        "0": "Sai vì pháp luật không có cơ chế nộp cam kết để vượt qua lệnh cấm tại Điểm c Khoản 1 Điều 22.",
+        "2": "Sai vì quên vế ngoại lệ cấm dự tuyển vào vị trí liên quan nhiệm vụ cũ khi bị buộc thôi việc do tham nhũng, tham ô hoặc vi phạm đạo đức nghề nghiệp.",
+        "3": "Sai vì sau 12 tháng người bị buộc thôi việc vì lý do khác vẫn được dự tuyển lại (và kể cả 3 nhóm kia chỉ cấm dự tuyển vị trí liên quan nhiệm vụ đã đảm nhiệm)."
       },
-      memoryTip: "Điều 22 K1c NĐ 234: Buộc thôi việc -> Sau 12 tháng được thi tuyển lại, TRỪ 3 lỗi (Tham nhũng / Tham ô / Vi phạm đạo đức nghề nghiệp) bị cấm thi vào vị trí liên quan nhiệm vụ cũ!"
+      "memoryTip": "Điều 22 K1c NĐ 234: Buộc thôi việc -> Sau 12 tháng được thi tuyển lại, TRỪ 3 lỗi (Tham nhũng / Tham ô / Vi phạm đạo đức nghề nghiệp) bị cấm thi vào vị trí liên quan nhiệm vụ cũ!"
     },
     {
-      id: "V1A-166",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 và Khoản 3 Điều 22 Nghị định số 234/2026/NĐ-CP, khi quyết định xử lý kỷ luật viên chức đã được cơ quan có thẩm quyền hoặc Tòa án kết luận là OAN, SAI thì thời hạn công bố công khai tại đơn vị là bao lâu và xử lý bố trí công tác thế nào nếu vị trí cũ đã có người thay thế?",
-      options: [
+      "id": "V1A-146",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 2 và Khoản 3 Điều 22 Nghị định số 234/2026/NĐ-CP, khi quyết định xử lý kỷ luật viên chức đã được cơ quan có thẩm quyền hoặc Tòa án kết luận là OAN, SAI thì thời hạn công bố công khai tại đơn vị là bao lâu và xử lý bố trí công tác thế nào nếu vị trí cũ đã có người thay thế?",
+      "options": [
         "Chậm nhất 10 ngày làm việc từ ngày có kết luận hoặc QĐ Tòa án có hiệu lực phải công bố công khai tại đơn vị; nếu vị trí cũ đã có người thay thế thì người đứng đầu bố trí vị trí công tác, chức vụ quản lý phù hợp bảo đảm quyền lợi.",
         "Chậm nhất 05 ngày làm việc kể từ ngày có kết luận phải công bố công khai toàn đơn vị; trường hợp vị trí công tác cũ đã bố trí người khác thay thế thì đơn vị chỉ thực hiện bồi thường bằng tiền rồi giải quyết cho viên chức nghỉ thôi việc.",
-        "Chậm nhất 15 ngày kể từ ngày nhận văn bản kết luận oan sai phải tổ chức công bố công khai tại đơn vị; bắt buộc phải ra quyết định cách chức người mới được bổ nhiệm để hoàn trả lại đúng chiếc ghế quản lý cũ cho viên chức bị oan.",
-        "Chỉ cần công bố kết luận oan sai trong phạm vi cuộc họp tập thể lãnh đạo mở rộng mà không phải công bố công khai trước toàn thể đơn vị; thời hạn thực hiện thủ tục phục hồi chức vụ là 30 ngày kể từ ngày nhận bản án của Tòa án."
+        "Chỉ cần công bố kết luận oan sai trong phạm vi cuộc họp tập thể lãnh đạo mở rộng mà không phải công bố công khai trước toàn thể đơn vị; thời hạn thực hiện thủ tục phục hồi chức vụ là 30 ngày kể từ ngày nhận bản án của Tòa án.",
+        "Chậm nhất 15 ngày kể từ ngày nhận văn bản kết luận oan sai phải tổ chức công bố công khai tại đơn vị; bắt buộc phải ra quyết định cách chức người mới được bổ nhiệm để hoàn trả lại đúng chiếc ghế quản lý cũ cho viên chức bị oan."
       ],
-      answer: 0,
-      citation: "Khoản 2 và Khoản 3 Điều 22 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Khoản 2 Điều 22: chậm nhất 10 NGÀY LÀM VIỆC kể từ ngày có văn bản kết luận của CQCTQ hoặc ngày quyết định của Tòa án có hiệu lực, người đứng đầu ĐVSNCL quản lý viên chức công bố công khai tại đơn vị nơi viên chức công tác. Khoản 3 Điều 22: nếu bị cách chức/buộc thôi việc oan sai mà vị trí cũ đã bố trí người khác thay thế thì người đứng đầu có trách nhiệm bố trí vào vị trí công tác, chức vụ quản lý phù hợp, bảo đảm quyền lợi hợp pháp của viên chức.",
-      distractorMap: {
-        1: "Sai mốc thời gian (10 ngày làm việc) và sai cơ chế phục hồi (phải bố trí vị trí/chức vụ phù hợp chứ không cho thôi việc).",
-        2: "Sai mốc thời gian (10 ngày làm việc, không phải 15 ngày) và không buộc cách chức người đang thay thế mà bố trí vị trí/chức vụ quản lý phù hợp.",
-        3: "Sai vì phải công bố công khai tại đơn vị trong chậm nhất 10 ngày làm việc, không phải họp kín trong 30 ngày."
+      "answer": 0,
+      "citation": "Khoản 2 và Khoản 3 Điều 22 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 2 Điều 22: chậm nhất 10 NGÀY LÀM VIỆC kể từ ngày có văn bản kết luận của CQCTQ hoặc ngày quyết định của Tòa án có hiệu lực, người đứng đầu ĐVSNCL quản lý viên chức công bố công khai tại đơn vị nơi viên chức công tác. Khoản 3 Điều 22: nếu bị cách chức/buộc thôi việc oan sai mà vị trí cũ đã bố trí người khác thay thế thì người đứng đầu có trách nhiệm bố trí vào vị trí công tác, chức vụ quản lý phù hợp, bảo đảm quyền lợi hợp pháp của viên chức.",
+      "distractorMap": {
+        "1": "Sai mốc thời gian (10 ngày làm việc) và sai cơ chế phục hồi (phải bố trí vị trí/chức vụ phù hợp chứ không cho thôi việc).",
+        "2": "Sai vì phải công bố công khai tại đơn vị trong chậm nhất 10 ngày làm việc, không phải họp kín trong 30 ngày.",
+        "3": "Sai mốc thời gian (10 ngày làm việc, không phải 15 ngày) và không buộc cách chức người đang thay thế mà bố trí vị trí/chức vụ quản lý phù hợp."
       },
-      memoryTip: "Kỷ luật oan sai (Điều 22 K2–K3 NĐ 234): Chậm nhất 10 NGÀY LÀM VIỆC công bố công khai tại đơn vị + vị trí cũ có người thay thì bố trí vị trí/chức vụ quản lý phù hợp!"
+      "memoryTip": "Kỷ luật oan sai (Điều 22 K2–K3 NĐ 234): Chậm nhất 10 NGÀY LÀM VIỆC công bố công khai tại đơn vị + vị trí cũ có người thay thì bố trí vị trí/chức vụ quản lý phù hợp!"
     },
     {
-      id: "V1A-167",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: ["DOC01"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về các trường hợp chưa xem xét kỷ luật, kỷ luật người đã nghỉ hưu và điều khoản chuyển tiếp theo Điều 3, Điều 19 và Điều 24 Nghị định số 234/2026/NĐ-CP:\n(I) Viên chức nữ đang nuôi con dưới 12 tháng tuổi thuộc diện chưa xem xét xử lý kỷ luật, NHƯNG nếu chính viên chức nữ đó có văn bản đề nghị xem xét xử lý kỷ luật thì cơ quan vẫn tiến hành xem xét xử lý kỷ luật.\n(II) Đối với viên chức đã nghỉ hưu bị xử lý kỷ luật xóa tư cách chức vụ, chức danh thì cấp có thẩm quyền bổ nhiệm giữ chức vụ, chức danh CAO NHẤT ra quyết định xử lý kỷ luật.\n(III) Đối với hành vi vi phạm xảy ra TRƯỚC ngày 01/7/2026 nhưng việc xem xét, xử lý diễn ra SAU ngày 01/7/2026 thì luôn áp dụng cứng Nghị định số 234/2026/NĐ-CP kể cả khi quy định cũ tại thời điểm vi phạm có lợi hơn cho viên chức.\n(IV) Đối với hành vi vi phạm đang trong quá trình xem xét, xử lý trước ngày 01/7/2026 thì tiếp tục áp dụng Nghị định số 112/2020/NĐ-CP (đã sửa đổi, bổ sung tại Nghị định số 71/2023/NĐ-CP).\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I) và (III).",
-        "(I), (II) và (IV).",
-        "(II), (III) và (IV).",
-        "(I), (II), (III) và (IV)."
-      ],
-      answer: 1,
-      citation: "Khoản 2 Điều 3, Khoản 1 Điều 19 và Khoản 1 Điều 24 Nghị định số 234/2026/NĐ-CP",
-      explanation: "(I) Đúng theo K2 Điều 3 (có ngoại lệ 'trừ trường hợp người có hành vi vi phạm có văn bản đề nghị xem xét xử lý kỷ luật'); (II) Đúng theo K1 Điều 19; (III) Sai vì K1 Điều 24 bảo đảm nguyên tắc nhân đạo có lợi cho người vi phạm: 'áp dụng quy định của Nghị định này, TRỪ TRƯỜNG HỢP quy định pháp luật ở thời điểm xảy ra hành vi vi phạm có lợi cho viên chức'!; (IV) Đúng theo câu 1 K1 Điều 24.",
-      distractorMap: {
-        0: "Sai vì nhận định (III) trái trực tiếp với quy tắc ưu tiên quy định có lợi cho viên chức tại Khoản 1 Điều 24.",
-        2: "Sai vì chứa nhận định (III) sai và bỏ sót nhận định (I).",
-        3: "Sai vì nhận định (III) bỏ qua vế ngoại lệ 'trừ trường hợp quy định pháp luật ở thời điểm xảy ra hành vi vi phạm có lợi cho viên chức'."
-      },
-      memoryTip: "3 chi tiết sắc như dao NĐ 234: (1) Nuôi con <12 tháng có đơn tự đề nghị -> VẪN XLKL (K2 Đ3); (2) Nghỉ hưu xóa tư cách -> Cấp bổ nhiệm CAO NHẤT ra QĐ (K1 Đ19); (3) Lỗi cũ xử sau 01/7/2026 -> áp NĐ 234 TRỪ KHI luật cũ có lợi hơn (K1 Đ24)!"
-    },
-    {
-      id: "V1A-168",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 3 và Khoản 4 Điều 4 Nghị định số 234/2026/NĐ-CP, tình tiết nào sau đây KHÔNG phải là tình tiết TĂNG NẶNG mà thực chất là tình tiết GIẢM NHẸ mức kỷ luật?",
-      options: [
-        "Lợi dụng tình trạng khẩn cấp, thiên tai, hỏa hoạn, dịch bệnh thực hiện chính sách an sinh xã hội và quốc phòng, an ninh để trục lợi.",
-        "Đối phó, quanh co, cản trở quá trình kiểm tra, giám sát, thanh tra; bao che người vi phạm; đe dọa, trù dập người tố cáo, người làm chứng.",
-        "Đã được cơ quan, tổ chức, đơn vị yêu cầu kiểm điểm nhưng không thực hiện, không sửa chữa khuyết điểm, vi phạm hoặc không tự giác nộp lại tiền, tài sản do vi phạm mà có.",
-        "Chủ động, kịp thời báo cáo vi phạm, tự giác nhận trách nhiệm cá nhân, tự nhận hình thức kỷ luật tương xứng trước và trong quá trình kiểm tra, giám sát."
-      ],
-      answer: 3,
-      citation: "Khoản 3 và Điểm a Khoản 4 Điều 4 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Điểm a Khoản 4 Điều 4 quy định đây là tình tiết GIẢM NHẸ mức kỷ luật (cùng với Điểm b chủ động cung cấp thông tin trung thực về người cùng vi phạm và Điểm c chủ động chấm dứt vi phạm, ngăn chặn, tự giác nộp tài sản tham nhũng, bồi thường, khắc phục hậu quả). Ba phương án còn lại là các tình tiết TĂNG NẶNG tại Khoản 3 Điều 4.",
-      distractorMap: {
-        0: "Thuộc Điểm d Khoản 3 Điều 4 — là tình tiết tăng nặng mức kỷ luật.",
-        1: "Thuộc Điểm b Khoản 3 Điều 4 — là tình tiết tăng nặng mức kỷ luật.",
-        2: "Thuộc Điểm a Khoản 3 Điều 4 — là tình tiết tăng nặng mức kỷ luật."
-      },
-      memoryTip: "Điều 4 K3 vs K4 NĐ 234: Tăng nặng = Không sửa chữa / Quanh co trù dập / Chủ mưu giả chứng cứ / Lợi dụng thiên tai dịch bệnh; Giảm nhẹ = Chủ động báo cáo tự nhận / Khai báo đồng phạm / Khắc phục bồi thường!"
-    },
-    {
-      id: "V1A-169",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 Điều 10 và Khoản 2 Điều 11 Nghị định số 234/2026/NĐ-CP, cùng là 'hành vi vi phạm lần đầu, gây hậu quả RẤT NGHIÊM TRỌNG thuộc Điều 8 hoặc Khoản 3 Điều 9', yếu tố phân ranh giới giữa áp dụng hình thức CÁCH CHỨC (đối với viên chức quản lý) và BUỘC THÔI VIỆC là gì?",
-      options: [
-        "Căn cứ định lượng thiệt hại vật chất thực tế: nếu tổng giá trị thiệt hại gây ra cho cơ quan, tổ chức dưới 500 triệu đồng thì áp dụng Cách chức; nếu từ 500 triệu đồng trở lên thì áp dụng hình thức Buộc thôi việc.",
-        "Căn cứ nhóm hành vi dẫn chiếu: nếu hành vi vi phạm thuộc phạm vi các trường hợp liệt kê tại Điều 8 thì áp dụng Cách chức; nếu hành vi vi phạm thuộc phạm vi Khoản 3 Điều 9 thì bắt buộc áp dụng Buộc thôi việc.",
+      "id": "V1A-147",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 2 Điều 10 và Khoản 2 Điều 11 Nghị định số 234/2026/NĐ-CP, cùng là 'hành vi vi phạm lần đầu, gây hậu quả RẤT NGHIÊM TRỌNG thuộc Điều 8 hoặc Khoản 3 Điều 9', yếu tố phân ranh giới giữa áp dụng hình thức CÁCH CHỨC (đối với viên chức quản lý) và BUỘC THÔI VIỆC là gì?",
+      "options": [
         "Có thái độ tiếp thu, sửa chữa, chủ động khắc phục hậu quả và có tình tiết giảm nhẹ (K4 Đ4) thì áp dụng Cách chức (VC quản lý); không tiếp thu, không khắc phục và có tình tiết tăng nặng (K3 Đ4) thì Buộc thôi việc.",
-        "Viên chức giữ chức vụ quản lý khi vi phạm kỷ luật lần đầu dù gây hậu quả rất nghiêm trọng vẫn luôn chỉ bị áp dụng hình thức Cách chức, pháp luật không cho phép áp dụng thẳng Buộc thôi việc ngay từ lần đầu."
+        "Căn cứ nhóm hành vi dẫn chiếu: nếu hành vi vi phạm thuộc phạm vi các trường hợp liệt kê tại Điều 8 thì áp dụng Cách chức; nếu hành vi vi phạm thuộc phạm vi Khoản 3 Điều 9 thì bắt buộc áp dụng Buộc thôi việc.",
+        "Viên chức giữ chức vụ quản lý khi vi phạm kỷ luật lần đầu dù gây hậu quả rất nghiêm trọng vẫn luôn chỉ bị áp dụng hình thức Cách chức, pháp luật không cho phép áp dụng thẳng Buộc thôi việc ngay từ lần đầu.",
+        "Căn cứ định lượng thiệt hại vật chất thực tế: nếu tổng giá trị thiệt hại gây ra cho cơ quan, tổ chức dưới 500 triệu đồng thì áp dụng Cách chức; nếu từ 500 triệu đồng trở lên thì áp dụng hình thức Buộc thôi việc."
       ],
-      answer: 2,
-      citation: "Khoản 2 Điều 10 và Khoản 2 Điều 11 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Đối chiếu cực kỳ sắc sảo giữa K2 Điều 10 và K2 Điều 11: Cả hai đều xuất phát từ 'vi phạm lần đầu, gây hậu quả rất nghiêm trọng thuộc Điều 8 hoặc Khoản 3 Điều 9', nhưng ranh giới chia đôi là THÁI ĐỘ KHẮC PHỤC + TÌNH TIẾT GIẢM NHẸ/TĂNG NẶNG: có tiếp thu, sửa chữa, chủ động khắc phục + có tình tiết giảm nhẹ K4 Điều 4 -> Cách chức (chưa đến mức buộc thôi việc); không tiếp thu, không khắc phục + có tình tiết tăng nặng K3 Điều 4 -> Buộc thôi việc!",
-      distractorMap: {
-        0: "Sai vì Điều 10 và Điều 11 không lấy ngưỡng tiền 500 triệu đồng để phân định Cách chức hay Buộc thôi việc.",
-        1: "Sai vì cả Điều 10 K2 lẫn Điều 11 K2 đều dẫn chiếu giống nhau tới 'Điều 8 hoặc Khoản 3 Điều 9'.",
-        3: "Sai vì Khoản 2 Điều 11 áp dụng Buộc thôi việc cho cả viên chức quản lý nếu không tiếp thu, khắc phục và có tình tiết tăng nặng."
+      "answer": 0,
+      "citation": "Khoản 2 Điều 10 và Khoản 2 Điều 11 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Đối chiếu cực kỳ sắc sảo giữa K2 Điều 10 và K2 Điều 11: Cả hai đều xuất phát từ 'vi phạm lần đầu, gây hậu quả rất nghiêm trọng thuộc Điều 8 hoặc Khoản 3 Điều 9', nhưng ranh giới chia đôi là THÁI ĐỘ KHẮC PHỤC + TÌNH TIẾT GIẢM NHẸ/TĂNG NẶNG: có tiếp thu, sửa chữa, chủ động khắc phục + có tình tiết giảm nhẹ K4 Điều 4 -> Cách chức (chưa đến mức buộc thôi việc); không tiếp thu, không khắc phục + có tình tiết tăng nặng K3 Điều 4 -> Buộc thôi việc!",
+      "distractorMap": {
+        "1": "Sai vì cả Điều 10 K2 lẫn Điều 11 K2 đều dẫn chiếu giống nhau tới 'Điều 8 hoặc Khoản 3 Điều 9'.",
+        "2": "Sai vì Khoản 2 Điều 11 áp dụng Buộc thôi việc cho cả viên chức quản lý nếu không tiếp thu, khắc phục và có tình tiết tăng nặng.",
+        "3": "Sai vì Điều 10 và Điều 11 không lấy ngưỡng tiền 500 triệu đồng để phân định Cách chức hay Buộc thôi việc."
       },
-      memoryTip: "Ranh giới lần đầu hậu quả RẤT NGHIÊM TRỌNG (Đ10 K2 vs Đ11 K2 NĐ 234): Tiếp thu + Khắc phục + Giảm nhẹ (K4 Đ4) -> Cách chức; Không tiếp thu + Không khắc phục + Tăng nặng (K3 Đ4) -> Buộc thôi việc!"
+      "memoryTip": "Ranh giới lần đầu hậu quả RẤT NGHIÊM TRỌNG (Đ10 K2 vs Đ11 K2 NĐ 234): Tiếp thu + Khắc phục + Giảm nhẹ (K4 Đ4) -> Cách chức; Không tiếp thu + Không khắc phục + Tăng nặng (K3 Đ4) -> Buộc thôi việc!"
     },
     {
-      id: "V1A-170",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về hậu quả vi phạm, tái phạm và thẩm quyền xử lý kỷ luật theo Điều 2, Điều 6, Điều 11 và Điều 21 Nghị định số 234/2026/NĐ-CP:\n(I) Khoản 2 Điều 6 Nghị định 234/2026 phân chia mức độ hậu quả của hành vi vi phạm thành 03 mức: ít nghiêm trọng, nghiêm trọng và rất nghiêm trọng (không có mức 'đặc biệt nghiêm trọng').\n(II) Viên chức bị xử lý kỷ luật lần đầu mà trong thời hạn 12 tháng kể từ ngày quyết định xử lý kỷ luật có hiệu lực tiếp tục vi phạm ĐÚNG hành vi đã bị kỷ luật thì bị coi là tái phạm.\n(III) Trường hợp Hội đồng kỷ luật đã có văn bản kiến nghị về xử lý kỷ luật nhưng cấp có thẩm quyền chưa ra quyết định mà phát hiện thêm tình tiết mới hoặc hành vi vi phạm khác thì Hội đồng kỷ luật xem xét kiến nghị lại hình thức kỷ luật.\n(IV) Viên chức bị xử lý kỷ luật buộc thôi việc vừa bị mất chế độ thôi việc, vừa bị hủy bỏ toàn bộ thời gian đã đóng bảo hiểm xã hội và không được hưởng bảo hiểm thất nghiệp.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 03 nhận định đúng.",
+      "id": "V1A-148",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về hậu quả vi phạm, tái phạm và thẩm quyền xử lý kỷ luật theo Điều 2, Điều 6, Điều 11 và Điều 21 Nghị định số 234/2026/NĐ-CP:\n(I) Khoản 2 Điều 6 Nghị định 234/2026 phân chia mức độ hậu quả của hành vi vi phạm thành 03 mức: ít nghiêm trọng, nghiêm trọng và rất nghiêm trọng (không có mức 'đặc biệt nghiêm trọng').\n(II) Viên chức bị xử lý kỷ luật lần đầu mà trong thời hạn 12 tháng kể từ ngày quyết định xử lý kỷ luật có hiệu lực tiếp tục vi phạm ĐÚNG hành vi đã bị kỷ luật thì bị coi là tái phạm.\n(III) Trường hợp Hội đồng kỷ luật đã có văn bản kiến nghị về xử lý kỷ luật nhưng cấp có thẩm quyền chưa ra quyết định mà phát hiện thêm tình tiết mới hoặc hành vi vi phạm khác thì Hội đồng kỷ luật xem xét kiến nghị lại hình thức kỷ luật.\n(IV) Viên chức bị xử lý kỷ luật buộc thôi việc vừa bị mất chế độ thôi việc, vừa bị hủy bỏ toàn bộ thời gian đã đóng bảo hiểm xã hội và không được hưởng bảo hiểm thất nghiệp.\nCó bao nhiêu nhận định ĐÚNG?",
+      "options": [
         "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
+        "Cả 04 nhận định đều đúng.",
+        "Có 03 nhận định đúng.",
+        "Có 02 nhận định đúng."
       ],
-      answer: 0,
-      citation: "Khoản 8 Điều 2, Khoản 2 Điều 6, Khoản 2 Điều 21 và Điểm a Khoản 1 Điều 22 Nghị định số 234/2026/NĐ-CP",
-      explanation: "(I) Đúng (Điều 6 K2 chỉ có 3 mức: ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng — đã bỏ mức 'đặc biệt nghiêm trọng' của NĐ 112/2020 cũ!); (II) Đúng theo K8 Điều 2; (III) Đúng theo K2 Điều 21; (IV) Sai vì Điểm a K1 Điều 22 khẳng định viên chức bị buộc thôi việc không hưởng chế độ thôi việc NHƯNG VẪN 'được cơ quan bảo hiểm xã hội xác nhận thời gian làm việc đã đóng BHXH để thực hiện chế độ bảo hiểm xã hội, bảo hiểm thất nghiệp theo quy định của pháp luật'!",
-      distractorMap: {
-        1: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
-        2: "Sai vì bỏ sót một trong ba quy định chính xác tại Điều 2, Điều 6 và Điều 21.",
-        3: "Sai vì nhận định (IV) trái trực tiếp với Điểm a Khoản 1 Điều 22 về quyền bảo lưu BHXH và BHTN."
+      "answer": 2,
+      "citation": "Khoản 8 Điều 2, Khoản 2 Điều 6, Khoản 2 Điều 21 và Điểm a Khoản 1 Điều 22 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "(I) Đúng (Điều 6 K2 chỉ có 3 mức: ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng — đã bỏ mức 'đặc biệt nghiêm trọng' của NĐ 112/2020 cũ!); (II) Đúng theo K8 Điều 2; (III) Đúng theo K2 Điều 21; (IV) Sai vì Điểm a K1 Điều 22 khẳng định viên chức bị buộc thôi việc không hưởng chế độ thôi việc NHƯNG VẪN 'được cơ quan bảo hiểm xã hội xác nhận thời gian làm việc đã đóng BHXH để thực hiện chế độ bảo hiểm xã hội, bảo hiểm thất nghiệp theo quy định của pháp luật'!",
+      "distractorMap": {
+        "0": "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
+        "1": "Sai vì nhận định (IV) trái trực tiếp với Điểm a Khoản 1 Điều 22 về quyền bảo lưu BHXH và BHTN.",
+        "3": "Sai vì bỏ sót một trong ba quy định chính xác tại Điều 2, Điều 6 và Điều 21."
       },
-      memoryTip: "NĐ 234/2026: Chỉ có 3 mức hậu quả (bỏ 'đặc biệt nghiêm trọng'); Buộc thôi việc -> mất trợ cấp thôi việc NHƯNG vẫn xác nhận BHXH và hưởng BHTN!"
+      "memoryTip": "NĐ 234/2026: Chỉ có 3 mức hậu quả (bỏ 'đặc biệt nghiêm trọng'); Buộc thôi việc -> mất trợ cấp thôi việc NHƯNG vẫn xác nhận BHXH và hưởng BHTN!"
     },
     {
-      id: "V1A-171",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 4 Điều 22 Nghị định số 234/2026/NĐ-CP, khi cơ quan có thẩm quyền giải quyết khiếu nại, tố cáo kết luận việc xử lý kỷ luật viên chức tiến hành KHÔNG đúng quy định về áp dụng hình thức kỷ luật, trình tự, thủ tục và thẩm quyền thì phải xử lý theo quy trình nào?",
-      options: [
-        "Cấp có thẩm quyền đã ký quyết định kỷ luật phải ra quyết định hủy bỏ quyết định xử lý kỷ luật; đồng thời cấp có thẩm quyền xử lý kỷ luật tiến hành xem xét xử lý kỷ luật lại đúng quy định.",
+      "id": "V1A-149",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 4 Điều 22 Nghị định số 234/2026/NĐ-CP, khi cơ quan có thẩm quyền giải quyết khiếu nại, tố cáo kết luận việc xử lý kỷ luật viên chức tiến hành KHÔNG đúng quy định về áp dụng hình thức kỷ luật, trình tự, thủ tục và thẩm quyền thì phải xử lý theo quy trình nào?",
+      "options": [
         "Cấp đã ký quyết định ra quyết định hủy bỏ quyết định kỷ luật cũ và viên chức vi phạm đương nhiên được miễn hoàn toàn trách nhiệm kỷ luật do cơ quan đã để xảy ra sai sót tố tụng.",
         "Cơ quan có thẩm quyền giải quyết khiếu nại, tố cáo tự mình ban hành quyết định sửa đổi trực tiếp hình thức kỷ luật trên quyết định cũ mà không cần cấp ban hành ra quyết định hủy bỏ.",
-        "Giữ nguyên hiệu lực quyết định kỷ luật đã ban hành nếu nội dung hành vi vi phạm của viên chức là có thật, chỉ ban hành văn bản phê bình rút kinh nghiệm đối với Hội đồng kỷ luật."
+        "Giữ nguyên hiệu lực quyết định kỷ luật đã ban hành nếu nội dung hành vi vi phạm của viên chức là có thật, chỉ ban hành văn bản phê bình rút kinh nghiệm đối với Hội đồng kỷ luật.",
+        "Cấp có thẩm quyền đã ký quyết định kỷ luật phải ra quyết định hủy bỏ quyết định xử lý kỷ luật; đồng thời cấp có thẩm quyền xử lý kỷ luật tiến hành xem xét xử lý kỷ luật lại đúng quy định."
       ],
-      answer: 0,
-      citation: "Khoản 4 Điều 22 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Khoản 4 Điều 22 xử lý dứt khoát lỗi tố tụng/thẩm quyền/hình thức: (1) Cấp có thẩm quyền đã ký quyết định kỷ luật phải ra quyết định HỦY BỎ quyết định xử lý kỷ luật; đồng thời (2) cấp có thẩm quyền xử lý kỷ luật phải tiến hành xem xét xử lý kỷ luật lại theo đúng quy định của Nghị định 234/2026 (và thời gian khiếu nại cho đến khi ra QĐ thay thế không tính vào thời hiệu theo Điểm c K6 Điều 5!).",
-      distractorMap: {
-        1: "Sai vì sai sót thủ tục không đương nhiên xóa bỏ hành vi vi phạm; cấp thẩm quyền phải xem xét xử lý lại đúng quy định.",
-        2: "Sai vì chính cấp đã ký quyết định kỷ luật phải ra quyết định hủy bỏ rồi tiến hành xem xét lại đúng quy định.",
-        3: "Sai vì không được giữ nguyên quyết định kỷ luật sai trình tự, thẩm quyền hoặc hình thức."
+      "answer": 3,
+      "citation": "Khoản 4 Điều 22 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 4 Điều 22 xử lý dứt khoát lỗi tố tụng/thẩm quyền/hình thức: (1) Cấp có thẩm quyền đã ký quyết định kỷ luật phải ra quyết định HỦY BỎ quyết định xử lý kỷ luật; đồng thời (2) cấp có thẩm quyền xử lý kỷ luật phải tiến hành xem xét xử lý kỷ luật lại theo đúng quy định của Nghị định 234/2026 (và thời gian khiếu nại cho đến khi ra QĐ thay thế không tính vào thời hiệu theo Điểm c K6 Điều 5!).",
+      "distractorMap": {
+        "0": "Sai vì sai sót thủ tục không đương nhiên xóa bỏ hành vi vi phạm; cấp thẩm quyền phải xem xét xử lý lại đúng quy định.",
+        "1": "Sai vì chính cấp đã ký quyết định kỷ luật phải ra quyết định hủy bỏ rồi tiến hành xem xét lại đúng quy định.",
+        "2": "Sai vì không được giữ nguyên quyết định kỷ luật sai trình tự, thẩm quyền hoặc hình thức."
       },
-      memoryTip: "Điều 22 K4 NĐ 234: Sai thủ tục/thẩm quyền/mức KL -> Cấp đã ký ra QĐ HỦY BỎ + tiến hành xử lý lại đúng quy định (thời gian khiếu nại không tính thời hiệu theo Đ5 K6c)!"
+      "memoryTip": "Điều 22 K4 NĐ 234: Sai thủ tục/thẩm quyền/mức KL -> Cấp đã ký ra QĐ HỦY BỎ + tiến hành xử lý lại đúng quy định (thời gian khiếu nại không tính thời hiệu theo Đ5 K6c)!"
     },
     {
-      id: "V1A-172",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "luat-cu-moi",
-      question: "Theo Điều 25 Nghị định số 234/2026/NĐ-CP, mối quan hệ hiệu lực giữa Nghị định số 234/2026/NĐ-CP với các Nghị định số 112/2020/NĐ-CP, số 71/2023/NĐ-CP và số 172/2025/NĐ-CP được quy định chính xác như thế nào?",
-      options: [
-        "Nghị định 234/2026 có hiệu lực từ 01/7/2026 nhằm hợp nhất quy định xử lý kỷ luật chung cho cả ba đối tượng là cán bộ, công chức hành chính và viên chức sự nghiệp công lập.",
-        "Nghị định 234/2026 có hiệu lực ngay từ ngày ký 26/6/2026 và bãi bỏ hoàn toàn cả Nghị định số 112/2020/NĐ-CP lẫn Nghị định số 172/2025/NĐ-CP về xử lý kỷ luật cán bộ, công chức.",
-        "Nghị định 234/2026 chỉ có tính chất sửa đổi, bổ sung một số điều của Nghị định số 112/2020/NĐ-CP và NĐ 71/2023 nên các nghị định này tiếp tục có hiệu lực thi hành song song.",
-        "Nghị định 234/2026 có hiệu lực từ 01/7/2026; Nghị định 112/2020 (đã sửa đổi bởi NĐ 71/2023 và bãi bỏ một phần bởi NĐ 172/2025 về kỷ luật CBCC) hết hiệu lực thi hành từ 01/7/2026."
-      ],
-      answer: 3,
-      citation: "Điều 25 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Điều 25 NĐ 234/2026 ghi rõ bức tranh lập pháp tách đôi công chức – viên chức: NĐ 172/2025/NĐ-CP (30/6/2025) đã tách riêng kỷ luật cán bộ, công chức và bãi bỏ phần tương ứng của NĐ 112/2020; nay NĐ 234/2026/NĐ-CP có hiệu lực từ 01/7/2026 điều chỉnh riêng kỷ luật VIÊN CHỨC và làm hết hiệu lực phần còn lại của NĐ 112/2020 (đã sửa tại NĐ 71/2023)!",
-      distractorMap: {
-        0: "Sai vì NĐ 234/2026 chỉ quy định về xử lý kỷ luật VIÊN CHỨC (cán bộ, công chức thuộc NĐ 172/2025/NĐ-CP).",
-        1: "Sai ngày hiệu lực (01/7/2026 chứ không phải ngày ký 26/6/2026) và NĐ 234 không bãi bỏ NĐ 172/2025 (vốn điều chỉnh kỷ luật cán bộ, công chức).",
-        2: "Sai vì NĐ 234/2026 thay thế hoàn toàn làm hết hiệu lực NĐ 112/2020 kể từ 01/7/2026."
-      },
-      memoryTip: "Tách luật rõ ràng: Kỷ luật CBCC = NĐ 172/2025; Kỷ luật Viên chức = NĐ 234/2026 (HL 01/7/2026 -> chấm dứt hẳn NĐ 112/2020 & NĐ 71/2023)!"
-    },
-    {
-      id: "V1A-173",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 11 Điều 2 Nghị định số 234/2026/NĐ-CP về các mối quan hệ thân thích KHÔNG được cử làm thành viên Hội đồng kỷ luật hoặc người chủ trì cuộc họp kiểm điểm, trường hợp nào sau đây KHÔNG nằm trong danh sách cấm tuyệt đối tại Khoản 11 Điều 2?",
-      options: [
-        "Người có quyền, nghĩa vụ liên quan trực tiếp đến hành vi vi phạm hoặc có liên quan trong cùng vụ việc đang bị cơ quan, đơn vị có thẩm quyền xem xét xử lý kỷ luật.",
-        "Cô, dì, chú, bác, cậu ruột; anh, chị, em ruột của vợ hoặc chồng; vợ hoặc chồng của anh, chị, em ruột của viên chức đang bị cơ quan có thẩm quyền xem xét xử lý kỷ luật.",
+      "id": "V1A-150",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 11 Điều 2 Nghị định số 234/2026/NĐ-CP về các mối quan hệ thân thích KHÔNG được cử làm thành viên Hội đồng kỷ luật hoặc người chủ trì cuộc họp kiểm điểm, trường hợp nào sau đây KHÔNG nằm trong danh sách cấm tuyệt đối tại Khoản 11 Điều 2?",
+      "options": [
         "Cha đẻ, mẹ đẻ, cha mẹ (vợ hoặc chồng), cha nuôi, mẹ nuôi, con đẻ, con nuôi hợp pháp của viên chức đang bị xem xét xử lý kỷ luật.",
-        "Người cùng quê quán hoặc từng là bạn học đại học cùng khóa với viên chức bị xem xét kỷ luật nhưng không có quan hệ thân thích hay quyền, nghĩa vụ liên quan."
+        "Người cùng quê quán hoặc từng là bạn học đại học cùng khóa với viên chức bị xem xét kỷ luật nhưng không có quan hệ thân thích hay quyền, nghĩa vụ liên quan.",
+        "Cô, dì, chú, bác, cậu ruột; anh, chị, em ruột của vợ hoặc chồng; vợ hoặc chồng của anh, chị, em ruột của viên chức đang bị cơ quan có thẩm quyền xem xét xử lý kỷ luật.",
+        "Người có quyền, nghĩa vụ liên quan trực tiếp đến hành vi vi phạm hoặc có liên quan trong cùng vụ việc đang bị cơ quan, đơn vị có thẩm quyền xem xét xử lý kỷ luật."
       ],
-      answer: 3,
-      citation: "Khoản 11 Điều 2 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Khoản 11 Điều 2 liệt kê rất chi tiết danh sách nhân thân bị cấm (gồm cả cô, dì, chú, bác, cậu ruột; anh, chị, em ruột vợ/chồng; vợ/chồng của anh, chị, em ruột; người có quyền, nghĩa vụ liên quan) nhưng KHÔNG bao gồm 'người cùng quê' hay 'bạn học đại học cùng khóa' không liên quan đến hành vi vi phạm.",
-      distractorMap: {
-        0: "Thuộc nhóm người có quyền, nghĩa vụ liên quan bị cấm trực tiếp tại Khoản 11 Điều 2.",
-        1: "Thuộc nhóm quan hệ họ hàng, thông gia được liệt kê cụ thể tại Khoản 11 Điều 2 (cô, dì, chú, bác, cậu ruột; anh chị em dâu/rể...).",
-        2: "Thuộc nhóm quan hệ nhân thân trực hệ bị cấm tại Khoản 11 Điều 2."
+      "answer": 1,
+      "citation": "Khoản 11 Điều 2 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 11 Điều 2 liệt kê rất chi tiết danh sách nhân thân bị cấm (gồm cả cô, dì, chú, bác, cậu ruột; anh, chị, em ruột vợ/chồng; vợ/chồng của anh, chị, em ruột; người có quyền, nghĩa vụ liên quan) nhưng KHÔNG bao gồm 'người cùng quê' hay 'bạn học đại học cùng khóa' không liên quan đến hành vi vi phạm.",
+      "distractorMap": {
+        "0": "Thuộc nhóm quan hệ nhân thân trực hệ bị cấm tại Khoản 11 Điều 2.",
+        "2": "Thuộc nhóm quan hệ họ hàng, thông gia được liệt kê cụ thể tại Khoản 11 Điều 2 (cô, dì, chú, bác, cậu ruột; anh chị em dâu/rể...).",
+        "3": "Thuộc nhóm người có quyền, nghĩa vụ liên quan bị cấm trực tiếp tại Khoản 11 Điều 2."
       },
-      memoryTip: "Khoản 11 Điều 2 NĐ 234 cấm rất rộng: Vợ/chồng + Cha/mẹ (đẻ, nuôi, vợ/chồng) + Con (đẻ, nuôi) + Anh chị em ruột (và vợ/chồng họ, và của vợ/chồng) + Cô dì chú bác cậu ruột + Người có quyền/nghĩa vụ liên quan!"
+      "memoryTip": "Khoản 11 Điều 2 NĐ 234 cấm rất rộng: Vợ/chồng + Cha/mẹ (đẻ, nuôi, vợ/chồng) + Con (đẻ, nuôi) + Anh chị em ruột (và vợ/chồng họ, và của vợ/chồng) + Cô dì chú bác cậu ruột + Người có quyền/nghĩa vụ liên quan!"
     },
     {
-      id: "V1A-174",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 3 Điều 9 và Điều 11 Nghị định số 234/2026/NĐ-CP, nhận định nào sau đây phản ánh ĐÚNG điều kiện áp dụng kỷ luật CẢNH CÁO ngay từ lần đầu gây hậu quả ít nghiêm trọng đối với viên chức quản lý?",
-      options: [
-        "Viên chức quản lý chỉ bị áp dụng hình thức Cảnh cáo ngay lần đầu khi hành vi vi phạm gây hậu quả nghiêm trọng trở lên, còn mọi trường hợp gây hậu quả ít nghiêm trọng luôn chỉ bị áp dụng hình thức Khiển trách.",
+      "id": "V1A-151",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 3 Điều 9 và Điều 11 Nghị định số 234/2026/NĐ-CP, nhận định nào sau đây phản ánh ĐÚNG điều kiện áp dụng kỷ luật CẢNH CÁO ngay từ lần đầu gây hậu quả ít nghiêm trọng đối với viên chức quản lý?",
+      "options": [
         "Viên chức quản lý không thực hiện đúng trách nhiệm để viên chức thuộc quyền vi phạm pháp luật gây hậu quả nghiêm trọng khi thi hành nhiệm vụ; hoặc không hoàn thành nhiệm vụ quản lý, điều hành không có lý do chính đáng.",
+        "Viên chức quản lý đi làm muộn quá 02 lần trong một tháng hoặc không tuân thủ đúng quy tắc ứng xử nội bộ của cơ quan dù trước đó chưa từng bị cấp trên nhắc nhở bằng văn bản.",
         "Viên chức quản lý có hành vi nghiện ma túy lần đầu đã có xác nhận kết luận của cơ sở y tế có thẩm quyền sẽ bị áp dụng trước hình thức Cảnh cáo để giáo dục trước khi xem xét Buộc thôi việc.",
-        "Viên chức quản lý đi làm muộn quá 02 lần trong một tháng hoặc không tuân thủ đúng quy tắc ứng xử nội bộ của cơ quan dù trước đó chưa từng bị cấp trên nhắc nhở bằng văn bản."
+        "Viên chức quản lý chỉ bị áp dụng hình thức Cảnh cáo ngay lần đầu khi hành vi vi phạm gây hậu quả nghiêm trọng trở lên, còn mọi trường hợp gây hậu quả ít nghiêm trọng luôn chỉ bị áp dụng hình thức Khiển trách."
       ],
-      answer: 1,
-      citation: "Khoản 3 Điều 9 và Khoản 4 Điều 11 Nghị định số 234/2026/NĐ-CP",
-      explanation: "Khoản 3 Điều 9 đặt trách nhiệm người đứng đầu/quản lý cao hơn một nấc: dù mới vi phạm lần đầu và hậu quả ít nghiêm trọng nhưng VẪN BỊ CẢNH CÁO NGAY (không qua khiển trách) trong 02 trường hợp: (a) không thực hiện đúng trách nhiệm để viên chức thuộc quyền vi phạm pháp luật gây hậu quả nghiêm trọng khi thực hiện nhiệm vụ theo VTVL; (b) không hoàn thành nhiệm vụ quản lý, điều hành theo phân công mà không có lý do chính đáng!",
-      distractorMap: {
-        0: "Sai vì Khoản 3 Điều 9 là ngoại lệ nâng thẳng lên Cảnh cáo ngay cả khi hậu quả ít nghiêm trọng đối với viên chức quản lý.",
-        2: "Sai vì nghiện ma túy (có kết luận cơ sở y tế hoặc thông báo CQCTQ) bị áp dụng thẳng hình thức BUỘC THÔI VIỆC tại Khoản 4 Điều 11.",
-        3: "Sai vì vi phạm nội quy, quy tắc ứng xử lần đầu gây hậu quả ít nghiêm trọng (đã nhắc nhở bằng văn bản) chỉ thuộc Điều 8 (Khiển trách)."
+      "answer": 0,
+      "citation": "Khoản 3 Điều 9 và Khoản 4 Điều 11 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 3 Điều 9 đặt trách nhiệm người đứng đầu/quản lý cao hơn một nấc: dù mới vi phạm lần đầu và hậu quả ít nghiêm trọng nhưng VẪN BỊ CẢNH CÁO NGAY (không qua khiển trách) trong 02 trường hợp: (a) không thực hiện đúng trách nhiệm để viên chức thuộc quyền vi phạm pháp luật gây hậu quả nghiêm trọng khi thực hiện nhiệm vụ theo VTVL; (b) không hoàn thành nhiệm vụ quản lý, điều hành theo phân công mà không có lý do chính đáng!",
+      "distractorMap": {
+        "1": "Sai vì vi phạm nội quy, quy tắc ứng xử lần đầu gây hậu quả ít nghiêm trọng (đã nhắc nhở bằng văn bản) chỉ thuộc Điều 8 (Khiển trách).",
+        "2": "Sai vì nghiện ma túy (có kết luận cơ sở y tế hoặc thông báo CQCTQ) bị áp dụng thẳng hình thức BUỘC THÔI VIỆC tại Khoản 4 Điều 11.",
+        "3": "Sai vì Khoản 3 Điều 9 là ngoại lệ nâng thẳng lên Cảnh cáo ngay cả khi hậu quả ít nghiêm trọng đối với viên chức quản lý."
       },
-      memoryTip: "Ngoại lệ sếp bị Cảnh cáo thẳng dù hậu quả ÍT NGHIÊM TRỌNG (Điều 9 K3 NĐ 234): (1) Để lính vi phạm gây hậu quả nghiêm trọng; (2) Không hoàn thành nhiệm vụ quản lý, điều hành không có lý do chính đáng!"
+      "memoryTip": "Ngoại lệ sếp bị Cảnh cáo thẳng dù hậu quả ÍT NGHIÊM TRỌNG (Điều 9 K3 NĐ 234): (1) Để lính vi phạm gây hậu quả nghiêm trọng; (2) Không hoàn thành nhiệm vụ quản lý, điều hành không có lý do chính đáng!"
     },
     {
-      id: "V1A-175",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC06",
-      relatedDocIds: ["DOC01","DOC03"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định liên văn bản về hồ sơ kỷ luật, dữ liệu kỷ luật và quyền của viên chức theo Luật Viên chức số 129/2025/QH15, Nghị định số 234/2026/NĐ-CP và Nghị định số 27/2026/NĐ-CP:\n(I) Quyết định kỷ luật viên chức phải được lưu giữ trong hồ sơ viên chức, cập nhật vào CSDLQG về CBCCVC hoặc CSDL chuyên ngành và hình thức kỷ luật phải ghi vào lý lịch của viên chức.\n(II) Trong Phụ lục Nghị định 27/2026/NĐ-CP (Mục VI.5), dữ liệu về kỷ luật là Dữ liệu chủ (nguồn Bộ Nội vụ) và trách nhiệm cập nhật khi phát sinh thuộc Cơ quan sử dụng cán bộ, công chức, viên chức.\n(III) Viên chức bị xử lý kỷ luật buộc thôi việc có quyền yêu cầu đơn vị sự nghiệp công lập lưu giữ hồ sơ cung cấp bản sao hồ sơ lý lịch và nhận xét quá trình công tác (có xác nhận).\n(IV) Tại cuộc họp kiểm điểm theo Điểm c Khoản 3 Điều 14 Nghị định 234/2026/NĐ-CP, tập thể viên chức tham dự cuộc họp bắt buộc bỏ phiếu kín quyết định hình thức kỷ luật gửi lên Hội đồng kỷ luật.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
+      "id": "V1A-152",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 3 Nghị định số 234/2026/NĐ-CP về các trường hợp chưa xem xét xử lý kỷ luật viên chức, trường hợp nào sau đây quy định đầy đủ điều kiện đối với viên chức NAM giới đang nuôi con dưới 12 tháng tuổi?",
+      "options": [
+        "Viên chức nam giới chỉ được tạm hoãn xem xét xử lý kỷ luật khi có con dưới 06 tháng tuổi và có giấy xác nhận hoàn cảnh khó khăn của Ủy ban nhân dân cấp xã.",
+        "Mọi viên chức nam giới có con dưới 12 tháng tuổi đều đương nhiên thuộc diện chưa xem xét xử lý kỷ luật, không cần bất kỳ điều kiện nào liên quan đến người vợ.",
+        "Nam giới nuôi con dưới 12 tháng tuổi khi vợ chết hoặc vợ không thể nuôi con do bất khả kháng/trở ngại khách quan (trừ khi tự có văn bản đề nghị xem xét).",
+        "Viên chức nam giới không thuộc diện chưa xem xét xử lý kỷ luật trong bất kỳ trường hợp nào vì Khoản 2 Điều 3 chỉ áp dụng riêng cho viên chức nữ giới."
       ],
-      answer: 0,
-      citation: "Đoạn 3 Khoản 9 Điều 2, Điểm c Khoản 3 Điều 14, Điểm b Khoản 1 Điều 22 NĐ 234/2026/NĐ-CP và Phụ lục (Mục VI.5) NĐ 27/2026/NĐ-CP",
-      explanation: "(I) Đúng theo đoạn 3 K9 Điều 2 NĐ 234; (II) Đúng theo Mục VI.5 Phụ lục NĐ 27/2026; (III) Đúng theo Điểm b K1 Điều 22 NĐ 234; (IV) Sai hoàn toàn vì Điểm c K3 Điều 14 NĐ 234 quy định rõ: 'Tại cuộc họp này (họp kiểm điểm) KHÔNG tiến hành biểu quyết, bỏ phiếu' (chỉ Hội đồng kỷ luật mới bỏ phiếu kín!).",
-      distractorMap: {
-        1: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (III).",
-        2: "Sai vì bỏ sót một trong ba quy định chính xác liên kết NĐ 234 và NĐ 27.",
-        3: "Sai vì nhận định (IV) vi phạm nguyên tắc 'tại cuộc họp kiểm điểm không tiến hành biểu quyết, bỏ phiếu' tại Điểm c Khoản 3 Điều 14 NĐ 234."
+      "answer": 2,
+      "citation": "Khoản 2 Điều 3 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 2 Điều 3 quy định rất chi tiết: VC nữ đang mang thai, nghỉ thai sản, đang nuôi con dưới 12 tháng tuổi HOẶC VC nam giới (trong trường hợp vợ chết hoặc vợ không thể nuôi con vì sự kiện bất khả kháng hoặc trở ngại khách quan theo BLDS và PL về tình trạng khẩn cấp) đang nuôi con dưới 12 tháng tuổi -> chưa xem xét XLKL, trừ trường hợp người có hành vi vi phạm có văn bản đề nghị xem xét XLKL.",
+      "distractorMap": {
+        "0": "Sai cả mốc tuổi con (dưới 12 tháng tuổi, không phải 06 tháng) lẫn điều kiện xác nhận hoàn cảnh khó khăn của UBND cấp xã.",
+        "1": "Sai vì VC nam nuôi con dưới 12 tháng tuổi chỉ thuộc diện chưa xem xét XLKL khi vợ chết hoặc vợ không thể nuôi con vì sự kiện bất khả kháng/trở ngại khách quan.",
+        "3": "Sai vì Khoản 2 Điều 3 quy định áp dụng cho cả viên chức nam giới nuôi con dưới 12 tháng tuổi trong trường hợp đặc biệt nêu trên."
       },
-      memoryTip: "Nhớ phân biệt 2 cuộc họp NĐ 234: Họp kiểm điểm -> KHÔNG biểu quyết, KHÔNG bỏ phiếu (Đ14 K3c); Họp HĐKL -> Bỏ phiếu kín theo phương pháp tích phiếu (Đ17 K2g)!"
+      "memoryTip": "Khoản 2 Điều 3 NĐ 234/2026: Nữ (mang thai/nghỉ thai sản/con <12 tháng) HOẶC Nam (vợ chết / bất khả kháng / trở ngại khách quan nuôi con <12 tháng) — TRỪ khi người vi phạm có văn bản tự đề nghị xem xét!"
     },
     {
-      id: "V1A-176",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 10, Khoản 11, Khoản 12 Điều 3 và Điều 25, Điều 26 Nghị định số 30/2020/NĐ-CP, nhận định nào sau đây phân biệt CHÍNH XÁC nhất giữa 'Bản sao y', 'Bản sao lục' và 'Bản trích sao'?",
-      options: [
+      "id": "V1A-153",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 3 Nghị định số 234/2026/NĐ-CP, trường hợp nào sau đây KHÔNG thuộc diện 'chưa xem xét xử lý kỷ luật' đối với viên chức?",
+      "options": [
+        "Viên chức đang trong thời gian điều trị bệnh hiểm nghèo hoặc đang mất khả năng nhận thức; bị ốm nặng đang điều trị nội trú tại bệnh viện có xác nhận của cơ quan y tế có thẩm quyền.",
+        "Viên chức đang bị khởi tố, tạm giữ, tạm giam chờ kết luận của cơ quan có thẩm quyền điều tra, truy tố, xét xử về hành vi vi phạm pháp luật (trừ trường hợp theo quyết định của cấp có thẩm quyền).",
+        "Viên chức thuộc các trường hợp chưa xem xét xử lý kỷ luật theo Nghị quyết của Quốc hội về cơ chế, chính sách đặc thù xử lý vi phạm pháp luật về đất đai trước khi Luật Đất đai năm 2024 có hiệu lực và tháo gỡ dự án tồn đọng, kéo dài.",
+        "Viên chức đang trong thời gian nghỉ phép hằng năm 05 ngày hoặc đang đi công tác ngắn ngày tại địa phương khác theo kế hoạch công tác của đơn vị."
+      ],
+      "answer": 3,
+      "citation": "Điều 3 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Điều 3 NĐ 234/2026 (khác với NĐ 112/2020 cũ!) đã BỎ trường hợp 'đang trong thời gian nghỉ hằng năm, nghỉ theo chế độ, nghỉ việc riêng được sự đồng ý' khỏi diện chưa xem xét xử lý kỷ luật! Hiện Điều 3 chỉ còn 5 khoản: (1) bệnh hiểm nghèo/mất nhận thức/ốm nặng nội trú; (2) mang thai, thai sản, nuôi con <12 tháng; (3) khởi tố, tạm giữ, tạm giam; (4) Nghị quyết đặc thù Quốc hội về đất đai/dự án tồn đọng; (5) trường hợp khác theo PL.",
+      "distractorMap": {
+        "0": "Thuộc diện chưa xem xét XLKL được quy định trực tiếp tại Khoản 1 Điều 3 Nghị định 234/2026/NĐ-CP.",
+        "1": "Thuộc diện chưa xem xét XLKL được quy định trực tiếp tại Khoản 3 Điều 3 Nghị định 234/2026/NĐ-CP.",
+        "2": "Thuộc diện chưa xem xét XLKL được bổ sung trực tiếp tại Khoản 4 Điều 3 Nghị định 234/2026/NĐ-CP."
+      },
+      "memoryTip": "ĐIỂM MỚI ĐÁNG CHÚ Ý Điều 3 NĐ 234/2026: Đã BỎ 'đang nghỉ phép hằng năm/nghỉ việc riêng' khỏi diện chưa xem xét XLKL; THÊM Khoản 4 (Nghị quyết đặc thù của QH về đất đai/dự án tồn đọng)!"
+    },
+    {
+      "id": "V1A-154",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 12 Nghị định số 234/2026/NĐ-CP, thẩm quyền tiến hành xử lý kỷ luật và quyết định hình thức kỷ luật đối với viên chức quản lý và viên chức không giữ chức vụ quản lý được phân định chính xác như thế nào?",
+      "options": [
+        "Đối với mọi viên chức bị Hội đồng kỷ luật đề nghị từ hình thức cảnh cáo trở lên thì thẩm quyền quyết định thuộc Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc Bộ trưởng.",
+        "Đối với viên chức quản lý do tập thể lãnh đạo đơn vị biểu quyết quyết định kỷ luật và tuyệt đối không được phân cấp, ủy quyền cho cơ quan, đơn vị cấp dưới.",
+        "Viên chức quản lý: người đứng đầu cơ quan có thẩm quyền bổ nhiệm (được phân cấp, ủy quyền); không quản lý: người đứng đầu đơn vị sự nghiệp sử dụng (trừ K4 Đ16).",
+        "Người đứng đầu đơn vị sự nghiệp công lập sử dụng viên chức tiến hành xử lý kỷ luật và quyết định hình thức kỷ luật đối với cả viên chức quản lý lẫn không quản lý."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1 và Khoản 2 Điều 12 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Điều 12 phân định rõ: Khoản 1 — đối với VC quản lý: người đứng đầu CQ, TC, ĐV có thẩm quyền bổ nhiệm tiến hành XLKL và quyết định hình thức kỷ luật (được phân cấp, ủy quyền theo quy định PL); Khoản 2 — đối với VC không giữ chức vụ quản lý: người đứng đầu ĐVSNCL sử dụng VC tiến hành XLKL và quyết định hình thức kỷ luật, trừ trường hợp quy định tại K4 Đ16.",
+      "distractorMap": {
+        "0": "Sai vì thẩm quyền không chia theo ngưỡng hình thức cảnh cáo mà chia theo loại đối tượng (VC quản lý / không quản lý / biệt phái).",
+        "1": "Sai vì đoạn 2 Khoản 1 Điều 12 quy định rõ người đứng đầu CQ, TC, ĐV có thẩm quyền XLKL được phân cấp, ủy quyền theo quy định PL.",
+        "3": "Sai vì đối với VC quản lý, thẩm quyền XLKL thuộc người đứng đầu CQ, TC, ĐV có thẩm quyền bổ nhiệm chứ không phải đơn vị sử dụng nếu không có thẩm quyền bổ nhiệm."
+      },
+      "memoryTip": "Điều 12 NĐ 234/2026: VC quản lý = Người đứng đầu CQ có thẩm quyền BỔ NHIỆM (được phân cấp/ủy quyền); VC không quản lý = Người đứng đầu ĐVSNCL SỬ DỤNG VC."
+    },
+    {
+      "id": "V1A-155",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Viên chức V thuộc Trung tâm Công nghệ thông tin (trực thuộc Sở KH&CN tỉnh X) được cử biệt phái sang làm việc 02 năm tại UBND xã Y để hỗ trợ chuyển đổi số cấp xã. Trong thời gian biệt phái, viên chức V có hành vi vi phạm nghiêm trọng đến mức Hội đồng kỷ luật đề xuất áp dụng hình thức kỷ luật BUỘC THÔI VIỆC. Căn cứ Khoản 3 Điều 12 Nghị định số 234/2026/NĐ-CP, thẩm quyền tiến hành xử lý kỷ luật và thẩm quyền ra quyết định buộc thôi việc thuộc về cơ quan nào?",
+      "options": [
+        "Cả UBND xã Y và cơ quan cử biệt phái phải cùng đồng ký quyết định buộc thôi việc liên tịch mới bảo đảm hiệu lực thi hành đối với viên chức biệt phái.",
+        "UBND xã Y tiến hành xử lý, thống nhất hình thức với cơ quan cử biệt phái; riêng quyết định buộc thôi việc do CƠ QUAN CỬ BIỆT PHÁI ban hành theo đề xuất Hội đồng kỷ luật.",
+        "UBND xã Y vừa tiến hành xử lý kỷ luật vừa trực tiếp ký quyết định buộc thôi việc đối với viên chức V rồi gửi bản sao thông báo sau cho Trung tâm Công nghệ thông tin.",
+        "UBND xã Y không có thẩm quyền xem xét kỷ luật mà phải chấm dứt ngay thời hạn biệt phái để chuyển toàn bộ hồ sơ về Sở KH&CN lập Hội đồng kỷ luật từ đầu."
+      ],
+      "answer": 1,
+      "citation": "Khoản 3 Điều 12 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 3 Điều 12 quy định rạch ròi cho viên chức biệt phái: Người đứng đầu CQ, TC, ĐV nơi VC được cử đến biệt phái tiến hành XLKL, thống nhất hình thức kỷ luật với cơ quan cử biệt phái trước khi quyết định. RIÊNG trường hợp kỷ luật bằng hình thức BUỘC THÔI VIỆC thì căn cứ vào đề xuất của Hội đồng kỷ luật, CƠ QUAN CỬ BIỆT PHÁI ra quyết định buộc thôi việc! Hồ sơ, quyết định phải gửi về cơ quan quản lý VC biệt phái.",
+      "distractorMap": {
+        "0": "Sai vì Nghị định quy định rõ cơ quan cử biệt phái ban hành quyết định buộc thôi việc, không có thủ tục đồng ký quyết định liên tịch.",
+        "2": "Sai vì riêng hình thức buộc thôi việc đối với viên chức biệt phái thì nơi nhận biệt phái KHÔNG tự ra quyết định mà do cơ quan cử biệt phái ban hành.",
+        "3": "Sai vì theo Khoản 3 Điều 12, chính người đứng đầu nơi VC được cử đến biệt phái tiến hành xử lý kỷ luật chứ không trả hồ sơ từ đầu."
+      },
+      "memoryTip": "Khoản 3 Điều 12 (VC biệt phái): Nơi NHẬN biệt phái tiến hành XLKL + thống nhất với nơi cử; RIÊNG BUỘC THÔI VIỆC -> CƠ QUAN CỬ BIỆT PHÁI ra quyết định!"
+    },
+    {
+      "id": "V1A-156",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 18 Nghị định số 234/2026/NĐ-CP về Quyết định kỷ luật viên chức, bộ ba mốc thời hạn bắt buộc (gửi kiến nghị của Hội đồng kỷ luật; cấp có thẩm quyền ra quyết định kỷ luật; ra quyết định buộc thôi việc khi có bản án tù không treo/tham nhũng) lần lượt là bao nhiêu?",
+      "options": [
+        "03 ngày làm việc — 07 ngày làm việc — 10 ngày làm việc.",
+        "05 ngày làm việc — 10 ngày làm việc — 30 ngày làm việc.",
+        "07 ngày làm việc — 05 ngày làm việc — 15 ngày làm việc.",
+        "05 ngày làm việc — 05 ngày làm việc — 15 ngày làm việc."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1 và Khoản 2 Điều 18 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Điều 18 NĐ 234/2026 quy định chuẩn 3 mốc thời hạn tính theo 'ngày làm việc': (1) K1a: 05 ngày làm việc kể từ ngày kết thúc cuộc họp, HĐKL gửi kiến nghị bằng văn bản kèm biên bản & hồ sơ; (2) K1b: 05 ngày làm việc kể từ ngày nhận văn bản kiến nghị/biên bản kiểm điểm/văn bản đề xuất, cấp có thẩm quyền ra quyết định kỷ luật hoặc kết luận không vi phạm; (3) K2: 15 ngày làm việc kể từ ngày nhận quyết định, bản án có hiệu lực PL của Tòa án (tù không treo hoặc tội tham nhũng), cấp có thẩm quyền ra quyết định buộc thôi việc.",
+      "distractorMap": {
+        "0": "Sai cả ba mốc: không phải 03 – 07 – 10 ngày làm việc (03 ngày làm việc là gửi báo cáo họp kiểm điểm tại Điều 14).",
+        "1": "Sai mốc thứ hai (05 ngày làm việc, không phải 10) và mốc thứ ba (15 ngày làm việc, không phải 30).",
+        "2": "Sai mốc đầu tiên: Hội đồng kỷ luật có 05 ngày làm việc (không phải 07 ngày làm việc) để gửi văn bản kiến nghị."
+      },
+      "memoryTip": "Bộ 3 mốc Điều 18 NĐ 234/2026: 05 ngày làm việc (HĐKL gửi kiến nghị) -> 05 ngày làm việc (ra QĐ kỷ luật) -> 15 ngày làm việc (ra QĐ buộc thôi việc từ ngày nhận bản án hiệu lực)!"
+    },
+    {
+      "id": "V1A-157",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về các hình thức kỷ luật và quyết định kỷ luật theo Điều 7 và Điều 18 Nghị định số 234/2026/NĐ-CP:\n(I) Các hình thức kỷ luật đối với viên chức gồm: Khiển trách; Cảnh cáo; Cách chức (áp dụng đối với viên chức quản lý); Buộc thôi việc.\n(II) Viên chức bị Tòa án kết án phạt tù mà không được hưởng án treo hoặc bị kết án về tội phạm tham nhũng thì đương nhiên bị buộc thôi việc kể từ ngày bản án, quyết định có hiệu lực pháp luật.\n(III) Trong thời hạn 15 ngày làm việc kể từ ngày nhận được bản án, quyết định có hiệu lực pháp luật của Tòa án thuộc diện trên, cấp có thẩm quyền xử lý ra quyết định buộc thôi việc.\n(IV) Quyết định kỷ luật viên chức không bắt buộc ghi rõ thời điểm có hiệu lực thi hành vì mặc nhiên có hiệu lực sau 15 ngày kể từ ngày ký.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV)."
+      ],
+      "answer": 0,
+      "citation": "Khoản 1, Khoản 3 Điều 7 và Khoản 2, Khoản 3 Điều 18 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 1 Điều 7; (II) đúng theo Khoản 3 Điều 7; (III) đúng theo Khoản 2 Điều 18. (IV) sai vì Khoản 3 Điều 18 bắt buộc: 'Quyết định kỷ luật phải ghi rõ thời điểm có hiệu lực thi hành'.",
+      "distractorMap": {
+        "1": "Sai vì bỏ sót nhận định đúng (I) về 04 hình thức kỷ luật tại Khoản 1 Điều 7 và chọn nhầm (IV).",
+        "2": "Sai vì bỏ sót nhận định đúng (II) tại Khoản 3 Điều 7 và chọn nhầm nhận định sai (IV).",
+        "3": "Sai vì nhận định (IV) trái trực tiếp Khoản 3 Điều 18 (quyết định kỷ luật PHẢI ghi rõ thời điểm có hiệu lực thi hành)."
+      },
+      "memoryTip": "Khoản 3 Điều 18: Quyết định kỷ luật PHẢI ghi rõ thời điểm có hiệu lực thi hành (không có quy tắc mặc nhiên sau 15 ngày)."
+    },
+    {
+      "id": "V1A-158",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tháng 08/2026, viên chức X đang trong thời hạn xem xét xử lý kỷ luật về hành vi vi phạm quy chế quản lý tài sản công tại ĐVSNCL M thì đến ngày đủ tuổi nghỉ hưu theo Bộ luật Lao động. Cùng lúc đó, đối với một vụ việc khác, Hội đồng kỷ luật của ĐVSNCL M đã gửi văn bản kiến nghị hình thức khiển trách đối với viên chức Y nhưng Giám đốc chưa kịp ra quyết định kỷ luật thì phát hiện thêm tình tiết mới làm tăng nặng mức độ vi phạm của Y. Theo Điều 21 Nghị định số 234/2026/NĐ-CP, cách xử lý đúng đối với X và Y là gì?",
+      "options": [
+        "Vẫn thực hiện giải quyết thủ tục hưởng chế độ hưu trí cho X khi đến tuổi nghỉ hưu; còn đối với Y thì Hội đồng kỷ luật xem xét kiến nghị lại hình thức kỷ luật.",
+        "Miễn xem xét xử lý kỷ luật cho X vì đã đến tuổi nghỉ hưu; còn đối với Y thì hủy bỏ toàn bộ hồ sơ cũ và chờ sang năm sau xử lý gộp một lần.",
+        "Vẫn giải quyết hưu trí cho X nhưng buộc giữ lại toàn bộ sổ bảo hiểm xã hội; còn đối với Y thì giữ nguyên kiến nghị khiển trách ban đầu vì Hội đồng kỷ luật đã tự giải thể.",
+        "Tạm dừng giải quyết chế độ hưu trí của X cho đến khi có quyết định kỷ luật xong; còn đối với Y thì Giám đốc tự nâng mức kỷ luật lên cảnh cáo mà không cần họp lại Hội đồng kỷ luật."
+      ],
+      "answer": 0,
+      "citation": "Khoản 1 và Khoản 2 Điều 21 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Điều 21 quy định trực tiếp cả hai tình huống: Khoản 1 — VC có hành vi vi phạm PL đang trong thời gian xem xét XLKL, đang trong thời hạn XLKL hoặc đang bị điều tra, truy tố, xét xử mà đến tuổi nghỉ hưu thì VẪN THỰC HIỆN GIẢI QUYẾT THỦ TỤC HƯỞNG CHẾ ĐỘ HƯU TRÍ; Khoản 2 — HĐKL đã có văn bản kiến nghị nhưng chưa ra quyết định kỷ luật mà phát hiện thêm tình tiết liên quan hoặc phát hiện hành vi vi phạm PL khác thì HỘI ĐỒNG KỶ LUẬT XEM XÉT KIẾN NGHỊ LẠI hình thức kỷ luật.",
+      "distractorMap": {
+        "1": "Sai vì đến tuổi nghỉ hưu vẫn bị xử lý kỷ luật (chuyển sang xử lý đối với người đã nghỉ hưu nếu cần) chứ không miễn kỷ luật, và đối với Y phải để HĐKL kiến nghị lại ngay.",
+        "2": "Sai vì Khoản 1 Điều 21 không cho phép giữ sổ BHXH và Khoản 2 Điều 21 quy định rõ HĐKL xem xét kiến nghị lại hình thức kỷ luật.",
+        "3": "Sai cả hai vế: không được tạm dừng thủ tục giải quyết hưu trí của X (K1 Đ21) và phải đưa lại Hội đồng kỷ luật xem xét kiến nghị lại đối với Y (K2 Đ21)."
+      },
+      "memoryTip": "Điều 21 NĐ 234/2026: K1 Đang xem xét XLKL/điều tra mà đến tuổi nghỉ hưu -> VẪN giải quyết thủ tục hưu trí; K2 Đã kiến nghị nhưng chưa ra QĐ mà lộ tình tiết mới -> HĐKL xem xét kiến nghị lại!"
+    },
+    {
+      "id": "V1A-159",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với quy định trước đây, Khoản 6 và Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP quy định mốc thời điểm có hiệu lực của quyết định kỷ luật hành chính khi viên chức đã có quyết định kỷ luật đảng và trường hợp cơ quan Đảng xóa bỏ quyết định kỷ luật đảng như thế nào?",
+      "options": [
+        "Hiệu lực của quyết định kỷ luật hành chính luôn lùi sau 30 ngày kể từ ngày công bố quyết định kỷ luật đảng; nếu Đảng đổi hình thức thì không trừ thời gian đã thi hành cũ.",
+        "Mọi quyết định kỷ luật hành chính (kể cả buộc thôi việc) đều tính hiệu lực từ ngày ký quyết định hành chính; nếu Đảng xóa bỏ kỷ luật đảng thì quyết định hành chính vẫn giữ nguyên.",
+        "Hiệu lực tính từ ngày quyết định kỷ luật đảng có hiệu lực (trừ buộc thôi việc tính từ ngày ký quyết định hành chính); nếu Đảng xóa bỏ kỷ luật đảng thì phải hủy bỏ quyết định hành chính.",
+        "Trong thời hạn 15 ngày kể từ ngày công bố kỷ luật đảng phải kỷ luật hành chính và mọi trường hợp khai trừ đảng đều tự động chuyển sang kỷ luật hành chính mức cảnh cáo."
+      ],
+      "answer": 2,
+      "citation": "Khoản 6 và Khoản 9 Điều 2 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 9 đoạn 2 Điều 2: đã có quyết định kỷ luật đảng thì hiệu lực của QĐ XLKL hành chính tính từ ngày QĐ kỷ luật đảng có hiệu lực, TRỪ trường hợp kỷ luật buộc thôi việc thì hiệu lực tính từ ngày ký QĐ kỷ luật hành chính. Khoản 6 đoạn 4 Điều 2: thay đổi hình thức kỷ luật đảng -> thay đổi tương xứng và trừ thời gian đã thi hành cũ; cơ quan có thẩm quyền của Đảng xóa bỏ QĐ kỷ luật đảng -> cấp có thẩm quyền phải ban hành quyết định hủy bỏ QĐ XLKL hành chính.",
+      "distractorMap": {
+        "0": "Sai vì thời hạn 30 ngày là hạn phải tiến hành kỷ luật hành chính (K6), không phải ngày lùi hiệu lực, và khi đổi hình thức thì PHẢI trừ thời gian đã thi hành QĐ cũ.",
+        "1": "Sai cả hai điểm: kỷ luật hành chính (trừ buộc thôi việc) tính hiệu lực theo ngày QĐ kỷ luật đảng có hiệu lực, và khi Đảng xóa bỏ QĐ kỷ luật đảng thì bắt buộc hủy bỏ QĐ kỷ luật hành chính.",
+        "3": "Sai vì thời hạn tại K6 Đ2 là 30 ngày (không phải 15 ngày) và kỷ luật đảng hình thức cao nhất liên quan nhiệm vụ VTVL thì xem xét kỷ luật hành chính ở mức cao nhất."
+      },
+      "memoryTip": "Khoản 6 & 9 Điều 2: Hạn kỷ luật HC sau kỷ luật Đảng = 30 ngày; Hiệu lực KLHC = ngày hiệu lực KL Đảng, TRỪ BUỘC THÔI VIỆC (= ngày ký QĐ KLHC); Đảng xóa bỏ -> Hủy bỏ QĐ KLHC!"
+    },
+    {
+      "id": "V1A-160",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 2 Điều 6 Nghị định số 234/2026/NĐ-CP, ba mức độ hậu quả của hành vi vi phạm ('ít nghiêm trọng', 'nghiêm trọng', 'rất nghiêm trọng') được phân biệt chuẩn xác theo phạm vi tác động và mức độ ảnh hưởng uy tín như thế nào?",
+      "options": [
+        "Ít nghiêm trọng: thiệt hại vật chất dưới 10 triệu đồng; Nghiêm trọng: thiệt hại từ 10 đến 100 triệu đồng; Rất nghiêm trọng: thiệt hại trên 100 triệu đồng.",
+        "Ít nghiêm trọng: tác động trong phạm vi phòng ban; Nghiêm trọng: tác động toàn đơn vị sự nghiệp công lập; Rất nghiêm trọng: tác động ra ngoài phạm vi đơn vị sự nghiệp.",
+        "Ít nghiêm trọng: gây dư luận xấu trong nội bộ viên chức; Nghiêm trọng: gây dư luận bức xúc trong ngành; Rất nghiêm trọng: bị truy cứu trách nhiệm hình sự, phạt tù giam.",
+        "Ít nghiêm trọng: nội bộ, ảnh hưởng uy tín; Nghiêm trọng: ngoài nội bộ, dư luận xấu, giảm uy tín; Rất nghiêm trọng: toàn xã hội, rất bức xúc, mất uy tín."
+      ],
+      "answer": 3,
+      "citation": "Khoản 2 Điều 6 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 2 Điều 6 định nghĩa 03 nấc thang chuẩn xác: (a) Ít nghiêm trọng -> tác hại không lớn, tác động trong phạm vi nội bộ, làm ảnh hưởng đến uy tín CQ, TC, ĐV; (b) Nghiêm trọng -> tác hại lớn, tác động ra ngoài phạm vi nội bộ, gây dư luận xấu trong VC và Nhân dân, làm giảm uy tín; (c) Rất nghiêm trọng -> tác hại rất lớn, phạm vi tác động đến toàn xã hội, gây dư luận rất bức xúc trong VC và Nhân dân, làm mất uy tín.",
+      "distractorMap": {
+        "0": "Sai vì Khoản 2 Điều 6 không định lượng ba mức hậu quả bằng các mốc tiền 10 triệu / 100 triệu đồng.",
+        "1": "Sai vì tác động ra ngoài phạm vi nội bộ đã là mức 'nghiêm trọng' (Điểm b), còn 'rất nghiêm trọng' phải tác động đến toàn xã hội (Điểm c).",
+        "2": "Sai vì định nghĩa mức độ hậu quả tại Khoản 2 Điều 6 căn cứ vào phạm vi tác động, dư luận và mức độ uy tín (ảnh hưởng / giảm / mất), không căn cứ việc bị phạt tù giam."
+      },
+      "memoryTip": "Thang 3 bậc Khoản 2 Điều 6: Ít nghiêm trọng (Nội bộ -> ẢNH HƯỞNG uy tín) | Nghiêm trọng (Ngoài nội bộ + dư luận xấu -> GIẢM uy tín) | Rất nghiêm trọng (Toàn xã hội + rất bức xúc -> MẤT uy tín)."
+    },
+    {
+      "id": "V1A-161",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về nguyên tắc xử lý kỷ luật tại Điều 2 Nghị định số 234/2026/NĐ-CP:\n(I) Không áp dụng hình thức xử phạt hành chính thay cho hình thức kỷ luật hành chính; xử lý kỷ luật hành chính không thay cho truy cứu trách nhiệm hình sự, nếu hành vi vi phạm đến mức bị xử lý hình sự.\n(II) Nghiêm cấm mọi hành vi xâm phạm thân thể, tinh thần, danh dự, nhân phẩm trong quá trình xử lý kỷ luật.\n(III) Quyết định xử lý kỷ luật viên chức có hiệu lực 12 tháng kể từ ngày có hiệu lực thi hành; trong thời gian này nếu không tiếp tục vi phạm đến mức phải kỷ luật thì đương nhiên chấm dứt hiệu lực mà không cần văn bản chấm dứt.\n(IV) Viên chức có hành vi vi phạm ở đơn vị cũ, khi chuyển sang đơn vị mới mới phát hiện và còn thời hiệu thì phải trả về đơn vị cũ ra quyết định xử lý kỷ luật.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (III).",
+        "(II), (III) và (IV)."
+      ],
+      "answer": 2,
+      "citation": "Khoản 5, Khoản 7, Khoản 9 và Khoản 10 Điều 2 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 5 Điều 2; (II) đúng theo Khoản 7 Điều 2; (III) đúng theo đoạn 1 Khoản 9 Điều 2. (IV) sai vì Khoản 10 Điều 2 quy định rõ: cấp có thẩm quyền của CƠ QUAN, TỔ CHỨC, ĐƠN VỊ MỚI thực hiện xem xét XLKL và áp dụng hình thức kỷ luật tương ứng vị trí VC hiện đang đảm nhiệm; đơn vị cũ phối hợp cung cấp toàn bộ hồ sơ; còn quy định về đánh giá, xếp loại chất lượng và quy định liên quan được tính ở đơn vị cũ.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) trái Khoản 10 Điều 2: đơn vị MỚI xử lý kỷ luật theo vị trí đang đảm nhiệm, chỉ có đánh giá xếp loại chất lượng mới tính ở đơn vị cũ.",
+        "1": "Sai vì bỏ sót nhận định đúng (II) tại Khoản 7 Điều 2 và chọn nhầm nhận định sai (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (I) tại Khoản 5 Điều 2 và chọn nhầm nhận định sai (IV)."
+      },
+      "memoryTip": "Khoản 10 Điều 2: Sai ở đơn vị CŨ, phát hiện ở đơn vị MỚI -> ĐƠN VỊ MỚI xử lý kỷ luật theo vị trí hiện tại; ĐÁNH GIÁ XẾP LOẠI tính ở đơn vị cũ!"
+    },
+    {
+      "id": "V1A-162",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 4 Điều 5 Nghị định số 234/2026/NĐ-CP, hành vi vi phạm nào sau đây KHÔNG thuộc 04 nhóm hành vi KHÔNG áp dụng thời hiệu xử lý kỷ luật?",
+      "options": [
+        "Viên chức là đảng viên có hành vi vi phạm đến mức phải kỷ luật bằng hình thức khai trừ.",
+        "Viên chức vi phạm quy định về kỷ luật lao động và nội quy làm việc lần đầu gây hậu quả ít nghiêm trọng.",
+        "Viên chức có hành vi vi phạm quy định về công tác bảo vệ chính trị nội bộ hoặc xâm hại lợi ích quốc gia, dân tộc trong lĩnh vực quốc phòng, an ninh, đối ngoại.",
+        "Viên chức sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp."
+      ],
+      "answer": 1,
+      "citation": "Khoản 3 và Khoản 4 Điều 5 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 4 Điều 5 liệt kê 04 nhóm hành vi không áp dụng thời hiệu XLKL: (a) đảng viên vi phạm đến mức khai trừ; (b) vi phạm bảo vệ chính trị nội bộ; (c) xâm hại lợi ích quốc gia, dân tộc về QP, AN, đối ngoại; (d) sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp. Vi phạm kỷ luật lao động lần đầu hậu quả ít nghiêm trọng (mức khiển trách) áp dụng thời hiệu 05 năm (60 tháng) theo Điểm a Khoản 3 Điều 5.",
+      "distractorMap": {
+        "0": "Thuộc Điểm a Khoản 4 Điều 5 (không áp dụng thời hiệu xử lý kỷ luật).",
+        "2": "Thuộc Điểm b và Điểm c Khoản 4 Điều 5 (không áp dụng thời hiệu xử lý kỷ luật).",
+        "3": "Thuộc Điểm d Khoản 4 Điều 5 (không áp dụng thời hiệu xử lý kỷ luật)."
+      },
+      "memoryTip": "4 hành vi KHÔNG ÁP DỤNG THỜI HIỆU (K4 Đ5): (a) Đảng viên khai trừ; (b) Bảo vệ chính trị nội bộ; (c) Xâm hại lợi ích QG (QP-AN-ĐN); (d) Văn bằng/chứng chỉ/xác nhận giả!"
+    },
+    {
+      "id": "V1A-163",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tháng 09/2026, viên chức H (chuyên viên quản trị mạng tại ĐVSNCL M) vi phạm nội quy giờ giấc làm việc lần đầu, gây hậu quả ít nghiêm trọng nhưng trước đó ĐVSNCL M CHƯA từng có văn bản nhắc nhở đối với H. Cùng thời điểm đó, viên chức K có thái độ hách dịch, gây phiền hà đối với doanh nghiệp khi tiếp nhận hồ sơ lần đầu, gây hậu quả ít nghiêm trọng (cũng chưa từng bị nhắc nhở bằng văn bản). Căn cứ Điều 8 Nghị định số 234/2026/NĐ-CP, việc xem xét áp dụng hình thức kỷ luật Khiển trách đối với H và K được xác định như thế nào?",
+      "options": [
+        "Cả H và K đều đủ điều kiện áp dụng ngay hình thức kỷ luật Khiển trách trong lần vi phạm đầu tiên mà không cần bất kỳ điều kiện nhắc nhở bằng văn bản nào.",
+        "Cả H và K đều chưa đủ điều kiện áp dụng hình thức Khiển trách vì toàn bộ các hành vi tại Điều 8 đều bắt buộc phải qua bước nhắc nhở bằng văn bản trước.",
+        "H đủ điều kiện khiển trách ngay vì vi phạm kỷ luật lao động nội quy cơ quan; còn K phải chờ cấp có thẩm quyền nhắc nhở bằng văn bản lần đầu mới được khiển trách.",
+        "Chưa đủ điều kiện khiển trách H (K2 Đ8 đòi hỏi đã nhắc nhở bằng văn bản); còn K đủ điều kiện xem xét khiển trách ngay theo K3 Đ8 không cần nhắc nhở trước."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1, Khoản 2 và Khoản 3 Điều 8 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Điểm bẫy cực tinh vi tại Điều 8 NĐ 234/2026: CHỈ Khoản 1 (không tuân thủ quy trình, ĐĐNN, QTXỨ) và Khoản 2 (vi phạm thực hiện chức trách, kỷ luật lao động, nội quy, quy chế làm việc) mới kèm điều kiện 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản'; còn từ Khoản 3 đến Khoản 10 (trong đó K3 là vụ lợi, hách dịch, cửa quyền, gây phiền hà, xúc phạm danh dự) áp dụng khiển trách ngay cho vi phạm lần đầu hậu quả ít nghiêm trọng mà KHÔNG cần điều kiện nhắc nhở bằng văn bản trước!",
+      "distractorMap": {
+        "0": "Sai vì Khoản 2 Điều 8 ghi rõ điều kiện tiên quyết 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản' đối với vi phạm nội quy, quy chế làm việc.",
+        "1": "Sai vì điều kiện 'đã được cấp có thẩm quyền nhắc nhở bằng văn bản' chỉ gắn với Khoản 1 và Khoản 2 Điều 8, không gắn với Khoản 3 Điều 8.",
+        "2": "Sai vì đã đảo ngược hoàn toàn điều kiện nhắc nhở bằng văn bản giữa Khoản 2 và Khoản 3 Điều 8."
+      },
+      "memoryTip": "Chi tiết vàng Điều 8 NĐ 234/2026: CHỈ Khoản 1 & Khoản 2 (quy trình/ĐĐNN/nội quy/kỷ luật lao động) yêu cầu 'ĐÃ NHẮC NHỞ BẰNG VĂN BẢN'; Khoản 3–10 (hách dịch, né tránh, BMNN, KHCN...) khiển trách ngay!"
+    },
+    {
+      "id": "V1A-164",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về điều kiện áp dụng các hình thức kỷ luật Khiển trách, Cảnh cáo, Cách chức và Buộc thôi việc theo Điều 8, Điều 9, Điều 10 và Điều 11 Nghị định số 234/2026/NĐ-CP:\n(I) Hình thức Cảnh cáo áp dụng khi tái phạm hành vi đã bị khiển trách theo Điều 8, hoặc vi phạm lần đầu gây hậu quả nghiêm trọng thuộc Điều 8, hoặc vi phạm lần đầu gây hậu quả ít nghiêm trọng thuộc Khoản 3 Điều 9 (áp dụng cho viên chức quản lý).\n(II) Hình thức Cách chức chỉ áp dụng đối với viên chức quản lý; trong đó có trường hợp đã bị kỷ luật Cảnh cáo theo Điều 9 mà tái phạm.\n(III) Viên chức không giữ chức vụ quản lý đã bị kỷ luật bằng hình thức Cảnh cáo mà tái phạm thì bị áp dụng hình thức kỷ luật Buộc thôi việc.\n(IV) Viên chức quản lý đã bị kỷ luật bằng hình thức Cảnh cáo mà tái phạm thì bị áp dụng ngay hình thức kỷ luật Buộc thôi việc.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(I), (III) và (IV)."
+      ],
+      "answer": 0,
+      "citation": "Điều 9, Khoản 1 Điều 10 và Khoản 1 Điều 11 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 1, 2, 3 Điều 9; (II) đúng theo Khoản 1 Điều 10; (III) đúng theo Khoản 1 Điều 11. (IV) sai vì đối với viên chức quản lý: tái phạm sau Cảnh cáo -> Cách chức (K1 Đ10), còn tái phạm sau Cách chức mới -> Buộc thôi việc (K1 Đ11); chỉ VC KHÔNG giữ chức vụ quản lý tái phạm sau Cảnh cáo mới lên thẳng Buộc thôi việc!",
+      "distractorMap": {
+        "1": "Sai vì bỏ sót nhận định đúng (I) về 03 căn cứ áp dụng Cảnh cáo tại Điều 9 và chọn nhầm (IV).",
+        "2": "Sai vì nhận định (IV) nhầm bậc tái phạm của VC quản lý: sau Cảnh cáo mà tái phạm là Cách chức (K1 Đ10), không nhảy cóc sang Buộc thôi việc.",
+        "3": "Sai vì bỏ sót nhận định đúng (II) tại Khoản 1 Điều 10 và chọn nhầm nhận định sai (IV)."
+      },
+      "memoryTip": "Nấc thang tái phạm NĐ 234/2026: VC không quản lý (KT -> CC -> BTV); VC quản lý (KT -> CC -> Cách chức -> BTV)!"
+    },
+    {
+      "id": "V1A-165",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 1 Điều 22 Nghị định số 234/2026/NĐ-CP, viên chức bị xử lý kỷ luật bằng hình thức BUỘC THÔI VIỆC có quyền lợi bảo hiểm và điều kiện đăng ký dự tuyển lại vào cơ quan, tổ chức, đơn vị của Nhà nước như thế nào?",
+      "options": [
+        "Bị cấm vĩnh viễn quyền đăng ký dự tuyển vào mọi cơ quan, tổ chức, đơn vị của Nhà nước bất kể tính chất hành vi vi phạm dẫn đến kỷ luật buộc thôi việc là gì.",
+        "Không được hưởng chế độ thôi việc và đồng thời bị tước quyền xác nhận thời gian đã đóng bảo hiểm xã hội trong suốt thời hạn 12 tháng thi hành quyết định kỷ luật.",
+        "Vẫn được hưởng chế độ thôi việc theo Bộ luật Lao động và được quyền đăng ký dự tuyển lại vào cơ quan nhà nước ngay sau 06 tháng kể từ ngày quyết định có hiệu lực.",
+        "Không hưởng chế độ thôi việc nhưng được chốt thời gian đóng BHXH; sau 12 tháng được dự tuyển lại (trừ tham nhũng, tham ô, vi phạm đạo đức nghề nghiệp không vào vị trí liên quan)."
+      ],
+      "answer": 3,
+      "citation": "Điểm a, Điểm b và Điểm c Khoản 1 Điều 22 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 1 Điều 22 quy định đầy đủ 3 điểm: (a) Không hưởng chế độ thôi việc nhưng được cơ quan BHXH xác nhận thời gian đóng BHXH để hưởng BHXH, BHTN; (b) ĐVSNCL lưu giữ hồ sơ có trách nhiệm cung cấp bản sao hồ sơ lý lịch và nhận xét quá trình công tác (có xác nhận) khi có yêu cầu; (c) Sau 12 tháng kể từ ngày QĐ buộc thôi việc có hiệu lực được quyền đăng ký dự tuyển lại, trừ buộc thôi việc do tham nhũng, tham ô hoặc vi phạm đạo đức nghề nghiệp thì không được dự tuyển vào vị trí liên quan nhiệm vụ đã đảm nhiệm.",
+      "distractorMap": {
+        "0": "Sai vì chỉ cấm dự tuyển vào vị trí liên quan nhiệm vụ đã đảm nhiệm nếu buộc thôi việc do tham nhũng, tham ô hoặc vi phạm ĐĐNN; các trường hợp khác sau 12 tháng được dự tuyển lại.",
+        "1": "Sai vì Điểm a Khoản 1 Điều 22 bảo đảm rõ quyền được cơ quan BHXH xác nhận thời gian đã đóng BHXH để hưởng chế độ BHXH, bảo hiểm thất nghiệp.",
+        "2": "Sai cả hai vế: bị buộc thôi việc KHÔNG được hưởng chế độ thôi việc (Điểm a) và thời hạn chờ dự tuyển lại là sau 12 tháng, không phải 06 tháng (Điểm c)."
+      },
+      "memoryTip": "Khoản 1 Điều 22 (Buộc thôi việc): Không trợ cấp thôi việc + Vẫn chốt BHXH/BHTN + Được xin bản sao lý lịch & nhận xét + Sau 12 tháng dự tuyển lại (trừ tham nhũng/tham ô/vi phạm ĐĐNN không vào vị trí liên quan)."
+    },
+    {
+      "id": "V1A-166",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về thời hiệu, thời hạn và loại trừ thời gian không tính vào thời hiệu, thời hạn xử lý kỷ luật theo Điều 5 Nghị định số 234/2026/NĐ-CP:\n(I) Thời hiệu xử lý kỷ luật là 05 năm (60 tháng) đối với hành vi vi phạm đến mức khiển trách và 10 năm (120 tháng) đối với hành vi không thuộc trường hợp khiển trách (trừ 04 nhóm không áp dụng thời hiệu).\n(II) Thời hạn xử lý kỷ luật không quá 90 ngày; trường hợp vụ việc phức tạp cần thanh tra, kiểm tra xác minh làm rõ thêm thì có thể kéo dài nhưng không quá 150 ngày.\n(III) Thời gian chưa xem xét xử lý kỷ luật theo Điều 3, thời gian điều tra, truy tố, xét xử hình sự và thời gian thực hiện khiếu nại hoặc khởi kiện vụ án hành chính tại Tòa án về quyết định kỷ luật cho đến khi ra quyết định thay thế đều không tính vào thời hiệu, thời hạn xử lý kỷ luật.\n(IV) Nếu hết thời hạn 90 ngày (hoặc 150 ngày) mà cấp có thẩm quyền chưa ban hành quyết định xử lý kỷ luật thì đương nhiên chấm dứt vụ việc và không được ban hành quyết định xử lý kỷ luật nữa dù hành vi vẫn còn thời hiệu.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (III) và (IV)."
+      ],
+      "answer": 2,
+      "citation": "Khoản 3, Khoản 5 và Khoản 6 Điều 5 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "(I) đúng theo Khoản 3 Điều 5; (II) đúng theo Khoản 5 Điều 5; (III) đúng theo Khoản 6 Điều 5. (IV) sai vì đoạn 3 Khoản 5 Điều 5 quy định cực kỳ sắc nét: nếu hết thời hạn XLKL mà chưa ban hành QĐ XLKL thì cấp có thẩm quyền chịu trách nhiệm về việc chậm ban hành VÀ VẪN PHẢI BAN HÀNH QUYẾT ĐỊNH XỬ LÝ KỶ LUẬT nếu hành vi vi phạm còn trong thời hiệu!",
+      "distractorMap": {
+        "0": "Sai vì nhận định (IV) trái đoạn 3 Khoản 5 Điều 5 (hết thời hạn mà còn thời hiệu thì VẪN PHẢI ban hành quyết định XLKL và chịu trách nhiệm về việc chậm) và bỏ sót ý đúng (III).",
+        "1": "Sai vì bỏ sót nhận định đúng (I) về thời hiệu 5 năm / 10 năm và chọn nhầm (IV).",
+        "3": "Sai vì bỏ sót nhận định đúng (II) về thời hạn 90/150 ngày và chọn nhầm (IV)."
+      },
+      "memoryTip": "Cạm bẫy đoạn 3 K5 Điều 5: Quá thời hạn 90/150 ngày NHƯNG CÒN THỜI HIỆU -> Không được 'xóa tội'! Cấp có thẩm quyền chịu TN chậm trễ và VẪN PHẢI ra quyết định kỷ luật!"
+    },
+    {
+      "id": "V1A-167",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "luat-cu-moi",
+      "question": "So với quy định trước đây, Khoản 1 và Khoản 2 Điều 22 Nghị định số 234/2026/NĐ-CP quy định nghĩa vụ công bố công khai khi quyết định kỷ luật bị kết luận oan, sai và nghĩa vụ xử lý khi bản án phúc thẩm thay đổi hình phạt (không kết luận oan, sai) như thế nào?",
+      "options": [
+        "Chậm nhất 10 ngày làm việc phải công bố công khai tại đơn vị nơi công tác; nếu bản án mới thay đổi hình phạt (không kết luận oan, sai) thì cấp có thẩm quyền xem xét, quyết định.",
+        "Chậm nhất 30 ngày làm việc kể từ ngày có kết luận oan, sai phải công bố công khai; nếu bản án phúc thẩm thay đổi hình phạt nhưng không kết luận oan, sai thì giữ nguyên quyết định cũ.",
+        "Chậm nhất 05 ngày làm việc phải đăng báo trung ương về việc xin lỗi công khai; còn bản án phúc thẩm giảm nhẹ hình phạt đương nhiên làm hủy bỏ toàn bộ quyết định kỷ luật trước đó.",
+        "Chỉ thực hiện công bố công khai tại đơn vị khi viên chức bị oan, sai là viên chức quản lý; đối với viên chức không giữ chức vụ quản lý chỉ cần gửi văn bản xin lỗi riêng cho cá nhân."
+      ],
+      "answer": 0,
+      "citation": "Khoản 2 Điều 22 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 2 Điều 22 quy định: (1) Chậm nhất là 10 ngày làm việc kể từ ngày có văn bản kết luận của CQ, TC, ĐV có thẩm quyền hoặc từ ngày quyết định của Tòa án có hiệu lực, người đứng đầu ĐVSNCL quản lý VC có trách nhiệm công bố công khai tại đơn vị nơi VC đang công tác; (2) Nếu đã ban hành QĐ XLKL theo bản án phúc thẩm và không có kết luận bị oan, sai nhưng sau đó có thay đổi về hình phạt ở bản án mới -> cấp có thẩm quyền XLKL xem xét, quyết định.",
+      "distractorMap": {
+        "1": "Sai mốc thời hạn (10 ngày làm việc, không phải 30 ngày làm việc) và sai cơ chế xử lý khi có bản án mới thay đổi hình phạt.",
+        "2": "Sai cả mốc thời hạn (10 ngày làm việc, không phải 05 ngày) lẫn hình thức (công bố công khai tại đơn vị, không buộc đăng báo trung ương).",
+        "3": "Sai vì Khoản 2 Điều 22 áp dụng chung cho mọi viên chức bị kết luận kỷ luật oan, sai, không phân biệt có hay không giữ chức vụ quản lý."
+      },
+      "memoryTip": "Khoản 2 Điều 22: Kết luận kỷ luật oan, sai -> Chậm nhất 10 NGÀY LÀM VIỆC người đứng đầu ĐVSNCL quản lý VC công bố công khai tại đơn vị!"
+    },
+    {
+      "id": "V1A-168",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC06",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 1 Điều 6 và Khoản 8 Điều 8 Nghị định số 234/2026/NĐ-CP, lĩnh vực chuyên môn nào sau đây KHÔNG nằm trong nhóm lĩnh vực được liệt kê tại Khoản 8 Điều 8 về hành vi vi phạm bị xem xét kỷ luật khiển trách trong quá trình thực hiện nhiệm vụ theo vị trí việc làm?",
+      "options": [
+        "Khoa học công nghệ, chuyển giao công nghệ trong quá trình thực hiện nhiệm vụ theo vị trí việc làm.",
+        "Đầu tư, xây dựng; quản lý đất đai, tài nguyên; bảo vệ môi trường trong quá trình thực hiện nhiệm vụ.",
+        "Đầu tư chứng khoán cá nhân bằng thu nhập hợp pháp ngoài giờ không liên quan đến vị trí việc làm.",
+        "Tài chính, kế toán, ngân hàng; quản lý, sử dụng tài sản công trong quá trình thực hiện nhiệm vụ."
+      ],
+      "answer": 2,
+      "citation": "Khoản 8 Điều 8 Nghị định số 234/2026/NĐ-CP",
+      "explanation": "Khoản 8 Điều 8 liệt kê rõ các lĩnh vực: đầu tư, xây dựng; quản lý đất đai, tài nguyên; bảo vệ môi trường; tài chính, kế toán, ngân hàng; quản lý, sử dụng tài sản công; khoa học công nghệ, chuyển giao công nghệ trong quá trình thực hiện nhiệm vụ theo VTVL. Đầu tư chứng khoán cá nhân bằng thu nhập hợp pháp ngoài giờ không liên quan đến VTVL không phải hành vi vi phạm tại Khoản 8 Điều 8.",
+      "distractorMap": {
+        "0": "Là lĩnh vực khoa học công nghệ, chuyển giao công nghệ được liệt kê trực tiếp tại Khoản 8 Điều 8 Nghị định 234/2026/NĐ-CP.",
+        "1": "Là các lĩnh vực được liệt kê trực tiếp tại Khoản 8 Điều 8 Nghị định 234/2026/NĐ-CP.",
+        "3": "Là các lĩnh vực được liệt kê trực tiếp tại Khoản 8 Điều 8 Nghị định 234/2026/NĐ-CP."
+      },
+      "memoryTip": "Khoản 8 Điều 8 NĐ 234/2026: Có đích danh lĩnh vực 'khoa học công nghệ, chuyển giao công nghệ' cùng đầu tư-xây dựng, đất đai-tài nguyên-môi trường, tài chính-kế toán-ngân hàng-tài sản công!"
+    },
+    {
+      "id": "V1A-169",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 10, Khoản 11, Khoản 12 Điều 3 và Điều 25, Điều 26 Nghị định số 30/2020/NĐ-CP, nhận định nào sau đây phân biệt CHÍNH XÁC nhất giữa 'Bản sao y', 'Bản sao lục' và 'Bản trích sao'?",
+      "options": [
         "Bản sao lục được sao trực tiếp từ bản gốc văn bản đi để phục vụ mục đích lưu trữ lịch sử lâu dài; còn Bản sao y là loại bản sao thứ cấp được tạo lập lại từ Bản sao lục có đóng dấu xác nhận.",
-        "Chỉ có Bản sao y được chứng thực mới có giá trị pháp lý như bản chính, còn Bản sao lục và Bản trích sao chỉ mang giá trị thông tin tham khảo nội bộ chứ không có giá trị pháp lý thay thế bản chính.",
         "Bản sao y tạo từ bản gốc hoặc bản chính; Bản sao lục tạo từ bản sao y; Bản trích sao tạo lập đầy đủ thể thức và nội dung cần trích từ bản gốc hoặc bản chính; cả ba đều có giá trị pháp lý như bản chính.",
-        "Trong ba loại bản sao thì chỉ có Bản trích sao là bị cấm thực hiện theo chiều từ văn bản điện tử sang văn bản điện tử, còn Bản sao y được phép thực hiện trực tiếp từ văn bản điện tử sang văn bản điện tử."
+        "Trong ba loại bản sao thì chỉ có Bản trích sao là bị cấm thực hiện theo chiều từ văn bản điện tử sang văn bản điện tử, còn Bản sao y được phép thực hiện trực tiếp từ văn bản điện tử sang văn bản điện tử.",
+        "Chỉ có Bản sao y được chứng thực mới có giá trị pháp lý như bản chính, còn Bản sao lục và Bản trích sao chỉ mang giá trị thông tin tham khảo nội bộ chứ không có giá trị pháp lý thay thế bản chính."
       ],
-      answer: 2,
-      citation: "Khoản 10, 11, 12 Điều 3; Điều 25 và Điều 26 Nghị định số 30/2020/NĐ-CP",
-      explanation: "Đối chiếu nguyên văn cực nét: Bản sao y = sao đầy đủ, chính xác từ bản gốc/bản chính (3 chiều: giấy->giấy, điện tử->giấy, giấy->điện tử — KHÔNG có điện tử->điện tử!); Bản sao lục = in, chụp từ BẢN SAO Y (3 chiều); Bản trích sao = tạo lập lại đầy đủ thể thức + phần nội dung cần trích sao (đủ 4 chiều, CÓ cả điện tử->điện tử!). Điều 26 khẳng định cả ba loại bản sao thực hiện đúng quy định đều có giá trị pháp lý NHƯ BẢN CHÍNH.",
-      distractorMap: {
-        0: "Sai vì đảo ngược hoàn toàn: Bản sao lục được tạo từ Bản sao y (Khoản 11 Điều 3 và Điểm b Khoản 2 Điều 25).",
-        1: "Sai vì Điều 26 khẳng định cả Bản sao y, bản sao lục và bản trích sao thực hiện đúng quy định đều có giá trị pháp lý như bản chính.",
-        3: "Sai vì ngược hẳn thực tế Điều 25: Bản trích sao có đủ 04 chiều (kể cả điện tử->điện tử), còn Bản sao y chỉ có 03 chiều (không có điện tử->điện tử)."
+      "answer": 1,
+      "citation": "Khoản 10, 11, 12 Điều 3; Điều 25 và Điều 26 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Đối chiếu nguyên văn cực nét: Bản sao y = sao đầy đủ, chính xác từ bản gốc/bản chính (3 chiều: giấy->giấy, điện tử->giấy, giấy->điện tử — KHÔNG có điện tử->điện tử!); Bản sao lục = in, chụp từ BẢN SAO Y (3 chiều); Bản trích sao = tạo lập lại đầy đủ thể thức + phần nội dung cần trích sao (đủ 4 chiều, CÓ cả điện tử->điện tử!). Điều 26 khẳng định cả ba loại bản sao thực hiện đúng quy định đều có giá trị pháp lý NHƯ BẢN CHÍNH.",
+      "distractorMap": {
+        "0": "Sai vì đảo ngược hoàn toàn: Bản sao lục được tạo từ Bản sao y (Khoản 11 Điều 3 và Điểm b Khoản 2 Điều 25).",
+        "2": "Sai vì ngược hẳn thực tế Điều 25: Bản trích sao có đủ 04 chiều (kể cả điện tử->điện tử), còn Bản sao y chỉ có 03 chiều (không có điện tử->điện tử).",
+        "3": "Sai vì Điều 26 khẳng định cả Bản sao y, bản sao lục và bản trích sao thực hiện đúng quy định đều có giá trị pháp lý như bản chính."
       },
-      memoryTip: "Bộ ba bản sao NĐ 30/2020: Sao y (từ gốc/chính, 3 chiều) -> Sao lục (từ sao y, 3 chiều) | Trích sao (từ gốc/chính, đủ 4 chiều kể cả ĐT->ĐT); Cả 3 có giá trị như BẢN CHÍNH!"
+      "memoryTip": "Bộ ba bản sao NĐ 30/2020: Sao y (từ gốc/chính, 3 chiều) -> Sao lục (từ sao y, 3 chiều) | Trích sao (từ gốc/chính, đủ 4 chiều kể cả ĐT->ĐT); Cả 3 có giá trị như BẢN CHÍNH!"
     },
     {
-      id: "V1A-177",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 3 và Khoản 4 Điều 13 Nghị định số 30/2020/NĐ-CP, sự khác biệt pháp lý quan trọng nhất về quyền 'giao lại cho người khác ký' giữa người được 'Ký thừa ủy quyền (TUQ.)' và người được 'Ký thừa lệnh (TL.)' là gì?",
-      options: [
-        "Người được ký thừa ủy quyền (TUQ.) KHÔNG được ủy quyền lại cho người khác ký; còn người được ký thừa lệnh (TL.) ĐƯỢC giao lại cho cấp phó ký thay.",
-        "Cả hai trường hợp đều được giao lại cho cấp phó ký thay nếu có quy định chung trong quy chế chi tiêu nội bộ của cơ quan.",
-        "Cả người được ký thừa ủy quyền (TUQ.) và người được ký thừa lệnh (TL.) đều tuyệt đối không được giao lại cho cấp phó hoặc người khác ký.",
-        "Người được ký thừa ủy quyền (TUQ.) được ủy quyền lại cho cấp phó bằng văn bản; còn người được ký thừa lệnh (TL.) không được giao lại cho cấp phó ký thay."
-      ],
-      answer: 0,
-      citation: "Khoản 3 và Khoản 4 Điều 13 Nghị định số 30/2020/NĐ-CP",
-      explanation: "Bẫy đối xứng cực kinh điển của Điều 13 NĐ 30/2020: Khoản 3 (TUQ.): 'Người được ký thừa ủy quyền KHÔNG ĐƯỢC ủy quyền lại cho người khác ký' (và việc giao TUQ phải bằng văn bản, giới hạn thời gian và nội dung). Khoản 4 (TL.): 'Người được ký thừa lệnh ĐƯỢC GIAO LẠI CHO CẤP PHÓ KÝ THAY' (và việc giao TL phải quy định cụ thể trong quy chế làm việc hoặc quy chế công tác văn thư).",
-      distractorMap: {
-        1: "Sai vì TUQ. bị cấm ủy quyền lại và TL. phải quy định trong quy chế làm việc/quy chế công tác văn thư (không phải quy chế chi tiêu nội bộ).",
-        2: "Sai vì Khoản 4 Điều 13 cho phép rõ người được ký thừa lệnh (TL.) được giao lại cho cấp phó ký thay.",
-        3: "Sai vì đảo ngược hoàn toàn hai quy định của Khoản 3 (TUQ.) và Khoản 4 (TL.) Điều 13."
-      },
-      memoryTip: "Mẹo nhớ Điều 13 K3–K4 NĐ 30/2020: TUQ. = cấm giao tiếp (bằng văn bản, có hạn); TL. = ĐƯỢC giao cấp phó ký thay (ghi trong Quy chế làm việc/văn thư)!"
-    },
-    {
-      id: "V1A-178",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Sau khi Sở KH&CN tỉnh X phát hành chính thức một Kế hoạch chuyển đổi số bằng văn bản điện tử qua Hệ thống quản lý văn bản và điều hành, chuyên viên phát hiện hai loại sai sót riêng biệt ở hai văn bản khác nhau: Văn bản 1 bị sai số liệu chỉ tiêu mục tiêu cốt lõi trong phần Nội dung; Văn bản 2 chỉ bị gõ nhầm cỡ chữ và thiếu dấu gạch nối ở phần Thể thức, kỹ thuật trình bày. Chiếu theo Khoản 3 Điều 18 Nghị định số 30/2020/NĐ-CP, cách xử lý đúng cho hai văn bản là gì?",
-      options: [
-        "Văn bản 1 được xử lý sửa đổi nội dung chỉ tiêu bằng một Thông báo rút kinh nghiệm; còn Văn bản 2 được sửa trực tiếp trên tệp PDF gốc của Hệ thống quản lý văn bản rồi ký số đè lại giữ nguyên số ký hiệu cũ.",
-        "Cả Văn bản 1 và Văn bản 2 sau khi đã cấp số và phát hành chính thức trên Hệ thống đều bắt buộc phải ban hành Quyết định thu hồi và hủy bỏ hoàn toàn chứ không được phép xử lý đính chính bằng Công văn.",
-        "Cả Văn bản 1 và Văn bản 2 đều chỉ cần ban hành chung một Công văn đính chính ngắn gọn gửi các nơi nhận cũ để tránh làm phức tạp và kéo dài quy trình ban hành văn bản.",
-        "Văn bản 1 (sai nội dung) phải sửa đổi, thay thế bằng văn bản có hình thức tương đương (một bản Kế hoạch khác); Văn bản 2 (sai thể thức, kỹ thuật trình bày, thủ tục ban hành) đính chính bằng Công văn."
-      ],
-      answer: 3,
-      citation: "Khoản 3 Điều 18 Nghị định số 30/2020/NĐ-CP",
-      explanation: "Khoản 3 Điều 18 phân ranh giới cực chuẩn: 'Văn bản đã phát hành nhưng có sai sót về NỘI DUNG phải được sửa đổi, thay thế bằng văn bản có HÌNH THỨC TƯƠNG ĐƯƠNG. Văn bản đã phát hành nhưng có sai sót về THỂ THỨC, KỸ THUẬT TRÌNH BÀY, THỦ TỤC BAN HÀNH phải được đính chính bằng CÔNG VĂN của cơ quan, tổ chức ban hành văn bản'!",
-      distractorMap: {
-        0: "Sai vì không được sửa đổi tệp đã phát hành ký số đè lại cùng số ký hiệu, và sai nội dung phải dùng văn bản hình thức tương đương.",
-        1: "Sai vì sai sót về thể thức, kỹ thuật trình bày, thủ tục ban hành được xử lý gọn bằng Công văn đính chính.",
-        2: "Sai vì sai sót về NỘI DUNG tuyệt đối không được dùng Công văn đính chính mà phải sửa đổi/thay thế bằng văn bản hình thức tương đương."
-      },
-      memoryTip: "Điều 18 K3 NĐ 30/2020: Sai NỘI DUNG -> sửa/thay bằng văn bản HÌNH THỨC TƯƠNG ĐƯƠNG; Sai THỂ THỨC/KỸ THUẬT/THỦ TỤC -> đính chính bằng CÔNG VĂN!"
-    },
-    {
-      id: "V1A-179",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về quy chuẩn kỹ thuật trình bày tại Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP:\n(I) Định lề trang giấy A4 (210mm × 297mm): cách mép trên và mép dưới 20–25mm, cách mép trái 30–35mm, cách mép phải 15–20mm.\n(II) Số trang văn bản đánh bằng chữ số Ả Rập, cỡ chữ 13–14, kiểu chữ đứng, đặt canh giữa theo chiều ngang trong phần lề trên, không hiển thị số trang thứ nhất.\n(III) Khi ghi thời gian ban hành văn bản, các số thể hiện ngày nhỏ hơn 10 và các tháng từ tháng 1 đến tháng 9 đều bắt buộc ghi thêm số 0 phía trước.\n(IV) Phía dưới Tiêu ngữ có đường kẻ ngang nét liền dài bằng độ dài dòng chữ; còn phía dưới Tên cơ quan ban hành và dưới Trích yếu nội dung có đường kẻ ngang nét liền dài từ 1/3 đến 1/2 độ dài dòng chữ.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
+      "id": "V1A-170",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về quy chuẩn kỹ thuật trình bày tại Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP:\n(I) Định lề trang giấy A4 (210mm × 297mm): cách mép trên và mép dưới 20–25mm, cách mép trái 30–35mm, cách mép phải 15–20mm.\n(II) Số trang văn bản đánh bằng chữ số Ả Rập, cỡ chữ 13–14, kiểu chữ đứng, đặt canh giữa theo chiều ngang trong phần lề trên, không hiển thị số trang thứ nhất.\n(III) Khi ghi thời gian ban hành văn bản, các số thể hiện ngày nhỏ hơn 10 và các tháng từ tháng 1 đến tháng 9 đều bắt buộc ghi thêm số 0 phía trước.\n(IV) Phía dưới Tiêu ngữ có đường kẻ ngang nét liền dài bằng độ dài dòng chữ; còn phía dưới Tên cơ quan ban hành và dưới Trích yếu nội dung có đường kẻ ngang nét liền dài từ 1/3 đến 1/2 độ dài dòng chữ.\nCó bao nhiêu nhận định ĐÚNG?",
+      "options": [
         "Cả 04 nhận định đều đúng.",
-        "Có 03 nhận định đúng.",
         "Có 01 nhận định đúng.",
+        "Có 03 nhận định đúng.",
         "Có 02 nhận định đúng."
       ],
-      answer: 1,
-      citation: "Mục I (1, 3, 7) và Mục II (1b, 2b, 4b, 5b) Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "(I) Đúng (Mục I.3 Phần I PL I); (II) Đúng (Mục I.7 Phần I PL I); (III) Sai BẪY KINH ĐIỂN! Điểm b Mục II.4 Phần I Phụ lục I quy định: 'đối với những số thể hiện ngày nhỏ hơn 10 VÀ THÁNG 1, 2 phải ghi thêm số 0 phía trước' (tức CHỈ tháng 01 và tháng 02 thêm số 0; từ tháng 3 đến tháng 9 KHÔNG ghi số 0 — xem ví dụ minh họa trang 32: 'ngày 29 tháng 6 năm 2019'!); (IV) Đúng (Mục II.1b, 2b, 5b Phần I PL I)!",
-      distractorMap: {
-        0: "Sai vì nhận định (III) bị dính bẫy 'tháng 1 đến tháng 9' — thực tế chỉ tháng 1 và tháng 2 mới thêm số 0 phía trước!",
-        2: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (IV).",
-        3: "Sai vì bỏ sót một trong ba quy chuẩn chính xác tại Phần I Phụ lục I."
+      "answer": 2,
+      "citation": "Mục I (1, 3, 7) và Mục II (1b, 2b, 4b, 5b) Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "(I) Đúng (Mục I.3 Phần I PL I); (II) Đúng (Mục I.7 Phần I PL I); (III) Sai BẪY KINH ĐIỂN! Điểm b Mục II.4 Phần I Phụ lục I quy định: 'đối với những số thể hiện ngày nhỏ hơn 10 VÀ THÁNG 1, 2 phải ghi thêm số 0 phía trước' (tức CHỈ tháng 01 và tháng 02 thêm số 0; từ tháng 3 đến tháng 9 KHÔNG ghi số 0 — xem ví dụ minh họa trang 32: 'ngày 29 tháng 6 năm 2019'!); (IV) Đúng (Mục II.1b, 2b, 5b Phần I PL I)!",
+      "distractorMap": {
+        "0": "Sai vì nhận định (III) bị dính bẫy 'tháng 1 đến tháng 9' — thực tế chỉ tháng 1 và tháng 2 mới thêm số 0 phía trước!",
+        "1": "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (IV).",
+        "3": "Sai vì bỏ sót một trong ba quy chuẩn chính xác tại Phần I Phụ lục I."
       },
-      memoryTip: "Bẫy siêu nổi tiếng Phụ lục I NĐ 30/2020: Ngày < 10 thêm 0; Tháng CHỈ THÁNG 1 và THÁNG 2 thêm 0 (01, 02; còn tháng 3..9 viết 3, 4, 5, 6, 7, 8, 9)! Đường kẻ Tiêu ngữ = 100%, Cơ quan & Trích yếu = 1/3–1/2!"
+      "memoryTip": "Bẫy siêu nổi tiếng Phụ lục I NĐ 30/2020: Ngày < 10 thêm 0; Tháng CHỈ THÁNG 1 và THÁNG 2 thêm 0 (01, 02; còn tháng 3..9 viết 3, 4, 5, 6, 7, 8, 9)! Đường kẻ Tiêu ngữ = 100%, Cơ quan & Trích yếu = 1/3–1/2!"
     },
     {
-      id: "V1A-180",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Văn thư Sở KH&CN tỉnh X ký số phát hành một Quyết định ban hành Quy chế quản lý dữ liệu điện tử, trong đó Quy chế kèm theo được tách thành MỘT TỆP TIN PDF RIÊNG (không gộp cùng tệp tin với Quyết định chính). Căn cứ Điểm b Mục II.8 và Điểm d Mục III.1 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, việc thể hiện chữ ký số của cơ quan trên tệp tin Quy chế kèm theo phải tuân thủ chuẩn kỹ thuật nào sau đây?",
-      options: [
+      "id": "V1A-171",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Văn thư Sở KH&CN tỉnh X ký số phát hành một Quyết định ban hành Quy chế quản lý dữ liệu điện tử, trong đó Quy chế kèm theo được tách thành MỘT TỆP TIN PDF RIÊNG (không gộp cùng tệp tin với Quyết định chính). Căn cứ Điểm b Mục II.8 và Điểm d Mục III.1 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, việc thể hiện chữ ký số của cơ quan trên tệp tin Quy chế kèm theo phải tuân thủ chuẩn kỹ thuật nào sau đây?",
+      "options": [
         "Văn thư ký số hiển thị đồng thời cả hình ảnh con dấu màu đỏ của cơ quan và hình ảnh chữ ký số màu xanh của Giám đốc Sở đặt cân đối ở phần cuối trang cuối cùng của tệp tin Quy chế kèm theo.",
-        "Văn thư ký số của cơ quan lên tệp kèm theo tại góc trên, bên phải trang đầu; KHÔNG hiển thị ảnh dấu; hiển thị Số, ký hiệu + thời gian ký (ISO 8601), Times New Roman, thường, đứng, cỡ 10, màu đen.",
+        "Văn thư không thực hiện thao tác ký số của cơ quan lên tệp tin Quy chế kèm theo vì đã ký số ở Quyết định chính, chỉ ghi dòng chữ 'Kèm theo Quyết định số...' bằng kiểu chữ in nghiêng.",
         "Văn thư ký số hiển thị rõ hình ảnh con dấu màu đỏ định dạng .png tại góc trên bên trái trang đầu tệp Quy chế trùm lên một phần tên cơ quan ban hành tương tự dấu treo trên văn bản giấy.",
-        "Văn thư không thực hiện thao tác ký số của cơ quan lên tệp tin Quy chế kèm theo vì đã ký số ở Quyết định chính, chỉ ghi dòng chữ 'Kèm theo Quyết định số...' bằng kiểu chữ in nghiêng."
+        "Văn thư ký số của cơ quan lên tệp kèm theo tại góc trên, bên phải trang đầu; KHÔNG hiển thị ảnh dấu; hiển thị Số, ký hiệu + thời gian ký (ISO 8601), Times New Roman, thường, đứng, cỡ 10, màu đen."
       ],
-      answer: 1,
-      citation: "Điểm b Mục II.8 và Điểm d Mục III.1 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "QUY CHUẨN KỸ THUẬT CNTT CỰC ĐẮT tại Phụ lục I NĐ 30/2020: (1) Nếu văn bản/phụ lục kèm theo CÙNG tệp tin với văn bản chính -> Văn thư chỉ ký số văn bản chính, KHÔNG ký số lên phần kèm theo; (2) Nếu KHÔNG cùng tệp tin -> Văn thư ký số của cơ quan lên tệp kèm theo tại GÓC TRÊN, BÊN PHẢI trang đầu, KHÔNG hiển thị hình ảnh chữ ký số, chỉ hiển thị thông tin: Số & ký hiệu văn bản + thời gian ký (ISO 8601), Times New Roman, in thường, đứng, CỠ CHỮ 10, MÀU ĐEN!",
-      distractorMap: {
-        0: "Sai hoàn toàn về vị trí (góc trên bên phải trang đầu), hình ảnh (không hiển thị) và người ký (chỉ ký số của cơ quan, tổ chức).",
-        2: "Sai vì trên văn bản điện tử kèm theo khác tệp tin, hình ảnh chữ ký số của cơ quan là 'Không hiển thị' và đặt ở góc trên bên PHẢI (không phải bên trái).",
-        3: "Sai vì quy tắc 'không ký số lên văn bản kèm theo' chỉ áp dụng khi văn bản kèm theo CÙNG tệp tin với văn bản chính."
+      "answer": 3,
+      "citation": "Điểm b Mục II.8 và Điểm d Mục III.1 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "QUY CHUẨN KỸ THUẬT CNTT CỰC ĐẮT tại Phụ lục I NĐ 30/2020: (1) Nếu văn bản/phụ lục kèm theo CÙNG tệp tin với văn bản chính -> Văn thư chỉ ký số văn bản chính, KHÔNG ký số lên phần kèm theo; (2) Nếu KHÔNG cùng tệp tin -> Văn thư ký số của cơ quan lên tệp kèm theo tại GÓC TRÊN, BÊN PHẢI trang đầu, KHÔNG hiển thị hình ảnh chữ ký số, chỉ hiển thị thông tin: Số & ký hiệu văn bản + thời gian ký (ISO 8601), Times New Roman, in thường, đứng, CỠ CHỮ 10, MÀU ĐEN!",
+      "distractorMap": {
+        "0": "Sai hoàn toàn về vị trí (góc trên bên phải trang đầu), hình ảnh (không hiển thị) và người ký (chỉ ký số của cơ quan, tổ chức).",
+        "1": "Sai vì quy tắc 'không ký số lên văn bản kèm theo' chỉ áp dụng khi văn bản kèm theo CÙNG tệp tin với văn bản chính.",
+        "2": "Sai vì trên văn bản điện tử kèm theo khác tệp tin, hình ảnh chữ ký số của cơ quan là 'Không hiển thị' và đặt ở góc trên bên PHẢI (không phải bên trái)."
       },
-      memoryTip: "Ký số tệp đính kèm riêng (Phụ lục I NĐ 30/2020): Góc trên bên PHẢI trang đầu + KHÔNG hiện ảnh dấu + Số ký hiệu & Thời gian ISO 8601 + Times New Roman đứng cỡ 10 màu ĐEN!"
+      "memoryTip": "Ký số tệp đính kèm riêng (Phụ lục I NĐ 30/2020): Góc trên bên PHẢI trang đầu + KHÔNG hiện ảnh dấu + Số ký hiệu & Thời gian ISO 8601 + Times New Roman đứng cỡ 10 màu ĐEN!"
     },
     {
-      id: "V1A-181",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Mục I Phần II Phụ lục I Nghị định số 30/2020/NĐ-CP, khi thực hiện sao văn bản giấy sang định dạng điện tử (số hóa văn bản), 04 tiêu chuẩn kỹ thuật bắt buộc của tệp văn bản số hóa và cách hiển thị chữ ký số cơ quan trên bản sao điện tử là gì?",
-      options: [
-        "Định dạng .pdf phiên bản 1.4 trở lên; Ảnh màu; Độ phân giải tối thiểu 200dpi; Tỷ lệ số hóa 100%; Chữ ký số cơ quan đặt tại ô số 14 (góc trên bên phải trang đầu), KHÔNG hiển thị ảnh dấu, cỡ 10 màu đen.",
+      "id": "V1A-172",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Mục I Phần II Phụ lục I Nghị định số 30/2020/NĐ-CP, khi thực hiện sao văn bản giấy sang định dạng điện tử (số hóa văn bản), 04 tiêu chuẩn kỹ thuật bắt buộc của tệp văn bản số hóa và cách hiển thị chữ ký số cơ quan trên bản sao điện tử là gì?",
+      "options": [
         "Định dạng tệp .docx hoặc .pdf bất kỳ; Ảnh màu; Độ phân giải tối thiểu 150dpi; Tỷ lệ số hóa 100%; Chữ ký số của cơ quan hiển thị đầy đủ tên cơ quan sao đặt ở cuối trang cuối cùng của bản sao điện tử.",
         "Định dạng .pdf phiên bản 1.4 trở lên; Ảnh xám (grayscale); Độ phân giải tối thiểu 200dpi; Tỷ lệ số hóa 100%; Bắt buộc hiển thị đồng thời hình ảnh chữ ký số của cả Thủ trưởng cơ quan lẫn Văn thư sao.",
+        "Định dạng .pdf phiên bản 1.4 trở lên; Ảnh màu; Độ phân giải tối thiểu 200dpi; Tỷ lệ số hóa 100%; Chữ ký số cơ quan đặt tại ô số 14 (góc trên bên phải trang đầu), KHÔNG hiển thị ảnh dấu, cỡ 10 màu đen.",
         "Định dạng .pdf phiên bản 1.7 trở lên; Ảnh đen trắng; Độ phân giải tối thiểu 300dpi; Tỷ lệ số hóa 95%; Chữ ký số cơ quan hiển thị đầy đủ hình ảnh con dấu màu đỏ tại góc dưới bên trái trang cuối."
       ],
-      answer: 0,
-      citation: "Mục I.2 và Mục I.3 Phần II Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "4 thông số số hóa bắt buộc (rất hay hỏi viên chức CNTT!): (a) Định dạng `.pdf` phiên bản 1.4 trở lên; (b) Ảnh màu; (c) Độ phân giải tối thiểu 200dpi; (d) Tỷ lệ số hóa 100%. Chữ ký số cơ quan đặt tại ô số 14 (góc trên, bên phải, trang đầu), KHÔNG hiển thị hình ảnh chữ ký số, hiển thị Hình thức sao + tên cơ quan sao + thời gian ký (ISO 8601), Times New Roman thường đứng cỡ 10 màu đen!",
-      distractorMap: {
-        1: "Sai định dạng (chỉ .pdf >=1.4, không có .docx), sai dpi (>=200dpi) và sai vị trí (góc trên bên phải trang đầu tại ô 14).",
-        2: "Sai vì yêu cầu bắt buộc là 'Ảnh màu' (không phải ảnh xám) và không hiển thị hình ảnh chữ ký số.",
-        3: "Sai cả 4 thông số (1.4 chứ không phải 1.7; ảnh màu chứ không đen trắng; >=200dpi chứ không 300dpi; 100% chứ không 95%) và sai cách hiển thị ảnh dấu."
+      "answer": 2,
+      "citation": "Mục I.2 và Mục I.3 Phần II Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "4 thông số số hóa bắt buộc (rất hay hỏi viên chức CNTT!): (a) Định dạng `.pdf` phiên bản 1.4 trở lên; (b) Ảnh màu; (c) Độ phân giải tối thiểu 200dpi; (d) Tỷ lệ số hóa 100%. Chữ ký số cơ quan đặt tại ô số 14 (góc trên, bên phải, trang đầu), KHÔNG hiển thị hình ảnh chữ ký số, hiển thị Hình thức sao + tên cơ quan sao + thời gian ký (ISO 8601), Times New Roman thường đứng cỡ 10 màu đen!",
+      "distractorMap": {
+        "0": "Sai định dạng (chỉ .pdf >=1.4, không có .docx), sai dpi (>=200dpi) và sai vị trí (góc trên bên phải trang đầu tại ô 14).",
+        "1": "Sai vì yêu cầu bắt buộc là 'Ảnh màu' (không phải ảnh xám) và không hiển thị hình ảnh chữ ký số.",
+        "3": "Sai cả 4 thông số (1.4 chứ không phải 1.7; ảnh màu chứ không đen trắng; >=200dpi chứ không 300dpi; 100% chứ không 95%) và sai cách hiển thị ảnh dấu."
       },
-      memoryTip: "4 chuẩn số hóa (Phần II PL I NĐ 30/2020): PDF >= 1.4 + Ảnh màu + >= 200dpi + Tỷ lệ 100% + Ô 14 góc trên phải trang đầu (KHÔNG hiện ảnh, cỡ 10 đen)!"
+      "memoryTip": "4 chuẩn số hóa (Phần II PL I NĐ 30/2020): PDF >= 1.4 + Ảnh màu + >= 200dpi + Tỷ lệ 100% + Ô 14 góc trên phải trang đầu (KHÔNG hiện ảnh, cỡ 10 đen)!"
     },
     {
-      id: "V1A-182",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Bảng chữ viết tắt tên loại văn bản hành chính tại Mục I Phụ lục III Nghị định số 30/2020/NĐ-CP, cặp 'Tên loại văn bản — Chữ viết tắt' nào sau đây KHÔNG ĐÚNG với quy định?",
-      options: [
-        "Chương trình — CTr; Tờ trình — TTr; Bản trích sao — TrS.",
-        "Giấy ủy quyền — GUQ; Giấy giới thiệu — GGT; Giấy nghỉ phép — GNP.",
-        "Công văn — CV; Kế hoạch — KHo; Công điện — CĐn.",
-        "Quy định — QyĐ; Quyết định (cá biệt) — QĐ; Quy chế — QC."
-      ],
-      answer: 2,
-      citation: "Mục I Phụ lục III Nghị định số 30/2020/NĐ-CP",
-      explanation: "Đối chiếu Bảng chữ viết tắt Phụ lục III (27 tên loại + 3 bản sao): Công văn (và Thư công) KHÔNG có chữ viết tắt tên loại trong ký hiệu văn bản (ký hiệu công văn chỉ gồm chữ viết tắt tên cơ quan - tên đơn vị soạn thảo, KHÔNG ghi `CV`!); Kế hoạch viết tắt là `KH` (không phải `KHo`); Công điện viết tắt là `CĐ` (không phải `CĐn`). Ba phương án còn lại khớp chính xác 100% Bảng Phụ lục III!",
-      distractorMap: {
-        0: "Đúng 100% theo STT 9, 16 và mục Bản sao văn bản STT 2 Mục I Phụ lục III (`CTr`, `TTr`, `TrS`).",
-        1: "Đúng 100% theo STT 21, 23, 24 Mục I Phụ lục III (`GUQ`, `GGT`, `GNP`).",
-        3: "Đúng 100% theo STT 2, 4, 5 Mục I Phụ lục III (`Quy định = QyĐ` để phân biệt với `Quyết định = QĐ`)."
-      },
-      memoryTip: "Chữ viết tắt dễ bị lừa ở Phụ lục III NĐ 30/2020: Quy định = QyĐ (có chữ y thường!); Chương trình = CTr; Tờ trình = TTr; Trích sao = TrS; Công văn KHÔNG viết CV!"
-    },
-    {
-      id: "V1A-183",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về tiếp nhận, đăng ký và xử lý văn bản đến tại Điều 21 và Điều 22 Nghị định số 30/2020/NĐ-CP:\n(I) Tất cả văn bản giấy đến (bao gồm cả văn bản có dấu chỉ độ mật) thuộc diện đăng ký tại Văn thư cơ quan phải được bóc bì, đóng dấu 'ĐẾN'; riêng bì văn bản gửi đích danh cá nhân hoặc tổ chức đoàn thể trong cơ quan thì Văn thư chuyển cho nơi nhận mà không bóc bì.\n(II) Nếu bì văn bản gửi đích danh cá nhân nhưng nội dung liên quan đến công việc chung của cơ quan thì cá nhân nhận có trách nhiệm chuyển lại cho Văn thư cơ quan để đăng ký.\n(III) Những văn bản đến không được đăng ký tại Văn thư cơ quan thì đơn vị, cá nhân vẫn bắt buộc có trách nhiệm giải quyết ngay để không chậm trễ công việc.\n(IV) Đối với văn bản điện tử đến, cơ quan nhận phải kiểm tra tính xác thực, toàn vẹn; nếu gửi sai nơi nhận phải trả lại trên Hệ thống và nếu tiếp nhận hợp lệ phải thông báo ngay trong ngày cho nơi gửi bằng chức năng của Hệ thống.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 02 nhận định đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng.",
-        "Cả 04 nhận định đều đúng."
-      ],
-      answer: 1,
-      citation: "Điều 21 và Khoản 1 Điều 22 Nghị định số 30/2020/NĐ-CP",
-      explanation: "(I) Đúng theo Điểm b K1 Điều 21; (II) Đúng theo Điểm b K1 Điều 21; (III) Sai cực rõ vì Khoản 1 Điều 22 quy định: 'Những văn bản đến KHÔNG được đăng ký tại Văn thư cơ quan thì đơn vị, cá nhân KHÔNG CÓ TRÁCH NHIỆM GIẢI QUYẾT, trừ những loại văn bản đến được đăng ký riêng theo quy định của pháp luật'!; (IV) Đúng theo K2 Điều 21.",
-      distractorMap: {
-        0: "Sai vì bỏ sót một trong ba quy định chính xác tại Điều 21.",
-        2: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (II) và (IV).",
-        3: "Sai vì nhận định (III) trái trực tiếp với Khoản 1 Điều 22 (không đăng ký tại Văn thư -> đơn vị, cá nhân không có trách nhiệm giải quyết!)."
-      },
-      memoryTip: "Điều 21–22 NĐ 30/2020: Bì đích danh -> Văn thư KHÔNG bóc bì, nhưng nếu là việc chung -> cá nhân PHẢI chuyển lại Văn thư đăng ký; Không đăng ký Văn thư -> KHÔNG có trách nhiệm giải quyết!"
-    },
-    {
-      id: "V1A-184",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Cuối năm 2026, anh L (viên chức CNTT Sở KH&CN) hoàn thiện kết thúc 03 bộ hồ sơ giấy thuộc công việc đã giải quyết xong: Hồ sơ A có thời hạn bảo quản 03 năm; Hồ sơ B có thời hạn bảo quản 10 năm; Hồ sơ C có thời hạn bảo quản vĩnh viễn. Căn cứ Điểm c Khoản 4 Điều 29 và Điểm c Khoản 3 Điều 31 Nghị định số 30/2020/NĐ-CP, các thao tác 'đánh số tờ', 'viết Mục lục văn bản', 'viết chứng từ kết thúc' và 'nộp lưu vào Lưu trữ cơ quan' áp dụng cho 03 bộ hồ sơ này chính xác như thế nào?",
-      options: [
-        "Cả 03 hồ sơ A, B và C đều bắt buộc phải đánh số tờ, viết Mục lục văn bản trong hồ sơ, viết chứng từ kết thúc và lập mục lục nộp lưu toàn bộ vào Lưu trữ cơ quan đúng thời hạn.",
-        "Hồ sơ A chỉ viết chứng từ kết thúc (không đánh số tờ, không viết mục lục văn bản, không nộp lưu); Hồ sơ B đánh số tờ + viết chứng từ kết thúc + nộp lưu; Hồ sơ C làm đủ cả 04 thao tác (có Mục lục văn bản).",
-        "Cả Hồ sơ B (10 năm) và Hồ sơ C (vĩnh viễn) đều phải viết Mục lục văn bản trong hồ sơ; còn Hồ sơ A (03 năm) phải thực hiện đánh số tờ liên tiếp và nộp lưu vào Lưu trữ cơ quan trong thời hạn 01 năm.",
-        "Hồ sơ A và Hồ sơ B do thời hạn bảo quản có thời hạn nên đều không phải viết chứng từ kết thúc; chỉ duy nhất Hồ sơ C (vĩnh viễn) mới phải đánh số tờ, viết Mục lục văn bản và nộp lưu Lưu trữ cơ quan."
-      ],
-      answer: 1,
-      citation: "Điểm c Khoản 4 Điều 29 và Điểm c Khoản 3 Điều 31 Nghị định số 30/2020/NĐ-CP",
-      explanation: "PHÂN TẦNG CỰC ĐẸP VÀ SIÊU HAY BẪY tại Điều 29 K4c & Điều 31 K3c: (1) Đánh số tờ -> hồ sơ bảo quản TỪ 05 NĂM TRỞ LÊN (B và C); (2) Viết Mục lục văn bản -> CHỈ hồ sơ bảo quản VĨNH VIỄN (chỉ C!); (3) Viết chứng từ kết thúc -> TẤT CẢ hồ sơ (cả A, B, C!); (4) Nộp lưu vào Lưu trữ cơ quan -> hồ sơ bảo quản TỪ 05 NĂM TRỞ LÊN (B và C, không gồm A 03 năm)!",
-      distractorMap: {
-        0: "Sai vì Hồ sơ A (03 năm) không phải đánh số tờ, không nộp lưu Lưu trữ cơ quan; Hồ sơ A và B không phải viết Mục lục văn bản.",
-        2: "Sai vì Mục lục văn bản chỉ dành cho hồ sơ bảo quản vĩnh viễn (không áp dụng cho Hồ sơ B 10 năm), và Hồ sơ A (03 năm) dưới ngưỡng 05 năm.",
-        3: "Sai vì chứng từ kết thúc viết cho TẤT CẢ hồ sơ (gồm cả A và B), và Hồ sơ B (10 năm >= 5 năm) phải đánh số tờ và nộp lưu."
-      },
-      memoryTip: "4 bậc kết thúc hồ sơ giấy (Đ29 K4c & Đ31 K3c NĐ 30): Chứng từ kết thúc = TẤT CẢ | Đánh số tờ & Nộp lưu = >= 05 năm | Mục lục văn bản = CHỈ VĨNH VIỄN!"
-    },
-    {
-      id: "V1A-185",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 2 Điều 30 và Điểm d Khoản 3 Điều 31 Nghị định số 30/2020/NĐ-CP, bộ 03 mốc thời hạn: 'Nộp lưu hồ sơ xây dựng cơ bản' — 'Nộp lưu hồ sơ công việc khác' — 'Thời hạn tối đa được giữ lại hồ sơ đến hạn nộp lưu để phục vụ công việc' lần lượt là bao lâu?",
-      options: [
-        "06 tháng kể từ ngày hoàn thành thi công công trình — 01 năm kể từ ngày kết thúc công việc — tối đa 01 năm kể từ ngày đến hạn nộp lưu (chỉ cần thông báo cho Văn thư biết).",
-        "01 năm kể từ ngày công trình được quyết toán — 02 năm kể từ ngày công việc kết thúc — không quá 02 năm kể từ ngày đến hạn nộp lưu (chỉ cần báo cáo miệng với bộ phận Lưu trữ cơ quan).",
-        "03 tháng kể từ ngày nghiệm thu bàn giao công trình — 06 tháng kể từ ngày công việc kết thúc — không quá 03 năm kể từ ngày đến hạn nộp lưu theo đề nghị của trưởng phòng chuyên môn.",
-        "03 tháng từ ngày công trình được quyết toán — 01 năm từ ngày công việc kết thúc — không quá 02 năm từ ngày đến hạn nộp lưu (người đứng đầu đồng ý bằng văn bản và lập Danh mục gửi Lưu trữ)."
-      ],
-      answer: 3,
-      citation: "Khoản 2 Điều 30 và Điểm d Khoản 3 Điều 31 Nghị định số 30/2020/NĐ-CP",
-      explanation: "3 mốc thời gian chuẩn xác của Chương IV NĐ 30/2020: (1) Hồ sơ XDCB: trong 03 THÁNG kể từ ngày công trình ĐƯỢC QUYẾT TOÁN (không phải ngày nghiệm thu hay khởi công!); (2) Hồ sơ khác: trong 01 NĂM kể từ ngày công việc kết thúc; (3) Giữ lại hồ sơ đến hạn nộp lưu: phải được người đứng đầu cơ quan ĐỒNG Ý BẰNG VĂN BẢN + lập Danh mục hồ sơ giữ lại gửi Lưu trữ cơ quan + thời hạn giữ lại KHÔNG QUÁ 02 NĂM kể từ ngày đến hạn nộp lưu!",
-      distractorMap: {
-        0: "Sai cả mốc XDCB (03 tháng từ ngày quyết toán) lẫn trần giữ lại (không quá 02 năm).",
-        1: "Sai cả hai mốc nộp lưu (03 tháng và 01 năm) và giữ lại bắt buộc có văn bản đồng ý của người đứng đầu kèm Danh mục.",
-        2: "Sai mốc tính XDCB (tính từ ngày quyết toán chứ không phải ngày nghiệm thu), sai mốc hồ sơ khác (01 năm) và sai trần giữ lại (02 năm)."
-      },
-      memoryTip: "3 mốc nộp lưu (Đ30–31 NĐ 30/2020): XDCB = 03 tháng (từ QUYẾT TOÁN) | Khác = 01 năm (từ KẾT THÚC) | Giữ lại = tối đa 02 năm (văn bản đồng ý của Thủ trưởng + Danh mục gửi Lưu trữ)!"
-    },
-    {
-      id: "V1A-186",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định kỹ thuật đối với Hệ thống quản lý tài liệu điện tử theo Phụ lục VI Nghị định số 30/2020/NĐ-CP:\n(I) Khi có lệnh thu hồi văn bản điện tử, Hệ thống thực hiện ĐÓNG BĂNG văn bản đi và dữ liệu đặc tả văn bản đi tại cơ quan phát hành, và HỦY văn bản đến cùng dữ liệu đặc tả văn bản đến tại cơ quan nhận (đồng thời lưu dữ liệu đặc tả quá trình thu hồi).\n(II) Hệ thống cho phép tự động thông báo hồ sơ đến hạn nộp lưu vào Lưu trữ cơ quan trước 30 ngày kể từ ngày Lưu trữ cơ quan thông báo Danh mục hồ sơ nộp lưu cho đơn vị giao nộp.\n(III) Hệ thống cho phép kết xuất toàn bộ văn bản, tài liệu, dữ liệu đặc tả của hồ sơ sang định dạng (.pdf), (.xml) và kết xuất kết quả tìm kiếm sang các định dạng (.doc), (.docx), (.pdf).\n(IV) Trong chuẩn thông tin đầu vào Phần II Phụ lục VI, trường 'Mã định danh của cơ quan, tổ chức' (`OrganId`) có kiểu dữ liệu Number với độ dài tối đa 10 ký tự.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 02 nhận định đúng."
-      ],
-      answer: 0,
-      citation: "Phần I (Mục III.4g, III.5b, III.6h, III.8) và Phần II (Mục I.1.1) Phụ lục VI Nghị định số 30/2020/NĐ-CP",
-      explanation: "Câu nâng cao chuyên sâu CNTT cực chất từ Phụ lục VI NĐ 30/2020: (I) Đúng (Mục III.8 Phần I PL VI: đóng băng VB đi ở bên gửi, hủy VB đến ở bên nhận, lưu metadata quá trình thu hồi); (II) Đúng (Mục III.5b Phần I PL VI: trước 30 ngày); (III) Đúng (Mục III.4g: kết xuất hồ sơ `.pdf`, `.xml`; Mục III.6h: kết xuất kết quả tìm kiếm `.doc`, `.docx`, `.pdf`); (IV) Sai vì Bảng Phần II Phụ lục VI quy định `OrganId` có kiểu dữ liệu STRING với độ dài 13 (không phải Number 10)!",
-      distractorMap: {
-        1: "Sai vì có 03 nhận định hoàn toàn đúng nguyên văn Phụ lục VI là (I), (II) và (III).",
-        2: "Sai vì nhận định (IV) sai cả kiểu dữ liệu (`String`, không phải `Number`) lẫn độ dài (`13`, không phải `10`) của `OrganId`.",
-        3: "Sai vì bỏ sót một trong ba yêu cầu chức năng cốt lõi của Hệ thống quản lý tài liệu điện tử tại Phụ lục VI."
-      },
-      memoryTip: "Phụ lục VI NĐ 30/2020 cho dân CNTT: Thu hồi = Bên gửi ĐÓNG BĂNG / Bên nhận HỦY; Báo nộp lưu trước 30 ngày; Xuất hồ sơ = .pdf/.xml; Xuất tìm kiếm = .doc/.docx/.pdf; OrganId = String(13)!"
-    },
-    {
-      id: "V1A-187",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "luat-cu-moi",
-      question: "So với Nghị định số 110/2004/NĐ-CP (sửa đổi tại NĐ 09/2010/NĐ-CP) và Thông tư số 01/2011/TT-BNV trước đây, điểm đổi mới đồng bộ nổi bật tại Nghị định số 30/2020/NĐ-CP về số lượng tên loại văn bản hành chính và vị trí đánh số trang là gì?",
-      options: [
-        "Thu gọn danh mục chỉ còn 20 loại văn bản hành chính (bãi bỏ cả Công điện, Phiếu gửi, Thư công) và bắt buộc hiển thị số trang bằng chữ số Ả Rập ở góc dưới bên phải ngay từ trang thứ nhất của văn bản.",
-        "Giữ nguyên vị trí đánh số trang ở góc trên bên phải như Thông tư 01/2011 cũ nhưng chuyển sang đánh số trang bằng chữ số La Mã đối với mọi văn bản hành chính có từ 02 phụ lục trở lên kèm theo.",
-        "Mở rộng lên thành 33 loại văn bản hành chính (vẫn giữ nguyên Bản cam kết, Giấy chứng nhận, Giấy đi đường) và đặt số trang ở góc trên bên phải bắt đầu từ trang thứ hai.",
-        "Quy định 29 loại văn bản hành chính (bỏ Bản cam kết, Giấy chứng nhận, Giấy đi đường, Giấy biên nhận hồ sơ); số trang canh giữa theo chiều ngang ở lề trên (từ trang 2, không hiển thị trang 1)."
-      ],
-      answer: 3,
-      citation: "Điều 7, Điều 37 và Mục I.7 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "NĐ 30/2020 (bãi bỏ NĐ 110/2004 & NĐ 09/2010 tại Điều 37) tinh giản danh mục văn bản hành chính tại Điều 7 còn ĐÚNG 29 loại (bỏ 04 loại cũ của Thông tư 01/2011: Bản cam kết, Giấy chứng nhận, Giấy đi đường, Giấy biên nhận hồ sơ) và thống nhất đặt số trang CANH GIỮA LỀ TRÊN (thay vì góc trên bên phải như cũ), cỡ chữ 13–14 đứng, không hiển thị trang 1!",
-      distractorMap: {
-        0: "Sai vì Điều 7 vẫn giữ Công điện, Phiếu gửi, Thư công (tổng 29 loại) và tuyệt đối không hiển thị số trang 1.",
-        1: "Sai vì số trang luôn đánh bằng chữ số Ả Rập canh giữa lề trên (chỉ số thứ tự các Phụ lục mới dùng chữ số La Mã khi có từ 02 phụ lục trở lên).",
-        2: "Sai vì 33 loại và số trang góc trên bên phải là quy định cũ của Thông tư 01/2011/TT-BNV đã bị thay thế."
-      },
-      memoryTip: "Đổi mới NĐ 30/2020 vs cũ: 29 loại VBHC (bỏ Cam kết, Giấy chứng nhận, Giấy đi đường, Giấy biên nhận hồ sơ) + Số trang CANH GIỮA LỀ TRÊN (ẩn trang 1)!"
-    },
-    {
-      id: "V1A-188",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Phụ lục II (Viết hoa trong văn bản hành chính) ban hành kèm theo Nghị định số 30/2020/NĐ-CP, cách viết hoa nào sau đây ĐÚNG CHUẨN 100% đối với viện dẫn điều khoản và danh từ riêng địa lý, cơ quan?",
-      options: [
-        "Căn cứ điểm a khoản 2 Điều 103 Mục 5 Chương XII Phần I của Bộ luật Hình sự; thành phố Hồ Chí Minh; Cửa Lò; Nhân dân; Nhà nước.",
-        "Căn cứ Điểm a khoản 2 Điều 103 mục 5 Chương XII Phần I của Bộ luật Hình Sự; sông Vàm Cỏ; Quận 1; Nhân dân; nhà nước.",
+      "id": "V1A-173",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Phụ lục II (Viết hoa trong văn bản hành chính) ban hành kèm theo Nghị định số 30/2020/NĐ-CP, cách viết hoa nào sau đây ĐÚNG CHUẨN 100% đối với viện dẫn điều khoản và danh từ riêng địa lý, cơ quan?",
+      "options": [
         "Căn cứ điểm a khoản 2 điều 103 mục 5 chương XII phần I của Bộ luật hình sự; Thành Phố Hà Nội; Vịnh Hạ Long; Nhân dân; Nhà nước.",
+        "Căn cứ Điểm a khoản 2 Điều 103 mục 5 Chương XII Phần I của Bộ luật Hình Sự; sông Vàm Cỏ; Quận 1; Nhân dân; nhà nước.",
+        "Căn cứ điểm a khoản 2 Điều 103 Mục 5 Chương XII Phần I của Bộ luật Hình sự; thành phố Hồ Chí Minh; Cửa Lò; Nhân dân; Nhà nước.",
         "Căn cứ Điểm a Khoản 2 Điều 103 Mục 5 Chương XII Phần I của Bộ Luật Hình Sự; tỉnh X; Cửa Lò; nhân dân; Nhà nước."
       ],
-      answer: 0,
-      citation: "Mục III.1, Mục V.1, Mục V.6 và Mục V.7 Phụ lục II Nghị định số 30/2020/NĐ-CP",
-      explanation: "Quy tắc viết hoa cực hay kiểm tra tiểu tiết tại Phụ lục II NĐ 30/2020: (1) Mục V.7: Khi viện dẫn phần, chương, mục, tiểu mục, điều, khoản, điểm của văn bản cụ thể -> viết hoa chữ cái đầu của PHẦN, CHƯƠNG, MỤC, TIỂU MỤC, ĐIỀU (KHÔNG viết hoa 'điểm', 'khoản'! Ví dụ nguyên văn trong Phụ lục II: 'Căn cứ điểm a khoản 2 Điều 103 Mục 5 Chương XII Phần I của Bộ luật Hình sự'); (2) Mục V.6: Tên loại văn bản cụ thể viết hoa chữ cái đầu tên loại và âm tiết thứ nhất tên gọi -> 'Bộ luật Hình sự' (không viết 'Luật', 'Sự'); (3) Mục V.1: Danh từ đặc biệt viết hoa 'Nhân dân', 'Nhà nước'; (4) Mục III.1d: 'Cửa Lò' viết hoa cả hai vì danh từ riêng chỉ 1 âm tiết thành tên riêng địa danh (nhưng 'vịnh Hạ Long' không viết hoa 'vịnh')!",
-      distractorMap: {
-        1: "Sai vì viết hoa thừa 'Điểm', 'Sự' và quên viết hoa 'Mục' khi viện dẫn văn bản cụ thể.",
-        2: "Sai vì không viết hoa 'Điều', 'Mục', 'Chương', 'Phần' khi viện dẫn văn bản cụ thể và viết hoa thừa 'Vịnh' trong 'vịnh Hạ Long'.",
-        3: "Sai vì viết hoa thừa 'Điểm', 'Khoản', 'Luật', 'Sự' và quên viết hoa 'Nhân dân'."
+      "answer": 2,
+      "citation": "Mục III.1, Mục V.1, Mục V.6 và Mục V.7 Phụ lục II Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Quy tắc viết hoa cực hay kiểm tra tiểu tiết tại Phụ lục II NĐ 30/2020: (1) Mục V.7: Khi viện dẫn phần, chương, mục, tiểu mục, điều, khoản, điểm của văn bản cụ thể -> viết hoa chữ cái đầu của PHẦN, CHƯƠNG, MỤC, TIỂU MỤC, ĐIỀU (KHÔNG viết hoa 'điểm', 'khoản'! Ví dụ nguyên văn trong Phụ lục II: 'Căn cứ điểm a khoản 2 Điều 103 Mục 5 Chương XII Phần I của Bộ luật Hình sự'); (2) Mục V.6: Tên loại văn bản cụ thể viết hoa chữ cái đầu tên loại và âm tiết thứ nhất tên gọi -> 'Bộ luật Hình sự' (không viết 'Luật', 'Sự'); (3) Mục V.1: Danh từ đặc biệt viết hoa 'Nhân dân', 'Nhà nước'; (4) Mục III.1d: 'Cửa Lò' viết hoa cả hai vì danh từ riêng chỉ 1 âm tiết thành tên riêng địa danh (nhưng 'vịnh Hạ Long' không viết hoa 'vịnh')!",
+      "distractorMap": {
+        "0": "Sai vì không viết hoa 'Điều', 'Mục', 'Chương', 'Phần' khi viện dẫn văn bản cụ thể và viết hoa thừa 'Vịnh' trong 'vịnh Hạ Long'.",
+        "1": "Sai vì viết hoa thừa 'Điểm', 'Sự' và quên viết hoa 'Mục' khi viện dẫn văn bản cụ thể.",
+        "3": "Sai vì viết hoa thừa 'Điểm', 'Khoản', 'Luật', 'Sự' và quên viết hoa 'Nhân dân'."
       },
-      memoryTip: "Thần chú viết hoa viện dẫn (Phụ lục II Mục V.7 NĐ 30/2020): điểm, khoản VIẾT THƯỜNG — Điều, Tiểu mục, Mục, Chương, Phần VIẾT HOA! 'Bộ luật Hình sự', 'Luật Viên chức', 'Nhân dân', 'Nhà nước'!"
+      "memoryTip": "Thần chú viết hoa viện dẫn (Phụ lục II Mục V.7 NĐ 30/2020): điểm, khoản VIẾT THƯỜNG — Điều, Tiểu mục, Mục, Chương, Phần VIẾT HOA! 'Bộ luật Hình sự', 'Luật Viên chức', 'Nhân dân', 'Nhà nước'!"
     },
     {
-      id: "V1A-189",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Viên chức soạn thảo một Quyết định hành chính có 03 căn cứ pháp lý (gồm Luật Viên chức số 129/2025/QH15, Nghị định số 233/2026/NĐ-CP ngày 26/6/2026 của Chính phủ và một Công văn hướng dẫn của Sở KH&CN) và trích dẫn lặp lại Nghị định 233/2026 nhiều lần trong các Điều phía sau. Theo Điểm a và Điểm b Mục II.6 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, cách trình bày phần căn cứ và trích dẫn nào sau đây ĐÚNG CHUẨN?",
-      options: [
-        "Căn cứ in thường nghiêng cỡ 12, dòng căn cứ cuối cùng kết thúc bằng dấu hai chấm (:) để dẫn vào phần nội dung; đối với Luật thì chỉ bỏ ngày tháng ban hành nhưng bắt buộc giữ lại số, ký hiệu văn bản.",
+      "id": "V1A-174",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Viên chức soạn thảo một Quyết định hành chính có 03 căn cứ pháp lý (gồm Luật Viên chức số 129/2025/QH15, Nghị định số 233/2026/NĐ-CP ngày 26/6/2026 của Chính phủ và một Công văn hướng dẫn của Sở KH&CN) và trích dẫn lặp lại Nghị định 233/2026 nhiều lần trong các Điều phía sau. Theo Điểm a và Điểm b Mục II.6 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, cách trình bày phần căn cứ và trích dẫn nào sau đây ĐÚNG CHUẨN?",
+      "options": [
         "Căn cứ in nghiêng cỡ 13–14, kết thúc mỗi dòng căn cứ bằng dấu phẩy (,), riêng Luật vẫn phải ghi đầy đủ cả số ký hiệu và cơ quan ban hành là Quốc hội; các lần viện dẫn tiếp theo vẫn lặp lại đầy đủ ngày tháng và trích yếu nội dung.",
         "Căn cứ trình bày bằng chữ in đứng đậm cỡ 12, kết thúc tất cả các dòng căn cứ bằng dấu chấm (.); đối với Luật và Pháp lệnh vẫn bắt buộc ghi tên cơ quan ban hành là Quốc hội và số, ký hiệu đầy đủ ở tất cả các lần viện dẫn trong văn bản.",
+        "Căn cứ in thường nghiêng cỡ 12, dòng căn cứ cuối cùng kết thúc bằng dấu hai chấm (:) để dẫn vào phần nội dung; đối với Luật thì chỉ bỏ ngày tháng ban hành nhưng bắt buộc giữ lại số, ký hiệu văn bản.",
         "Căn cứ in thường nghiêng cỡ 13–14, mỗi căn cứ xuống dòng cuối dòng có dấu chấm phẩy (;), dòng cuối có dấu chấm (.); riêng Luật, Pháp lệnh KHÔNG ghi số, ký hiệu, cơ quan ban hành; viện dẫn lần sau chỉ ghi tên loại và số, ký hiệu."
       ],
-      answer: 3,
-      citation: "Điểm a và Điểm b Mục II.6 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "Hai tiểu tiết cực dễ mất điểm khi soạn văn bản thật tại Sở KH&CN: (1) Điểm a Mục II.6: Căn cứ ban hành viết in thường, nghiêng, cỡ 13–14, mỗi căn cứ xuống dòng có dấu chấm phẩy (;), dòng cuối có dấu chấm (.); 'riêng Luật, Pháp lệnh KHÔNG ghi số, ký hiệu, cơ quan ban hành' (ví dụ: Căn cứ Luật Viên chức ngày 10 tháng 12 năm 2025;); (2) Điểm b Mục II.6: Lần viện dẫn đầu ghi đầy đủ (riêng Luật, Pháp lệnh chỉ ghi tên loại và tên của Luật, Pháp lệnh), các lần viện dẫn tiếp theo CHỈ GHI tên loại và số, ký hiệu văn bản đó!",
-      distractorMap: {
-        0: "Sai cỡ chữ (13–14, không phải 12), sai dấu kết thúc dòng cuối (dấu chấm .) và sai quy tắc đối với Luật.",
-        1: "Sai dấu câu (phải dùng chấm phẩy ; chứ không phải dấu phẩy), sai quy tắc Luật/Pháp lệnh và sai cách viện dẫn lần sau.",
-        2: "Sai kiểu chữ và cỡ chữ (phải thường nghiêng cỡ 13–14), sai dấu câu và sai quy tắc không ghi số ký hiệu, cơ quan ban hành cho Luật."
+      "answer": 3,
+      "citation": "Điểm a và Điểm b Mục II.6 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Hai tiểu tiết cực dễ mất điểm khi soạn văn bản thật tại Sở KH&CN: (1) Điểm a Mục II.6: Căn cứ ban hành viết in thường, nghiêng, cỡ 13–14, mỗi căn cứ xuống dòng có dấu chấm phẩy (;), dòng cuối có dấu chấm (.); 'riêng Luật, Pháp lệnh KHÔNG ghi số, ký hiệu, cơ quan ban hành' (ví dụ: Căn cứ Luật Viên chức ngày 10 tháng 12 năm 2025;); (2) Điểm b Mục II.6: Lần viện dẫn đầu ghi đầy đủ (riêng Luật, Pháp lệnh chỉ ghi tên loại và tên của Luật, Pháp lệnh), các lần viện dẫn tiếp theo CHỈ GHI tên loại và số, ký hiệu văn bản đó!",
+      "distractorMap": {
+        "0": "Sai dấu câu (phải dùng chấm phẩy ; chứ không phải dấu phẩy), sai quy tắc Luật/Pháp lệnh và sai cách viện dẫn lần sau.",
+        "1": "Sai kiểu chữ và cỡ chữ (phải thường nghiêng cỡ 13–14), sai dấu câu và sai quy tắc không ghi số ký hiệu, cơ quan ban hành cho Luật.",
+        "2": "Sai cỡ chữ (13–14, không phải 12), sai dấu kết thúc dòng cuối (dấu chấm .) và sai quy tắc đối với Luật."
       },
-      memoryTip: "Phần Căn cứ (Mục II.6 Phần I PL I NĐ 30): Thường nghiêng 13–14 | Dòng trên (;) dòng cuối (.) | Riêng Luật, Pháp lệnh KHÔNG ghi số, ký hiệu, cơ quan ban hành | Viện dẫn lần 2 chỉ ghi Tên loại + Số, ký hiệu!"
+      "memoryTip": "Phần Căn cứ (Mục II.6 Phần I PL I NĐ 30): Thường nghiêng 13–14 | Dòng trên (;) dòng cuối (.) | Riêng Luật, Pháp lệnh KHÔNG ghi số, ký hiệu, cơ quan ban hành | Viện dẫn lần 2 chỉ ghi Tên loại + Số, ký hiệu!"
     },
     {
-      id: "V1A-190",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 2 và Khoản 3 Điều 8 Nghị định số 30/2020/NĐ-CP, thành phần nào sau đây KHÔNG thuộc 09 thành phần thể thức CHÍNH mà thuộc nhóm thành phần thể thức BỔ SUNG?",
-      options: [
-        "Quốc hiệu và Tiêu ngữ; Tên cơ quan, tổ chức ban hành văn bản; Số, ký hiệu của văn bản hành chính ban hành theo thẩm quyền.",
+      "id": "V1A-175",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 2 và Khoản 3 Điều 8 Nghị định số 30/2020/NĐ-CP, thành phần nào sau đây KHÔNG thuộc 09 thành phần thể thức CHÍNH mà thuộc nhóm thành phần thể thức BỔ SUNG?",
+      "options": [
         "Ký hiệu người soạn thảo văn bản và số lượng bản phát hành; Địa chỉ, thư điện tử, trang thông tin điện tử, số điện thoại.",
+        "Quốc hiệu và Tiêu ngữ; Tên cơ quan, tổ chức ban hành văn bản; Số, ký hiệu của văn bản hành chính ban hành theo thẩm quyền.",
         "Địa danh và thời gian ban hành văn bản; Tên loại và trích yếu nội dung văn bản; Nội dung chính của văn bản hành chính.",
         "Chức vụ, họ tên và chữ ký của người có thẩm quyền; Dấu, chữ ký số của cơ quan, tổ chức ban hành; Nơi nhận văn bản."
       ],
-      answer: 1,
-      citation: "Khoản 2 và Khoản 3 Điều 8 Nghị định số 30/2020/NĐ-CP",
-      explanation: "Điều 8 phân rõ 09 thành phần thể thức CHÍNH tại Khoản 2 (Điểm a đến Điểm i) và 04 thành phần thể thức BỔ SUNG tại Khoản 3: (a) Phụ lục; (b) Dấu chỉ độ mật, mức độ khẩn, chỉ dẫn phạm vi lưu hành; (c) Ký hiệu người soạn thảo và số lượng bản phát hành; (d) Địa chỉ, email, website, điện thoại, Fax.",
-      distractorMap: {
-        0: "Thuộc Điểm a, b, c Khoản 2 Điều 8 — là các thành phần thể thức chính bắt buộc.",
-        2: "Thuộc Điểm d, đ, e Khoản 2 Điều 8 — là các thành phần thể thức chính bắt buộc.",
-        3: "Thuộc Điểm g, h, i Khoản 2 Điều 8 — là các thành phần thể thức chính bắt buộc."
+      "answer": 0,
+      "citation": "Khoản 2 và Khoản 3 Điều 8 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điều 8 phân rõ 09 thành phần thể thức CHÍNH tại Khoản 2 (Điểm a đến Điểm i) và 04 thành phần thể thức BỔ SUNG tại Khoản 3: (a) Phụ lục; (b) Dấu chỉ độ mật, mức độ khẩn, chỉ dẫn phạm vi lưu hành; (c) Ký hiệu người soạn thảo và số lượng bản phát hành; (d) Địa chỉ, email, website, điện thoại, Fax.",
+      "distractorMap": {
+        "1": "Thuộc Điểm a, b, c Khoản 2 Điều 8 — là các thành phần thể thức chính bắt buộc.",
+        "2": "Thuộc Điểm d, đ, e Khoản 2 Điều 8 — là các thành phần thể thức chính bắt buộc.",
+        "3": "Thuộc Điểm g, h, i Khoản 2 Điều 8 — là các thành phần thể thức chính bắt buộc."
       },
-      memoryTip: "Điều 8 NĐ 30/2020: 9 Chính (a–i) + 4 Bổ sung (Phụ lục; Mật/Khẩn/Lưu hành; Ký hiệu người soạn & SL phát hành; Địa chỉ/Email/Web/ĐT/Fax)."
+      "memoryTip": "Điều 8 NĐ 30/2020: 9 Chính (a–i) + 4 Bổ sung (Phụ lục; Mật/Khẩn/Lưu hành; Ký hiệu người soạn & SL phát hành; Địa chỉ/Email/Web/ĐT/Fax)."
     },
     {
-      id: "V1A-191",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Khoản 1, Khoản 2 Điều 15 và Khoản 2 Điều 16 Nghị định số 30/2020/NĐ-CP, quy định nào sau đây CHÍNH XÁC về cấp số văn bản đi và quản lý Sổ đăng ký văn bản đi bằng Hệ thống?",
-      options: [
-        "Việc cấp số văn bản giấy phải thực hiện trước khi trình người có thẩm quyền ký duyệt để điền sẵn số ký hiệu vào bản in; văn bản đã đăng ký bằng Hệ thống điện tử tuyệt đối không cần in ra giấy đóng sổ lưu trữ.",
-        "Số văn bản lấy liên tiếp từ 01 (ngày 01/01) đến 31/12, thống nhất giữa bản giấy và bản điện tử (văn bản mật cấp hệ thống số riêng); văn bản đăng ký bằng Hệ thống vẫn phải in ra giấy đủ trường thông tin, đóng sổ quản lý.",
-        "Tất cả các loại văn bản hành chính của cơ quan (Báo cáo, Kế hoạch, Công văn, Quyết định) đều bắt buộc dùng chung một dãy số duy nhất mà người đứng đầu cơ quan không có thẩm quyền quy định cấp hệ thống số riêng.",
-        "Văn bản giấy và văn bản điện tử của cùng một cơ quan bắt buộc cấp hai dãy số thứ tự tách biệt riêng nhau trong năm công tác; văn bản mật được đánh số liên tiếp chung vào dãy số văn bản hành chính thông thường."
-      ],
-      answer: 1,
-      citation: "Điều 15 và Điểm b Khoản 2 Điều 16 Nghị định số 30/2020/NĐ-CP",
-      explanation: "Hai tiểu tiết hay bị hiểu nhầm nhất ở Điều 15–16 NĐ 30/2020: (1) Số và ký hiệu văn bản của cơ quan là duy nhất trong 1 năm, THỐNG NHẤT giữa bản giấy và bản điện tử (văn bản mật cấp hệ thống số riêng; việc cấp số VB hành chính do người đứng đầu cơ quan quy định); cấp số văn bản giấy thực hiện SAU KHI có chữ ký, chậm nhất ngày làm việc tiếp theo; (2) Điểm b K2 Điều 16 (và cả K3b Điều 22 cho VB đến!): 'Văn bản được đăng ký bằng Hệ thống PHẢI ĐƯỢC IN RA GIẤY đầy đủ các trường thông tin theo mẫu Sổ đăng ký văn bản đi, đóng sổ để quản lý'!",
-      distractorMap: {
-        0: "Sai vì cấp số bản giấy chỉ làm SAU KHI có chữ ký của người có thẩm quyền, và đăng ký bằng Hệ thống VẪN PHẢI in ra giấy đóng sổ quản lý.",
-        2: "Sai vì Điểm c Khoản 1 Điều 15 trao quyền cho người đứng đầu cơ quan quy định việc cấp số văn bản hành chính (còn VBQPPL mới mỗi loại một hệ thống số riêng tại Điểm a).",
-        3: "Sai cả hai vế: bản giấy và bản điện tử dùng số THỐNG NHẤT, còn văn bản mật mới cấp hệ thống số riêng."
-      },
-      memoryTip: "Bẫy siêu thực tế Điều 15–16 & 22 NĐ 30: Giấy & Điện tử dùng số THỐNG NHẤT (Mật dùng số riêng); Đăng ký VB đi/đến bằng Hệ thống VẪN PHẢI IN RA GIẤY ĐÓNG SỔ!"
-    },
-    {
-      id: "V1A-192",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về quản lý, sử dụng con dấu và thiết bị lưu khóa bí mật theo Điều 32 và Điều 33 Nghị định số 30/2020/NĐ-CP:\n(I) Văn thư cơ quan chỉ được giao con dấu, thiết bị lưu khóa bí mật của cơ quan cho người khác khi được phép bằng văn bản của người có thẩm quyền và việc bàn giao phải được lập biên bản.\n(II) Cá nhân được cấp thiết bị lưu khóa bí mật (chữ ký số cá nhân) có trách nhiệm bàn giao cho Văn thư cơ quan giữ hộ để ký thay khi đi công tác.\n(III) Việc đóng dấu treo, dấu giáp lai, đóng dấu nổi trên văn bản giấy do người đứng đầu cơ quan, tổ chức quy định.\n(IV) Khi đóng dấu lên chữ ký trên văn bản giấy, dấu đóng dùng mực màu đỏ và phải trùm lên khoảng 1/3 chữ ký về phía bên trái.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 01 nhận định đúng.",
-        "Có 03 nhận định đúng."
-      ],
-      answer: 3,
-      citation: "Khoản 2, Khoản 3 Điều 32 và Khoản 1 Điều 33 Nghị định số 30/2020/NĐ-CP",
-      explanation: "(I) Đúng theo Điểm b K2 Điều 32; (II) Sai nghiêm trọng! Khoản 3 Điều 32 quy định: 'Cá nhân có trách nhiệm TỰ BẢO QUẢN AN TOÀN thiết bị lưu khóa bí mật và khóa bí mật' (tuyệt đối không giao cho Văn thư hay người khác ký thay!); (III) Đúng theo Điểm d K1 Điều 33; (IV) Đúng theo Điểm a & Điểm b K1 Điều 33.",
-      distractorMap: {
-        0: "Sai vì bỏ sót một trong ba quy định chính xác tại Điều 32 và Điều 33.",
-        1: "Sai vì nhận định (II) vi phạm nghiêm trọng Khoản 3 Điều 32 về trách nhiệm cá nhân tự bảo quản thiết bị lưu khóa bí mật.",
-        2: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (III) và (IV)."
-      },
-      memoryTip: "Điều 32–33 NĐ 30: Con dấu & khóa cơ quan -> Văn thư giữ (giao người khác cần văn bản + lập biên bản); Khóa bí mật cá nhân -> Cá nhân TỰ BẢO QUẢN; Đóng dấu trùm 1/3 chữ ký bên TRÁI!"
-    },
-    {
-      id: "V1A-193",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Văn thư Sở KH&CN cần phát hành bản giấy của một Quyết định đã được Giám đốc Sở ký số trên Hệ thống quản lý văn bản điện tử để gửi cho một đơn vị chưa kết nối trục liên thông văn bản điện tử. Đồng thời, Sở nhận được yêu cầu phát hành bản điện tử từ một biên bản bản giấy đã có chữ ký tươi. Căn cứ Khoản 5 và Khoản 6 Điều 18 Nghị định số 30/2020/NĐ-CP, Văn thư phải thực hiện hai thao tác chuyển đổi này như thế nào?",
-      options: [
-        "Cả hai trường hợp chuyển đổi giữa giấy và điện tử đều bắt buộc phải tạo lập lại tệp văn bản mới từ đầu và thực hiện cấp số thứ tự mới hoàn toàn trên Hệ thống nhằm tách biệt hồ sơ văn bản giấy với hồ sơ văn bản điện tử.",
-        "In văn bản đã ký số của Giám đốc ra giấy, đóng dấu cơ quan để tạo BẢN CHÍNH văn bản giấy và phát hành; với bản giấy cần phát hành điện tử thì số hóa văn bản giấy và ký số cơ quan theo quy định sao y sang điện tử (Điểm c K1 Đ25).",
-        "In văn bản đã ký số ra giấy rồi đóng dấu 'SAO Y' để phát hành cho đơn vị ngoài thay vì bản chính; còn đối với biên bản giấy muốn gửi điện tử thì chỉ cần chụp ảnh rõ nét bằng điện thoại rồi gửi qua nhóm trao đổi nội bộ.",
-        "Trình Giám đốc Sở ký tươi lại bằng bút mực xanh lên bản in mới vì văn bản đã ký số khi in ra giấy chỉ có giá trị bản dự thảo, không thể đóng dấu trực tiếp của cơ quan để phát hành thành bản chính văn bản giấy."
-      ],
-      answer: 1,
-      citation: "Khoản 5, Khoản 6 Điều 18 và Điểm c Khoản 1 Điều 25 Nghị định số 30/2020/NĐ-CP",
-      explanation: "Hai nghiệp vụ liên thông giấy <-> điện tử cực phổ biến trong thực tế văn thư hiện đại tại Điều 18: (1) K5 Điều 18 (ĐT -> Giấy): Văn thư in văn bản đã được ký số của người có thẩm quyền ra giấy, đóng dấu của cơ quan để tạo BẢN CHÍNH VĂN BẢN GIẤY và phát hành (không cần ký tươi lại, không đóng dấu sao y!); (2) K6 Điều 18 (Giấy -> ĐT): thực hiện theo Điểm c K1 Điều 25 (số hóa văn bản giấy sang `.pdf` >=1.4 ảnh màu >=200dpi 100% và ký số của cơ quan theo thể thức sao y điện tử)!",
-      distractorMap: {
-        0: "Sai vì không tạo lập lại văn bản và không cấp số thứ tự mới.",
-        2: "Sai vì bản in ra đóng dấu cơ quan theo Khoản 5 Điều 18 là BẢN CHÍNH văn bản giấy (không phải bản sao y), và phát hành điện tử từ giấy phải số hóa ký số chuẩn Điểm c Khoản 1 Điều 25.",
-        3: "Sai vì Khoản 5 Điều 18 cho phép in trực tiếp văn bản đã ký số của người có thẩm quyền và đóng dấu cơ quan để tạo bản chính văn bản giấy."
-      },
-      memoryTip: "Liên thông 2 chiều Điều 18 K5–K6 NĐ 30: ĐT -> Giấy = In bản đã ký số + đóng dấu cơ quan -> BẢN CHÍNH giấy; Giấy -> ĐT = Số hóa + ký số cơ quan (Sao y ĐT theo Đ25 K1c)!"
-    },
-    {
-      id: "V1A-194",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1, Khoản 2 Điều 12 và Mục II.7c, Mục II.9d Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, nhận định nào sau đây KHÔNG ĐÚNG về kiểm tra văn bản, ghi học hàm học vị và trình bày phần Nơi nhận?",
-      options: [
+      "id": "V1A-176",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Khoản 1, Khoản 2 Điều 12 và Mục II.7c, Mục II.9d Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, nhận định nào sau đây KHÔNG ĐÚNG về kiểm tra văn bản, ghi học hàm học vị và trình bày phần Nơi nhận?",
+      "options": [
         "Đối với Công văn, Tờ trình, Báo cáo gửi từ 02 cơ quan trở lên, sau từ 'Kính gửi:' trình bày tên tất cả các cơ quan trên cùng một dòng ngang ngăn cách nhau bằng dấu phẩy.",
+        "Trước họ tên người ký văn bản hành chính thông thường KHÔNG ghi học hàm, học vị và các danh hiệu danh dự khác (trừ đơn vị vũ trang, tổ chức sự nghiệp giáo dục, y tế, khoa học theo quy định của người đứng đầu cơ quan quản lý ngành, lĩnh vực).",
         "Người đứng đầu đơn vị soạn thảo chịu trách nhiệm trước người đứng đầu cơ quan và trước pháp luật về NỘI DUNG văn bản; người được giao kiểm tra thể thức chịu trách nhiệm về THỂ THỨC, KỸ THUẬT trình bày.",
-        "Phần 'Nơi nhận:' ở ô số 9b trình bày bằng chữ in thường, cỡ chữ 12, kiểu chữ nghiêng, đậm; danh sách các cơ quan nhận bên dưới trình bày cỡ chữ 11, kiểu chữ đứng.",
-        "Trước họ tên người ký văn bản hành chính thông thường KHÔNG ghi học hàm, học vị và các danh hiệu danh dự khác (trừ đơn vị vũ trang, tổ chức sự nghiệp giáo dục, y tế, khoa học theo quy định của người đứng đầu cơ quan quản lý ngành, lĩnh vực)."
+        "Phần 'Nơi nhận:' ở ô số 9b trình bày bằng chữ in thường, cỡ chữ 12, kiểu chữ nghiêng, đậm; danh sách các cơ quan nhận bên dưới trình bày cỡ chữ 11, kiểu chữ đứng."
       ],
-      answer: 0,
-      citation: "Điều 12 và Mục II.7c, Mục II.9d Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "Điểm d Mục II.9 Phần I Phụ lục I quy định rõ: Chỉ khi gửi MỘT cơ quan/cá nhân thì 'Kính gửi:' và tên cơ quan mới nằm trên cùng 1 dòng; trường hợp gửi từ HAI cơ quan, tổ chức, cá nhân trở lên thì PHẢI XUỐNG DÒNG, tên mỗi cơ quan trình bày trên một dòng riêng, đầu dòng có gạch đầu dòng (-) thẳng hàng dưới dấu hai chấm (:), cuối dòng có dấu chấm phẩy (;), dòng cuối cùng có dấu chấm (.)! Ba phương án còn lại đều chính xác 100%.",
-      distractorMap: {
-        1: "Là quy định chính xác về phân tách trách nhiệm kiểm tra nội dung và thể thức tại Điều 12.",
-        2: "Là quy định chính xác tại Điểm d Mục II.9 và Bảng Mục V Phần I Phụ lục I ('Nơi nhận:' cỡ 12 nghiêng đậm; liệt kê cỡ 11 đứng).",
-        3: "Là quy định chính xác tại Điểm c Mục II.7 Phần I Phụ lục I (lưu ý ngoại lệ cho đơn vị vũ trang, giáo dục, y tế, khoa học!)."
+      "answer": 0,
+      "citation": "Điều 12 và Mục II.7c, Mục II.9d Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điểm d Mục II.9 Phần I Phụ lục I quy định rõ: Chỉ khi gửi MỘT cơ quan/cá nhân thì 'Kính gửi:' và tên cơ quan mới nằm trên cùng 1 dòng; trường hợp gửi từ HAI cơ quan, tổ chức, cá nhân trở lên thì PHẢI XUỐNG DÒNG, tên mỗi cơ quan trình bày trên một dòng riêng, đầu dòng có gạch đầu dòng (-) thẳng hàng dưới dấu hai chấm (:), cuối dòng có dấu chấm phẩy (;), dòng cuối cùng có dấu chấm (.)! Ba phương án còn lại đều chính xác 100%.",
+      "distractorMap": {
+        "1": "Là quy định chính xác tại Điểm c Mục II.7 Phần I Phụ lục I (lưu ý ngoại lệ cho đơn vị vũ trang, giáo dục, y tế, khoa học!).",
+        "2": "Là quy định chính xác về phân tách trách nhiệm kiểm tra nội dung và thể thức tại Điều 12.",
+        "3": "Là quy định chính xác tại Điểm d Mục II.9 và Bảng Mục V Phần I Phụ lục I ('Nơi nhận:' cỡ 12 nghiêng đậm; liệt kê cỡ 11 đứng)."
       },
-      memoryTip: "Chi tiết chuẩn Phụ lục I NĐ 30: 'Nơi nhận:' cỡ 12 nghiêng đậm, dòng dưới cỡ 11 đứng; 'Kính gửi:' >=2 nơi phải xuống dòng gạch đầu dòng (-); KHÔNG ghi GS/TS trước tên người ký (trừ LLVT/GD/YT/KH theo quy định ngành)!"
+      "memoryTip": "Chi tiết chuẩn Phụ lục I NĐ 30: 'Nơi nhận:' cỡ 12 nghiêng đậm, dòng dưới cỡ 11 đứng; 'Kính gửi:' >=2 nơi phải xuống dòng gạch đầu dòng (-); KHÔNG ghi GS/TS trước tên người ký (trừ LLVT/GD/YT/KH theo quy định ngành)!"
     },
     {
-      id: "V1A-195",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "nhan-biet",
-      trapType: "tieu-tiet",
-      question: "Theo Điểm b và Điểm c Mục III.2 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, quy cách kích thước và màu mực của con dấu chỉ mức độ khẩn ('HỎA TỐC', 'THƯỢNG KHẨN', 'KHẨN') và ô bố trí trên sơ đồ thể thức là gì?",
-      options: [
-        "Hình tròn đường kính 36mm dùng mực màu xanh dương hoặc đỏ tươi, chữ in hoa đứng đậm cỡ 14, đóng vào ô số 11 góc trên bên phải ngay phía trên Quốc hiệu và Tiêu ngữ.",
-        "Hình chữ nhật kích thước 30mm×8mm (HỎA TỐC), 40mm×8mm (THƯỢNG KHẨN), 20mm×8mm (KHẨN), chữ in hoa Times New Roman cỡ 13–14 đứng đậm, mực đỏ tươi, đóng vào ô số 10b.",
+      "id": "V1A-177",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điểm b và Điểm c Mục III.2 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, quy cách kích thước và màu mực của con dấu chỉ mức độ khẩn ('HỎA TỐC', 'THƯỢNG KHẨN', 'KHẨN') và ô bố trí trên sơ đồ thể thức là gì?",
+      "options": [
         "Cả ba mức độ khẩn sử dụng thống nhất một kích thước hình chữ nhật 35mm×10mm, chữ in hoa cỡ 12 in nghiêng, dùng mực màu đen, đóng vào ô số 10a góc trên bên trái.",
+        "Hình chữ nhật kích thước 30mm×8mm (HỎA TỐC), 40mm×8mm (THƯỢNG KHẨN), 20mm×8mm (KHẨN), chữ in hoa Times New Roman cỡ 13–14 đứng đậm, mực đỏ tươi, đóng vào ô số 10b.",
+        "Hình tròn đường kính 36mm dùng mực màu xanh dương hoặc đỏ tươi, chữ in hoa đứng đậm cỡ 14, đóng vào ô số 11 góc trên bên phải ngay phía trên Quốc hiệu và Tiêu ngữ.",
         "Hình chữ nhật viền kép kích thước 40mm×10mm dùng chung cho cả ba mức độ khẩn, chữ in hoa cỡ 13 mực đỏ thẫm, đóng vào ô số 12 ở góc dưới bên trái trang cuối văn bản."
       ],
-      answer: 1,
-      citation: "Điểm b Mục III.2 và Mục IV Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "Điểm b Mục III.2 Phần I Phụ lục I quy định chuẩn kích thước hình chữ nhật viền đơn của 3 dấu độ khẩn: 'HỎA TỐC' = 30mm × 8mm; 'THƯỢNG KHẨN' = 40mm × 8mm; 'KHẨN' = 20mm × 8mm; chữ in hoa Times New Roman cỡ 13–14 đứng đậm, mực MÀU ĐỎ TƯƠI, đóng vào ô số 10b (ô 10a là dấu chỉ độ mật, ô 11 là chỉ dẫn phạm vi lưu hành như 'XEM XONG TRẢ LẠI', 'LƯU HÀNH NỘI BỘ')!",
-      distractorMap: {
-        0: "Sai hình dáng, màu mực và ô vị trí (ô số 11 là chỉ dẫn phạm vi lưu hành và dấu tài liệu thu hồi).",
-        2: "Sai kích thước, cỡ chữ, kiểu chữ, màu mực và ô 10a là dấu chỉ độ mật (TUYỆT MẬT, TỐI MẬT, MẬT).",
-        3: "Sai kích thước và ô số 12 là ký hiệu người soạn thảo và số lượng bản phát hành."
+      "answer": 1,
+      "citation": "Điểm b Mục III.2 và Mục IV Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điểm b Mục III.2 Phần I Phụ lục I quy định chuẩn kích thước hình chữ nhật viền đơn của 3 dấu độ khẩn: 'HỎA TỐC' = 30mm × 8mm; 'THƯỢNG KHẨN' = 40mm × 8mm; 'KHẨN' = 20mm × 8mm; chữ in hoa Times New Roman cỡ 13–14 đứng đậm, mực MÀU ĐỎ TƯƠI, đóng vào ô số 10b (ô 10a là dấu chỉ độ mật, ô 11 là chỉ dẫn phạm vi lưu hành như 'XEM XONG TRẢ LẠI', 'LƯU HÀNH NỘI BỘ')!",
+      "distractorMap": {
+        "0": "Sai kích thước, cỡ chữ, kiểu chữ, màu mực và ô 10a là dấu chỉ độ mật (TUYỆT MẬT, TỐI MẬT, MẬT).",
+        "2": "Sai hình dáng, màu mực và ô vị trí (ô số 11 là chỉ dẫn phạm vi lưu hành và dấu tài liệu thu hồi).",
+        "3": "Sai kích thước và ô số 12 là ký hiệu người soạn thảo và số lượng bản phát hành."
       },
-      memoryTip: "Phụ lục I NĐ 30: Ô 10a = Mật; Ô 10b = Khẩn (30×8 HỎA TỐC / 40×8 THƯỢNG KHẨN / 20×8 KHẨN, đỏ tươi); Ô 11 = Lưu hành nội bộ / Xem xong trả lại; Ô 12 = Ký hiệu người soạn & SL bản; Ô 14 = Ký số bản sao điện tử!"
+      "memoryTip": "Phụ lục I NĐ 30: Ô 10a = Mật; Ô 10b = Khẩn (30×8 HỎA TỐC / 40×8 THƯỢNG KHẨN / 20×8 KHẨN, đỏ tươi); Ô 11 = Lưu hành nội bộ / Xem xong trả lại; Ô 12 = Ký hiệu người soạn & SL bản; Ô 14 = Ký số bản sao điện tử!"
     },
     {
-      id: "V1A-196",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "tieu-tiet",
-      question: "Theo Điểm a Mục II.3 và Điểm c Mục II.7 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, đối với các 'tổ chức tư vấn' (Hội đồng, Ban, Tổ của cơ quan, tổ chức) được ghi là cơ quan ban hành văn bản và được sử dụng con dấu, chữ ký số của cơ quan thì việc cấp số và ghi chức danh người ký phải tuân thủ quy tắc nào?",
-      options: [
-        "Không được cấp hệ thống số văn bản riêng mà chỉ ghi ngày tháng năm ban hành; khi ký văn bản hành chính chỉ ghi duy nhất chức danh của người ký trong tổ chức tư vấn.",
+      "id": "V1A-178",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điểm a Mục II.3 và Điểm c Mục II.7 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, đối với các 'tổ chức tư vấn' (Hội đồng, Ban, Tổ của cơ quan, tổ chức) được ghi là cơ quan ban hành văn bản và được sử dụng con dấu, chữ ký số của cơ quan thì việc cấp số và ghi chức danh người ký phải tuân thủ quy tắc nào?",
+      "options": [
         "Phải khắc con dấu riêng cho từng Hội đồng, Ban, Tổ tư vấn và không được sử dụng con dấu, chữ ký số của cơ quan.",
-        "Phải lấy hệ thống số riêng; khi ký văn bản phải ghi cả chức danh của người ký trong tổ chức tư vấn VÀ chức vụ trong cơ quan, tổ chức.",
-        "Dùng chung hệ thống số văn bản hành chính hằng năm của cơ quan chủ quản và khi ký văn bản chỉ được ghi duy nhất chức danh quản lý trong cơ quan chủ quản."
+        "Không được cấp hệ thống số văn bản riêng mà chỉ ghi ngày tháng năm ban hành; khi ký văn bản hành chính chỉ ghi duy nhất chức danh của người ký trong tổ chức tư vấn.",
+        "Dùng chung hệ thống số văn bản hành chính hằng năm của cơ quan chủ quản và khi ký văn bản chỉ được ghi duy nhất chức danh quản lý trong cơ quan chủ quản.",
+        "Phải lấy hệ thống số riêng; khi ký văn bản phải ghi cả chức danh của người ký trong tổ chức tư vấn VÀ chức vụ trong cơ quan, tổ chức."
       ],
-      answer: 2,
-      citation: "Điểm a Mục II.3 và Điểm c Mục II.7 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "Tiểu tiết cực chuẩn khi làm thư ký Hội đồng khoa học, Hội đồng thẩm định tại Sở KH&CN: (1) Điểm a Mục II.3: Hội đồng, Ban, Tổ tư vấn được ghi là 'cơ quan ban hành văn bản' và được dùng con dấu/chữ ký số của cơ quan thì PHẢI LẤY HỆ THỐNG SỐ RIÊNG; (2) Điểm c Mục II.7: Tổ chức tư vấn ĐƯỢC PHÉP dùng con dấu cơ quan -> ghi CHỨC DANH TRONG TỔ CHỨC TƯ VẤN VÀ CHỨC VỤ TRONG CƠ QUAN, TỔ CHỨC (còn tổ chức tư vấn KHÔNG được dùng con dấu cơ quan -> chỉ ghi chức danh trong tổ chức tư vấn)!",
-      distractorMap: {
-        0: "Sai vì phải có hệ thống số riêng, và quy tắc 'chỉ ghi chức danh trong tổ chức tư vấn' áp dụng cho tổ chức tư vấn KHÔNG được dùng con dấu cơ quan.",
-        1: "Sai vì Phụ lục I cho phép tổ chức tư vấn được sử dụng con dấu, chữ ký số của cơ quan, tổ chức.",
-        3: "Sai cả hai vế: phải lấy hệ thống số riêng (không dùng chung) và phải ghi cả hai chức danh/chức vụ."
+      "answer": 3,
+      "citation": "Điểm a Mục II.3 và Điểm c Mục II.7 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Tiểu tiết cực chuẩn khi làm thư ký Hội đồng khoa học, Hội đồng thẩm định tại Sở KH&CN: (1) Điểm a Mục II.3: Hội đồng, Ban, Tổ tư vấn được ghi là 'cơ quan ban hành văn bản' và được dùng con dấu/chữ ký số của cơ quan thì PHẢI LẤY HỆ THỐNG SỐ RIÊNG; (2) Điểm c Mục II.7: Tổ chức tư vấn ĐƯỢC PHÉP dùng con dấu cơ quan -> ghi CHỨC DANH TRONG TỔ CHỨC TƯ VẤN VÀ CHỨC VỤ TRONG CƠ QUAN, TỔ CHỨC (còn tổ chức tư vấn KHÔNG được dùng con dấu cơ quan -> chỉ ghi chức danh trong tổ chức tư vấn)!",
+      "distractorMap": {
+        "0": "Sai vì Phụ lục I cho phép tổ chức tư vấn được sử dụng con dấu, chữ ký số của cơ quan, tổ chức.",
+        "1": "Sai vì phải có hệ thống số riêng, và quy tắc 'chỉ ghi chức danh trong tổ chức tư vấn' áp dụng cho tổ chức tư vấn KHÔNG được dùng con dấu cơ quan.",
+        "2": "Sai cả hai vế: phải lấy hệ thống số riêng (không dùng chung) và phải ghi cả hai chức danh/chức vụ."
       },
-      memoryTip: "Hội đồng/Ban/Tổ tư vấn dùng dấu cơ quan (PL I NĐ 30): Lấy hệ thống SỐ RIÊNG + Ghi ĐỦ cả chức danh trong Hội đồng lẫn chức vụ trong cơ quan!"
+      "memoryTip": "Hội đồng/Ban/Tổ tư vấn dùng dấu cơ quan (PL I NĐ 30): Lấy hệ thống SỐ RIÊNG + Ghi ĐỦ cả chức danh trong Hội đồng lẫn chức vụ trong cơ quan!"
     },
     {
-      id: "V1A-197",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định sau về quy trình lập hồ sơ, trách nhiệm cá nhân và bàn giao hồ sơ theo Chương IV (Điều 28–31) Nghị định số 30/2020/NĐ-CP:\n(I) Danh mục hồ sơ do người đứng đầu cơ quan, tổ chức phê duyệt, ban hành vào đầu năm và gửi các đơn vị, cá nhân làm căn cứ lập hồ sơ.\n(II) Trường hợp phát sinh hồ sơ công việc không có trong Danh mục hồ sơ đầu năm thì cá nhân được giao giải quyết không được mở hồ sơ mà phải chờ đến đầu năm sau bổ sung Danh mục.\n(III) Khi lập hồ sơ công việc, cá nhân phải thu thập, cập nhật đầy đủ các văn bản, tài liệu hình thành bao gồm cả tài liệu phim, ảnh, ghi âm (nếu có); khi kết thúc phải loại bản trùng, bản nháp.\n(IV) Cán bộ, công chức, viên chức và người lao động trước khi nghỉ hưu, thôi việc, chuyển công tác hoặc đi học tập dài ngày phải bàn giao toàn bộ hồ sơ, tài liệu hình thành trong quá trình công tác cho đơn vị, Lưu trữ cơ quan.\nCó bao nhiêu nhận định ĐÚNG?",
-      options: [
-        "Có 02 nhận định đúng.",
-        "Cả 04 nhận định đều đúng.",
-        "Có 03 nhận định đúng.",
-        "Có 01 nhận định đúng."
-      ],
-      answer: 2,
-      citation: "Điều 28, Khoản 2, 3, 4 Điều 29 và Điểm đ Khoản 3 Điều 31 Nghị định số 30/2020/NĐ-CP",
-      explanation: "(I) Đúng theo Điều 28; (II) Sai vì Điểm c K2 Điều 29 quy định rõ: 'Trường hợp các hồ sơ không có trong Danh mục hồ sơ, cá nhân được giao nhiệm vụ giải quyết công việc TỰ XÁC ĐỊNH các thông tin: Tiêu đề hồ sơ, số và ký hiệu hồ sơ, thời hạn bảo quản, người lập và thời gian bắt đầu' để mở hồ sơ ngay!; (III) Đúng theo K3 & K4b Điều 29; (IV) Đúng theo Điểm đ K3 Điều 31.",
-      distractorMap: {
-        0: "Sai vì bỏ sót một trong ba quy định chuẩn xác tại Chương IV Nghị định 30/2020.",
-        1: "Sai vì nhận định (II) trái với Điểm c Khoản 2 Điều 29 (cá nhân tự xác định thông tin mở hồ sơ phát sinh).",
-        3: "Sai vì có 03 nhận định hoàn toàn đúng là (I), (III) và (IV)."
-      },
-      memoryTip: "Chương IV NĐ 30/2020: Hồ sơ ngoài Danh mục -> Cá nhân TỰ XÁC ĐỊNH thông tin mở ngay; Kết thúc hồ sơ -> loại bản trùng, bản nháp; Nghỉ hưu/thôi việc/chuyển việc/đi học dài ngày -> BÀN GIAO toàn bộ hồ sơ!"
-    },
-    {
-      id: "V1A-198",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "thong-hieu",
-      trapType: "phu-dinh",
-      question: "Theo Khoản 1, Khoản 2 Điều 2 và Điều 35, Điều 36 Nghị định số 30/2020/NĐ-CP về đối tượng áp dụng, quản lý nhà nước và kinh phí công tác văn thư, nhận định nào sau đây KHÔNG ĐÚNG?",
-      options: [
-        "Nghị định số 30/2020/NĐ-CP áp dụng trực tiếp đối với cơ quan, tổ chức nhà nước và doanh nghiệp nhà nước.",
-        "Nghị định số 30/2020/NĐ-CP bắt buộc áp dụng trực tiếp cho cả các doanh nghiệp tư nhân và hộ kinh doanh cá thể có sử dụng hóa đơn điện tử.",
-        "Tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội, tổ chức xã hội - nghề nghiệp căn cứ quy định của Nghị định này và quy định của Đảng, pháp luật liên quan để áp dụng cho phù hợp.",
-        "Bộ Nội vụ chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về công tác văn thư; các cơ quan, tổ chức bố trí kinh phí văn thư trong dự toán ngân sách hằng năm."
-      ],
-      answer: 1,
-      citation: "Điều 2, Điều 35 và Điều 36 Nghị định số 30/2020/NĐ-CP",
-      explanation: "Điều 2 NĐ 30/2020 xác định phạm vi áp dụng gồm: K1 Cơ quan, tổ chức nhà nước và doanh nghiệp nhà nước; K2 Tổ chức chính trị, TCCT-XH, tổ chức xã hội, tổ chức XH-NN căn cứ áp dụng cho phù hợp. Nghị định KHÔNG bắt buộc áp dụng đối với doanh nghiệp tư nhân hay hộ kinh doanh cá thể.",
-      distractorMap: {
-        0: "Là quy định chính xác tại Khoản 1 Điều 2 Nghị định 30/2020/NĐ-CP.",
-        2: "Là quy định chính xác tại Khoản 2 Điều 2 Nghị định 30/2020/NĐ-CP.",
-        3: "Là quy định chính xác tại Khoản 1 Điều 35 và Khoản 1 Điều 36 Nghị định 30/2020/NĐ-CP."
-      },
-      memoryTip: "Điều 2 NĐ 30/2020: Áp dụng trực tiếp = Cơ quan, tổ chức Nhà nước + Doanh nghiệp nhà nước; Căn cứ áp dụng phù hợp = Tổ chức chính trị, đoàn thể, hội; KHÔNG áp dụng bắt buộc cho doanh nghiệp tư nhân!"
-    },
-    {
-      id: "V1A-199",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: [],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "tinh-huong",
-      question: "Chuyên viên CNTT soạn thảo một Quyết định hành chính có 02 Phụ lục kèm theo và đặt tên các phần trong Quyết định như sau: (1) Đánh số thứ tự 02 Phụ lục bằng chữ số Ả Rập 'Phụ lục 1', 'Phụ lục 2'; (2) Đánh số trang của 02 Phụ lục nối tiếp liên tục theo trang cuối của Quyết định chính; (3) Ghi đầy đủ số ký hiệu và ngày tháng của Quyết định lên dòng '(Kèm theo Quyết định số.../QĐ-... ngày... tháng... năm...)' ngay trên tệp Phụ lục điện tử trước khi trình ký. Căn cứ Mục III.1 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, bản dự thảo này mắc bao nhiêu lỗi thể thức?",
-      options: [
+      "id": "V1A-179",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Chuyên viên CNTT soạn thảo một Quyết định hành chính có 02 Phụ lục kèm theo và đặt tên các phần trong Quyết định như sau: (1) Đánh số thứ tự 02 Phụ lục bằng chữ số Ả Rập 'Phụ lục 1', 'Phụ lục 2'; (2) Đánh số trang của 02 Phụ lục nối tiếp liên tục theo trang cuối của Quyết định chính; (3) Ghi đầy đủ số ký hiệu và ngày tháng của Quyết định lên dòng '(Kèm theo Quyết định số.../QĐ-... ngày... tháng... năm...)' ngay trên tệp Phụ lục điện tử trước khi trình ký. Căn cứ Mục III.1 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, bản dự thảo này mắc bao nhiêu lỗi thể thức?",
+      "options": [
         "Mắc cả 03 lỗi: từ 02 Phụ lục trở lên phải đánh số La Mã (Phụ lục I, II); số trang đánh RIÊNG từng Phụ lục; với văn bản điện tử KHÔNG điền số, ngày vào dòng chỉ dẫn kèm theo.",
+        "Không mắc lỗi thể thức nào vì cả 03 cách đánh số phụ lục, đánh số trang nối tiếp và điền sẵn số ngày trên tệp điện tử đều tuân thủ đúng quy định hiện hành.",
         "Chỉ mắc 01 lỗi duy nhất ở thao tác đánh số trang Phụ lục nối tiếp liên tục theo trang cuối của Quyết định chính mà không tách đánh số trang riêng cho từng Phụ lục.",
-        "Mắc 02 lỗi ở cách đánh số thứ tự Phụ lục bằng chữ số Ả Rập và cách đánh số trang nối tiếp, còn dòng thông tin chỉ dẫn trên tệp Phụ lục điện tử ghi đầy đủ số, ngày là đúng.",
-        "Không mắc lỗi thể thức nào vì cả 03 cách đánh số phụ lục, đánh số trang nối tiếp và điền sẵn số ngày trên tệp điện tử đều tuân thủ đúng quy định hiện hành."
+        "Mắc 02 lỗi ở cách đánh số thứ tự Phụ lục bằng chữ số Ả Rập và cách đánh số trang nối tiếp, còn dòng thông tin chỉ dẫn trên tệp Phụ lục điện tử ghi đầy đủ số, ngày là đúng."
       ],
-      answer: 0,
-      citation: "Điểm a, Điểm c và Điểm đ Mục III.1 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
-      explanation: "Cả 03 chi tiết đều là lỗi thực chiến siêu hay gặp khi soạn văn bản điện tử theo Mục III.1 Phần I Phụ lục I NĐ 30/2020: (1) Điểm a: Từ 02 Phụ lục trở lên PHẢI đánh số thứ tự bằng CHỮ SỐ LA MÃ ('Phụ lục I', 'Phụ lục II'); (2) Điểm đ: 'Số trang của Phụ lục được đánh số RIÊNG theo từng Phụ lục' (không đánh nối tiếp theo văn bản chính!); (3) Điểm c đoạn 2: 'Thông tin chỉ dẫn kèm theo văn bản trên mỗi phụ lục (Kèm theo văn bản số... ngày... tháng... năm...) được ghi đầy đủ đối với văn bản giấy; ĐỐI VỚI VĂN BẢN ĐIỆN TỬ, KHÔNG PHẢI ĐIỀN THÔNG TIN TẠI CÁC VỊ TRÍ NÀY'!",
-      distractorMap: {
-        1: "Sai vì ngoài lỗi số trang còn sai cả số thứ tự Phụ lục (phải là La Mã) và điền thừa thông tin vào dòng chỉ dẫn trên Phụ lục điện tử.",
-        2: "Sai vì đoạn 2 Điểm c Mục III.1 quy định rõ đối với văn bản điện tử KHÔNG phải điền thông tin tại các vị trí số, ngày tháng trong dòng chỉ dẫn kèm theo.",
-        3: "Sai vì cả 03 thao tác đều vi phạm trực tiếp các Điểm a, c, đ Mục III.1 Phần I Phụ lục I."
+      "answer": 0,
+      "citation": "Điểm a, Điểm c và Điểm đ Mục III.1 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Cả 03 chi tiết đều là lỗi thực chiến siêu hay gặp khi soạn văn bản điện tử theo Mục III.1 Phần I Phụ lục I NĐ 30/2020: (1) Điểm a: Từ 02 Phụ lục trở lên PHẢI đánh số thứ tự bằng CHỮ SỐ LA MÃ ('Phụ lục I', 'Phụ lục II'); (2) Điểm đ: 'Số trang của Phụ lục được đánh số RIÊNG theo từng Phụ lục' (không đánh nối tiếp theo văn bản chính!); (3) Điểm c đoạn 2: 'Thông tin chỉ dẫn kèm theo văn bản trên mỗi phụ lục (Kèm theo văn bản số... ngày... tháng... năm...) được ghi đầy đủ đối với văn bản giấy; ĐỐI VỚI VĂN BẢN ĐIỆN TỬ, KHÔNG PHẢI ĐIỀN THÔNG TIN TẠI CÁC VỊ TRÍ NÀY'!",
+      "distractorMap": {
+        "1": "Sai vì cả 03 thao tác đều vi phạm trực tiếp các Điểm a, c, đ Mục III.1 Phần I Phụ lục I.",
+        "2": "Sai vì ngoài lỗi số trang còn sai cả số thứ tự Phụ lục (phải là La Mã) và điền thừa thông tin vào dòng chỉ dẫn trên Phụ lục điện tử.",
+        "3": "Sai vì đoạn 2 Điểm c Mục III.1 quy định rõ đối với văn bản điện tử KHÔNG phải điền thông tin tại các vị trí số, ngày tháng trong dòng chỉ dẫn kèm theo."
       },
-      memoryTip: "3 luật vàng Phụ lục (Mục III.1 Phần I PL I NĐ 30): >=2 Phụ lục dùng LA MÃ (I, II) + Đánh số trang RIÊNG từng Phụ lục + Trên VB ĐIỆN TỬ KHÔNG điền số/ngày vào dòng '(Kèm theo...)'!"
+      "memoryTip": "3 luật vàng Phụ lục (Mục III.1 Phần I PL I NĐ 30): >=2 Phụ lục dùng LA MÃ (I, II) + Đánh số trang RIÊNG từng Phụ lục + Trên VB ĐIỆN TỬ KHÔNG điền số/ngày vào dòng '(Kèm theo...)'!"
     },
     {
-      id: "V1A-200",
-      round: 1,
-      tier: "danh-do",
-      docId: "DOC07",
-      relatedDocIds: ["DOC02","DOC03","DOC05"],
-      moduleId: "HP1",
-      level: "van-dung",
-      trapType: "to-hop",
-      question: "Xét các nhận định tổng hợp liên văn bản giữa Nghị định số 30/2020/NĐ-CP với Luật số 72/2025/QH15, Nghị định số 27/2026/NĐ-CP và Nghị định số 233/2026/NĐ-CP trong hoạt động hành chính số tại Sở KH&CN tỉnh X:\n(I) Văn bản điện tử được ký số bởi người có thẩm quyền và ký số của cơ quan, tổ chức theo quy định tại Điều 5 Nghị định 30/2020 có giá trị pháp lý như bản gốc văn bản giấy.\n(II) Theo Khoản 9 Điều 14 Luật Tổ chức chính quyền địa phương 72/2025/QH15, việc người đứng đầu ký thay mặt tập thể, cấp phó ký thay, hoặc người đứng đầu ủy quyền cho cấp phó/người đứng đầu đơn vị thuộc cơ cấu tổ chức ký thừa ủy quyền nội bộ thực hiện theo quy định của Chính phủ về công tác văn thư (Nghị định 30/2020).\n(III) Khi nộp lưu hồ sơ giấy vào Lưu trữ cơ quan theo Khoản 3 Điều 30 Nghị định 30/2020, phải lập 02 bản 'Mục lục hồ sơ, tài liệu nộp lưu' và 02 bản 'Biên bản giao nhận hồ sơ, tài liệu' (bên giao và Lưu trữ cơ quan mỗi bên giữ 01 bản mỗi loại).\n(IV) Theo Điều 13 Nghị định 30/2020 và Phụ lục I, đối với văn bản giấy dùng bút mực màu xanh (không dễ phai), còn hình ảnh chữ ký số cá nhân trên văn bản điện tử bắt buộc là màu đen, định dạng .jpg nền trắng.\nTổ hợp nhận định nào ĐÚNG?",
-      options: [
-        "(I), (II), (III) và (IV).",
+      "id": "V1A-180",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 1 Nghị định số 30/2020/NĐ-CP về phạm vi điều chỉnh, hoạt động nào sau đây KHÔNG nằm trong 04 nhóm nội dung cấu thành 'công tác văn thư' quy định tại Nghị định này?",
+      "options": [
+        "Quản lý và sử dụng con dấu, thiết bị lưu khóa bí mật trong hoạt động công tác văn thư.",
+        "Thẩm định giá trị lịch sử và bảo quản vĩnh viễn tài liệu tại Lưu trữ lịch sử quốc gia.",
+        "Soạn thảo, ký ban hành văn bản hành chính và quản lý văn bản đi, văn bản đến, sao văn bản.",
+        "Lập hồ sơ công việc và nộp lưu hồ sơ, tài liệu hoàn chỉnh vào Lưu trữ cơ quan theo thời hạn."
+      ],
+      "answer": 1,
+      "citation": "Điều 1 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điều 1 Nghị định 30/2020/NĐ-CP quy định phạm vi công tác văn thư gồm 04 nhóm: (1) Soạn thảo, ký ban hành văn bản; (2) Quản lý văn bản; (3) Lập hồ sơ và nộp lưu hồ sơ, tài liệu vào Lưu trữ cơ quan; (4) Quản lý và sử dụng con dấu, thiết bị lưu khóa bí mật trong công tác văn thư. Hoạt động bảo quản vĩnh viễn tại Lưu trữ lịch sử quốc gia thuộc phạm vi pháp luật về lưu trữ.",
+      "distractorMap": {
+        "0": "Thuộc nhóm thứ tư của công tác văn thư quy định tại Điều 1 Nghị định 30/2020/NĐ-CP.",
+        "2": "Thuộc nhóm thứ nhất và nhóm thứ hai của công tác văn thư quy định tại Điều 1 Nghị định 30/2020/NĐ-CP.",
+        "3": "Thuộc nhóm thứ ba của công tác văn thư quy định tại Điều 1 Nghị định 30/2020/NĐ-CP."
+      },
+      "memoryTip": "4 trụ cột công tác văn thư (Điều 1 NĐ 30/2020): (1) Soạn thảo, ký ban hành; (2) Quản lý VB; (3) Lập hồ sơ & nộp lưu vào Lưu trữ cơ quan; (4) Quản lý, sử dụng con dấu & thiết bị lưu khóa bí mật."
+    },
+    {
+      "id": "V1A-181",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Khoản 8 và Khoản 9 Điều 3 kết hợp Điều 5 và Điều 26 Nghị định số 30/2020/NĐ-CP, nhận định nào phân biệt CHÍNH XÁC giá trị pháp lý của 'văn bản điện tử ký số đúng quy định' so với 'bản sao văn bản đúng quy định'?",
+      "options": [
+        "Văn bản điện tử chỉ cần có chữ ký số của người có thẩm quyền (không cần ký số của cơ quan, tổ chức) đã có giá trị pháp lý như bản gốc văn bản giấy.",
+        "Văn bản điện tử ký số chỉ có giá trị pháp lý như bản sao y, còn bản sao văn bản giấy đúng quy định có giá trị pháp lý như bản gốc văn bản giấy.",
+        "Văn bản điện tử có ký số người có thẩm quyền và cơ quan có giá trị như BẢN GỐC văn bản giấy; bản sao y, sao lục, trích sao có giá trị như BẢN CHÍNH.",
+        "Cả văn bản điện tử ký số đầy đủ lẫn các loại bản sao lục, bản trích sao đều có giá trị pháp lý ngang bằng bản gốc văn bản giấy trong mọi giao dịch."
+      ],
+      "answer": 2,
+      "citation": "Khoản 8, Khoản 9 Điều 3; Khoản 1 Điều 5 và Điều 26 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Cần phân biệt hai nấc giá trị pháp lý cực kỳ chính xác: Khoản 1 Điều 5 quy định VB điện tử được ký số bởi người có thẩm quyền VÀ ký số của cơ quan, tổ chức có giá trị pháp lý như BẢN GỐC văn bản giấy; còn Điều 26 quy định bản sao y, bản sao lục và bản trích sao đúng quy định có giá trị pháp lý như BẢN CHÍNH.",
+      "distractorMap": {
+        "0": "Sai vì Khoản 1 Điều 5 đòi hỏi đồng thời HAI chữ ký số: ký số của người có thẩm quyền VÀ ký số của cơ quan, tổ chức.",
+        "1": "Sai vì đã đảo ngược giá trị pháp lý giữa Điều 5 (như bản gốc văn bản giấy) và Điều 26 (như bản chính).",
+        "3": "Sai vì bản sao y, bản sao lục, bản trích sao tại Điều 26 có giá trị pháp lý như 'bản chính', không phải 'bản gốc'."
+      },
+      "memoryTip": "Điều 5 (VB điện tử đủ 2 chữ ký số: người có thẩm quyền + cơ quan, tổ chức) = như BẢN GỐC VB giấy; Điều 26 (Sao y/Sao lục/Trích sao) = như BẢN CHÍNH!"
+    },
+    {
+      "id": "V1A-182",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "luat-cu-moi",
+      "question": "So với Nghị định số 110/2004/NĐ-CP (sửa đổi năm 2010) trước đây, Điều 7 Nghị định số 30/2020/NĐ-CP đã rút gọn danh mục còn 29 loại văn bản hành chính và LOẠI BỎ những loại giấy tờ nào sau đây khỏi danh mục văn bản hành chính?",
+      "options": [
+        "Loại bỏ Bản cam kết, Giấy chứng nhận, Giấy đi đường và Giấy biên nhận hồ sơ khỏi 29 loại văn bản hành chính.",
+        "Loại bỏ Công văn, Tờ trình, Báo cáo và Giấy mời ra khỏi danh mục văn bản hành chính hiện hành.",
+        "Loại bỏ Công điện, Bản ghi nhớ, Bản thỏa thuận và Thư công khỏi danh mục 29 loại văn bản hành chính.",
+        "Loại bỏ Nghị quyết (cá biệt), Quyết định (cá biệt), Quy chế và Quy định khỏi danh mục văn bản hành chính."
+      ],
+      "answer": 0,
+      "citation": "Điều 7 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điều 7 Nghị định 30/2020/NĐ-CP quy định đúng 29 loại văn bản hành chính (bỏ 04 loại so với NĐ 110/2004 sửa đổi 2010 là: Bản cam kết, Giấy chứng nhận, Giấy đi đường, Giấy biên nhận hồ sơ; đồng thời giữ Giấy ủy quyền, Giấy mời, Giấy giới thiệu, Giấy nghỉ phép và 03 loại Phiếu: gửi, chuyển, báo).",
+      "distractorMap": {
+        "1": "Sai vì Công văn, Tờ trình, Báo cáo và Giấy mời đều là các loại văn bản hành chính thông dụng còn giữ nguyên tại Điều 7.",
+        "2": "Sai vì Công điện, Bản ghi nhớ, Bản thỏa thuận và Thư công đều nằm trong danh mục 29 loại tại Điều 7.",
+        "3": "Sai vì Nghị quyết (cá biệt), Quyết định (cá biệt), Quy chế và Quy định nằm ngay ở đầu danh sách 29 loại văn bản hành chính tại Điều 7."
+      },
+      "memoryTip": "Điều 7 NĐ 30/2020 (29 loại VBHC): Còn 4 Giấy (Ủy quyền, Mời, Giới thiệu, Nghỉ phép) + 3 Phiếu (Gửi, Chuyển, Báo); ĐÃ BỎ 4 loại (Bản cam kết, Giấy chứng nhận, Giấy đi đường, Giấy biên nhận hồ sơ)!"
+    },
+    {
+      "id": "V1A-183",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 9 Nghị định số 30/2020/NĐ-CP, hệ thống 03 Phụ lục tương ứng với 'Kỹ thuật trình bày văn bản', 'Viết hoa trong văn bản hành chính' và 'Chữ viết tắt tên loại văn bản hành chính' được phân bổ chính xác như thế nào?",
+      "options": [
+        "Kỹ thuật trình bày văn bản quy định tại Phụ lục I; Chữ viết tắt tên loại văn bản tại Phụ lục II; Viết hoa trong văn bản hành chính tại Phụ lục III.",
+        "Kỹ thuật trình bày tại Phụ lục I; Viết hoa trong văn bản hành chính tại Phụ lục II; Chữ viết tắt tên loại văn bản tại Phụ lục III.",
+        "Thể thức văn bản quy định tại Phụ lục I; Kỹ thuật trình bày quy định tại Phụ lục II; Viết hoa và chữ viết tắt tên loại gộp chung tại Phụ lục III.",
+        "Khổ giấy và định lề trang quy định tại Phụ lục II; Viết hoa trong văn bản hành chính tại Phụ lục I; Chữ viết tắt tên loại quy định tại Phụ lục IV."
+      ],
+      "answer": 1,
+      "citation": "Khoản 4 Điều 8 và Điều 9 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điều 9 NĐ 30/2020 quy định rõ 03 Phụ lục: (1) Thể thức (K4 Đ8) và Kỹ thuật trình bày văn bản (khổ giấy, kiểu trình bày, định lề trang, phông chữ, cỡ chữ, kiểu chữ, vị trí trình bày các thành phần thể thức, số trang) -> Phụ lục I; (2) Viết hoa trong VBHC -> Phụ lục II; (3) Chữ viết tắt tên loại VBHC -> Phụ lục III.",
+      "distractorMap": {
+        "0": "Sai vì đã tráo đổi vị trí giữa Phụ lục II (Viết hoa) và Phụ lục III (Chữ viết tắt tên loại văn bản hành chính).",
+        "2": "Sai vì cả Thể thức và Kỹ thuật trình bày đều nằm ở Phụ lục I, còn Viết hoa nằm riêng ở Phụ lục II.",
+        "3": "Sai vì khổ giấy và định lề trang nằm tại Phần I Phụ lục I, còn Phụ lục IV là Mẫu sổ đăng ký văn bản đi/đến."
+      },
+      "memoryTip": "Bộ 3 Phụ lục Điều 8–9 NĐ 30/2020: PL I = Thể thức & Kỹ thuật trình bày | PL II = Viết hoa | PL III = Chữ viết tắt tên loại & Mẫu trình bày."
+    },
+    {
+      "id": "V1A-184",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại Sở KH&CN tỉnh X, chuyên viên CNTT được giao chủ trì soạn thảo một Kế hoạch điện tử trên Hệ thống quản lý tài liệu điện tử. Sau khi Giám đốc Sở xem bản thảo trên Hệ thống và yêu cầu chỉnh sửa một số chỉ tiêu kỹ thuật, bản thảo phải được luân chuyển lại như thế nào; và nếu bản thảo đã được Giám đốc Sở phê duyệt nhưng sau đó phòng chuyên môn phát hiện cần bổ sung thêm kinh phí thì phải xử lý ra sao theo Điều 10 và Điều 11 Nghị định số 30/2020/NĐ-CP?",
+      "options": [
+        "Người được giao kiểm tra thể thức có thẩm quyền tự sửa bổ sung kinh phí vào bản thảo đã duyệt rồi trình lại người đứng đầu đơn vị soạn thảo duyệt thay Giám đốc Sở.",
+        "Cá nhân soạn thảo tự sửa trực tiếp trên Hệ thống mà không cần thông qua lãnh đạo đơn vị chủ trì; bản thảo đã phê duyệt tuyệt đối không được sửa mà phải hủy lập hồ sơ mới.",
+        "Giám đốc Sở gửi trực tiếp bản thảo xuống Văn thư cơ quan chỉnh sửa; bản thảo đã phê duyệt rồi thì Trưởng phòng chuyên môn tự ý sửa bổ sung kinh phí rồi trình ký luôn.",
+        "Người có thẩm quyền cho ý kiến chuyển lại lãnh đạo đơn vị chủ trì để giao cá nhân soạn thảo sửa; bản thảo đã duyệt cần sửa phải trình người có thẩm quyền ký xem xét, quyết định."
+      ],
+      "answer": 3,
+      "citation": "Khoản 3 Điều 10 và Khoản 1, Khoản 2 Điều 11 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Khoản 3 Điều 10 quy định luồng sửa bản thảo: người có thẩm quyền cho ý kiến vào bản thảo hoặc trên Hệ thống, chuyển lại bản thảo đến LÃNH ĐẠO ĐƠN VỊ CHỦ TRÌ SOẠN THẢO để chuyển cho cá nhân được giao nhiệm vụ soạn thảo. Khoản 2 Điều 11 quy định: bản thảo đã được phê duyệt nhưng cần sửa chữa, bổ sung thì PHẢI trình NGƯỜI CÓ THẨM QUYỀN KÝ xem xét, quyết định.",
+      "distractorMap": {
+        "0": "Sai vì người kiểm tra thể thức chỉ chịu trách nhiệm về thể thức, kỹ thuật trình bày (K2 Đ12), không có quyền tự sửa nội dung kinh phí hay thay người có thẩm quyền ký duyệt.",
+        "1": "Sai vì Khoản 3 Điều 10 yêu cầu chuyển qua lãnh đạo đơn vị chủ trì soạn thảo, và Khoản 2 Điều 11 cho phép sửa bản thảo đã duyệt nếu trình người có thẩm quyền ký xem xét, quyết định.",
+        "2": "Sai cả hai vế: Văn thư không phải nơi chỉnh sửa nội dung bản thảo, và Trưởng phòng không được tự ý sửa bản thảo đã được người có thẩm quyền phê duyệt."
+      },
+      "memoryTip": "Luồng Điều 10–11: Sửa bản thảo -> Người có thẩm quyền chuyển lại LÃNH ĐẠO ĐƠN VỊ chủ trì -> chuyển cá nhân soạn thảo; Đã duyệt mà cần sửa -> PHẢI trình NGƯỜI CÓ THẨM QUYỀN KÝ quyết định!"
+    },
+    {
+      "id": "V1A-185",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về trách nhiệm soạn thảo, duyệt và kiểm tra văn bản trước khi ký ban hành theo Điều 10, Điều 11 và Điều 12 Nghị định số 30/2020/NĐ-CP:\n(I) Đối với văn bản điện tử, cá nhân được giao soạn thảo phải chuyển bản thảo văn bản, tài liệu kèm theo (nếu có) vào Hệ thống và cập nhật các thông tin cần thiết.\n(II) Cá nhân được giao nhiệm vụ soạn thảo văn bản chịu trách nhiệm trước người đứng đầu đơn vị và trước pháp luật về bản thảo văn bản trong phạm vi chức trách, nhiệm vụ được giao.\n(III) Người đứng đầu đơn vị soạn thảo văn bản phải kiểm tra và chịu trách nhiệm trước người đứng đầu cơ quan, tổ chức và trước pháp luật về NỘI DUNG văn bản.\n(IV) Văn thư cơ quan chịu trách nhiệm kiểm tra và chịu trách nhiệm trước pháp luật về cả nội dung chuyên môn lẫn thể thức, kỹ thuật trình bày trước khi trình ký.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (III) và (IV).",
         "(II), (III) và (IV).",
         "(I), (II) và (III).",
-        "(I) và (IV)."
+        "(I), (II) và (IV)."
       ],
-      answer: 2,
-      citation: "Điều 5, Khoản 6 Điều 13, Khoản 3 Điều 30, Mục II.7d Phần I Phụ lục I NĐ 30/2020/NĐ-CP và Khoản 9 Điều 14 Luật 72/2025/QH15",
-      explanation: "(I) Đúng theo K1 Điều 5 NĐ 30/2020; (II) Đúng theo K9 Điều 14 Luật 72/2025/QH15; (III) Đúng theo Điểm a K3 Điều 30 NĐ 30/2020; (IV) Sai vì Điểm d Mục II.7 Phần I Phụ lục I NĐ 30/2020 quy định hình ảnh chữ ký số cá nhân của người có thẩm quyền phải là MÀU XANH, định dạng `.png` NỀN TRONG SUỐT (không phải màu đen `.jpg` nền trắng!).",
-      distractorMap: {
-        0: "Sai vì nhận định (IV) làm sai lệch chuẩn chữ ký số cá nhân tại Điểm d Mục II.7 Phần I Phụ lục I.",
-        1: "Sai vì chứa nhận định (IV) sai chuẩn kỹ thuật chữ ký số cá nhân và bỏ sót nhận định (I).",
-        3: "Sai vì nhận định (IV) sai màu sắc (màu xanh) và sai định dạng ảnh chữ ký số cá nhân (.png nền trong suốt)."
+      "answer": 2,
+      "citation": "Khoản 2, Khoản 4 Điều 10 và Khoản 1, Khoản 2 Điều 12 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "(I) đúng theo đoạn 2 Khoản 2 Điều 10; (II) đúng theo Khoản 4 Điều 10; (III) đúng theo Khoản 1 Điều 12. (IV) sai vì Điều 12 tách bạch rạch ròi 02 chủ thể kiểm tra trước khi ký ban hành: Người đứng đầu đơn vị soạn thảo chịu trách nhiệm về NỘI DUNG (K1 Đ12); Người được giao trách nhiệm kiểm tra thể thức, kỹ thuật trình bày chịu trách nhiệm về THỂ THỨC, KỸ THUẬT TRÌNH BÀY (K2 Đ12) — không gộp trách nhiệm nội dung chuyên môn cho Văn thư!",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (II) tại Khoản 4 Điều 10 và chọn nhầm nhận định sai (IV).",
+        "1": "Sai vì bỏ sót nhận định đúng (I) về quy trình soạn thảo văn bản điện tử tại Khoản 2 Điều 10 và chọn nhầm (IV).",
+        "3": "Sai vì nhận định (IV) đánh đồng trách nhiệm kiểm tra nội dung (thuộc người đứng đầu đơn vị soạn thảo tại K1 Đ12) với kiểm tra thể thức."
       },
-      memoryTip: "Khóa chốt chữ ký số Phụ lục I NĐ 30/2020: Chữ ký số CÁ NHÂN = màu XANH, `.png` nền trong suốt; Chữ ký số CƠ QUAN = dấu ĐỎ, `.png` nền trong suốt, trùm 1/3 chữ ký cá nhân bên trái!"
+      "memoryTip": "Phân vai Điều 10–12: Cá nhân soạn thảo -> chịu TN trước trưởng đơn vị & PL về bản thảo; Trưởng đơn vị soạn thảo -> chịu TN về NỘI DUNG (K1 Đ12); Người kiểm tra thể thức -> chịu TN về THỂ THỨC, KỸ THUẬT (K2 Đ12)."
+    },
+    {
+      "id": "V1A-186",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "tieu-tiet",
+      "question": "Theo Điều 25 Nghị định số 30/2020/NĐ-CP về các hình thức bản sao (sao y, sao lục, trích sao), hình thức nào sau đây được phép thực hiện đầy đủ cả 04 chiều chuyển đổi (bao gồm cả từ 'văn bản điện tử sang văn bản điện tử')?",
+      "options": [
+        "Cả ba hình thức Sao y, Sao lục và Trích sao đều có đủ 04 chiều chuyển đổi giống nhau, bao gồm cả từ văn bản điện tử sang văn bản điện tử.",
+        "Chỉ có hình thức Sao y (Khoản 1 Điều 25) mới được phép thực hiện chiều chuyển đổi từ văn bản điện tử sang văn bản điện tử.",
+        "Chỉ có hình thức Sao lục (Khoản 2 Điều 25) mới có đủ 04 chiều chuyển đổi vì được phép chụp điện tử lại từ một bản sao y điện tử.",
+        "Chỉ Trích sao (Khoản 3) đủ 04 chiều (gồm cả điện tử sang điện tử); Sao y và Sao lục chỉ gồm 03 chiều (không có điện tử sang điện tử)."
+      ],
+      "answer": 3,
+      "citation": "Khoản 1, Khoản 2 và Khoản 3 Điều 25 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Chi tiết cực kỳ đắt giá tại Điều 25: Sao y (K1) chỉ có 3 dạng (giấy->giấy, điện tử->giấy, giấy->điện tử); Sao lục (K2) chỉ có 3 dạng (giấy->giấy, giấy->điện tử, điện tử->giấy — bằng in, chụp từ bản sao y); CHỈ CÓ TRÍCH SAO (K3) có đủ 4 dạng (giấy->giấy, giấy->điện tử, ĐIỆN TỬ -> ĐIỆN TỬ, điện tử->giấy — bằng việc tạo lập lại đầy đủ thể thức, phần nội dung văn bản cần trích sao)!",
+      "distractorMap": {
+        "0": "Sai vì Sao y và Sao lục chỉ có 03 chiều, duy nhất Trích sao có chiều thứ tư là từ văn bản điện tử sang văn bản điện tử.",
+        "1": "Sai vì Sao y tại Khoản 1 Điều 25 chỉ có 03 dạng (không có điện tử sang điện tử, bởi bản gốc điện tử đã có thể chuyển tiếp nguyên vẹn trên Hệ thống).",
+        "2": "Sai vì Khoản 2 Điều 25 liệt kê Sao lục chỉ gồm 03 dạng: giấy->giấy, giấy->điện tử, điện tử->giấy."
+      },
+      "memoryTip": "Mẹo vàng Điều 25: Sao y = 3 chiều | Sao lục = 3 chiều (in/chụp từ sao y) | TRÍCH SAO = 4 CHIỀU (thêm điện tử -> điện tử, vì cần trích riêng phần nội dung!)."
+    },
+    {
+      "id": "V1A-187",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại ĐVSNCL M thuộc Sở KH&CN tỉnh X, một viên chức chuyên môn nhận được Công văn giấy từ Bộ KH&CN gửi đến và đề nghị Văn thư đơn vị tự ý ký đóng dấu 'SAO Y' để phát tán cho các đơn vị đối tác bên ngoài, đồng thời đề nghị photo một công văn đóng dấu 'MẬT' của tỉnh để lưu bàn làm việc cá nhân. Căn cứ Điều 27 Nghị định số 30/2020/NĐ-CP, quy định nào điều chỉnh hai yêu cầu này?",
+      "options": [
+        "Trưởng phòng chuyên môn có thẩm quyền tự quyết định việc sao chụp mọi văn bản kể cả tài liệu có dấu độ mật để phục vụ tiến độ xử lý công việc chuyên môn nội bộ.",
+        "Đơn vị không bao giờ được phép sao văn bản do cơ quan, tổ chức khác gửi đến mà chỉ được phép sao văn bản do chính cơ quan, đơn vị mình trực tiếp ban hành.",
+        "Người đứng đầu cơ quan quyết định việc sao văn bản (ban hành hoặc gửi đến) và quy định thẩm quyền ký bản sao; sao tài liệu bí mật nhà nước thực hiện theo pháp luật bảo vệ bí mật nhà nước.",
+        "Văn thư cơ quan có toàn quyền quyết định việc sao văn bản gửi đến mà không cần người đứng đầu quy định; văn bản đóng dấu MẬT được sao theo đúng quy trình sao y thông thường tại Điều 25."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1 và Khoản 2 Điều 27 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điều 27 quy định rõ 02 nguyên tắc về thẩm quyền sao văn bản: (1) Người đứng đầu cơ quan, tổ chức quyết định việc sao văn bản do cơ quan, tổ chức ban hành, văn bản do các CQ, TC khác gửi đến VÀ quy định thẩm quyền ký các bản sao văn bản; (2) Việc sao, chụp tài liệu, vật chứa bí mật nhà nước thực hiện theo quy định của pháp luật về bảo vệ bí mật nhà nước.",
+      "distractorMap": {
+        "0": "Sai vì Trưởng phòng không có thẩm quyền tự quyết định sao chụp tài liệu chứa bí mật nhà nước trái quy định pháp luật về bảo vệ BMNN.",
+        "1": "Sai vì Khoản 1 Điều 27 cho phép sao cả văn bản do cơ quan ban hành LẪN văn bản do các cơ quan, tổ chức khác gửi đến theo quyết định của người đứng đầu.",
+        "3": "Sai cả hai vế: thẩm quyền quyết định việc sao và quy định người ký bản sao thuộc người đứng đầu CQ, TC (K1), và tài liệu mật phải tuân thủ pháp luật bảo vệ BMNN (K2)."
+      },
+      "memoryTip": "Điều 27 NĐ 30/2020: Người đứng đầu CQ, TC quyết định sao VB (của mình & nơi khác gửi đến) + quy định thẩm quyền ký bản sao; Tài liệu BMNN -> theo Luật Bảo vệ BMNN!"
+    },
+    {
+      "id": "V1A-188",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Cuối năm 2026, viên chức T tại Sở KH&CN tỉnh X kết thúc 03 bộ hồ sơ giấy của công việc đã giải quyết xong: Hồ sơ 1 có thời hạn bảo quản 03 năm; Hồ sơ 2 có thời hạn bảo quản 10 năm; Hồ sơ 3 có thời hạn bảo quản vĩnh viễn. Theo Điểm c Khoản 4 Điều 29 Nghị định số 30/2020/NĐ-CP, các thao tác 'đánh số tờ', 'viết Mục lục văn bản' và 'viết chứng từ kết thúc' phải được thực hiện tương ứng với 03 bộ hồ sơ này như thế nào?",
+      "options": [
+        "Đánh số tờ cho tất cả 03 hồ sơ; viết Mục lục văn bản cho cả Hồ sơ 2 và Hồ sơ 3; viết chứng từ kết thúc chỉ bắt buộc riêng đối với Hồ sơ 3 (bảo quản vĩnh viễn).",
+        "Viết chứng từ kết thúc cho cả 03 hồ sơ; đánh số tờ cho Hồ sơ 2 và 3 (bảo quản từ 05 năm trở lên); viết Mục lục văn bản chỉ cho Hồ sơ 3 (bảo quản vĩnh viễn).",
+        "Cả 03 hồ sơ đều phải đánh số tờ, viết Mục lục văn bản và viết chứng từ kết thúc giống hệt nhau để bảo đảm tính thống nhất khi bàn giao vào Lưu trữ cơ quan.",
+        "Chỉ viết chứng từ kết thúc đối với Hồ sơ 2 và Hồ sơ 3; thực hiện đánh số tờ và viết Mục lục văn bản cho cả Hồ sơ 2 (10 năm) và Hồ sơ 3 (vĩnh viễn)."
+      ],
+      "answer": 1,
+      "citation": "Điểm c Khoản 4 Điều 29 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điểm c Khoản 4 Điều 29 là câu kinh điển cực hay: Đối với hồ sơ giấy, người lập hồ sơ thực hiện: (1) Đánh số tờ -> đối với hồ sơ có thời hạn bảo quản TỪ 05 NĂM TRỞ LÊN (Hồ sơ 2: 10 năm và Hồ sơ 3: vĩnh viễn); (2) Viết Mục lục văn bản -> đối với hồ sơ có thời hạn bảo quản VĨNH VIỄN (chỉ Hồ sơ 3); (3) Viết chứng từ kết thúc -> đối với TẤT CẢ HỒ SƠ (cả Hồ sơ 1, 2, 3)!",
+      "distractorMap": {
+        "0": "Sai vì đánh số tờ chỉ bắt buộc từ 05 năm trở lên, Mục lục văn bản chỉ cho vĩnh viễn, và chứng từ kết thúc áp dụng cho tất cả hồ sơ.",
+        "2": "Sai vì Hồ sơ 1 (03 năm, dưới 05 năm) không buộc đánh số tờ và Hồ sơ 1, 2 (không phải vĩnh viễn) không buộc viết Mục lục văn bản.",
+        "3": "Sai ở cả hai chỗ: chứng từ kết thúc phải viết cho TẤT CẢ hồ sơ (kể cả 03 năm), còn Mục lục văn bản chỉ cho hồ sơ bảo quản vĩnh viễn."
+      },
+      "memoryTip": "Bộ 3 thao tác kết thúc hồ sơ giấy (Đ29 K4c): Chứng từ kết thúc = TẤT CẢ | Đánh số tờ = ≥ 05 NĂM | Mục lục văn bản = VĨNH VIỄN!"
+    },
+    {
+      "id": "V1A-189",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về lập hồ sơ và mở hồ sơ theo Điều 29 Nghị định số 30/2020/NĐ-CP:\n(I) Các văn bản, tài liệu trong một hồ sơ phải có sự liên quan chặt chẽ với nhau và phản ánh đúng trình tự diễn biến của sự việc hoặc trình tự giải quyết công việc.\n(II) Trường hợp hồ sơ không có trong Danh mục hồ sơ, cá nhân giải quyết công việc tự xác định 05 thông tin: Tiêu đề hồ sơ, số và ký hiệu hồ sơ, thời hạn bảo quản hồ sơ, người lập hồ sơ và thời gian bắt đầu.\n(III) Khi thu thập tài liệu vào hồ sơ, cá nhân chỉ thu thập văn bản hành chính, tuyệt đối không đưa tài liệu phim, ảnh, ghi âm vào hồ sơ công việc.\n(IV) Đối với hồ sơ điện tử khi kết thúc hồ sơ, người lập hồ sơ cập nhật vào Hệ thống các thông tin còn thiếu và việc biên mục văn bản trong hồ sơ được thực hiện bằng chức năng của Hệ thống.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(II), (III) và (IV).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 2,
+      "citation": "Khoản 1, Khoản 2, Khoản 3 và Điểm d Khoản 4 Điều 29 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "(I) đúng theo Điểm b Khoản 1 Điều 29; (II) đúng theo Điểm c Khoản 2 Điều 29; (IV) đúng theo Điểm d Khoản 4 Điều 29. (III) sai vì Khoản 3 Điều 29 quy định rõ cá nhân có trách nhiệm thu thập, cập nhật tất cả văn bản, tài liệu hình thành trong quá trình theo dõi, giải quyết công việc vào hồ sơ đã mở, 'bao gồm tài liệu phim, ảnh, ghi âm (nếu có)'.",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (I) về yêu cầu lập hồ sơ tại Điểm b Khoản 1 Điều 29 và chọn nhầm (III).",
+        "1": "Sai vì chọn nhầm nhận định sai (III) và bỏ sót nhận định đúng (II) về 05 thông tin tự xác định khi hồ sơ ngoài Danh mục hồ sơ.",
+        "3": "Sai vì nhận định (III) trái trực tiếp Khoản 3 Điều 29 (bao gồm cả tài liệu phim, ảnh, ghi âm nếu có) và bỏ sót ý đúng (IV)."
+      },
+      "memoryTip": "Điều 29: Ngoài Danh mục hồ sơ -> tự xác định 5 thông tin (K2c); Thu thập gồm cả phim, ảnh, ghi âm (K3); Hồ sơ điện tử -> biên mục bằng chức năng của Hệ thống (K4d)!"
+    },
+    {
+      "id": "V1A-190",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Tại Sở KH&CN tỉnh X, Ban Quản lý dự án hoàn tất quyết toán công trình xây dựng Trung tâm Dữ liệu tỉnh vào ngày 15/06/2026; đồng thời Phòng Chuyển đổi số kết thúc nhiệm vụ xây dựng Đề án chuyển đổi số (không phải xây dựng cơ bản) vào ngày 15/06/2026. Theo Khoản 2 và Khoản 3 Điều 30 Nghị định số 30/2020/NĐ-CP, thời hạn nộp lưu vào Lưu trữ cơ quan và bộ chứng từ giao nhận (đối với hồ sơ giấy) của hai hồ sơ này là gì?",
+      "options": [
+        "Hồ sơ xây dựng cơ bản nộp lưu trong thời hạn 01 năm kể từ ngày nghiệm thu; hồ sơ Đề án trong 06 tháng; chỉ cần lập 02 bản Biên bản giao nhận mà không cần lập Mục lục.",
+        "Hồ sơ XDCB nộp lưu trong 03 tháng từ ngày quyết toán; hồ sơ Đề án trong 01 năm từ ngày công việc kết thúc; hồ sơ giấy lập 02 bản Mục lục và 02 bản Biên bản giao nhận.",
+        "Hồ sơ xây dựng cơ bản nộp lưu trong thời hạn 06 tháng kể từ ngày khởi công; hồ sơ Đề án nộp lưu trong thời hạn 03 tháng kể từ ngày kết thúc; mỗi loại biên bản lập 03 bản.",
+        "Cả hai hồ sơ đều có thời hạn nộp lưu 01 năm kể từ ngày 15/06/2026; khi nộp lưu hồ sơ giấy lập 01 bản Mục lục hồ sơ nộp lưu và 03 bản Biên bản giao nhận hồ sơ."
+      ],
+      "answer": 1,
+      "citation": "Khoản 2 và Điểm a Khoản 3 Điều 30 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điều 30 NĐ 30/2020 quy định chuẩn xác: (1) Thời hạn nộp lưu (K2): Hồ sơ, tài liệu xây dựng cơ bản -> trong thời hạn 03 THÁNG kể từ ngày công trình được quyết toán; Hồ sơ, tài liệu khác -> trong thời hạn 01 NĂM kể từ ngày công việc kết thúc; (2) Thủ tục nộp lưu hồ sơ giấy (K3a): lập 02 bản 'Mục lục hồ sơ, tài liệu nộp lưu' và 02 bản 'Biên bản giao nhận hồ sơ, tài liệu' theo mẫu Phụ lục V, đơn vị/cá nhân nộp lưu và Lưu trữ cơ quan giữ mỗi loại 01 bản.",
+      "distractorMap": {
+        "0": "Sai hoàn toàn hai mốc thời hạn và thiếu '02 bản Mục lục hồ sơ, tài liệu nộp lưu' tại Điểm a Khoản 3 Điều 30.",
+        "2": "Sai mốc và thời hạn cả hai loại hồ sơ (XDCB là 03 tháng từ ngày quyết toán; hồ sơ khác là 01 năm từ ngày kết thúc công việc).",
+        "3": "Sai thời hạn nộp lưu của hồ sơ xây dựng cơ bản (03 tháng kể từ ngày quyết toán, không phải 01 năm) và sai số lượng bản lập (đều là 02 bản)."
+      },
+      "memoryTip": "Điều 30 (Nộp lưu vào Lưu trữ cơ quan): XDCB = 03 THÁNG từ ngày quyết toán | Hồ sơ khác = 01 NĂM từ ngày công việc kết thúc | Hồ sơ giấy = 02 Mục lục + 02 Biên bản giao nhận (mỗi bên giữ 01)."
+    },
+    {
+      "id": "V1A-191",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "nhan-biet",
+      "trapType": "tieu-tiet",
+      "question": "Theo Mục II.4 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP về kỹ thuật trình bày 'Địa danh và thời gian ban hành văn bản', quy tắc ghi thêm số 0 phía trước đối với chữ số thể hiện ngày và tháng được quy định chính xác như thế nào?",
+      "options": [
+        "Ghi thêm số 0 phía trước cho mọi số nhỏ hơn 10 trong cả ngày, tháng và số thứ tự của văn bản không phân biệt trường hợp nào.",
+        "Không ghi thêm số 0 phía trước đối với ngày nhỏ hơn 10, nhưng bắt buộc ghi thêm số 0 phía trước đối với tháng 1, tháng 2 và tháng 3.",
+        "Ghi thêm số 0 phía trước cho tất cả các ngày nhỏ hơn 10 và tất cả các tháng nhỏ hơn 10 (từ tháng 1 đến hết tháng 9 trong năm).",
+        "Ghi thêm số 0 phía trước cho các ngày nhỏ hơn 10 và chỉ tháng 1, tháng 2; từ tháng 3 đến tháng 9 không ghi thêm số 0."
+      ],
+      "answer": 3,
+      "citation": "Điểm b Mục II.4 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điểm b Mục II.4 Phần I Phụ lục I quy định cực kỳ đặc trưng: 'Thời gian ban hành văn bản phải được viết đầy đủ; các số thể hiện ngày, tháng, năm dùng chữ số Ả Rập; đối với những số thể hiện ngày nhỏ hơn 10 và tháng 1, 2 phải ghi thêm số 0 phía trước'. (Ví dụ: ngày 05 tháng 02 năm 2026; nhưng ngày 05 tháng 3 năm 2026 — KHÔNG viết tháng 03!).",
+      "distractorMap": {
+        "0": "Sai vì tháng 3 đến tháng 9 tuy nhỏ hơn 10 nhưng không ghi thêm số 0 phía trước (khác với số văn bản nhỏ hơn 10 tại Mục II.3c thì có thêm số 0).",
+        "1": "Sai vì ngày nhỏ hơn 10 bắt buộc ghi thêm số 0 phía trước (01 đến 09), còn tháng 3 thì không ghi thêm số 0.",
+        "2": "Sai vì là bẫy cực phổ biến: chỉ tháng 1 và tháng 2 mới thêm số 0 phía trước (01, 02); tháng 3 đến tháng 9 viết 3, 4, 5, 6, 7, 8, 9."
+      },
+      "memoryTip": "Bẫy kinh điển Phụ lục I: Số VB < 10 -> thêm 0 (Số: 05/QĐ-...); Ngày < 10 -> thêm 0 (01–09); Tháng -> CHỈ THÁNG 1, 2 thêm 0 (01, 02), tháng 3–9 KHÔNG thêm 0!"
+    },
+    {
+      "id": "V1A-192",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Khi kiểm tra thể thức dự thảo một Công văn do Sở KH&CN tỉnh X ban hành gửi các xã, phường, chuyên viên phát hiện bản dự thảo trình bày như sau: (1) Phần Quốc hiệu dùng chữ in hoa cỡ 13 đứng đậm, Tiêu ngữ dùng chữ in thường cỡ 14 đứng đậm có đường kẻ ngang nét liền dài bằng 1/2 dòng chữ; (2) Phần Trích yếu công văn đặt sau chữ 'V/v' bằng chữ in thường cỡ 13 đứng đậm canh giữa dưới số, ký hiệu; (3) Nội dung văn bản căn đều hai lề, cỡ chữ 13, khoảng cách đoạn 6pt, khoảng cách dòng 1,3 lines. Căn cứ Mục II (1–6) Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP, lỗi thể thức nằm ở chi tiết nào?",
+      "options": [
+        "Sai ở (1) đường kẻ dưới Tiêu ngữ phải dài BẰNG độ dài dòng chữ và (2) trích yếu công văn sau V/v dùng cỡ 12–13, kiểu chữ ĐỨNG (không đậm).",
+        "Chỉ sai ở (3) vì nội dung văn bản phải dùng khoảng cách dòng cố định đúng 1,5 lines và cỡ chữ 14 trong toàn bộ văn bản hành chính.",
+        "Sai ở cả ba chi tiết vì Quốc hiệu phải dùng cỡ 14, Trích yếu công văn phải dùng chữ nghiêng và khoảng cách đoạn phải đặt tối thiểu 12pt.",
+        "Không có lỗi thể thức nào vì cả đường kẻ ngang 1/2 dòng chữ dưới Tiêu ngữ lẫn trích yếu công văn in đậm đều đúng quy định tại Phụ lục I."
+      ],
+      "answer": 0,
+      "citation": "Điểm b Mục II.1, Điểm b Mục II.5 và Điểm e Mục II.6 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Đối chiếu từng chi tiết Phụ lục I: (1) Điểm b Mục II.1: đường kẻ ngang nét liền dưới Tiêu ngữ có độ dài BẰNG ĐỘ DÀI CỦA DÒNG CHỮ (1/3 đến 1/2 dòng chữ là của Tên CQ ban hành và Trích yếu VB có tên loại!); (2) Điểm b Mục II.5: đối với Công văn, trích yếu sau chữ 'V/v' trình bày bằng chữ in thường, cỡ 12–13, kiểu chữ ĐỨNG (không đậm!), cách dòng 6pt dưới số và ký hiệu; (3) Điểm e Mục II.6: nội dung cỡ 13–14, khoảng cách đoạn tối thiểu 6pt, khoảng cách dòng từ dòng đơn đến tối đa 1,5 lines (1,3 lines là hoàn toàn đúng!).",
+      "distractorMap": {
+        "1": "Sai vì khoảng cách dòng 1,3 lines nằm trong khung hợp lệ từ dòng đơn (1,0) đến tối đa 1,5 lines, và cỡ chữ 13 là đúng chuẩn 13–14.",
+        "2": "Sai vì Quốc hiệu dùng cỡ 12–13 (không phải 14), trích yếu công văn kiểu chữ đứng (không nghiêng) và khoảng cách đoạn tối thiểu 6pt.",
+        "3": "Sai vì dự thảo mắc rõ hai lỗi về đường kẻ dưới Tiêu ngữ (phải bằng độ dài dòng chữ) và kiểu chữ trích yếu công văn (đứng, không đậm)."
+      },
+      "memoryTip": "So sánh 3 đường kẻ ngang nét liền ở PL I: Dưới Tiêu ngữ = BẰNG độ dài dòng chữ | Dưới Tên CQ ban hành = 1/3 đến 1/2 | Dưới Trích yếu VB có tên loại = 1/3 đến 1/2; Công văn (V/v) = cỡ 12–13, ĐỨNG (không đậm)!"
+    },
+    {
+      "id": "V1A-193",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về cách trình bày bố cục nội dung và quyền hạn, chữ ký số của người có thẩm quyền theo Mục II.6 và Mục II.7 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP:\n(I) Từ 'Phần', 'Chương' dùng số thứ tự La Mã; từ 'Mục', 'Tiểu mục', 'Điều' và các 'khoản' dùng chữ số Ả Rập; thứ tự các 'điểm' dùng chữ cái tiếng Việt có dấu đóng ngoặc đơn ')'.\n(II) Khi viện dẫn lần đầu văn bản có liên quan phải ghi đầy đủ tên loại, số, ký hiệu, thời gian ban hành, tên cơ quan ban hành và trích yếu nội dung (riêng Luật, Pháp lệnh chỉ ghi tên loại và tên của Luật, Pháp lệnh); các lần viện dẫn tiếp theo chỉ ghi tên loại và số, ký hiệu.\n(III) Hình ảnh chữ ký số của người có thẩm quyền trên văn bản điện tử là hình ảnh chữ ký trên văn bản giấy, màu xanh, định dạng .png nền trong suốt, đặt canh giữa chức vụ và họ tên người ký.\n(IV) Trước họ và tên người ký văn bản hành chính của mọi cơ quan hành chính nhà nước đều bắt buộc ghi đầy đủ học hàm, học vị (như Giáo sư, Tiến sĩ) để tăng tính trang trọng.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (III) và (IV).",
+        "(I), (II) và (III).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (IV)."
+      ],
+      "answer": 1,
+      "citation": "Điểm b, Điểm đ Mục II.6 và Điểm c, Điểm d Mục II.7 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "(I) đúng theo Điểm đ Mục II.6; (II) đúng theo Điểm b Mục II.6; (III) đúng theo Điểm d Mục II.7. (IV) sai vì Điểm c Mục II.7 quy định: 'Trước họ tên của người ký, KHÔNG ghi học hàm, học vị và các danh hiệu danh dự khác. Việc ghi thêm quân hàm, học hàm, học vị trước họ tên người ký đối với văn bản của các đơn vị vũ trang nhân dân, các tổ chức sự nghiệp giáo dục, y tế, khoa học do người đứng đầu cơ quan quản lý ngành, lĩnh vực quy định'.",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (II) về nguyên tắc viện dẫn lần đầu/lần tiếp theo tại Điểm b Mục II.6 và chọn nhầm (IV).",
+        "2": "Sai vì bỏ sót nhận định đúng (I) về đánh số La Mã/Ả Rập/chữ cái tại Điểm đ Mục II.6 và chọn nhầm (IV).",
+        "3": "Sai vì nhận định (IV) trái Điểm c Mục II.7: nguyên tắc chung là KHÔNG ghi học hàm, học vị trước họ tên người ký (chỉ ngoại lệ LLVT và tổ chức sự nghiệp giáo dục, y tế, khoa học theo quy định của người đứng đầu CQ quản lý ngành)."
+      },
+      "memoryTip": "Mục II.7c-d PL I: KHÔNG ghi học hàm/học vị trước họ tên (trừ LLVT & SN giáo dục, y tế, khoa học theo quy định ngành); Chữ ký số người có thẩm quyền = MÀU XANH, .PNG nền trong suốt!"
+    },
+    {
+      "id": "V1A-194",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tinh-huong",
+      "question": "Khi biên tập dự thảo một văn bản hành chính gửi UBND tỉnh X, viên chức kiểm tra lỗi viết hoa gặp 04 cách viết sau: (1) 'theo quy định tại Điểm a Khoản 2 Điều 12 Mục 3 Chương II Phần I của văn bản'; (2) 'tổ chức sự kiện chào mừng ngày Quốc khánh 2-9 và dịp tết Nguyên đán vào thứ Hai, tháng Tám'; (3) 'làm việc với Sở Khoa học và Công nghệ và Hội đồng nhân dân tỉnh X tại Quận 1, Thành phố Hồ Chí Minh'; (4) 'khu vực biển Cửa Lò và vùng Đông Bắc'. Đối chiếu Phụ lục II (Viết hoa trong văn bản hành chính) Nghị định số 30/2020/NĐ-CP, cụm nào viết hoa SAI quy chuẩn?",
+      "options": [
+        "Cụm (3) viết sai vì theo Mục III.1b Phụ lục II, Quận 1 không được viết hoa chữ Quận mà bắt buộc phải viết thường là quận 1.",
+        "Cụm (2) viết sai vì ngày Quốc khánh phải viết hoa cả chữ Ngày và tết Nguyên đán phải viết hoa cả chữ Tết lẫn chữ Đán theo Mục V.8.",
+        "Cụm (1) viết sai vì Mục V.7 chỉ viết hoa Phần, Chương, Mục, Tiểu mục, Điều; KHÔNG viết hoa chữ điểm và khoản khi viện dẫn.",
+        "Cụm (4) viết sai vì theo Mục III.1d Phụ lục II, cụm biển Cửa Lò phải viết hoa cả danh từ chung chỉ địa hình thành Biển Cửa Lò."
+      ],
+      "answer": 2,
+      "citation": "Mục III.1b, III.1c, III.1d, III.1đ; Mục IV.1a; Mục V.5, V.7 và V.8 Phụ lục II Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Đối chiếu chuẩn Phụ lục II: Cụm (1) SAI vì Mục V.7 quy định khi viện dẫn phần, chương, mục, tiểu mục, điều, khoản, điểm của một văn bản cụ thể thì CHỈ viết hoa chữ cái đầu của Phần, Chương, Mục, Tiểu mục, Điều (ví dụ chuẩn trong PDF: 'điểm a khoản 2 Điều 103 Mục 5 Chương XII Phần I'). Các cụm (2), (3), (4) đều ĐÚNG chuẩn: 'ngày Quốc khánh 2-9', 'tết Nguyên đán', 'thứ Hai', 'tháng Tám' (V.5, V.8); 'Quận 1', 'Thành phố Hồ Chí Minh' (III.1b, c); 'biển Cửa Lò', 'Đông Bắc' (III.1d, đ).",
+      "distractorMap": {
+        "0": "Sai vì theo Mục III.1b Phụ lục II, tên ĐVHC cấu tạo giữa danh từ chung với chữ số/tên người/sự kiện lịch sử thì viết hoa CẢ danh từ chung (ví dụ chuẩn: 'Quận 1', 'Phường Điện Biên Phủ').",
+        "1": "Sai vì theo Mục V.5 và V.8 Phụ lục II, 'ngày Quốc khánh 2-9', 'tết Nguyên đán', 'thứ Hai', 'tháng Tám' đều là cách viết hoa chuẩn xác (chỉ viết hoa chữ 'Tết' khi đứng một mình thay cho 'tết Nguyên đán').",
+        "3": "Sai vì theo Mục III.1d Phụ lục II, khi danh từ chung chỉ địa hình đi liền với danh từ riêng ('Cửa Lò') thì KHÔNG viết hoa danh từ chung (ví dụ chuẩn: 'biển Cửa Lò', 'sông Vàm Cỏ')."
+      },
+      "memoryTip": "Phụ lục II siêu bẫy: V.7 = 'điểm a khoản 2 Điều 12 Mục 3 Chương II Phần I' (chữ 'điểm' & 'khoản' viết THƯỜNG!); III.1b = 'Quận 1' (hoa Q); III.1d = 'biển Cửa Lò' (thường b); V.8 = 'tết Nguyên đán' (nhưng đứng một mình viết 'Tết')."
+    },
+    {
+      "id": "V1A-195",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về quy tắc viết hoa tại Phụ lục II Nghị định số 30/2020/NĐ-CP:\n(I) Danh từ thuộc trường hợp đặc biệt phải viết hoa là 'Nhân dân' và 'Nhà nước'.\n(II) Tên các chức vụ, học vị, danh hiệu luôn viết hoa chữ cái đầu tất cả các âm tiết trong mọi câu văn kể cả khi không đi liền với tên người cụ thể.\n(III) Tên các loại văn bản cụ thể viết hoa chữ cái đầu của tên loại văn bản và chữ cái đầu của âm tiết thứ nhất tạo thành tên gọi của văn bản (ví dụ: 'Bộ luật Hình sự', 'Luật Tổ chức Quốc hội').\n(IV) Tên cơ quan, tổ chức nước ngoài đã dịch nghĩa viết hoa theo quy tắc viết tên cơ quan, tổ chức của Việt Nam (ví dụ: 'Liên hợp quốc (UN)', 'Tổ chức Y tế thế giới (WHO)'); dạng viết tắt viết chữ in hoa như nguyên ngữ (ví dụ: 'WTO', 'ASEAN').\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (II) và (III).",
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV)."
+      ],
+      "answer": 1,
+      "citation": "Mục IV.2 và Mục V.1, V.3, V.6 Phụ lục II Nghị định số 30/2020/NĐ-CP",
+      "explanation": "(I) đúng theo Mục V.1; (III) đúng theo Mục V.6; (IV) đúng theo Mục IV.2a và IV.2b. (II) sai vì Mục V.3 Phụ lục II quy định: 'Tên chức vụ, học vị, danh hiệu: Viết hoa tên chức vụ, học vị NẾU ĐI LIỀN VỚI TÊN NGƯỜI CỤ THỂ' (ngoài một số chức danh cụ thể như Chủ tịch Quốc hội, Thủ tướng Chính phủ), không phải luôn viết hoa mọi âm tiết khi không đi liền tên người.",
+      "distractorMap": {
+        "0": "Sai vì nhận định (II) trái Mục V.3 Phụ lục II (chỉ viết hoa tên chức vụ, học vị nếu đi liền với tên người cụ thể), đồng thời bỏ sót ý đúng (IV).",
+        "2": "Sai vì chọn nhầm nhận định sai (II) và bỏ sót nhận định đúng (III) về viết hoa tên văn bản cụ thể tại Mục V.6.",
+        "3": "Sai vì bỏ sót nhận định đúng (I) về hai danh từ đặc biệt 'Nhân dân, Nhà nước' tại Mục V.1 và chọn nhầm (II)."
+      },
+      "memoryTip": "Phụ lục II (Mục IV–V): Đặc biệt = Nhân dân, Nhà nước (V.1); Chức vụ/học vị = viết hoa khi đi liền tên người cụ thể (V.3); Tên văn bản = viết hoa tên loại + âm tiết đầu tên gọi (V.6)."
+    },
+    {
+      "id": "V1A-196",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "phu-dinh",
+      "question": "Theo Điều 3 Nghị định số 30/2020/NĐ-CP (17 thuật ngữ từ Khoản 1 đến Khoản 17), cách giải thích nào sau đây KHÔNG đúng với nguyên văn Điều này?",
+      "options": [
+        "'Văn thư cơ quan' là bộ phận thực hiện một số nhiệm vụ công tác văn thư của cơ quan, tổ chức.",
+        "'Văn bản chuyên ngành' là văn bản hình thành trong quá trình thực hiện hoạt động chuyên môn, nghiệp vụ của một ngành, lĩnh vực do người đứng đầu cơ quan quản lý ngành, lĩnh vực quy định.",
+        "'Bản chính văn bản giấy' là bản hoàn chỉnh về nội dung và thể thức được chụp lại bằng máy photocopy từ một bản sao y có đóng dấu đỏ.",
+        "'Danh mục hồ sơ' là bảng kê có hệ thống những hồ sơ dự kiến được lập trong năm của cơ quan, tổ chức."
+      ],
+      "answer": 2,
+      "citation": "Khoản 2, Khoản 9, Khoản 13 và Khoản 17 Điều 3 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Khoản 9 Điều 3 định nghĩa chính xác: 'Bản chính văn bản giấy là bản hoàn chỉnh về nội dung, thể thức văn bản, được tạo từ bản có chữ ký trực tiếp của người có thẩm quyền'. Bản chụp lại từ bản sao y là 'Bản sao lục' (Khoản 11 Điều 3), không phải bản chính văn bản giấy!",
+      "distractorMap": {
+        "0": "Là định nghĩa nguyên văn về 'Văn thư cơ quan' tại Khoản 17 Điều 3 Nghị định 30/2020/NĐ-CP.",
+        "1": "Là định nghĩa nguyên văn về 'Văn bản chuyên ngành' tại Khoản 2 Điều 3 Nghị định 30/2020/NĐ-CP.",
+        "3": "Là định nghĩa nguyên văn về 'Danh mục hồ sơ' tại Khoản 13 Điều 3 Nghị định 30/2020/NĐ-CP."
+      },
+      "memoryTip": "Phân biệt Khoản 8 vs 9 Điều 3: Bản gốc = người có thẩm quyền TRỰC TIẾP KÝ (giấy) hoặc ký số (điện tử); Bản chính VB giấy = được TẠO TỪ bản có chữ ký trực tiếp của người có thẩm quyền!"
+    },
+    {
+      "id": "V1A-197",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "tieu-tiet",
+      "question": "Theo Mục II.7b Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP về cách ghi quyền hạn của người ký văn bản hành chính, quy định đối với trường hợp 'cấp phó được giao phụ trách hoặc điều hành cơ quan, tổ chức' là gì?",
+      "options": [
+        "Ghi chữ viết tắt TL. vào trước chức vụ của người đứng đầu cơ quan, tổ chức để phân biệt với trường hợp cấp phó ký thay thông thường.",
+        "Ghi đầy đủ dòng chữ PHỤ TRÁCH ĐIỀU HÀNH ngay phía trên chức vụ của người đứng đầu mà không sử dụng chữ viết tắt quyền hạn nào.",
+        "Ghi chữ viết tắt Q. vào trước chức vụ của người đứng đầu cơ quan, tổ chức giống hệt trường hợp được giao quyền cấp trưởng.",
+        "Thực hiện ký như cấp phó ký thay cấp trưởng — ghi chữ viết tắt KT. vào trước chức vụ của người đứng đầu cơ quan, tổ chức."
+      ],
+      "answer": 3,
+      "citation": "Điểm b Mục II.7 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Điểm b Mục II.7 Phần I Phụ lục I quy định cực kỳ tinh tế: 'Trường hợp được giao quyền cấp trưởng thì phải ghi chữ viết tắt Q. vào trước chức vụ của người đứng đầu cơ quan, tổ chức. Trường hợp ký thay người đứng đầu cơ quan, tổ chức thì phải ghi chữ viết tắt KT. vào trước chức vụ của người đứng đầu. Trường hợp cấp phó được giao phụ trách hoặc điều hành thì thực hiện ký như cấp phó ký thay cấp trưởng (KT.)'.",
+      "distractorMap": {
+        "0": "Sai vì 'TL.' là ký thừa lệnh (dành cho người đứng đầu đơn vị thuộc cơ quan, tổ chức ký thừa lệnh một số loại văn bản).",
+        "1": "Sai vì Phụ lục I không quy định ghi dòng chữ 'PHỤ TRÁCH ĐIỀU HÀNH' làm ký hiệu quyền hạn ký.",
+        "2": "Sai vì chữ viết tắt 'Q.' chỉ dùng khi được giao QUYỀN cấp trưởng; còn cấp phó được giao PHỤ TRÁCH hoặc ĐIỀU HÀNH thì ký 'KT.' như cấp phó ký thay!"
+      },
+      "memoryTip": "Bẫy kinh điển Mục II.7b PL I: Được giao QUYỀN cấp trưởng -> ghi 'Q.'; Cấp phó được giao PHỤ TRÁCH / ĐIỀU HÀNH -> ký 'KT.' như cấp phó ký thay cấp trưởng!"
+    },
+    {
+      "id": "V1A-198",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về thể thức và kỹ thuật trình bày tại Điều 8, Điều 9 và Mục I, Mục II (1–5) Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP:\n(I) Trường hợp nội dung văn bản có các bảng, biểu nhưng không được làm thành các phụ lục riêng thì văn bản có thể được trình bày theo chiều rộng khổ A4.\n(II) Phông chữ trình bày văn bản hành chính là phông chữ tiếng Việt Times New Roman, bộ mã ký tự Unicode theo Tiêu chuẩn Việt Nam TCVN 6909:2001, màu đen.\n(III) Số trang văn bản đánh từ số 1 bằng chữ số Ả Rập, cỡ chữ 13–14, kiểu chữ đứng, đặt canh giữa theo chiều ngang trong phần lề trên của văn bản và không hiển thị số trang thứ nhất.\n(IV) Tên cơ quan, tổ chức chủ quản trực tiếp được trình bày bằng chữ in hoa, cỡ chữ từ 12 đến 13, kiểu chữ đứng, ĐẬM giống hệt tên cơ quan ban hành văn bản.\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (III) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (III).",
+        "(I), (II) và (IV)."
+      ],
+      "answer": 2,
+      "citation": "Mục I.2, I.4, I.7 và Điểm b Mục II.2 Phần I Phụ lục I Nghị định số 30/2020/NĐ-CP",
+      "explanation": "(I) đúng theo Mục I.2; (II) đúng theo Mục I.4; (III) đúng theo Mục I.7. (IV) sai vì Điểm b Mục II.2 quy định rõ sự khác biệt kiểu chữ: tên cơ quan ban hành văn bản trình bày chữ in hoa, cỡ 12–13, đứng, ĐẬM; còn tên cơ quan, tổ chức chủ quản trực tiếp trình bày chữ in hoa, cỡ 12–13, kiểu chữ ĐỨNG (KHÔNG đậm)!",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (II) về phông chữ Times New Roman TCVN 6909:2001 và chọn nhầm (IV).",
+        "1": "Sai vì bỏ sót nhận định đúng (I) về ngoại lệ trình bày khổ A4 theo chiều rộng khi có bảng biểu không tách phụ lục và chọn nhầm (IV).",
+        "3": "Sai vì nhận định (IV) nhầm kiểu chữ tên cơ quan chủ quản trực tiếp: tên cơ quan chủ quản chỉ đứng KHÔNG ĐẬM, chỉ tên cơ quan ban hành mới đứng ĐẬM."
+      },
+      "memoryTip": "Mục II.2b PL I: Cơ quan CHỦ QUẢN trực tiếp = in hoa 12–13, ĐỨNG (không đậm); Cơ quan BAN HÀNH = in hoa 12–13, ĐỨNG ĐẬM!"
+    },
+    {
+      "id": "V1A-199",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "van-dung",
+      "trapType": "luat-cu-moi",
+      "question": "So với quy định trước Nghị định số 30/2020/NĐ-CP, quy định về Hệ thống quản lý tài liệu điện tử, sao văn bản sang định dạng điện tử và nộp lưu hồ sơ điện tử tại Điều 3, Điều 5, Điều 25, Điều 29 và Điều 30 mang lại bước chuyển đổi số nào?",
+      "options": [
+        "Cho phép cá nhân soạn thảo tự ký số cá nhân lên bản scan văn bản giấy là đủ tạo ra bản sao y điện tử hợp lệ mà không cần ký số của cơ quan, tổ chức.",
+        "Công nhận giá trị như bản gốc giấy cho văn bản điện tử đủ 02 chữ ký số (Đ5); sao y giấy sang điện tử bằng số hóa và ký số cơ quan (Đ25); biên mục, nộp lưu hồ sơ điện tử trên Hệ thống.",
+        "Xóa bỏ hoàn toàn việc lập hồ sơ giấy, lưu trữ bản giấy và sử dụng con dấu ướt tại mọi cơ quan hành chính nhà nước ngay từ ngày 05/03/2020.",
+        "Văn bản điện tử dù đã ký số đầy đủ vẫn bắt buộc phải in ra giấy đóng dấu đỏ mới có giá trị pháp lý như bản gốc, và việc nộp lưu chỉ thực hiện bằng hồ sơ giấy."
+      ],
+      "answer": 1,
+      "citation": "Khoản 16 Điều 3, Khoản 1 Điều 5, Điểm c Khoản 1 Điều 25, Điểm d Khoản 4 Điều 29 và Điểm b Khoản 3 Điều 30 Nghị định số 30/2020/NĐ-CP",
+      "explanation": "Nghị định 30/2020/NĐ-CP là cột mốc chuyển đổi số công tác văn thư: (1) Khoản 1 Điều 5 công nhận VB điện tử có chữ ký số người có thẩm quyền + ký số cơ quan, tổ chức có giá trị pháp lý như bản gốc VB giấy; (2) Điểm c Khoản 1 Điều 25 chuẩn hóa sao y giấy -> điện tử bằng số hóa và ký số cơ quan, tổ chức; (3) Điểm d Khoản 4 Điều 29 và Điểm b Khoản 3 Điều 30 chuẩn hóa biên mục và nộp lưu hồ sơ điện tử trên Hệ thống.",
+      "distractorMap": {
+        "0": "Sai vì Điểm c Khoản 1 Điều 25 bắt buộc sao y từ văn bản giấy sang điện tử phải thực hiện bằng số hóa VB giấy VÀ KÝ SỐ CỦA CƠ QUAN, TỔ CHỨC.",
+        "2": "Sai vì Nghị định 30/2020 vẫn duy trì song song quy định về văn bản giấy, hồ sơ giấy và con dấu trong giai đoạn chuyển đổi.",
+        "3": "Sai vì Khoản 1 Điều 5 đã công nhận trực tiếp giá trị pháp lý như bản gốc văn bản giấy của VB điện tử đủ 2 chữ ký số và Điều 30 quy định đầy đủ thủ tục nộp lưu hồ sơ điện tử."
+      },
+      "memoryTip": "Trụ cột chuyển đổi số NĐ 30/2020: Đ5 (VBĐT 2 chữ ký số = bản gốc) + Đ25 K1c (Sao y giấy→ĐT = số hóa + ký số cơ quan) + Đ29 K4d & Đ30 K3b (Biên mục & nộp lưu HSĐT trên Hệ thống)."
+    },
+    {
+      "id": "V1A-200",
+      "round": 1,
+      "tier": "danh-do",
+      "docId": "DOC07",
+      "relatedDocIds": [],
+      "moduleId": "HP1",
+      "level": "thong-hieu",
+      "trapType": "to-hop",
+      "question": "Xét các nhận định sau về quy tắc viết hoa tên địa lý và sự kiện, ngày lễ theo Phụ lục II Nghị định số 30/2020/NĐ-CP:\n(I) Hai trường hợp viết hoa đặc biệt đối với tên đơn vị hành chính Việt Nam là 'Thủ đô Hà Nội' và 'Thành phố Hồ Chí Minh'.\n(II) Tên địa lý nước ngoài phiên âm sang âm Hán - Việt viết theo quy tắc viết hoa tên địa lý Việt Nam (ví dụ: 'Bắc Kinh', 'Bình Nhưỡng', 'Pháp'); còn phiên âm không sang âm Hán - Việt viết hoa chữ cái đầu âm tiết thứ nhất trong mỗi thành phần (ví dụ: 'Mát-xcơ-va', 'Men-bơn').\n(III) Tên các sự kiện lịch sử có các con số chỉ mốc thời gian thì ghi bằng chữ và viết hoa chữ đó (ví dụ: 'Cách mạng tháng Tám').\n(IV) Tên các ngày trong tuần và tháng trong năm viết hoa cả chữ 'Thứ' và chữ 'Tháng' trong mọi trường hợp không dùng chữ số (ví dụ: 'Thứ Hai', 'Tháng Tám').\nTổ hợp nhận định nào ĐÚNG?",
+      "options": [
+        "(I), (III) và (IV).",
+        "(I), (II) và (IV).",
+        "(II), (III) và (IV).",
+        "(I), (II) và (III)."
+      ],
+      "answer": 3,
+      "citation": "Mục III.1c, III.2a, III.2b và Mục V.8c, V.9 Phụ lục II Nghị định số 30/2020/NĐ-CP",
+      "explanation": "(I) đúng theo Mục III.1c; (II) đúng theo Mục III.2a và III.2b; (III) đúng theo Mục V.9. (IV) sai vì Mục V.8c Phụ lục II quy định: 'Tên các ngày trong tuần và tháng trong năm: Viết hoa chữ cái đầu của âm tiết chỉ ngày và tháng trong trường hợp không dùng chữ số. Ví dụ: thứ Hai, thứ Tư, tháng Năm, tháng Tám' — chữ 'thứ' và 'tháng' viết thường (khi đứng giữa câu)!",
+      "distractorMap": {
+        "0": "Sai vì bỏ sót nhận định đúng (II) về viết hoa tên địa lý nước ngoài (Hán - Việt vs không Hán - Việt) tại Mục III.2 và chọn nhầm (IV).",
+        "1": "Sai vì nhận định (IV) trái Mục V.8c Phụ lục II: chỉ viết hoa âm tiết chỉ ngày/tháng ('thứ Hai', 'thứ Tư', 'tháng Năm', 'tháng Tám'), không viết hoa 'thứ' và 'tháng'.",
+        "2": "Sai vì bỏ sót nhận định đúng (I) về 02 trường hợp viết hoa đặc biệt tại Mục III.1c và chọn nhầm (IV)."
+      },
+      "memoryTip": "Phụ lục II: Đặc biệt = 'Thủ đô Hà Nội', 'Thành phố Hồ Chí Minh'; Ngày tuần & tháng chữ = 'thứ Hai', 'tháng Tám' (thứ/tháng viết thường!); Sự kiện có số mốc thời gian = ghi chữ & viết hoa ('Cách mạng tháng Tám')."
     }
   ]
 });

@@ -2087,3 +2087,197 @@ textarea {
   .result-summary-card { padding: 18px 15px; gap: 16px; }
   .result-actions-col .btn { width: 100%; min-height: 44px; }
 }
+
+
+/* =========================================================
+   SYLLABUS V2 ADDITIONS (Excluded Doc, Scope, Concepts, 4-Step Prep)
+   ========================================================= */
+.doc-tile.doc-excluded {
+  background: var(--surface-subtle);
+  border-style: dashed;
+  border-color: var(--border-strong);
+  opacity: 0.78;
+  cursor: default;
+}
+.doc-tile.doc-excluded:hover {
+  transform: none;
+  border-color: var(--border-strong);
+  box-shadow: none;
+}
+.pdf-inline-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  font-size: 0.8rem;
+}
+
+.scope-doc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-ctrl);
+  background: var(--surface-subtle);
+  flex-wrap: wrap;
+}
+.scope-doc-row.scope-doc-excluded {
+  border-style: dashed;
+  opacity: 0.78;
+}
+.scope-pill {
+  margin-top: 6px;
+  padding: 6px 10px;
+  border-radius: var(--radius-ctrl);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--text);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+.scope-doc-excluded .scope-pill {
+  background: var(--err-bg);
+  border-color: var(--err-border);
+  color: var(--err);
+}
+
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.concept-card {
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-ctrl);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.concept-card h4 {
+  font-size: 0.98rem;
+  color: var(--accent);
+}
+.concept-def {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+.concept-contrast {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  background: var(--surface);
+  border-left: 3px solid var(--accent);
+  padding: 7px 10px;
+  border-radius: 4px;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.pillar-card {
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-ctrl);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.pillar-card strong {
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+.pillar-card p {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+}
+
+.keyword-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.kw-chip {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+}
+
+.steps4-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.prep-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.prep-step {
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-ctrl);
+  padding: 7px 9px;
+  font-size: 0.78rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--text-secondary);
+}
+.prep-step strong {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 0.78rem;
+  color: var(--text);
+}
+.prep-step.active-window {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.prep-step.active-window strong { color: var(--accent); }
+.prep-step.done-window {
+  background: var(--ok-bg);
+  border-color: var(--ok-border);
+  color: var(--ok);
+}
+
+.prep-timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.prep-slot {
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-ctrl);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 1080px) {
+  .pillars-grid, .prep-timeline-grid { grid-template-columns: repeat(2, 1fr); }
+  .prep-strip { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 680px) {
+  .concept-grid, .steps4-grid, .pillars-grid, .prep-timeline-grid { grid-template-columns: 1fr; }
+  .prep-strip { grid-template-columns: repeat(2, 1fr); }
+}

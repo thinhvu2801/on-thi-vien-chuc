@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#1d4ed8" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>Ôn Thi Viên Chức CNTT Hạng III · 2026</title>
+  <title>Ôn Thi Viên Chức CNTT Hạng III · Đề Cương 2026</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -23,7 +23,7 @@
         </span>
         <div class="brand-text">
           <span class="brand-title">CNTT Hạng III · 2026</span>
-          <span class="brand-sub">Sở KH&CN tỉnh X</span>
+          <span class="brand-sub">Sở KH&amp;CN tỉnh X</span>
         </div>
       </div>
 
@@ -32,7 +32,7 @@
         <button class="nav-btn" data-nav="exam" type="button">Luyện đề</button>
         <button class="nav-btn" data-nav="interview" type="button">Phỏng vấn</button>
         <button class="nav-btn" data-nav="plan" type="button">Kế hoạch ôn</button>
-        <button class="nav-btn" data-nav="memory" type="button">Mẹo & Sổ tay</button>
+        <button class="nav-btn" data-nav="memory" type="button">Mẹo &amp; Sổ tay</button>
         <button class="nav-btn" data-nav="history" type="button">Lịch sử</button>
       </nav>
 
@@ -40,7 +40,7 @@
         <button class="btn-icon-pill" id="fontSizeBtn" type="button" title="Đổi cỡ chữ đọc thoải mái (Vừa / Lớn / Rất lớn)" aria-label="Đổi cỡ chữ">
           Aa
         </button>
-        <button class="btn-icon-pill mobile-only-btn" data-nav="history" type="button" title="Lịch sử & Sao lưu" aria-label="Lịch sử làm bài">
+        <button class="btn-icon-pill mobile-only-btn" data-nav="history" type="button" title="Lịch sử &amp; Sao lưu" aria-label="Lịch sử làm bài">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="10"/>
             <polyline points="12 6 12 12 16 14"/>
@@ -58,15 +58,15 @@
     <section id="view-dashboard" class="view active" aria-labelledby="dash-heading">
       <div class="hero-strip">
         <div class="hero-copy">
-          <h1 id="dash-heading">Hệ thống ôn thi & tự kiểm tra viên chức CNTT Hạng III</h1>
+          <h1 id="dash-heading">Hệ thống ôn thi &amp; tự kiểm tra viên chức CNTT Hạng III</h1>
           <p class="hero-lead">
-            1.400 câu trắc nghiệm (800 câu Nâng cao tách Vòng 1 & Vòng 2 + 600 câu Nền tảng), kho PDF văn bản gốc mở trực tiếp, 60 thẻ phỏng vấn C-N-L và lộ trình ôn 2026.
+            800 câu trắc nghiệm Nâng cao bám sát 100% giới hạn Điều, Khoản, Phụ lục của Đề cương chính thức (Vòng 1: 7 VB · Vòng 2: 13 VB, bỏ NĐ 363/2026), 60 thẻ phỏng vấn 4 bước (15p/30p) và kho PDF văn bản gốc mở trực tiếp.
           </p>
         </div>
         <div class="hero-actions">
-          <button class="btn btn-primary" id="heroMockV1Btn" type="button">Thi thử Vòng 1 (60 câu · 60p)</button>
-          <button class="btn btn-primary btn-v2" id="heroMockV2Btn" type="button">Thi thử Vòng 2 (60 câu · 60p)</button>
-          <button class="btn btn-secondary" id="heroInterviewBtn" type="button">Phỏng vấn 90s</button>
+          <button class="btn btn-primary" id="heroMockV1Btn" type="button">Thi thử Vòng 1 (60 câu · 90p)</button>
+          <button class="btn btn-primary btn-v2" id="heroMockV2Btn" type="button">Thi thử Vòng 2 (60 câu · 90p)</button>
+          <button class="btn btn-secondary" id="heroInterviewBtn" type="button">Phỏng vấn 4 bước</button>
         </div>
       </div>
 
@@ -86,20 +86,15 @@
       <div class="section-block">
         <div class="section-head-row" style="margin-bottom:12px;">
           <div>
-            <h2>Ngân hàng Bộ đề theo Vòng & Tầng độ khó</h2>
-            <p class="muted" id="setsSectionSubtitle">Mặc định hiển thị tầng Nâng cao (800 câu: Vòng 1 gồm 2 đề 200 câu, Vòng 2 gồm 2 đề 200 câu) — ẩn tên văn bản & xáo trộn A/B/C/D chống đoán mò.</p>
+            <h2>Ngân hàng 4 Bộ đề Nâng cao theo Đề cương (800 câu)</h2>
+            <p class="muted" id="setsSectionSubtitle">Mỗi vòng gồm 2 bộ đề 200 câu chuẩn Đề cương — tự động ẩn tên văn bản &amp; xáo trộn phương án A/B/C/D chống đoán mò, chấm xong hiện trích dẫn gốc &amp; mở thẳng PDF.</p>
           </div>
         </div>
         <div class="filter-bar-dual">
-          <div class="scroll-pills" id="dashTierSwitch" style="margin-bottom:0;">
-            <button class="pill active" data-dash-tier="danh-do" type="button">Nâng cao (800 câu)</button>
-            <button class="pill" data-dash-tier="nen-tang" type="button">Nền tảng (600 câu)</button>
-            <button class="pill" data-dash-tier="ALL" type="button">Tất cả (1.400 câu)</button>
-          </div>
           <div class="scroll-pills" id="dashRoundSwitch" style="margin-bottom:0;">
-            <button class="pill active" data-dash-round="ALL" type="button">Cả 2 Vòng</button>
-            <button class="pill" data-dash-round="1" type="button">Vòng 1 · Hiểu biết chung (7 VB)</button>
-            <button class="pill" data-dash-round="2" type="button">Vòng 2 · Chuyên ngành CNTT (14 VB)</button>
+            <button class="pill active" data-dash-round="ALL" type="button">Cả 2 Vòng (800 câu)</button>
+            <button class="pill" data-dash-round="1" type="button">Vòng 1 · Kiến thức chung (7 VB · 400 câu)</button>
+            <button class="pill" data-dash-round="2" type="button">Vòng 2 · Chuyên ngành CNTT (13 VB · 400 câu)</button>
           </div>
         </div>
         <div class="sets-grid" id="examSetsGrid"></div>
@@ -109,24 +104,16 @@
         <div class="panel">
           <div class="panel-head">
             <h3>Tạo đề tự kiểm tra tùy chỉnh</h3>
-            <span class="muted">Lọc linh hoạt theo học phần, văn bản & mức độ</span>
+            <span class="muted">Lọc linh hoạt theo vòng, văn bản, dạng bẫy &amp; mức độ</span>
           </div>
           <form id="customExamForm" class="custom-form">
             <div class="form-row three-col">
               <div class="field">
-                <label for="cfgTier">Tầng độ khó</label>
-                <select id="cfgTier">
-                  <option value="danh-do" selected>Nâng cao (800 câu)</option>
-                  <option value="nen-tang">Nền tảng (600 câu)</option>
-                  <option value="ALL">Tất cả (1.400 câu)</option>
-                </select>
-              </div>
-              <div class="field">
                 <label for="cfgRound">Vòng thi</label>
                 <select id="cfgRound">
-                  <option value="ALL">Cả 2 Vòng</option>
-                  <option value="1">Vòng 1 · Hiểu biết chung (7 VB)</option>
-                  <option value="2">Vòng 2 · Chuyên ngành CNTT (14 VB)</option>
+                  <option value="ALL">Cả 2 Vòng (20 VB)</option>
+                  <option value="1">Vòng 1 · Kiến thức chung (7 VB)</option>
+                  <option value="2">Vòng 2 · Chuyên ngành CNTT (13 VB)</option>
                 </select>
               </div>
               <div class="field">
@@ -135,18 +122,18 @@
                   <option value="ALL">Tất cả học phần</option>
                 </select>
               </div>
-            </div>
-            <div class="form-row three-col">
               <div class="field">
                 <label for="cfgDoc">Văn bản cụ thể</label>
                 <select id="cfgDoc">
                   <option value="ALL">Tất cả văn bản phù hợp</option>
                 </select>
               </div>
+            </div>
+            <div class="form-row three-col">
               <div class="field">
-                <label for="cfgTrapType">Loại bẫy (tầng Nâng cao)</label>
+                <label for="cfgTrapType">Dạng câu hỏi Nâng cao</label>
                 <select id="cfgTrapType">
-                  <option value="ALL">Tất cả 5 dạng bẫy</option>
+                  <option value="ALL">Tất cả 5 dạng</option>
                   <option value="tieu-tiet">Bẫy tiểu tiết pháp lý</option>
                   <option value="to-hop">Tổ hợp nhận định (I)–(IV)</option>
                   <option value="tinh-huong">Tình huống đa điều luật</option>
@@ -158,41 +145,43 @@
                 <label for="cfgLevel">Mức độ</label>
                 <select id="cfgLevel">
                   <option value="ALL">Tất cả mức độ</option>
-                  <option value="nhan-biet">Nhận biết / Bẫy cơ bản</option>
+                  <option value="nhan-biet">Nhận biết / Khái niệm</option>
                   <option value="thong-hieu">Thông hiểu / Phân biệt sâu</option>
                   <option value="van-dung">Vận dụng / Liên điều luật</option>
                 </select>
               </div>
-            </div>
-            <div class="form-row">
               <div class="field">
                 <label for="cfgCount">Số lượng câu</label>
                 <select id="cfgCount">
-                  <option value="20">20 câu</option>
-                  <option value="40">40 câu</option>
-                  <option value="60" selected>60 câu (chuẩn NĐ 259)</option>
+                  <option value="20">20 câu (30 phút)</option>
+                  <option value="40">40 câu (60 phút)</option>
+                  <option value="60" selected>60 câu (chuẩn 90 phút)</option>
                   <option value="100">100 câu</option>
                   <option value="200">200 câu</option>
                   <option value="ALL">Tất cả câu phù hợp</option>
                 </select>
               </div>
+            </div>
+            <div class="form-row">
               <div class="field">
                 <label for="cfgMode">Chế độ làm bài</label>
                 <select id="cfgMode">
-                  <option value="practice">Luyện tập (chấm ngay từng câu)</option>
-                  <option value="exam">Thi thử (bấm giờ, chấm cuối bài)</option>
+                  <option value="practice">Tự kiểm tra (chấm ngay từng câu)</option>
+                  <option value="exam">Thi thử (bấm giờ 1,5 phút/câu, chấm cuối bài)</option>
                 </select>
               </div>
-            </div>
-            <div class="form-checks">
-              <label class="checkbox-inline">
-                <input type="checkbox" id="cfgShuffleQ" checked />
-                <span>Xáo trộn thứ tự câu hỏi</span>
-              </label>
-              <label class="checkbox-inline">
-                <input type="checkbox" id="cfgShuffleOpt" checked />
-                <span>Xáo trộn phương án A/B/C/D</span>
-              </label>
+              <div class="field" style="justify-content:flex-end;">
+                <div class="form-checks" style="margin-top:0;">
+                  <label class="checkbox-inline">
+                    <input type="checkbox" id="cfgShuffleQ" checked />
+                    <span>Xáo trộn câu hỏi</span>
+                  </label>
+                  <label class="checkbox-inline">
+                    <input type="checkbox" id="cfgShuffleOpt" checked />
+                    <span>Xáo trộn A/B/C/D</span>
+                  </label>
+                </div>
+              </div>
             </div>
             <div class="form-footer">
               <span class="muted" id="cfgAvailableInfo">Phù hợp: 800 câu</span>
@@ -220,14 +209,14 @@
 
       <div class="section-block">
         <div class="section-head">
-          <h2>Bản đồ năng lực chi tiết theo 21 văn bản</h2>
-          <p>Nhấn vào bất kỳ văn bản nào để luyện ngay toàn bộ câu hỏi của riêng văn bản đó. Các văn bản có tỷ lệ đúng dưới 70% được đánh dấu ưu tiên ôn lại.</p>
+          <h2>Bản đồ năng lực theo 20 văn bản ôn tập (+ 1 văn bản ngoài phạm vi)</h2>
+          <p>Nhấn vào bất kỳ văn bản nào trong 20 văn bản thuộc Đề cương để luyện ngay toàn bộ câu hỏi của riêng văn bản đó. Riêng NĐ 363/2026 được loại khỏi bài thi theo Đề cương chính thức.</p>
         </div>
         <div class="scroll-pills" id="docsMatrixFilter">
-          <button class="pill active" data-doc-mod="ALL" type="button">Tất cả (21)</button>
-          <button class="pill" data-doc-mod="HP1" type="button">HP1 · Chung (7)</button>
+          <button class="pill active" data-doc-mod="ALL" type="button">Tất cả (20 ôn + 1 bỏ)</button>
+          <button class="pill" data-doc-mod="HP1" type="button">HP1 · V1 Chung (7)</button>
           <button class="pill" data-doc-mod="HP2" type="button">HP2 · Chuyển đổi số (4)</button>
-          <button class="pill" data-doc-mod="HP3" type="button">HP3 · Dữ liệu (6)</button>
+          <button class="pill" data-doc-mod="HP3" type="button">HP3 · Dữ liệu (5 ôn + 1 bỏ)</button>
           <button class="pill" data-doc-mod="HP4" type="button">HP4 · An ninh mạng (4)</button>
         </div>
         <div class="docs-matrix" id="docsMatrix"></div>
@@ -238,7 +227,7 @@
     <section id="view-exam" class="view" aria-label="Không gian luyện đề">
       <div id="examEmptyState" class="empty-state hidden">
         <h2>Chưa có phiên làm bài nào đang mở</h2>
-        <p>Chọn nhanh 1 trong 4 bộ đề Nâng cao 200 câu (tách Vòng 1 & Vòng 2) hoặc tạo đề tùy chỉnh tại trang Tổng quan.</p>
+        <p>Chọn nhanh 1 trong 4 bộ đề Nâng cao 200 câu chuẩn Đề cương mới (tách Vòng 1 &amp; Vòng 2) hoặc tạo đề tùy chỉnh tại trang Tổng quan.</p>
         <div class="empty-actions">
           <button class="btn btn-primary" data-quick-set="v1-de-1" data-quick-mode="practice" type="button">Vòng 1 – Đề Nâng cao 1 (200 câu)</button>
           <button class="btn btn-secondary" data-quick-set="v1-de-2" data-quick-mode="practice" type="button">Vòng 1 – Đề Nâng cao 2 (200 câu)</button>
@@ -254,7 +243,7 @@
             <div>
               <h2 id="examTitle" class="exam-title">Bộ đề</h2>
               <div class="exam-submeta">
-                <span id="examModeBadge" class="badge badge-info">Luyện tập</span>
+                <span id="examModeBadge" class="badge badge-info">Tự kiểm tra</span>
                 <span id="examProgressText" class="muted">Đã làm 0/200</span>
                 <span id="examLiveScore" class="muted"></span>
               </div>
@@ -265,7 +254,7 @@
               <span class="timer-label">Thời gian</span>
               <strong id="examTimerValue">00:00</strong>
             </div>
-            <button class="btn btn-primary btn-sm" id="submitExamBtn" type="button">Nộp bài & Đánh giá</button>
+            <button class="btn btn-primary btn-sm" id="submitExamBtn" type="button">Nộp bài &amp; Đánh giá</button>
           </div>
         </div>
 
@@ -307,7 +296,7 @@
                 </div>
                 <p id="expBody" class="exp-body"></p>
                 <div id="expDistractorsWrap" class="distractors-wrap hidden">
-                  <div class="distractors-title">Vạch mặt bẫy — Vì sao 3 phương án còn lại SAI:</div>
+                  <div class="distractors-title">Phân tích điểm sai của 3 phương án nhiễu:</div>
                   <ul id="expDistractorsList" class="distractors-list"></ul>
                 </div>
                 <div class="exp-tip" id="expTipBox">
@@ -404,7 +393,7 @@
 
         <div class="panel" id="resReviewSection">
           <div class="panel-head">
-            <h3>Chi tiết lời giải & Phân tích câu làm sai</h3>
+            <h3>Chi tiết lời giải &amp; Phân tích câu làm sai</h3>
             <div class="pill-group" id="reviewFilterPills">
               <button class="pill active" data-rev-filter="wrong" type="button">Chỉ câu sai</button>
               <button class="pill" data-rev-filter="all" type="button">Tất cả câu</button>
@@ -416,12 +405,12 @@
       </div>
     </section>
 
-    <!-- VIEW 3: INTERVIEW FLASHCARDS -->
-    <section id="view-interview" class="view" aria-label="Luyện phỏng vấn C-N-L">
+    <!-- VIEW 3: INTERVIEW FLASHCARDS (60 4-STEP CARDS) -->
+    <section id="view-interview" class="view" aria-label="Luyện phỏng vấn 4 bước">
       <div class="section-head-row">
         <div>
-          <h1>Phòng luyện phỏng vấn hỏi – đáp (60 thẻ chuẩn C-N-L)</h1>
-          <p class="muted">Tập nói thành tiếng theo đồng hồ 90 giây – 2 phút như phòng phỏng vấn thực tế, sau đó mở dàn ý chuẩn để tự chấm mức độ thuần thục.</p>
+          <h1>Phòng luyện phỏng vấn hỏi – đáp (60 thẻ chuẩn 4 bước · 15p/30p)</h1>
+          <p class="muted">Luyện lập dàn ý trong 15 phút (5 chặng thời gian) và trả lời tối đa 30 phút theo đúng công thức 4 bước của Đề cương: Căn cứ – Phân tích – Xử lý – Kết luận.</p>
         </div>
         <div class="interview-stats-strip" id="interviewStatsStrip"></div>
       </div>
@@ -429,14 +418,14 @@
       <div class="toolbar-card">
         <div class="toolbar-mobile-head">
           <button class="btn btn-secondary btn-sm" id="pvToggleFiltersBtn" type="button" aria-expanded="false">
-            Bộ lọc & Tìm kiếm
+            Bộ lọc &amp; Tìm kiếm
           </button>
           <button class="btn btn-primary btn-sm" id="pvRandomBtn" type="button">Bốc đề ngẫu nhiên</button>
         </div>
         <div class="toolbar-filters toolbar-filters-5" id="pvToolbarFilters">
           <select id="pvFilterRound" aria-label="Lọc vòng thi">
             <option value="ALL">Cả 2 Vòng (60 thẻ)</option>
-            <option value="1">Vòng 1 · Hiểu biết chung (20 thẻ)</option>
+            <option value="1">Vòng 1 · Kiến thức chung (20 thẻ)</option>
             <option value="2">Vòng 2 · Chuyên ngành CNTT (40 thẻ)</option>
           </select>
           <select id="pvFilterModule" aria-label="Lọc học phần">
@@ -456,7 +445,7 @@
             <option value="nho-mang-mang">Nhớ mang máng</option>
             <option value="troi-chay">Trả lời trôi chảy</option>
           </select>
-          <input type="search" id="pvSearchInput" placeholder="Tìm từ khóa (VD: 2 cấp, KPI, NDOP, cấp độ...)" />
+          <input type="search" id="pvSearchInput" placeholder="Tìm từ khóa (VD: Điều 8, 2 cấp, 2439, 1964, IP...)" />
         </div>
       </div>
 
@@ -472,26 +461,29 @@
                 <span class="badge badge-neutral" id="pvRatingBadge">Chưa ôn</span>
               </div>
               <div class="speak-timer">
-                <select id="pvTimerDuration" aria-label="Thời gian nói">
-                  <option value="90" selected>90 giây</option>
-                  <option value="120">2 phút</option>
-                  <option value="180">3 phút</option>
+                <select id="pvTimerDuration" aria-label="Chế độ bấm giờ phỏng vấn">
+                  <option value="900" selected>15 phút chuẩn bị dàn ý</option>
+                  <option value="1800">30 phút phỏng vấn thật</option>
+                  <option value="180">3 phút trả lời nhanh</option>
+                  <option value="90">90 giây nói ý chính</option>
                 </select>
-                <span class="speak-clock" id="pvClock">01:30</span>
+                <span class="speak-clock" id="pvClock">15:00</span>
                 <button class="btn btn-secondary btn-xs" id="pvTimerToggleBtn" type="button">Bấm giờ</button>
                 <button class="btn btn-ghost btn-xs" id="pvTimerResetBtn" type="button">Đặt lại</button>
               </div>
             </div>
 
+            <div id="pvPrepStrip" class="prep-strip" aria-label="5 chặng chuẩn bị 15 phút"></div>
+
             <div class="pv-question" id="pvQuestionText"></div>
 
             <div class="pv-recall-box">
-              <label for="pvScratchpad">Ghi nhanh 3 gạch đầu dòng (C – N – L) trước khi xem dàn ý chuẩn:</label>
-              <textarea id="pvScratchpad" rows="3" placeholder="C (Căn cứ văn bản): ...&#10;N (Nội dung chính): ...&#10;L (Liên hệ công việc Sở KH&CN): ..."></textarea>
+              <label for="pvScratchpad">Lập nhanh dàn ý 4 bước (không viết thành bài văn dài):</label>
+              <textarea id="pvScratchpad" rows="4" placeholder="Bước 1 – Căn cứ (Điều/Khoản/Nguyên tắc): ...&#10;Bước 2 – Phân tích (Vấn đề hệ thống/dữ liệu/ATTT/quy trình): ...&#10;Bước 3 – Xử lý (Thứ tự kỹ thuật cụ thể &amp; đầu mối phối hợp): ...&#10;Bước 4 – Kết luận (Đúng quy định, an toàn, giám sát phòng tái diễn): ..."></textarea>
             </div>
 
             <div class="pv-reveal-bar">
-              <button class="btn btn-primary" id="pvRevealBtn" type="button">Xem dàn ý chuẩn C-N-L</button>
+              <button class="btn btn-primary" id="pvRevealBtn" type="button">Xem dàn ý chuẩn 4 bước</button>
               <div class="pv-nav-btns">
                 <button class="btn btn-secondary btn-sm" id="pvPrevBtn" type="button">&larr; Thẻ trước</button>
                 <button class="btn btn-secondary btn-sm" id="pvNextBtn" type="button">Thẻ tiếp &rarr;</button>
@@ -504,11 +496,11 @@
                 <div id="pvPdfLinks" class="pdf-links-row" style="margin-top:8px;"></div>
               </div>
               <div class="pv-points-wrap">
-                <h4>Dàn ý trả lời chuẩn (Công thức C – N – L)</h4>
+                <h4>Dàn ý trả lời chuẩn (Công thức 4 bước Đề cương)</h4>
                 <ul id="pvKeyPoints" class="pv-points-list"></ul>
               </div>
               <div class="pv-pitfall">
-                <strong>Bẫy Hội đồng cần tránh:</strong> <span id="pvPitfall"></span>
+                <strong>Lỗi cần tránh trong phòng phỏng vấn:</strong> <span id="pvPitfall"></span>
               </div>
               <div class="pv-self-rate">
                 <span class="muted">Tự đánh giá câu vừa trả lời:</span>
@@ -538,11 +530,11 @@
     <section id="view-plan" class="view" aria-label="Kế hoạch ôn tập">
       <div class="section-head-row">
         <div>
-          <h1>Kế hoạch ôn tập theo lộ trình cá nhân</h1>
-          <p class="muted">Chọn số ngày bạn có trước kỳ phỏng vấn. Tích hoàn thành từng nhiệm vụ để theo dõi tiến độ thực tế và nhảy thẳng vào bộ câu hỏi của từng ngày.</p>
+          <h1>Kế hoạch ôn tập theo Đề cương chính thức (20 VB)</h1>
+          <p class="muted">Chọn lộ trình 7, 14 hoặc 21 ngày phù hợp thời gian thực tế. Tích hoàn thành từng nhiệm vụ để theo dõi tiến độ và nhảy thẳng vào bộ câu hỏi của từng ngày.</p>
         </div>
         <div class="plan-date-picker">
-          <label for="targetExamDate">Ngày dự kiến phỏng vấn (tùy chọn)</label>
+          <label for="targetExamDate">Ngày dự kiến thi / phỏng vấn (tùy chọn)</label>
           <input type="date" id="targetExamDate" />
         </div>
       </div>
@@ -556,18 +548,18 @@
     <section id="view-memory" class="view" aria-label="Mẹo học và Sổ tay ghi nhớ">
       <div class="section-head-row">
         <div>
-          <h1>Mẹo học, Sổ tay ghi nhớ & Tránh bẫy Luật mới 2025–2026</h1>
-          <p class="muted">Tổng hợp cô đọng các mốc hiệu lực, con số vàng, câu thần chú ghi nhớ 21 văn bản và kịch bản trả lời phỏng vấn ăn điểm.</p>
+          <h1>Sổ tay Đề cương, Phân biệt Khái niệm &amp; Mẹo thi 2026</h1>
+          <p class="muted">Tra cứu nhanh giới hạn Điều/Khoản/Phụ lục của 20 văn bản ôn tập, từ khóa đọc luật, phân biệt khái niệm dễ nhầm và kịch bản phỏng vấn 4 bước.</p>
         </div>
-        <input type="search" id="memorySearchInput" class="search-wide" placeholder="Tìm nhanh (VD: 2 cấp, 5 năm, 2439, 331, 1%, 39...)" />
+        <input type="search" id="memorySearchInput" class="search-wide" placeholder="Tìm nhanh (VD: Số hóa, Điều 8, 2439, 1964, 331, 39, 41...)" />
       </div>
 
       <div class="subtab-bar" id="memorySubtabs">
-        <button class="subtab active" data-mem-tab="compare" type="button">Luật cũ vs Mới</button>
-        <button class="subtab" data-mem-tab="numbers" type="button">Con số & Mốc vàng</button>
-        <button class="subtab" data-mem-tab="mnemonics" type="button">6 Mẹo ghi nhớ nhanh</button>
-        <button class="subtab" data-mem-tab="cnl" type="button">Công thức Phỏng vấn C-N-L</button>
-        <button class="subtab" data-mem-tab="tree" type="button">Cây 21 văn bản</button>
+        <button class="subtab active" data-mem-tab="scope" type="button">Phạm vi Đề cương (20 VB)</button>
+        <button class="subtab" data-mem-tab="concepts" type="button">Khái niệm &amp; Từ khóa</button>
+        <button class="subtab" data-mem-tab="compare" type="button">Luật cũ vs Mới</button>
+        <button class="subtab" data-mem-tab="numbers" type="button">Con số &amp; Mẹo nhớ</button>
+        <button class="subtab" data-mem-tab="interview4" type="button">Phỏng vấn 4 bước (15p/30p)</button>
       </div>
 
       <div id="memoryContent"></div>
@@ -577,7 +569,7 @@
     <section id="view-history" class="view" aria-label="Lịch sử làm bài và sao lưu">
       <div class="section-head-row">
         <div>
-          <h1>Lịch sử tự kiểm tra & Sao lưu dữ liệu ôn tập</h1>
+          <h1>Lịch sử tự kiểm tra &amp; Sao lưu dữ liệu ôn tập</h1>
           <p class="muted">Toàn bộ điểm số, câu sai, đánh dấu và tiến độ ôn tập được lưu tự động trên trình duyệt máy này. Bạn có thể xuất file JSON để sao lưu sang máy khác.</p>
         </div>
         <div class="backup-actions">
@@ -591,7 +583,7 @@
       </div>
 
       <div class="panel">
-        <h3>Các bài thi thử & tự kiểm tra đã nộp</h3>
+        <h3>Các bài thi thử &amp; tự kiểm tra đã nộp</h3>
         <div id="historyTableWrap"></div>
       </div>
     </section>
@@ -623,13 +615,11 @@
 
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <!-- Dữ liệu nền tảng (600 câu + 60 thẻ PV) & Tầng Nâng cao Vòng 1/2 (800 câu) -->
+  <!-- Dữ liệu chuẩn Đề cương chính thức: 20 VB ôn tập · 800 câu Nâng cao · 60 thẻ Phỏng vấn 4 bước -->
   <script src="data/docs-meta.js"></script>
   <script src="data/study-plan.js"></script>
   <script src="data/memory-guide.js"></script>
-  <script src="data/bo-de-1.js"></script>
-  <script src="data/bo-de-2.js"></script>
-  <script src="data/bo-de-3.js"></script>
+  <script src="data/interview-cards.js"></script>
   <script src="data/v1-de-1.js"></script>
   <script src="data/v1-de-2.js"></script>
   <script src="data/v2-de-1.js"></script>
